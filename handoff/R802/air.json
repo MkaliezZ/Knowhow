@@ -1,0 +1,125 @@
+{
+  "registered": {
+    "title": "京津冀及周边地区再现重污染 五位专家集中解答污染成因",
+    "date": "2020-02-11",
+    "url": "https://www.mee.gov.cn/xxgk2018/xxgk/xxgk15/202002/t20200211_762584.html",
+    "file": "air/V046.html",
+    "bytes": 59612,
+    "sha256": "d1b667d285697c2f222ed18e46b7b9a83ee89b9d2b3c30f4ee1dd0afbc2bb4d3",
+    "printed": null,
+    "pdf": null
+  },
+  "entries": [
+    {
+      "id": "V046",
+      "topic": "geography.china-winter-regional-smog-process-emissions-weather-and-transport",
+      "questions": [
+        "geography.china-winter-regional-smog-process-emissions-weather-and-transport.r137-mee-winter-haze-basic",
+        "geography.china-winter-regional-smog-process-emissions-weather-and-transport.r137-mee-winter-haze-transfer"
+      ],
+      "locator": "问题四 · 桂海林，2月7至10日过程回顾和11至13日预报",
+      "limit": "京津冀中部13日白天的预报不能仅凭北京一行的日均值验证。迁移题中甲乙两站为课堂设例。",
+      "index": 3
+    },
+    {
+      "id": "V047",
+      "topic": "geography.heavy-pollution-control-cases-emission-activity-and-weather-adjustment",
+      "questions": [
+        "geography.heavy-pollution-control-cases-emission-activity-and-weather-adjustment.r137-mee-winter-haze-basic",
+        "geography.heavy-pollution-control-cases-emission-activity-and-weather-adjustment.r137-mee-winter-haze-transfer"
+      ],
+      "locator": "问题二 · 徐洪磊，车流量、交通排放估计及站点浓度",
+      "limit": "交通活动、排放估计和监测浓度分属不同量。论文的气象和浓度资料不能单独确定交通减排贡献。",
+      "index": 2
+    }
+  ],
+  "traffic": {
+    "period": "春节期间",
+    "region": "京津冀及周边地区",
+    "baseline": "平时",
+    "truck_flow_decline_pct": 77,
+    "passenger_vehicle_flow_decline_pct": 39,
+    "transport_emissions_min_decline_pct_estimate": 40,
+    "no2": {
+      "region": "2+26城市",
+      "period": "春节到正月十五",
+      "baseline": "同比",
+      "approx_concentration_decline_pct": 30
+    }
+  },
+  "paper": {
+    "title": "2020年春节期间京津冀及周边地区2次大气重污染过程分析",
+    "author": "高庆先等",
+    "journal": "环境工程技术学报",
+    "date": "2020-07-20",
+    "volume": 10,
+    "issue": 4,
+    "first": 517,
+    "last": 530,
+    "doi": "10.12153/j.issn.1674-991X.20200087",
+    "metadata": {
+      "url": "https://hjgcjsxb.org.cn/article/doi/10.12153/j.issn.1674-991X.20200087",
+      "file": "air/article.html",
+      "bytes": 293511,
+      "sha256": "cef1d7db319df1288b008a45f88913512f575f80d5af795b2c2383287737e336"
+    },
+    "document": {
+      "url": "https://www.hjgcjsxb.org.cn/cn/article/pdf/preview/10.12153/j.issn.1674-991X.20200087.pdf",
+      "file": "air/process.pdf",
+      "bytes": 15605390,
+      "sha256": "6a5472ec5f481cce931cc4483e48745ea237a3224db36ed553d30d457378cf2e"
+    },
+    "pages": 14,
+    "counts_as_original_page": false,
+    "relation": "同次污染过程的后出论文，不能给专家答问补页。",
+    "locations": [
+      {
+        "printed": 519,
+        "pdf": 3,
+        "locator": "1.1、1.2 研究范围和来源，图1为部分监测站点位置。"
+      },
+      {
+        "printed": 520,
+        "pdf": 4,
+        "locator": "图2(a) 北京行，逐日 PM₂.₅ 浓度按上排公历日期读数。图2(b) 为逐小时曲线。"
+      },
+      {
+        "printed": 521,
+        "pdf": 5,
+        "locator": "图3 最后一行第2至4幅，2月11至13日每日08:00的站点空间分布。"
+      },
+      {
+        "printed": 528,
+        "pdf": 12,
+        "locator": "右栏首段的北京 AQI。图12 为2月13日08:00天气形势，图13 为10日和12日08:00北京探空曲线。"
+      }
+    ]
+  },
+  "comparison": {
+    "dates": [
+      "2020-02-11",
+      "2020-02-12",
+      "2020-02-13"
+    ],
+    "pm25": {
+      "printed": 520,
+      "row": "北京",
+      "unit": "μg/m³",
+      "daily": [
+        182,
+        207,
+        197
+      ]
+    },
+    "aqi": {
+      "printed": 528,
+      "city": "北京",
+      "unit": null,
+      "values": [
+        180,
+        263,
+        270
+      ]
+    }
+  }
+}

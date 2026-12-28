@@ -1,0 +1,9 @@
+
+.finders {display:flex; flex-wrap:wrap; gap:.6rem 1.2rem; margin-top:.85rem}
+.finders label {display:flex; align-items:center; gap:.55rem; font-size:.85rem; color:var(--quiet)}
+.finders select {font-size:.9rem; padding:.35rem .55rem; min-width:7rem; width:auto}
+.find-source {margin-top:.8rem; padding-top:.65rem; border-top:1px solid #d9cfb9; font-size:.88rem; overflow-wrap:anywhere}
+.find-source b {margin-right:.5rem}
+.find-source .activity {border:0; padding:0; margin:.5rem 0 0}
+.activity a {display:inline-block; margin:.45rem .7rem .1rem 0}
+@media print {.finders,.activity {display:none}}

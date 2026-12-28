@@ -385,6 +385,50 @@ function pagePicker(topic, indices, kind, pick, sciencePages, curriculum = false
   return box;
 }
 
+// Printed locations only belong to the parallel source. Sessions always post
+// the catalog reference, which may differ from the current reading URL.
+function sourcePair(topic, pair, open) {
+  const box = element('details', undefined, 'source-pair');
+  box.dataset.code = pair.id;
+  box.open = open;
+  box.append(element('summary', '原件对读 · ' + pair.id + ' · ' + pair.status));
+  const sides = element('div', undefined, 'source-columns');
+  const shared = topic.editions[pair.registered.index].diagnostic_questions?.length &&
+    JSON.stringify(topic.editions[pair.registered.index].diagnostic_questions)
+      === JSON.stringify(topic.editions[pair.parallel.index].diagnostic_questions);
+  function link(label, url) {
+    const anchor = element('a', label);
+    anchor.href = url;
+    anchor.target = '_blank';
+    anchor.rel = 'noopener noreferrer';
+    return anchor;
+  }
+  for (const side of ['registered', 'parallel']) {
+    const { index, url, locator } = pair[side];
+    const e = topic.editions[index];
+    const title = side === 'registered' ? '原登记' : '另册';
+    const grade = e.grade_range?.join('–') ?? e.grade ?? topic.grade;
+    const panel = element('section', undefined, 'source-side');
+    panel.dataset.side = side;
+    panel.append(element('h3', title + ' · ' + grade + ' 年级'),
+      link([e.name, e.volume].join(' · '), url), element('p', locator));
+    if (side === 'registered' && pair.extra)
+      panel.append(link(pair.extra.label, pair.extra.url));
+    if (e.diagnostic_questions?.length === 2) {
+      const label = [pair.id, title, grade + ' 年级', e.name, e.volume, locator].join(' · ');
+      panel.append(button('练习' + title + '题组', () => showStart({ reading: {
+        topic: topic.id, code: pair.id, side, index, reference: e.reference,
+        diagnostic_questions: e.diagnostic_questions,
+      } }, label), 'source-practice'));
+    } else panel.append(element('span', '仅供阅读', 'meta'));
+    sides.append(panel);
+  }
+  box.append(sides);
+  if (shared) box.append(element('p', '两份材料题号相同，任选一组即可。', 'meta'));
+  box.append(element('p', pair.discussion, 'comparison-prompt'));
+  return box;
+}
+
 async function select(id, updateHash = true, pick = null) {
   const request = ++detailSerial;
   const result = await api('/api/topics/' + encodeURIComponent(id));
@@ -406,6 +450,12 @@ async function select(id, updateHash = true, pick = null) {
   url.referrerPolicy = 'no-referrer';
   citation.append(url, ` · ${topic.section}`);
   detail.append(citation);
+  if (result.source_pairs?.length) {
+    const code = filters.elements.q.value.trim().toUpperCase();
+    const pairs = result.source_pairs;
+    const active = pairs.find(p => p.id === code) ?? pairs[0];
+    for (const pair of pairs) detail.append(sourcePair(topic, pair, pair === active));
+  }
   let matched = false;
   const bookPages = topic.subject === '物理' ? result.physics_pages
     : topic.subject === '化学' ? result.chemistry_pages
@@ -635,7 +685,7 @@ function remember(profile) {
 
 function showStart(config = {}, location = '') {
   const page = config.page || config.section;
-  const single = config.topic || page;
+  const single = config.topic || page || config.reading;
   switchView('practice');
   const quiz = byId('quiz');
   const scope = filterValues();
@@ -649,7 +699,7 @@ function showStart(config = {}, location = '') {
   budget.type = 'number'; budget.min = 2; budget.max = 100; budget.value = 16;
   const budgetLabel = element('label', '最多答几题');
   budgetLabel.append(budget);
-  if (page) budget.value = 2;
+  if (page || config.reading) budget.value = 2;
   else actions.append(budgetLabel);
   let nickname;
   if (!learner) {
@@ -670,7 +720,8 @@ function showStart(config = {}, location = '') {
     renderQuiz();
   }, 'primary'));
   quiz.replaceChildren(element('h2', single ? selectedTopic?.title : '按目录筛选的范围测评'),
-    element('p', page ? [page.grade + ' 年级', page.edition, page.volume, page.chapter, location,
+    element('p', config.reading ? location + ' · 只练所选材料的一道基础题和一道迁移题。'
+      : page ? [page.grade + ' 年级', page.edition, page.volume, page.chapter, location,
       config.section ? '只从所选栏目抽取一道基础题和一道迁移题。此组未绑定固定教材页。'
         : '只从所选页抽取一道基础题和一道迁移题。'].join(' · ') : config.topic ? '先做当前知识点的题。答题结果可能引导你检查先修知识。' :
       (Object.values(scope).join(' · ') || '当前库的全部学科'), 'meta'), actions);

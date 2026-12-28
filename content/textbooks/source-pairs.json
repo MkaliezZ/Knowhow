@@ -1,0 +1,3520 @@
+{
+  "it.senior-verify-a-mobile-prototype-with-an-emulator-test-path": [
+    {
+      "id": "V016",
+      "status": "网页未见分页",
+      "discussion": "对照按钮重试和计分测试，怎样记录版本、运行设备、操作顺序和每步显示，才能让同伴复查？",
+      "registered": {
+        "index": 0,
+        "url": "https://web.archive.org/web/20250807232312id_/https://runestone.academy/ns/books/published/mobilecsp/Unit1-Getting-Started/App-Inventor-Setup.html#:~:text=Running%20the%20App%20on%20the%20Emulator",
+        "locator": "Mobile CSP 第 1.4 节学生版存档。按模拟器运行小标题和随后排障说明核对应用的启动状态与点击反馈。",
+        "previous": {
+          "name": "Runestone Academy 高中计算机科学补充读本",
+          "volume": "Mobile Computer Science Principles（Mobile CSP）",
+          "unit": "1. Getting Started: Preview & Setup",
+          "chapter": "1.4. App Inventor Setup",
+          "grade": 12,
+          "location": "境外高中补充教材。1.4.2 在模拟器中启动样例，先查初始文字、图标和声音，再点击核对响应；手机机身的实际振感仍由真机测试。（在线学生版正文）",
+          "reference": "https://runestone.academy/ns/books/published/mobilecsp/Unit1-Getting-Started/App-Inventor-Setup.html",
+          "reader": "https://web.archive.org/web/20250807232312id_/https://runestone.academy/ns/books/published/mobilecsp/Unit1-Getting-Started/App-Inventor-Setup.html#:~:text=Running%20the%20App%20on%20the%20Emulator",
+          "diagnostic_questions": [
+            "it.senior-verify-a-mobile-prototype-with-an-emulator-test-path.q1",
+            "it.senior-verify-a-mobile-prototype-with-an-emulator-test-path.q2"
+          ]
+        }
+      },
+      "parallel": {
+        "index": 3,
+        "url": "https://apcentral.collegeboard.org/media/pdf/ap-comp-sci-principles-cppg-uche.pdf#page=13",
+        "locator": "印刷第 10 页 · PDF 第 13 页",
+        "previous": {
+          "name": "College Board 2015 年 AP 计算机科学原理课程指南（教师用）",
+          "volume": "AP Computer Science Principles · Course Planning and Pacing Guide",
+          "grade": 12,
+          "band": "高中",
+          "unit": "移动应用设计",
+          "chapter": "Unit 1 · App Inventor Setup · 测试应用的显示与验收",
+          "location": "印刷第10页（PDF第13页）。第1单元 App Inventor Setup 活动列出 Wi-Fi、USB 和模拟器，要求运行测试应用并确认能显示。版本标记、计分规则与测试记录为课堂设例。",
+          "reference": "https://apcentral.collegeboard.org/media/pdf/ap-comp-sci-principles-cppg-uche.pdf#page=13",
+          "reader": "https://runestone.academy/ns/books/published/mobilecsp/Unit1-Getting-Started/App-Inventor-Setup.html",
+          "diagnostic_questions": [
+            "it.senior-verify-a-mobile-prototype-with-an-emulator-test-path.r787-v016-basic",
+            "it.senior-verify-a-mobile-prototype-with-an-emulator-test-path.r787-v016-transfer"
+          ]
+        }
+      },
+      "extra": {
+        "label": "课程源稿第 92–106 行",
+        "url": "https://github.com/MobileCSP/MobileCSP/blob/a2a17347b9619df8728594b17bb83af2a78a7d1e/_sources/Unit1-Getting-Started/App-Inventor-Setup.rst#L92-L106"
+      }
+    }
+  ],
+  "it.senior-bound-time-and-auxiliary-space": [
+    {
+      "id": "V020",
+      "status": "仅目录或索引",
+      "discussion": "对照签到去重和逐项求和，输入条数翻倍时，查格或加法次数与额外存储格数各怎样变化？",
+      "registered": {
+        "index": 0,
+        "url": "https://www.sste.com/index.php/books1/2979.html",
+        "locator": "目录 · 项目十二、十三",
+        "previous": {
+          "name": "沪科教版普通高中信息技术",
+          "volume": "选修1 算法初步",
+          "location": "出版社目录，项目十二时间复杂度、项目十三空间复杂度",
+          "grade": 12,
+          "unit": "第四单元 算法分析",
+          "chapter": "项目十二 计算排序算法的时间消耗",
+          "reference": "https://www.sste.com/index.php/books1/2979.html",
+          "reader": "https://www.sste.com/index.php/books1/2979.html",
+          "diagnostic_questions": [
+            "it.senior-bound-time-and-auxiliary-space.r772-v020-basic",
+            "it.senior-bound-time-and-auxiliary-space.r772-v020-transfer"
+          ]
+        }
+      },
+      "parallel": {
+        "index": 4,
+        "url": "https://www.sste.com/kj/resource/XINXIJISHUXUANXIU1.pdf#page=28",
+        "locator": "印刷第 20 页 · PDF 第 28 页",
+        "previous": {
+          "name": "沪科教版普通高中课程标准实验教科书（应吉康主编）",
+          "volume": "信息技术 选修1 算法与程序设计",
+          "band": "高中",
+          "unit": "第一章 计算机解决问题的过程",
+          "chapter": "第二节 算法和算法描述 · 求和的运算与存储",
+          "location": "印刷第20页（PDF第28页）。逐项相加和首尾配对都能求和。正文把运行速度和存储占用列为考察效率的两个方面。题中另定部分和的存放方式和计数规则。此处采用应吉康主编的实验教材，郑骏主编的《算法初步》仍只核到目录。",
+          "reference": "https://www.sste.com/kj/resource/XINXIJISHUXUANXIU1.pdf#page=28",
+          "reader": "https://www.sste.com/kj/1.html",
+          "grade_range": [
+            10,
+            11
+          ],
+          "diagnostic_questions": [
+            "it.senior-bound-time-and-auxiliary-space.r790-v020-basic",
+            "it.senior-bound-time-and-auxiliary-space.r790-v020-transfer"
+          ]
+        }
+      }
+    }
+  ],
+  "it.senior-check-a-greedy-choice-against-an-optimum": [
+    {
+      "id": "V021",
+      "status": "仅目录或索引",
+      "discussion": "展位排期和限重装箱各能找出哪组可行组合，检验先选单项最高分能否得到最高总分？",
+      "registered": {
+        "index": 0,
+        "url": "https://www.sste.com/index.php/books1/2979.html",
+        "locator": "目录 · 第三单元项目七",
+        "previous": {
+          "name": "沪科教版普通高中信息技术",
+          "volume": "选修1 算法初步",
+          "location": "出版社目录，第三单元项目七，贪心算法",
+          "grade": 12,
+          "unit": "第三单元 常见算法及程序实现",
+          "chapter": "项目七 解决钱币支付问题",
+          "reference": "https://www.sste.com/index.php/books1/2979.html",
+          "reader": "https://www.sste.com/index.php/books1/2979.html",
+          "diagnostic_questions": [
+            "it.senior-check-a-greedy-choice-against-an-optimum.r772-v021-basic",
+            "it.senior-check-a-greedy-choice-against-an-optimum.r772-v021-transfer"
+          ]
+        }
+      },
+      "parallel": {
+        "index": 3,
+        "url": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/a9b4af5a-f005-479b-a5b2-ab2524954488.t/zh-CN/1772437676076/transcode/image/96.jpg",
+        "locator": "印刷第 89 页 · 国家平台第 96 图",
+        "previous": {
+          "name": "沪科教版普通高中信息技术",
+          "volume": "选择性必修1 数据与数据结构",
+          "grade": 11,
+          "unit": "第四单元 二叉树",
+          "chapter": "单元挑战 使用二叉树解简单背包问题 · 印刷第89页 · 用可行组合检验贪心选择",
+          "location": "印刷第89页（国家中小学智慧教育平台图96）。本页要求用二叉树列举满足限重的组合并比较总价值，图4-12示范放入或跳过。基础题沿用五件物品的数据和限重，迁移题把数值用于展品并另设8千克上限。最轻优先和单件得分最高优先均为题设，用书中的可行组合比较法检验这两种规则。",
+          "reference": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/a9b4af5a-f005-479b-a5b2-ab2524954488.t/zh-CN/1772437676076/transcode/image/96.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=a9b4af5a-f005-479b-a5b2-ab2524954488&catalogType=tchMaterial&subCatalog=tchMaterial",
+          "band": "高中",
+          "diagnostic_questions": [
+            "it.senior-check-a-greedy-choice-against-an-optimum.r754-p89-basic",
+            "it.senior-check-a-greedy-choice-against-an-optimum.r754-p89-transfer"
+          ]
+        }
+      }
+    }
+  ],
+  "it.senior-combine-divide-and-conquer-subproblems": [
+    {
+      "id": "V022",
+      "status": "仅目录或索引",
+      "discussion": "把合并两组成绩和搬盘过程分别画成几段，怎样检查子任务之间有没有遗漏的信息或动作？",
+      "registered": {
+        "index": 0,
+        "url": "https://www.sste.com/index.php/books1/2979.html",
+        "locator": "目录 · 第三单元项目八",
+        "previous": {
+          "name": "沪科教版普通高中信息技术",
+          "volume": "选修1 算法初步",
+          "location": "出版社目录，第三单元项目八，分治算法",
+          "grade": 12,
+          "unit": "第三单元 常见算法及程序实现",
+          "chapter": "项目八 识别假币和求解兔子问题",
+          "reference": "https://www.sste.com/index.php/books1/2979.html",
+          "reader": "https://www.sste.com/index.php/books1/2979.html",
+          "diagnostic_questions": [
+            "it.senior-combine-divide-and-conquer-subproblems.r772-v022-basic",
+            "it.senior-combine-divide-and-conquer-subproblems.r772-v022-transfer"
+          ]
+        }
+      },
+      "parallel": {
+        "index": 6,
+        "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8cac5778-82b9-4e9d-b6ed-c488da9d230b.t/zh-CN/1787291662557/transcode/image/138.jpg",
+        "locator": "印刷第 131 页 · 国家平台第 138 图",
+        "previous": {
+          "name": "人教中图版普通高中信息技术",
+          "volume": "选择性必修1 数据与数据结构",
+          "grade": 11,
+          "unit": "第4章 算法与数据结构",
+          "chapter": "4.3.2 递归法的应用 · 印刷第131页 · 用底盘移动衔接两个子任务",
+          "location": "印刷第131页（国家中小学智慧教育平台图138）。书中用汉诺塔把一个搬移任务分成两个规模较小的同类任务，中间单独移动底盘。两题检查三段动作能否衔接及合并时有没有遗漏动作。柱名、盘数和计数记录由题目另设。",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8cac5778-82b9-4e9d-b6ed-c488da9d230b.t/zh-CN/1787291662557/transcode/image/138.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=8cac5778-82b9-4e9d-b6ed-c488da9d230b&catalogType=tchMaterial&subCatalog=dzjc",
+          "band": "高中",
+          "diagnostic_questions": [
+            "it.senior-combine-divide-and-conquer-subproblems.r755-p131-basic",
+            "it.senior-combine-divide-and-conquer-subproblems.r755-p131-transfer"
+          ]
+        }
+      }
+    }
+  ],
+  "it.senior-evaluate-a-polynomial-by-horner-steps": [
+    {
+      "id": "V023",
+      "status": "仅目录或索引",
+      "discussion": "把两题中输入为负二的多项式按幂次对齐，怎样从逐步更新的记录中发现漏读的系数？",
+      "registered": {
+        "index": 0,
+        "url": "https://www.sste.com/index.php/books1/2979.html",
+        "locator": "目录 · 第一单元项目三",
+        "previous": {
+          "name": "沪科教版普通高中信息技术",
+          "volume": "选修1 算法初步",
+          "location": "出版社目录，第一单元项目三",
+          "grade": 12,
+          "unit": "第一单元 算法基础",
+          "chapter": "项目三 用秦九韶算法求多项式",
+          "reference": "https://www.sste.com/index.php/books1/2979.html",
+          "reader": "https://www.sste.com/index.php/books1/2979.html",
+          "diagnostic_questions": [
+            "it.senior-evaluate-a-polynomial-by-horner-steps.r772-v023-basic",
+            "it.senior-evaluate-a-polynomial-by-horner-steps.r772-v023-transfer"
+          ]
+        }
+      },
+      "parallel": {
+        "index": 3,
+        "url": "https://www.tup.tsinghua.edu.cn/upload/books/yz/025731-06.pdf#page=13",
+        "locator": "印刷第 13 页 · PDF 第 13 页",
+        "previous": {
+          "name": "清华大学出版社（高三信息技术拓展阅读）",
+          "volume": "数值分析（第5版）· 第1章样章",
+          "grade": 12,
+          "band": "高中",
+          "unit": "选修1 算法初步",
+          "chapter": "秦九韶算法 · 印刷第13页 · 逐轮核对乘加结果",
+          "location": "印刷第13页（PDF文件第13页）。第1.4.1节式（4.1）给出初值和从高次到常数项的逐步递推。题中系数与输入另设。",
+          "reference": "https://www.tup.tsinghua.edu.cn/upload/books/yz/025731-06.pdf#page=13",
+          "reader": "https://www.tup.tsinghua.edu.cn/booksCenter/book_02573106.html",
+          "diagnostic_questions": [
+            "it.senior-evaluate-a-polynomial-by-horner-steps.r757-p13-basic",
+            "it.senior-evaluate-a-polynomial-by-horner-steps.r757-p13-transfer"
+          ]
+        }
+      }
+    }
+  ],
+  "it.senior-form-dp-states-and-reuse-subresults": [
+    {
+      "id": "V024",
+      "status": "仅目录或索引",
+      "discussion": "新增一件商品和新增一项活动时，分别要查旧表里的哪些格子，两题合并结果的规则有何不同？",
+      "registered": {
+        "index": 0,
+        "url": "https://www.sste.com/index.php/books1/2979.html",
+        "locator": "目录 · 第三单元项目九",
+        "previous": {
+          "name": "沪科教版普通高中信息技术",
+          "volume": "选修1 算法初步",
+          "location": "出版社目录，第三单元项目九，动态规划",
+          "grade": 12,
+          "unit": "第三单元 常见算法及程序实现",
+          "chapter": "项目九 求解爬楼梯问题和购物篮问题",
+          "reference": "https://www.sste.com/index.php/books1/2979.html",
+          "reader": "https://www.sste.com/index.php/books1/2979.html",
+          "diagnostic_questions": [
+            "it.senior-form-dp-states-and-reuse-subresults.r772-v024-basic",
+            "it.senior-form-dp-states-and-reuse-subresults.r772-v024-transfer"
+          ]
+        }
+      },
+      "parallel": {
+        "index": 5,
+        "url": "https://www.cs.princeton.edu/~wayne/cs423/lectures/dynamic-programming.pdf#page=20",
+        "locator": "印刷第 20 页 · PDF 第 20 页",
+        "previous": {
+          "name": "普林斯顿大学课程讲义（高三信息技术拓展阅读）",
+          "volume": "Dynamic Programming · CS423",
+          "grade": 12,
+          "band": "高中",
+          "unit": "选修1 算法初步",
+          "chapter": "背包问题 · 印刷第20页 · 容量不足与分支比较",
+          "location": "印刷第20页（PDF文件第20页）。背包问题的递推式从没有物品时的零值开始。当前物品过重就沿用上一行，否则比较不选与选入它的两种结果。",
+          "reference": "https://www.cs.princeton.edu/~wayne/cs423/lectures/dynamic-programming.pdf#page=20",
+          "reader": "https://www.cs.princeton.edu/~wayne/cs423/lectures/dynamic-programming.pdf",
+          "diagnostic_questions": [
+            "it.senior-form-dp-states-and-reuse-subresults.r757-p20-basic",
+            "it.senior-form-dp-states-and-reuse-subresults.r757-p20-transfer"
+          ]
+        }
+      }
+    }
+  ],
+  "it.senior-restore-backtracking-state-after-a-branch": [
+    {
+      "id": "V025",
+      "status": "仅目录或索引",
+      "discussion": "对照逐行和逐列摆皇后的记录，某次尝试走不通时应撤销哪一步，怎样确认先前的放置仍有效？",
+      "registered": {
+        "index": 0,
+        "url": "https://www.sste.com/index.php/books1/2979.html",
+        "locator": "目录 · 第三单元项目十",
+        "previous": {
+          "name": "沪科教版普通高中信息技术",
+          "volume": "选修1 算法初步",
+          "location": "出版社目录，第三单元项目十，回溯算法",
+          "grade": 12,
+          "unit": "第三单元 常见算法及程序实现",
+          "chapter": "项目十 求解四皇后问题",
+          "reference": "https://www.sste.com/index.php/books1/2979.html",
+          "reader": "https://www.sste.com/index.php/books1/2979.html",
+          "diagnostic_questions": [
+            "it.senior-restore-backtracking-state-after-a-branch.r772-v025-basic",
+            "it.senior-restore-backtracking-state-after-a-branch.r772-v025-transfer"
+          ]
+        }
+      },
+      "parallel": {
+        "index": 3,
+        "url": "https://see.stanford.edu/materials/icspacs106b/H19-RecBacktrackExamples.pdf#page=6",
+        "locator": "印刷第 6 页 · PDF 第 6 页",
+        "previous": {
+          "name": "斯坦福大学课程讲义（高三信息技术拓展阅读）",
+          "volume": "CS106B · Exhaustive recursion and backtracking（讲义19）",
+          "grade": 12,
+          "band": "高中",
+          "unit": "选修1 算法初步",
+          "chapter": "逐列放置皇后 · 印刷第6页 · 失败回退与成功返回",
+          "location": "印刷第6页（PDF文件第6页）。Solve 先检查候选格，放置后搜索下一列。找到完整解就返回成功，后续搜索无解才撤销当前放置，继续试下一行。",
+          "reference": "https://see.stanford.edu/materials/icspacs106b/H19-RecBacktrackExamples.pdf#page=6",
+          "reader": "https://see.stanford.edu/materials/icspacs106b/H19-RecBacktrackExamples.pdf",
+          "diagnostic_questions": [
+            "it.senior-restore-backtracking-state-after-a-branch.r757-p6-basic",
+            "it.senior-restore-backtracking-state-after-a-branch.r757-p6-transfer"
+          ]
+        }
+      }
+    }
+  ],
+  "it.senior-trace-binary-tree-visits": [
+    {
+      "id": "V026",
+      "status": "仅目录或索引",
+      "discussion": "画出备份目录和编码树，分别圈出只有一个孩子的节点，它和孩子在记录中谁先出现？",
+      "registered": {
+        "index": 0,
+        "url": "https://www.sste.com/index.php/books1/2979.html",
+        "locator": "目录 · 第二单元项目五",
+        "previous": {
+          "name": "沪科教版普通高中信息技术",
+          "volume": "选修1 算法初步",
+          "location": "出版社目录，第二单元项目五",
+          "grade": 12,
+          "unit": "第二单元 二叉树",
+          "chapter": "项目五 遍历文件系统二叉树和表达式二叉树",
+          "reference": "https://www.sste.com/index.php/books1/2979.html",
+          "reader": "https://www.sste.com/index.php/books1/2979.html",
+          "diagnostic_questions": [
+            "it.senior-trace-binary-tree-visits.r772-v026-basic",
+            "it.senior-trace-binary-tree-visits.r772-v026-transfer"
+          ]
+        }
+      },
+      "parallel": {
+        "index": 6,
+        "url": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/a9b4af5a-f005-479b-a5b2-ab2524954488.t/zh-CN/1772437676076/transcode/image/97.jpg",
+        "locator": "印刷第 90 页 · 国家平台第 97 图",
+        "previous": {
+          "name": "沪科教版普通高中信息技术",
+          "volume": "选择性必修1 数据与数据结构",
+          "grade": 11,
+          "unit": "第四单元 二叉树",
+          "chapter": "第四单元 单元小结 · 印刷第90页 · 从空位标记还原二叉树的访问顺序",
+          "location": "印刷第90页（国家平台第97图）。单元练习第1题用后序遍历读取二进制编码，第3题在先序记录中标记空子树，再求中序和后序。两道选练另设树形、节点值和空位符号。第90页属于选择性必修1《数据与数据结构》，选修1《算法初步》仍缺正文。",
+          "reference": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/a9b4af5a-f005-479b-a5b2-ab2524954488.t/zh-CN/1772437676076/transcode/image/97.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=a9b4af5a-f005-479b-a5b2-ab2524954488&catalogType=tchMaterial&subCatalog=tchMaterial",
+          "band": "高中",
+          "diagnostic_questions": [
+            "it.senior-trace-binary-tree-visits.r765-p90-basic",
+            "it.senior-trace-binary-tree-visits.r765-p90-transfer"
+          ]
+        }
+      }
+    }
+  ],
+  "it.senior-check-mobile-privacy-across-permission-storage-and-export": [
+    {
+      "id": "V027",
+      "status": "仅目录或索引",
+      "discussion": "对照拼单清单和手机作品册，分别换用哪些身份、检查哪些输出，才能判断信息有没有被带出？",
+      "registered": {
+        "index": 0,
+        "url": "https://www.sste.com/books1/2388.html",
+        "locator": "目录 · 安全风险与防控",
+        "previous": {
+          "name": "沪科教版普通高中信息技术",
+          "volume": "选修2 移动应用设计",
+          "location": "印刷第106页起，信息安全风险与防控（出版社目录）",
+          "grade": 12,
+          "unit": "第四单元 移动互联网时代的信息安全",
+          "chapter": "项目七 探究移动购物",
+          "reference": "https://www.sste.com/books1/2388.html",
+          "reader": "https://www.sste.com/books1/2388.html",
+          "diagnostic_questions": [
+            "it.senior-check-mobile-privacy-across-permission-storage-and-export.r772-v027-basic",
+            "it.senior-check-mobile-privacy-across-permission-storage-and-export.r772-v027-transfer"
+          ]
+        }
+      },
+      "parallel": {
+        "index": 5,
+        "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/3c15ae63-4744-4983-afbd-1fd4f43ddc73.t/zh-CN/1772437685721/transcode/image/140.jpg",
+        "locator": "印刷第 131 页 · 国家平台第 140 图",
+        "previous": {
+          "name": "华东师大版普通高中信息技术",
+          "volume": "必修2 信息系统与社会",
+          "grade": 10,
+          "unit": "第四章 我与信息社会",
+          "chapter": "第二节 了解信息系统的风险与防范措施 · 印刷第131页 · 按使用者与操作核验访问权限",
+          "location": "印刷第131页（国家中小学智慧教育平台图140）。教材区分不同用户能执行的操作，并要求验证社交软件的访问控制。题目另设手机端作品册的浏览、下载和离线副本记录，分别核验在线权限与已保存文件，不预设任何真实应用的默认行为。",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/3c15ae63-4744-4983-afbd-1fd4f43ddc73.t/zh-CN/1772437685721/transcode/image/140.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=3c15ae63-4744-4983-afbd-1fd4f43ddc73&catalogType=tchMaterial&subCatalog=dzjc",
+          "band": "高中",
+          "diagnostic_questions": [
+            "it.senior-check-mobile-privacy-across-permission-storage-and-export.r755-p131-basic",
+            "it.senior-check-mobile-privacy-across-permission-storage-and-export.r755-p131-transfer"
+          ]
+        }
+      }
+    }
+  ],
+  "it.senior-evaluate-a-mobile-workflow-at-the-place-of-use": [
+    {
+      "id": "V028",
+      "status": "仅目录或索引",
+      "discussion": "把手机领号和扫码点餐前后的路线画出来，哪些地点可以少去，哪些环节仍要本人到场？",
+      "registered": {
+        "index": 0,
+        "url": "https://www.sste.com/books1/2388.html",
+        "locator": "目录 · 移动应用与生活",
+        "previous": {
+          "name": "沪科教版普通高中信息技术",
+          "volume": "选修2 移动应用设计",
+          "location": "印刷第2页起（出版社目录）",
+          "grade": 12,
+          "unit": "第一单元 我们所处的移动互联网时代",
+          "chapter": "项目一 体验移动生活",
+          "reference": "https://www.sste.com/books1/2388.html",
+          "reader": "https://www.sste.com/books1/2388.html",
+          "diagnostic_questions": [
+            "it.senior-evaluate-a-mobile-workflow-at-the-place-of-use.r772-v028-basic",
+            "it.senior-evaluate-a-mobile-workflow-at-the-place-of-use.r772-v028-transfer"
+          ]
+        }
+      },
+      "parallel": {
+        "index": 4,
+        "url": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8a1f197c-c148-4d49-a12c-75d2777171ad.t/zh-CN/1772437677736/transcode/image/44.jpg",
+        "locator": "印刷第 37 页 · 国家平台第 44 图",
+        "previous": {
+          "name": "沪科教版普通高中信息技术",
+          "volume": "必修2 信息系统与社会",
+          "grade": 10,
+          "unit": "第二单元 信息系统的硬件和软件",
+          "chapter": "项目三 分析电子点餐信息系统 · 印刷第37页 · 比较移动办理前后到访的地点",
+          "location": "印刷第37页（国家中小学智慧教育平台图44）。图2-5展示电子点餐、后厨做菜、传菜和收银等环节。活动3.1列出餐桌手机扫码和自动点餐机两种方式，任选一种体验。基础题另设两种方式都到收银台付款，对照顾客到访的地点，迁移题另设读书会领书记录，按实际到访地点比较两种流程。这里的页码仅属必修2。",
+          "reference": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8a1f197c-c148-4d49-a12c-75d2777171ad.t/zh-CN/1772437677736/transcode/image/44.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=8a1f197c-c148-4d49-a12c-75d2777171ad&catalogType=tchMaterial&subCatalog=tchMaterial",
+          "band": "高中",
+          "diagnostic_questions": [
+            "it.senior-evaluate-a-mobile-workflow-at-the-place-of-use.r754-p37-basic",
+            "it.senior-evaluate-a-mobile-workflow-at-the-place-of-use.r754-p37-transfer"
+          ]
+        }
+      }
+    }
+  ],
+  "it.senior-round-trip-mobile-records-through-a-local-storage-api": [
+    {
+      "id": "V029",
+      "status": "仅目录或索引",
+      "discussion": "对照图案标签和装置记录，离线重开后怎样选择读取条件，确认读到的正是要核对的那条记录？",
+      "registered": {
+        "index": 0,
+        "url": "https://www.sste.com/books1/2388.html",
+        "locator": "目录 · 数据存取",
+        "previous": {
+          "name": "沪科教版普通高中信息技术",
+          "volume": "选修2 移动应用设计",
+          "location": "印刷第81页起，数据存取（出版社目录）",
+          "grade": 12,
+          "unit": "第三单元 移动应用的设计与开发",
+          "chapter": "项目六 设计开发“个人密码存储器”",
+          "reference": "https://www.sste.com/books1/2388.html",
+          "reader": "https://www.sste.com/books1/2388.html",
+          "diagnostic_questions": [
+            "it.senior-round-trip-mobile-records-through-a-local-storage-api.r772-v029-basic",
+            "it.senior-round-trip-mobile-records-through-a-local-storage-api.r772-v029-transfer"
+          ]
+        }
+      },
+      "parallel": {
+        "index": 3,
+        "url": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f9587a7d-dcea-4e27-82b0-89a2fde1f0b8.t/zh-CN/1756191738644/transcode/image/76.jpg",
+        "locator": "印刷第 69 页 · 国家平台第 76 图",
+        "previous": {
+          "name": "人教中图版普通高中信息技术",
+          "volume": "选择性必修6 开源硬件项目设计",
+          "grade": 11,
+          "band": "高中",
+          "unit": "第2章 开源硬件项目剖析",
+          "chapter": "2.4 项目开发流程剖析 · 第69页 · 从手机本地数据库读回同一笔记录",
+          "location": "印刷第 69 页 · 国家平台第 76 图。图2.4.7把手机端本地数据库和云端数据库分列。写入、读回接口和重启测试为移动应用选修延伸。",
+          "reference": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f9587a7d-dcea-4e27-82b0-89a2fde1f0b8.t/zh-CN/1756191738644/transcode/image/76.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=f9587a7d-dcea-4e27-82b0-89a2fde1f0b8&catalogType=tchMaterial&subCatalog=tchMaterial",
+          "diagnostic_questions": [
+            "it.senior-round-trip-mobile-records-through-a-local-storage-api.r690.basic",
+            "it.senior-round-trip-mobile-records-through-a-local-storage-api.r690.transfer"
+          ]
+        }
+      }
+    }
+  ],
+  "chemistry.critique-a-research-paper-by-tracing-its-measurements-and-independent-replication": [
+    {
+      "id": "V030",
+      "status": "网页未见分页",
+      "discussion": "对照照片复算与材料质量复算，先查数据和算法分别来自哪里，再说两次复算各能验证哪一步？",
+      "registered": {
+        "index": 6,
+        "url": "https://guides.library.utoronto.ca/chm395/evaluate-sources#s-lg-box-16689396",
+        "locator": "CHM395 的 Evaluating Information Sources 栏。查看数据、方法、结论三个问题，分开判断作者身份和证据强度。",
+        "previous": {
+          "name": "多伦多大学化学研究阅读指南（选修拓展）",
+          "volume": "CHM395: Research Project in Chemistry",
+          "grade": 12,
+          "chapter": "评价来源 · 原始测量和独立验证",
+          "unit": "Evaluating Sources",
+          "location": "Evaluating Information Sources · Who wrote the source? / What data, methods, and conclusions does the source contain?",
+          "reference": "https://guides.library.utoronto.ca/chm395/evaluate-sources",
+          "diagnostic_questions": [
+            "chemistry.critique-a-research-paper-by-tracing-its-measurements-and-independent-replication.r739-web-chm395-basic",
+            "chemistry.critique-a-research-paper-by-tracing-its-measurements-and-independent-replication.r739-web-chm395-transfer"
+          ],
+          "reader": "https://guides.library.utoronto.ca/chm395/evaluate-sources#s-lg-box-16689396"
+        }
+      },
+      "parallel": {
+        "index": 7,
+        "url": "https://nap.nationalacademies.org/resource/25303/R%26R.pdf#page=2",
+        "locator": "印刷第 2 页 · PDF 第 2 页",
+        "previous": {
+          "name": "美国国家科学院、工程院和医学院（研究报告摘要）",
+          "volume": "Reproducibility and Replicability in Science · Consensus Study Report Highlights",
+          "grade": 12,
+          "unit": "化学研究文献阅读",
+          "chapter": "Reproducibility 与 Replicability · 印刷第2页 · 从数据来源判断证据能否独立",
+          "location": "印刷第2页（PDF文件第2页）。该页区分用原数据和原代码复算与用独立数据研究同一问题，提醒读者注意单次结果的解释范围。材料质量数据与论文评议情境为课堂另设。第2页属于该报告摘要，不能补作多伦多大学 CHM395 指南的页码。",
+          "reference": "https://nap.nationalacademies.org/resource/25303/R%26R.pdf#page=2",
+          "reader": "https://nap.nationalacademies.org/resource/25303/R%26R.pdf",
+          "band": "高中",
+          "diagnostic_questions": [
+            "chemistry.critique-a-research-paper-by-tracing-its-measurements-and-independent-replication.r755-p2-basic",
+            "chemistry.critique-a-research-paper-by-tracing-its-measurements-and-independent-replication.r755-p2-transfer"
+          ]
+        }
+      }
+    }
+  ],
+  "chemistry.distinguish-single-pass-conversion-and-net-fresh-feed-utilization-in-a-recycle-simulation": [
+    {
+      "id": "V031",
+      "status": "网页未见分页",
+      "discussion": "画出两组题中的反应器和整套装置的边界，回流在哪个边界的进料统计中出现？",
+      "registered": {
+        "index": 6,
+        "url": "https://learncheme.com/quiz-yourself/interactive-self-study-modules/recycle-mass-balances/recycle-mass-balances-screencasts/#:~:text=Overall%20conversion%20for%20a%20process",
+        "locator": "LearnChemE 的 Important Equations，先找总转化率，再与反应器内转化率的分母比较。",
+        "previous": {
+          "name": "科罗拉多大学工程课程（选修拓展）",
+          "volume": "LearnChemE",
+          "grade": 12,
+          "chapter": "Recycle Mass Balances · 单程与全流程转化率辨析",
+          "unit": "单程与全流程转化率",
+          "location": "Recycle Mass Balances: Screencasts · Important Equations",
+          "reference": "https://learncheme.com/quiz-yourself/interactive-self-study-modules/recycle-mass-balances/recycle-mass-balances-screencasts/",
+          "diagnostic_questions": [
+            "chemistry.distinguish-single-pass-conversion-and-net-fresh-feed-utilization-in-a-recycle-simulation.r739-web-recycle-basic",
+            "chemistry.distinguish-single-pass-conversion-and-net-fresh-feed-utilization-in-a-recycle-simulation.r739-web-recycle-transfer"
+          ],
+          "reader": "https://learncheme.com/quiz-yourself/interactive-self-study-modules/recycle-mass-balances/recycle-mass-balances-screencasts/#:~:text=Overall%20conversion%20for%20a%20process"
+        }
+      },
+      "parallel": {
+        "index": 7,
+        "url": "https://coeng.uobaghdad.edu.iq/wp-content/uploads/sites/3/uploads/ammar%20data%202017/lectures/chemistry/clases/new%20classes/%D9%85%D8%A8%D8%A7%D8%AF%D8%A6%20%D9%85%D8%B1%D8%AD%D9%84%D8%A9%20%D8%A7%D9%88%D9%84%D9%89/Ch.%2012.pdf#page=4",
+        "locator": "印刷第 134 页 · PDF 第 4 页",
+        "previous": {
+          "name": "巴格达大学工程学院（大学课程讲义·选修拓展）",
+          "volume": "Chemical Engineering Principles · First Year · Chapter 12",
+          "grade": 12,
+          "band": "高中",
+          "unit": "选修系列1 · 实验化学",
+          "chapter": "第12章 12.3 · 印刷第134页 · 对照反应器入口与全流程新料",
+          "location": "印刷第134页（PDF文件第4页）。图12.3把分离后返回的原料接到新料入口。下方分别定义全流程转化率和单程转化率。两题另设只有一个反应器的稳态记录，比较同一物料在不同边界的统计量，不把内部回流重复列入新投入。讲义页码不用于 LearnChemE 网页。",
+          "reference": "https://coeng.uobaghdad.edu.iq/wp-content/uploads/sites/3/uploads/ammar%20data%202017/lectures/chemistry/clases/new%20classes/%D9%85%D8%A8%D8%A7%D8%AF%D8%A6%20%D9%85%D8%B1%D8%AD%D9%84%D8%A9%20%D8%A7%D9%88%D9%84%D9%89/Ch.%2012.pdf#page=4",
+          "reader": "https://coeng.uobaghdad.edu.iq/wp-content/uploads/sites/3/uploads/ammar%20data%202017/lectures/chemistry/clases/new%20classes/%D9%85%D8%A8%D8%A7%D8%AF%D8%A6%20%D9%85%D8%B1%D8%AD%D9%84%D8%A9%20%D8%A7%D9%88%D9%84%D9%89/Ch.%2012.pdf",
+          "diagnostic_questions": [
+            "chemistry.distinguish-single-pass-conversion-and-net-fresh-feed-utilization-in-a-recycle-simulation.r751-p134-basic",
+            "chemistry.distinguish-single-pass-conversion-and-net-fresh-feed-utilization-in-a-recycle-simulation.r751-p134-transfer"
+          ]
+        }
+      }
+    }
+  ],
+  "chemistry.read-a-chemical-process-flow-sheet-by-distinguishing-reaction-separation-and-recycle-streams": [
+    {
+      "id": "V032",
+      "status": "网页未见分页",
+      "discussion": "分别画出带外排支路和不带该支路的流程图，沿分离器后的箭头追踪，各股物料的去向有何不同？",
+      "registered": {
+        "index": 6,
+        "url": "https://learncheme.com/quiz-yourself/interactive-self-study-modules/recycle-mass-balances/recycle-mass-balances-screencasts/#:~:text=mixed%20with%20a%20recycle%20stream",
+        "locator": "LearnChemE 首段例题中，新料与回流汇合后进入反应器。区分新料和实际入口流量。",
+        "previous": {
+          "name": "科罗拉多大学工程课程（选修拓展）",
+          "volume": "LearnChemE",
+          "grade": 12,
+          "chapter": "Recycle Mass Balances · 新料、外排与回流",
+          "unit": "单程与全流程转化率",
+          "location": "Recycle Mass Balances: Screencasts · 首段物料流程文字题",
+          "reference": "https://learncheme.com/quiz-yourself/interactive-self-study-modules/recycle-mass-balances/recycle-mass-balances-screencasts/",
+          "diagnostic_questions": [
+            "chemistry.read-a-chemical-process-flow-sheet-by-distinguishing-reaction-separation-and-recycle-streams.r739-web-recycle-basic",
+            "chemistry.read-a-chemical-process-flow-sheet-by-distinguishing-reaction-separation-and-recycle-streams.r739-web-recycle-transfer"
+          ],
+          "reader": "https://learncheme.com/quiz-yourself/interactive-self-study-modules/recycle-mass-balances/recycle-mass-balances-screencasts/#:~:text=mixed%20with%20a%20recycle%20stream"
+        }
+      },
+      "parallel": {
+        "index": 7,
+        "url": "https://coeng.uobaghdad.edu.iq/wp-content/uploads/sites/3/uploads/ammar%20data%202017/lectures/chemistry/clases/new%20classes/%D9%85%D8%A8%D8%A7%D8%AF%D8%A6%20%D9%85%D8%B1%D8%AD%D9%84%D8%A9%20%D8%A7%D9%88%D9%84%D9%89/Ch.%2012.pdf#page=5",
+        "locator": "印刷第 135 页 · PDF 第 5 页",
+        "previous": {
+          "name": "巴格达大学工程学院（大学课程讲义·选修拓展）",
+          "volume": "Chemical Engineering Principles · First Year · Chapter 12",
+          "grade": 12,
+          "band": "高中",
+          "unit": "选修系列1 · 实验化学",
+          "chapter": "第12章 例12.2 · 印刷第135页 · 顺着箭头辨认反应、分离和回流",
+          "location": "印刷第135页（PDF文件第5页）。图 E12.2 标出新料与回流汇合后送入反应器，反应物流进入分离器，随后分出外送和返回两股。两题保留流程的连接关系，物种代号、支路组成和圈选的边界由课堂另设，只读图示，不涉及制备或操作。此页不属于 LearnChemE 网页。",
+          "reference": "https://coeng.uobaghdad.edu.iq/wp-content/uploads/sites/3/uploads/ammar%20data%202017/lectures/chemistry/clases/new%20classes/%D9%85%D8%A8%D8%A7%D8%AF%D8%A6%20%D9%85%D8%B1%D8%AD%D9%84%D8%A9%20%D8%A7%D9%88%D9%84%D9%89/Ch.%2012.pdf#page=5",
+          "reader": "https://coeng.uobaghdad.edu.iq/wp-content/uploads/sites/3/uploads/ammar%20data%202017/lectures/chemistry/clases/new%20classes/%D9%85%D8%A8%D8%A7%D8%AF%D8%A6%20%D9%85%D8%B1%D8%AD%D9%84%D8%A9%20%D8%A7%D9%88%D9%84%D9%89/Ch.%2012.pdf",
+          "diagnostic_questions": [
+            "chemistry.read-a-chemical-process-flow-sheet-by-distinguishing-reaction-separation-and-recycle-streams.r751-p135-basic",
+            "chemistry.read-a-chemical-process-flow-sheet-by-distinguishing-reaction-separation-and-recycle-streams.r751-p135-transfer"
+          ]
+        }
+      }
+    }
+  ],
+  "chemistry.choose-an-electrochemical-storage-system-by-power-limit-and-usable-energy-over-the-required-duration": [
+    {
+      "id": "V033",
+      "status": "网页未见分页",
+      "discussion": "对照分段供电任务和单台电池任务，怎样从各段功率与时长列出需要逐项核对的条件？",
+      "registered": {
+        "index": 9,
+        "url": "https://www.eia.gov/todayinenergy/detail.php?id=34432#:~:text=A%20battery%E2%80%99s%20duration",
+        "locator": "美国能源信息署 2018 年 1 月 8 日报道。对读功率和能量两项定义，再看储能时长一段。",
+        "previous": {
+          "name": "美国能源信息署（选修拓展）",
+          "volume": "Batteries perform many different functions on the power grid",
+          "grade": 12,
+          "band": "高中",
+          "unit": "容量、功率与时长",
+          "chapter": "电网储能 · 从网页的功率、能量和时长说明核对两个条件 · 分时负荷与储能选择",
+          "location": "2018-01-08 · Power capacity or rating / Energy capacity 两项及紧接的时长段落",
+          "reference": "https://www.eia.gov/todayinenergy/detail.php?id=34432",
+          "reader": "https://www.eia.gov/todayinenergy/detail.php?id=34432#:~:text=A%20battery%E2%80%99s%20duration",
+          "diagnostic_questions": [
+            "chemistry.choose-an-electrochemical-storage-system-by-power-limit-and-usable-energy-over-the-required-duration.r739-web-eia-basic",
+            "chemistry.choose-an-electrochemical-storage-system-by-power-limit-and-usable-energy-over-the-required-duration.r739-web-eia-transfer"
+          ]
+        }
+      },
+      "parallel": {
+        "index": 11,
+        "url": "https://www.eia.gov/analysis/studies/electricity/batterystorage/pdf/battery_storage.pdf#page=12",
+        "locator": "印刷第 11 页 · PDF 第 12 页",
+        "previous": {
+          "name": "美国能源信息署（储能报告）",
+          "volume": "Battery Storage in the United States: An Update on Market Trends（2020 年版）",
+          "grade": 12,
+          "band": "高中",
+          "unit": "选修系列3 · 发展中的化学科学",
+          "chapter": "区域平均功率、放电时长与单台电池的任务",
+          "location": "印刷第11页（PDF第12页）。图3上下两段列出2018年两个区域的平均功率和放电时长。对读第8页的参数定义。迁移题取2016年EIA-860原表的三台电池，按题设条件计算。",
+          "reference": "https://www.eia.gov/analysis/studies/electricity/batterystorage/pdf/battery_storage.pdf#page=12",
+          "reader": "https://www.eia.gov/todayinenergy/detail.php?id=34432",
+          "diagnostic_questions": [
+            "chemistry.choose-an-electrochemical-storage-system-by-power-limit-and-usable-energy-over-the-required-duration.r774-v033-basic",
+            "chemistry.choose-an-electrochemical-storage-system-by-power-limit-and-usable-energy-over-the-required-duration.r774-v033-transfer"
+          ]
+        }
+      }
+    }
+  ],
+  "history.historical-paper-footnotes-and-adverse-evidence-revision": [
+    {
+      "id": "V034",
+      "status": "网页未见分页",
+      "discussion": "工坊的反例和馆务日志中的东室记录，分别要求作者改动哪句话？怎样标注才便于回查？",
+      "registered": {
+        "index": 4,
+        "url": "https://history.rutgers.edu/academics/undergraduate/writing-historical-essays#:~:text=If%20the%20evidence%20contradicts%20your%20thesis",
+        "locator": "罗格斯大学历史系写作指南。查阅初稿中如何处理相反证据的说明，再看文末引文注释示例。",
+        "previous": {
+          "name": "罗格斯大学历史系（选修写作读物）",
+          "volume": "历史论文写作指南",
+          "grade": 12,
+          "band": "高中",
+          "unit": "史学入门",
+          "chapter": "Writing Historical Essays · 让脚注可回查，并按反例收窄论点",
+          "location": "官方网页原节「Thesis and Evidence；3. First Draft；Practical Notes」，没有印刷页号。指南把脚注与读者核查证据相连，并说明反证出现时要重新考虑论点。基础题补出处，迁移题根据不一致的工坊记录修订论断。",
+          "reference": "https://history.rutgers.edu/academics/undergraduate/writing-historical-essays",
+          "reader": "https://history.rutgers.edu/academics/undergraduate/writing-historical-essays#:~:text=If%20the%20evidence%20contradicts%20your%20thesis",
+          "diagnostic_questions": [
+            "history.historical-paper-footnotes-and-adverse-evidence-revision.q1",
+            "history.historical-paper-footnotes-and-adverse-evidence-revision.q3"
+          ]
+        }
+      },
+      "parallel": {
+        "index": 14,
+        "url": "https://faculty.etsu.edu/fritzs/picts/Rael_Reading%2C%20Writing%2C%20Researching%20History.pdf#page=17",
+        "locator": "印刷第 17 页 · PDF 第 17 页",
+        "previous": {
+          "name": "高中历史选修 · 史料与方法",
+          "volume": "帕特里克·雷尔 · Reading, Writing, and Researching for History",
+          "grade": 12,
+          "band": "高中",
+          "unit": "史学入门 · 1.7",
+          "chapter": "史学入门 · 1.7 · 第17页 · 把一手证据注在相符的论断后",
+          "location": "印刷第 17 页（PDF 文件第 17 页）。原页讨论选择有论据支持的段落，并用页码和段次说明一手材料的适用位置。",
+          "reference": "https://faculty.etsu.edu/fritzs/picts/Rael_Reading%2C%20Writing%2C%20Researching%20History.pdf#page=17",
+          "reader": "https://faculty.etsu.edu/fritzs/picts/Rael_Reading%2C%20Writing%2C%20Researching%20History.pdf",
+          "diagnostic_questions": [
+            "history.historical-paper-footnotes-and-adverse-evidence-revision.r175-rael-p17-place-source-note-basic",
+            "history.historical-paper-footnotes-and-adverse-evidence-revision.r175-rael-p17-place-source-note-transfer"
+          ]
+        }
+      }
+    }
+  ],
+  "geography.offline-maps-gnss-separation-and-minimal-location-sharing": [
+    {
+      "id": "V035",
+      "status": "网页未见分页",
+      "discussion": "离线导航能显示位置，调查项目也能打开。怎样分别核对路线和样点资料是否齐全？",
+      "registered": {
+        "index": 5,
+        "url": "https://support.google.com/maps/answer/6291838?hl=en#:~:text=entire%20route%20is%20within%20the%20offline%20map",
+        "locator": "Google Maps 帮助 · 使用离线地图 · 整条路线都在下载地图内的条件及下一行出行方式限制。",
+        "previous": {
+          "name": "Google 地图（专题原始资料）",
+          "volume": "离线地图使用说明",
+          "grade": 12,
+          "band": "高中",
+          "unit": "选修8 地理信息技术应用",
+          "chapter": "离线导航说明 · 原始网页 · 按地图覆盖、定位与实时服务分别核对三栏",
+          "location": "官方网页原节 · 离线导航说明。Google 地图 Android 官方帮助说明：驾车离线导航的路线需完整落在已下载范围内，离线没有实时路况、备选道路或公交、骑行、步行路线。",
+          "reference": "https://support.google.com/maps/answer/6291838?hl=en",
+          "reader": "https://support.google.com/maps/answer/6291838?hl=en#:~:text=entire%20route%20is%20within%20the%20offline%20map",
+          "diagnostic_questions": [
+            "geography.offline-maps-gnss-separation-and-minimal-location-sharing.r227-maps-en-basic",
+            "geography.offline-maps-gnss-separation-and-minimal-location-sharing.r227-maps-en-transfer"
+          ]
+        }
+      },
+      "parallel": {
+        "index": 4,
+        "url": "https://docs.qgis.org/3.40/pdf/en/QGIS-3.40-DesktopUserGuide-en.pdf#page=1623",
+        "locator": "印刷第 1611 页 · PDF 第 1623 页",
+        "previous": {
+          "name": "QGIS 项目（地理信息技术操作手册）",
+          "volume": "QGIS Desktop 3.40 User Guide",
+          "unit": "Offline Editing Plugin",
+          "chapter": "Transferring or loading GPS data",
+          "location": "印刷第1611页（PDF第1623页）。离线编辑把所选远端图层存入本地数据库，可限定已选要素；离线更改要在重新连接后同步到主数据源。",
+          "grade": 12,
+          "band": "高中",
+          "reference": "https://docs.qgis.org/3.40/pdf/en/QGIS-3.40-DesktopUserGuide-en.pdf#page=1623",
+          "reader": "https://docs.qgis.org/3.40/en/docs/user_manual/",
+          "diagnostic_questions": [
+            "geography.offline-maps-gnss-separation-and-minimal-location-sharing.qgis340-en-1623-basic",
+            "geography.offline-maps-gnss-separation-and-minimal-location-sharing.qgis340-en-1623-transfer"
+          ]
+        }
+      }
+    }
+  ],
+  "geography.field-cloud-observation-shape-sequence-and-weather-evidence": [
+    {
+      "id": "V036",
+      "status": "网页未见分页",
+      "discussion": "岸边相机的两段记录能用来比较陆地与海面的积云日变化吗？你会怎样安排补拍？",
+      "registered": {
+        "index": 2,
+        "url": "https://cloudatlas.wmo.int/en/explanatory-remarks-and-special-clouds-cumulus.html#printableArea",
+        "locator": "WMO 2017 年版 §2.3.9.8 积云解释。先读稳定层限制与垂直发展，再读陆地、开阔海面及海岸的日变化。",
+        "previous": {
+          "name": "世界气象组织（选修拓展国际观测图谱）",
+          "volume": "International Cloud Atlas：Cumulus",
+          "unit": "选修9 地理野外实习",
+          "chapter": "积云补充说明 · 垂直发展与日变化 · 按下垫面和时段比较积云序列",
+          "grade": 12,
+          "band": "高中",
+          "reference": "https://cloudatlas.wmo.int/en/explanatory-remarks-and-special-clouds-cumulus.html",
+          "reader": "https://cloudatlas.wmo.int/en/explanatory-remarks-and-special-clouds-cumulus.html#printableArea",
+          "location": "WMO 原节说明稳定层可限制垂直发展，陆地积云日变化通常更明显，沿岸要区分受海陆风影响的白天与夜间。题目只用课堂图示或已有模拟观察。",
+          "diagnostic_questions": [
+            "geography.field-cloud-observation-shape-sequence-and-weather-evidence.r137-wmo-cumulus-basic",
+            "geography.field-cloud-observation-shape-sequence-and-weather-evidence.r137-wmo-cumulus-transfer"
+          ]
+        }
+      },
+      "parallel": {
+        "index": 5,
+        "url": "https://cloudatlas.wmo.int/docs/ICA_1956-Vol_I_low_res.pdf#page=58",
+        "locator": "印刷第 39 页 · PDF 第 58 页",
+        "previous": {
+          "name": "世界气象组织（国际云图手册）",
+          "volume": "International Cloud Atlas · Volume I（1956 年版）",
+          "grade": 12,
+          "band": "高中",
+          "unit": "选修9 地理野外实习",
+          "chapter": "Part I · Chapter III · 9. Cumulus · (5) Explanatory remarks",
+          "location": "印刷第39页（PDF第58页）。沿岸积云的日变化，比较海风与陆风条件下云出现的位置。",
+          "reference": "https://cloudatlas.wmo.int/docs/ICA_1956-Vol_I_low_res.pdf#page=58",
+          "reader": "https://cloudatlas.wmo.int/en/explanatory-remarks-and-special-clouds-cumulus.html",
+          "diagnostic_questions": [
+            "geography.field-cloud-observation-shape-sequence-and-weather-evidence.r775-v036-basic",
+            "geography.field-cloud-observation-shape-sequence-and-weather-evidence.r775-v036-transfer"
+          ]
+        }
+      }
+    }
+  ],
+  "geography.polaris-direction-and-latitude-with-horizon-correction": [
+    {
+      "id": "V037",
+      "status": "网页未见分页",
+      "discussion": "把星图转个方向后，怎样说明找北极星用的延长线和估算纬度用的起算线各在哪里？",
+      "registered": {
+        "index": 4,
+        "url": "https://ls.nefu.edu.cn/info/1051/8892.htm#vsb_content_2",
+        "locator": "第 03 节“寻北辨极”。凉水约北纬 47°，另有沿天璇、天枢延长找北极星的图文。",
+        "previous": {
+          "name": "东北林业大学凉水实验林场（大学观测案例）",
+          "volume": "星河绕林海",
+          "grade": 12,
+          "band": "高中",
+          "unit": "寻找北极星",
+          "chapter": "认识北天极 · 原始网页 · 由星图标出北天极近似位置并修正高度基准",
+          "location": "官方网页原节 · 认识北天极。东北林业大学实验林场原文用北斗天璇至天枢的方向定位北极星，并用凉水约47°说明北天极高度与北纬的关系。",
+          "reference": "https://ls.nefu.edu.cn/info/1051/8892.htm",
+          "reader": "https://ls.nefu.edu.cn/info/1051/8892.htm#vsb_content_2",
+          "diagnostic_questions": [
+            "geography.polaris-direction-and-latitude-with-horizon-correction.r227-polaris-basic",
+            "geography.polaris-direction-and-latitude-with-horizon-correction.r227-polaris-transfer"
+          ]
+        }
+      },
+      "parallel": {
+        "index": 5,
+        "url": "https://www.phy.cuhk.edu.hk/astroworld/note.pdf#page=18",
+        "locator": "印刷第 18 页 · PDF 第 18 页",
+        "previous": {
+          "name": "香港中文大学物理系网站（天文学习资料）",
+          "volume": "天文星象 · 學習筆記",
+          "grade": 12,
+          "band": "高中",
+          "unit": "选修1 天文学基础",
+          "chapter": "第5节 北斗七星及北极星 · 印刷第18页 · 从斗口两星辨认北方",
+          "location": "印刷第18页（PDF文件第18页）。图中从天璇向天枢一侧延伸约五倍间距，在延长方向上找北极星。题设另给纸张朝向与图上距离，不能把毫米数直接当作角度。",
+          "reference": "https://www.phy.cuhk.edu.hk/astroworld/note.pdf#page=18",
+          "reader": "https://www.phy.cuhk.edu.hk/astroworld/note.pdf",
+          "diagnostic_questions": [
+            "geography.polaris-direction-and-latitude-with-horizon-correction.r753-p18-basic",
+            "geography.polaris-direction-and-latitude-with-horizon-correction.r753-p18-transfer"
+          ]
+        }
+      }
+    }
+  ],
+  "geography.diaoyu-dispute-dated-diplomatic-sources-and-claim-scope": [
+    {
+      "id": "V038",
+      "status": "网页未见分页",
+      "discussion": "把 5 月 4 日的公告与 6 日的报道并排，哪些表述可以追回同一条消息？",
+      "registered": {
+        "index": 6,
+        "url": "https://www.mfa.gov.cn/wjdt_674879/sjxw_674887/202505/t20250504_11615424.shtml#News_Body_Txt_A",
+        "locator": "外交部公告正文。分清 2025 年 5 月 4 日交涉双方和中方表述。",
+        "previous": {
+          "name": "中华人民共和国外交部（外交文件）",
+          "volume": "2025年5月4日中方交涉",
+          "grade": 12,
+          "band": "高中",
+          "unit": "日本民用飞机与钓鱼岛附近空域",
+          "chapter": "外交部亚洲司 · 原始网页 · 在原始外交公告中给日期、对象和主张标明出处",
+          "location": "官方网页原节 · 外交部亚洲司。中国外交部2025年5月4日公告记录中方就其所述的日本民用飞机事件向日方交涉。文书可核发布者及其表述。",
+          "reference": "https://www.mfa.gov.cn/wjdt_674879/sjxw_674887/202505/t20250504_11615424.shtml#News_Body_Txt_A",
+          "reader": "https://www.mfa.gov.cn/wjdt_674879/sjxw_674887/202505/t20250504_11615424.shtml#News_Body_Txt_A",
+          "diagnostic_questions": [
+            "geography.diaoyu-dispute-dated-diplomatic-sources-and-claim-scope.r230-china-basic",
+            "geography.diaoyu-dispute-dated-diplomatic-sources-and-claim-scope.r230-china-transfer"
+          ]
+        }
+      },
+      "parallel": {
+        "index": 8,
+        "url": "https://dw-media.tkww.hk/epaper/wwp-os/20250506/ph-p1-0506.pdf#page=1",
+        "locator": "印刷第 1 页 · PDF 第 1 页",
+        "previous": {
+          "name": "香港文汇报（菲律賓版）",
+          "volume": "2025年5月6日 · 文匯要聞",
+          "grade": 12,
+          "band": "高中",
+          "unit": "选修2 海洋地理",
+          "chapter": "钓鱼岛交涉报道 · 按来源整理事件时间线",
+          "location": "印刷第1页（PDF第1页）。第1版右下方关于钓鱼岛交涉的报道，首段标明消息来源，后面另引其他部门的说法。",
+          "reference": "https://dw-media.tkww.hk/epaper/wwp-os/20250506/ph-p1-0506.pdf#page=1",
+          "reader": "https://www.mfa.gov.cn/wjdt_674879/sjxw_674887/202505/t20250504_11615424.shtml#News_Body_Txt_A",
+          "diagnostic_questions": [
+            "geography.diaoyu-dispute-dated-diplomatic-sources-and-claim-scope.r776-v038-basic",
+            "geography.diaoyu-dispute-dated-diplomatic-sources-and-claim-scope.r776-v038-transfer"
+          ]
+        }
+      }
+    },
+    {
+      "id": "V043",
+      "status": "网页未见分页",
+      "discussion": "将 5 月 3 日的日方公告和 6 日的报纸排入时间线，怎样标明每段话是谁在何时发布或转述的？",
+      "registered": {
+        "index": 7,
+        "url": "https://web.archive.org/web/20251101104317id_/https://www.mofa.go.jp/press/release/pressite_000001_01228.html#maincontents",
+        "locator": "日本外务省 2025 年 5 月 3 日公告的正文存档。区分日方所述事件与同日下午的外交行动。",
+        "previous": {
+          "name": "日本外务省（外交文件）",
+          "volume": "2025年5月3日日方抗议",
+          "grade": 12,
+          "band": "高中",
+          "unit": "Protest regarding the Intrusion of a China Coast Guard Vessel’s helicopter",
+          "chapter": "2025年5月3日日方发稿正文 · 原始网页 · 分开外交新闻稿中的事件叙述与交涉行动",
+          "location": "官方网页固定存档 · 2025年5月3日日方发稿正文。区分日本外务省在5月3日发出的新闻稿、稿中记载的抗议以及其他机构的独立说法。",
+          "reference": "https://www.mofa.go.jp/press/release/pressite_000001_01228.html#maincontents",
+          "reader": "https://web.archive.org/web/20251101104317id_/https://www.mofa.go.jp/press/release/pressite_000001_01228.html#maincontents",
+          "diagnostic_questions": [
+            "geography.diaoyu-dispute-dated-diplomatic-sources-and-claim-scope.r234-mofa-basic",
+            "geography.diaoyu-dispute-dated-diplomatic-sources-and-claim-scope.r234-mofa-transfer"
+          ]
+        }
+      },
+      "parallel": {
+        "index": 8,
+        "url": "https://dw-media.tkww.hk/epaper/wwp-os/20250506/ph-p1-0506.pdf#page=1",
+        "locator": "印刷第 1 页 · PDF 第 1 页",
+        "previous": {
+          "name": "香港文汇报（菲律賓版）",
+          "volume": "2025年5月6日 · 文匯要聞",
+          "grade": 12,
+          "band": "高中",
+          "unit": "选修2 海洋地理",
+          "chapter": "钓鱼岛交涉报道 · 按来源整理事件时间线",
+          "location": "印刷第1页（PDF第1页）。第1版右下方关于钓鱼岛交涉的报道，首段标明消息来源，后面另引其他部门的说法。",
+          "reference": "https://dw-media.tkww.hk/epaper/wwp-os/20250506/ph-p1-0506.pdf#page=1",
+          "reader": "https://www.mfa.gov.cn/wjdt_674879/sjxw_674887/202505/t20250504_11615424.shtml#News_Body_Txt_A",
+          "diagnostic_questions": [
+            "geography.diaoyu-dispute-dated-diplomatic-sources-and-claim-scope.r776-v038-basic",
+            "geography.diaoyu-dispute-dated-diplomatic-sources-and-claim-scope.r776-v038-transfer"
+          ]
+        }
+      }
+    }
+  ],
+  "geography.marine-mineral-stock-types-accessible-yield-and-ecosystem-cost": [
+    {
+      "id": "V039",
+      "status": "网页未见分页",
+      "discussion": "两轮试采持续时间不同，如何给比较图加注，才能让人看出倍数指什么、适用于哪段时间？",
+      "registered": {
+        "index": 3,
+        "url": "https://m.cgs.gov.cn/ddyw/202004/t20200401_560842.html#:~:text=%E7%AC%AC%E4%BA%8C%E8%BD%AE%E8%AF%95%E9%87%87%E6%88%90%E5%8A%9F%EF%BC%8C%E5%AE%9E%E7%8E%B0%E8%BF%9E%E7%BB%AD%E7%A8%B3%E5%AE%9A%E4%BA%A7%E6%B0%9430%E5%A4%A9",
+        "locator": "大事记 2020 年 3 月 18 日条。对照试采总量、日均量与前一轮持续天数。",
+        "previous": {
+          "name": "中国地质调查局（试采记录）",
+          "volume": "我国海域天然气水合物试采",
+          "grade": 12,
+          "band": "高中",
+          "unit": "第二轮试采",
+          "chapter": "第二轮试采记录 · 原始网页 · 把短时产量与储量、长期表现及环境记录分栏",
+          "location": "官方网页原节 · 第二轮试采记录。中国地质调查局2020年条目同时记第二轮30天的观测窗口、累计产量和日均产量；此前另列资源发现的矿藏规模。",
+          "reference": "https://m.cgs.gov.cn/ddyw/202004/t20200401_560842.html",
+          "reader": "https://m.cgs.gov.cn/ddyw/202004/t20200401_560842.html#:~:text=%E7%AC%AC%E4%BA%8C%E8%BD%AE%E8%AF%95%E9%87%87%E6%88%90%E5%8A%9F%EF%BC%8C%E5%AE%9E%E7%8E%B0%E8%BF%9E%E7%BB%AD%E7%A8%B3%E5%AE%9A%E4%BA%A7%E6%B0%9430%E5%A4%A9",
+          "diagnostic_questions": [
+            "geography.marine-mineral-stock-types-accessible-yield-and-ecosystem-cost.r227-hydrate-basic",
+            "geography.marine-mineral-stock-types-accessible-yield-and-ecosystem-cost.r227-hydrate-transfer"
+          ]
+        }
+      },
+      "parallel": {
+        "index": 6,
+        "url": "https://tkgc.ijournals.cn/tkgcen/article/pdf/20200424#page=2",
+        "locator": "印刷第 4 页 · PDF 第 2 页",
+        "previous": {
+          "name": "钻探工程（海洋地理选读）",
+          "volume": "2021年第48卷第1期 · 2020年探矿工程十大新闻",
+          "grade": 12,
+          "band": "高中",
+          "unit": "选修2 海洋地理",
+          "chapter": "两轮试采的总量与日均量",
+          "location": "印刷第4页（PDF第2页）。第2则新闻续文左上列第二轮一个月的累计产气量与日均量，2.8倍的比较对象为首轮60天产气总量。原年表另列第二轮30天。",
+          "reference": "https://tkgc.ijournals.cn/tkgcen/article/pdf/20200424#page=2",
+          "reader": "https://tkgc.ijournals.cn/tkgcen/article/pdf/20200424",
+          "diagnostic_questions": [
+            "geography.marine-mineral-stock-types-accessible-yield-and-ecosystem-cost.r781-v039-basic",
+            "geography.marine-mineral-stock-types-accessible-yield-and-ecosystem-cost.r781-v039-transfer"
+          ]
+        }
+      }
+    }
+  ],
+  "geography.deep-sea-observation-platforms-scale-sampling-and-evidence": [
+    {
+      "id": "V040",
+      "status": "网页未见分页",
+      "discussion": "把下潜记录和取样站位放在一张图上，遇到两条深度不同的 137 号记录，你会怎样标注和计数？",
+      "registered": {
+        "index": 6,
+        "url": "https://qdio.cas.cn/2019Ver/News/kyjz/201709/t20170926_5478065.html#zoom",
+        "locator": "海洋所报道正文。区分断面站位、下潜次数、岩石块数与沉积物站位。",
+        "previous": {
+          "name": "中国科学院海洋研究所（科考原始报道）",
+          "volume": "卡罗琳海山系统多学科调查",
+          "grade": 12,
+          "band": "高中",
+          "unit": "发现号下潜、岩样与沉积物站位",
+          "chapter": "卡罗琳海山地形与调查资料 · 原始网页 · 区分一张地形图、下潜次数与样品站位的覆盖范围",
+          "location": "官方网页原节 · 卡罗琳海山地形与调查资料。中国科学院海洋研究所2017年航次原文分列多波束海山地形、22个水文等断面站位、15次下潜、41块岩石、12个沉积物站位，以及原位数据和影像。",
+          "reference": "https://qdio.cas.cn/2019Ver/News/kyjz/201709/t20170926_5478065.html",
+          "reader": "https://qdio.cas.cn/2019Ver/News/kyjz/201709/t20170926_5478065.html#zoom",
+          "diagnostic_questions": [
+            "geography.deep-sea-observation-platforms-scale-sampling-and-evidence.r227-seamount-alt-basic",
+            "geography.deep-sea-observation-platforms-scale-sampling-and-evidence.r227-seamount-alt-transfer"
+          ]
+        }
+      },
+      "parallel": {
+        "index": 11,
+        "url": "https://www.frontiersin.org/journals/marine-science/articles/10.3389/fmars.2022.1036914/pdf#page=5",
+        "locator": "印刷第 5 页 · PDF 第 5 页",
+        "previous": {
+          "name": "Frontiers in Marine Science（海洋地理选读）",
+          "volume": "2022年第9卷 · 1036914",
+          "grade": 12,
+          "band": "高中",
+          "unit": "选修2 海洋地理",
+          "chapter": "潜次编号与深度记录",
+          "location": "印刷第5页（PDF第5页）。图3下方左栏只取2017年8月20至22日的4条完整M4记录。137号两行的深度不同。页首接上页的2016年记录不计入。",
+          "reference": "https://www.frontiersin.org/journals/marine-science/articles/10.3389/fmars.2022.1036914/pdf#page=5",
+          "reader": "https://www.frontiersin.org/journals/marine-science/articles/10.3389/fmars.2022.1036914/pdf",
+          "diagnostic_questions": [
+            "geography.deep-sea-observation-platforms-scale-sampling-and-evidence.r781-v040b-basic",
+            "geography.deep-sea-observation-platforms-scale-sampling-and-evidence.r781-v040b-transfer"
+          ]
+        }
+      }
+    }
+  ],
+  "geography.china-seasonal-hazard-regions-coast-north-and-river-basins": [
+    {
+      "id": "V041",
+      "status": "网页未见分页",
+      "discussion": "把全国年降水量曲线和分区灾害年表放在一起，怎样核对某地某个季节的实际情况？",
+      "registered": {
+        "index": 7,
+        "url": "https://www.mem.gov.cn/xw/yjglbgzdt/202601/t20260116_592135.shtml#:~:text=%E4%B8%89%E3%80%81%E5%8F%B0%E9%A3%8E%E7%94%9F%E6%88%90%E5%92%8C%E7%99%BB%E9%99%86%E4%B8%AA%E6%95%B0%E5%81%8F%E5%A4%9A",
+        "locator": "第三节首段区分 27 个生成和 10 个登陆我国的台风。对照第二节北方主汛期与第三节华南秋台风。",
+        "previous": {
+          "name": "应急管理部（专题原始资料）",
+          "volume": "2025年全国自然灾害基本情况",
+          "unit": "选修3 自然灾害与防治",
+          "chapter": "二、北方主汛期与三、华南秋季 · 按灾种和时间记录多阶段影响",
+          "grade": 12,
+          "band": "高中",
+          "reference": "https://www.mem.gov.cn/xw/yjglbgzdt/202601/t20260116_592135.shtml",
+          "reader": "https://www.mem.gov.cn/xw/yjglbgzdt/202601/t20260116_592135.shtml#:~:text=%E4%B8%89%E3%80%81%E5%8F%B0%E9%A3%8E%E7%94%9F%E6%88%90%E5%92%8C%E7%99%BB%E9%99%86%E4%B8%AA%E6%95%B0%E5%81%8F%E5%A4%9A",
+          "location": "应急管理部同一综述的第二节列北方主汛期区域洪涝，第三节列华南秋台风及影响时段。练习训练并列记录而非用一条年度总数填两列。",
+          "diagnostic_questions": [
+            "geography.china-seasonal-hazard-regions-coast-north-and-river-basins.r137-mem-2025-hazards-basic",
+            "geography.china-seasonal-hazard-regions-coast-north-and-river-basins.r137-mem-2025-hazards-transfer"
+          ]
+        }
+      },
+      "parallel": {
+        "index": 8,
+        "url": "https://www.mee.gov.cn/ywgz/ydqhbh/syqhbh/202606/W020260617342888616733.pdf#page=7",
+        "locator": "印刷第 2 页 · PDF 第 7 页",
+        "previous": {
+          "name": "生态环境部（专题阅读）",
+          "volume": "中国适应气候变化进展报告（2025）",
+          "grade": 12,
+          "band": "高中",
+          "unit": "选修3 自然灾害与防治",
+          "chapter": "一、2025年气候变化总体状况 · 印刷第2页 · 把全国年降水与地区旱涝放在各自的时段内",
+          "location": "印刷第2页（PDF文件第7页）。图2列2024、2025年全国平均降水量。上文记华西秋雨偏多，下文分区记录阶段性干旱。第二题的两地观测为课堂假设，不能据此推算长期灾害频率。",
+          "reference": "https://www.mee.gov.cn/ywgz/ydqhbh/syqhbh/202606/W020260617342888616733.pdf#page=7",
+          "reader": "https://www.mee.gov.cn/ywgz/ydqhbh/syqhbh/202606/W020260617342888616733.pdf",
+          "diagnostic_questions": [
+            "geography.china-seasonal-hazard-regions-coast-north-and-river-basins.r750-p2-basic",
+            "geography.china-seasonal-hazard-regions-coast-north-and-river-basins.r750-p2-transfer"
+          ]
+        }
+      }
+    }
+  ],
+  "geography.china-southwest-steep-terrain-heavy-rain-multi-hazard": [
+    {
+      "id": "V042",
+      "status": "网页未见分页",
+      "discussion": "两条沟都落在泥石流分布区，比较灾害发生条件和实际损失时，各要另查什么记录？",
+      "registered": {
+        "index": 3,
+        "url": "https://www.mem.gov.cn/xw/yjglbgzdt/202601/t20260116_592135.shtml#:~:text=%E5%85%A8%E5%B9%B4%E8%A5%BF%E5%8D%97%E5%9C%B0%E5%8C%BA%E5%9C%B0%E8%B4%A8%E7%81%BE%E5%AE%B3%E5%8F%91%E7%94%9F%E8%B5%B7%E6%95%B0%E5%A4%9A",
+        "locator": "第二节中段。西南地区地质灾害起数占全国约四成，死亡失踪人数、直接经济损失各占约八成。",
+        "previous": {
+          "name": "应急管理部（专题原始资料）",
+          "volume": "2025年全国自然灾害基本情况",
+          "unit": "选修3 自然灾害与防治",
+          "chapter": "二、西南地质灾害起数和损失 · 区分地质灾害发生与损失的统计单位",
+          "grade": 12,
+          "band": "高中",
+          "reference": "https://www.mem.gov.cn/xw/yjglbgzdt/202601/t20260116_592135.shtml",
+          "reader": "https://www.mem.gov.cn/xw/yjglbgzdt/202601/t20260116_592135.shtml#:~:text=%E5%85%A8%E5%B9%B4%E8%A5%BF%E5%8D%97%E5%9C%B0%E5%8C%BA%E5%9C%B0%E8%B4%A8%E7%81%BE%E5%AE%B3%E5%8F%91%E7%94%9F%E8%B5%B7%E6%95%B0%E5%A4%9A",
+          "location": "报告列西南地质灾害起数约占全国四成，死亡失踪和直接经济损失约八成。三项比例分别汇总不同对象，仅用于判读报告与课内模拟。",
+          "diagnostic_questions": [
+            "geography.china-southwest-steep-terrain-heavy-rain-multi-hazard.r137-mem-2025-hazards-basic",
+            "geography.china-southwest-steep-terrain-heavy-rain-multi-hazard.r137-mem-2025-hazards-transfer"
+          ]
+        }
+      },
+      "parallel": {
+        "index": 5,
+        "url": "https://www.dljs.net/uploads/allimg/rjxx5/35.jpg",
+        "locator": "印刷第 35 页 · 原书影第 35 图",
+        "previous": {
+          "name": "人教版（2003课标实验教材·历史版本）",
+          "volume": "选修5 自然灾害与防治",
+          "band": "高中",
+          "grade": 12,
+          "unit": "第二章第二节 中国的地质灾害",
+          "chapter": "第二章第二节 中国的地质灾害 · 书影35 · 从全国分布图读到四川山沟",
+          "location": "印刷第35页（PDF第38页）。图2.12分别标示滑坡多发区和泥石流分布区。案例3叙述四川利子依达沟的陡坡、松散物质、暴雨及泥石流进入河道的过程。",
+          "reference": "https://geo.imnu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1955392731&wbfileid=75656AEE979AF522B835BA1C18A0B0A8#page=38",
+          "reader": "https://www.dljs.net/dlkb/428/16102_5.html",
+          "diagnostic_questions": [
+            "geography.china-southwest-steep-terrain-heavy-rain-multi-hazard.r780-g5-35-1-basic",
+            "geography.china-southwest-steep-terrain-heavy-rain-multi-hazard.r780-g5-35-1-transfer"
+          ]
+        }
+      }
+    }
+  ],
+  "geography.china-water-resources-total-overlap-uses-and-seasonal-access": [
+    {
+      "id": "V044",
+      "status": "网页未见分页",
+      "discussion": "全国水账中的几组数单位相同。核算资源总量和绘制用水结构图时，你会分别圈出哪些数？",
+      "registered": {
+        "index": 2,
+        "url": "https://slj.yantai.gov.cn/col/col1295/art/2026/art_4164464194e844c2a20e06e8e2d01a73.html#content",
+        "locator": "水利信息正文。区分水资源总量中的地下水不重复量与各类用水占比的分母。",
+        "previous": {
+          "name": "水利部（水行政主管部门转载）（选修配套原始资料）",
+          "volume": "2025年《中国水资源公报》发布",
+          "grade": 12,
+          "band": "高中",
+          "unit": "环境保护专题资料",
+          "chapter": "2025年全国水资源量、用水量和供水量 · 原始网页 · 分别使用资源不重复量和用水总量两个口径",
+          "location": "官方网页原节 · 2025年全国水资源量、用水量和供水量。烟台市水利局同题转载公报发布正文，列地表水资源26034.0、地下水不重复量1195.3及总资源27229.3亿立方米；各用水量的分母另列为5944.5亿立方米。",
+          "reference": "https://slj.yantai.gov.cn/col/col1295/art/2026/art_4164464194e844c2a20e06e8e2d01a73.html#content",
+          "reader": "https://slj.yantai.gov.cn/col/col1295/art/2026/art_4164464194e844c2a20e06e8e2d01a73.html#content",
+          "diagnostic_questions": [
+            "geography.china-water-resources-total-overlap-uses-and-seasonal-access.r227-water-basic",
+            "geography.china-water-resources-total-overlap-uses-and-seasonal-access.r227-water-transfer"
+          ]
+        }
+      },
+      "parallel": {
+        "index": 3,
+        "url": "http://www.mwr.gov.cn/sj/tjgb/szygb/202606/P020260629575584931085.pdf#page=6",
+        "locator": "印刷第 1 页 · PDF 第 6 页",
+        "previous": {
+          "name": "水利部（年度公报）",
+          "volume": "中国水资源公报2025",
+          "grade": 12,
+          "band": "高中",
+          "unit": "选修4 环境保护",
+          "chapter": "一、概述 · 印刷第1页 · 核减重复水量并分清用水结构",
+          "location": "印刷第1页（PDF文件第6页）。核查页收录公报原件链接和校验值，另附发布消息。概述分列地下水全量与地下水和地表水不重复量。用水结构以全国用水量为分母，不能用资源总量代替。新增图表情境由课堂另设。",
+          "reference": "https://github.com/MkaliezZ/Knowhow/blob/main/handoff/R750/V044.md#page=6",
+          "reader": "https://slj.yantai.gov.cn/col/col1295/art/2026/art_4164464194e844c2a20e06e8e2d01a73.html",
+          "diagnostic_questions": [
+            "geography.china-water-resources-total-overlap-uses-and-seasonal-access.r750-p1-basic",
+            "geography.china-water-resources-total-overlap-uses-and-seasonal-access.r750-p1-transfer"
+          ]
+        }
+      }
+    }
+  ],
+  "geography.classroom-earthquake-drill-shake-and-evacuation-phases": [
+    {
+      "id": "V045",
+      "status": "网页未见分页",
+      "discussion": "给两张操场照片配演练日志时，场景和时刻各能帮你判明什么？",
+      "registered": {
+        "index": 3,
+        "url": "https://szeb.sz.gov.cn/home/gzcy/ywzsk/fwxx/xxaqgl/content/post_8802665.html#:~:text=%E6%95%99%E5%AE%A4%E5%86%85%E7%9A%84%E9%81%BF%E9%9C%87%E8%A1%8C%E5%8A%A8",
+        "locator": "第（2）项的第二、三段。区分震动期间和地震停止后的时间标记。",
+        "previous": {
+          "name": "深圳市教育局（专题原始资料）",
+          "volume": "学校地震应急避险资料",
+          "grade": 12,
+          "band": "高中",
+          "unit": "选修3 自然灾害与防治",
+          "chapter": "教室内的避震行动 · 原始网页 · 按文字中的阶段标记整理校园演练记录",
+          "location": "官方网页原节 · 教室内的避震行动。深圳市教育局原文“教室内的避震行动”区分地震发生过程中和地震停止后；第2段另写震后师生的状态。练习以已给的纸面演练记录作分类。",
+          "reference": "https://szeb.sz.gov.cn/home/gzcy/ywzsk/fwxx/xxaqgl/content/post_8802665.html",
+          "reader": "https://szeb.sz.gov.cn/home/gzcy/ywzsk/fwxx/xxaqgl/content/post_8802665.html#:~:text=%E6%95%99%E5%AE%A4%E5%86%85%E7%9A%84%E9%81%BF%E9%9C%87%E8%A1%8C%E5%8A%A8",
+          "diagnostic_questions": [
+            "geography.classroom-earthquake-drill-shake-and-evacuation-phases.r230-school-basic",
+            "geography.classroom-earthquake-drill-shake-and-evacuation-phases.r230-school-transfer"
+          ]
+        }
+      },
+      "parallel": {
+        "index": 4,
+        "url": "https://yjglj.beijing.gov.cn/yjglzt/4561231.pdf#page=56",
+        "locator": "印刷第 48 页 · PDF 第 56 页",
+        "previous": {
+          "name": "科技部全民应急科普丛书（专题阅读）",
+          "volume": "自然灾害篇 · 地震应急避险",
+          "grade": 12,
+          "band": "高中",
+          "unit": "选修3 自然灾害与防治",
+          "chapter": "学校避震图中的场所与演练阶段",
+          "location": "印刷第48页（PDF第56页）。第二部分第17节“学校避震”。上图以教室为场景，下图以操场为场景。演练照片与记录为课堂设例。",
+          "reference": "https://yjglj.beijing.gov.cn/yjglzt/4561231.pdf#page=56",
+          "reader": "https://szeb.sz.gov.cn/home/gzcy/ywzsk/fwxx/xxaqgl/content/post_8802665.html",
+          "diagnostic_questions": [
+            "geography.classroom-earthquake-drill-shake-and-evacuation-phases.r774-v045-basic",
+            "geography.classroom-earthquake-drill-shake-and-evacuation-phases.r774-v045-transfer"
+          ]
+        }
+      }
+    }
+  ],
+  "geography.china-winter-regional-smog-process-emissions-weather-and-transport": [
+    {
+      "id": "V046",
+      "status": "网页未见分页",
+      "discussion": "把污染预报、站点记录和模拟排放日放入一张时间表，哪些日期可以用来核对各站实际变化的先后？",
+      "registered": {
+        "index": 3,
+        "url": "https://www.mee.gov.cn/xxgk2018/xxgk/xxgk15/202002/t20200211_762584.html#:~:text=%E9%97%AE%E9%A2%98%E5%9B%9B%EF%BC%9A%E6%AD%A4%E6%AC%A1%E6%B1%A1%E6%9F%93%E8%BF%87%E7%A8%8B%E8%A6%81%E6%8C%81%E7%BB%AD%E5%88%B0%E4%BB%80%E4%B9%88%E6%97%B6%E5%80%99",
+        "locator": "问题四气象部门答复。分别阅读 2 月 7 日至 10 日的已有记录与后续预报。",
+        "previous": {
+          "name": "生态环境部、中国气象局等专家（选修配套原始资料）",
+          "volume": "京津冀及周边地区再现重污染",
+          "unit": "环境保护专题资料",
+          "chapter": "问题四 · 已述污染过程与后续预报 · 给站点过程区分已述时段和预测时段",
+          "grade": 12,
+          "band": "高中",
+          "reference": "https://www.mee.gov.cn/xxgk2018/xxgk/xxgk15/202002/t20200211_762584.html",
+          "reader": "https://www.mee.gov.cn/xxgk2018/xxgk/xxgk15/202002/t20200211_762584.html#:~:text=%E9%97%AE%E9%A2%98%E5%9B%9B%EF%BC%9A%E6%AD%A4%E6%AC%A1%E6%B1%A1%E6%9F%93%E8%BF%87%E7%A8%8B%E8%A6%81%E6%8C%81%E7%BB%AD%E5%88%B0%E4%BB%80%E4%B9%88%E6%97%B6%E5%80%99",
+          "location": "问题四先回述2月7日至10日积累和偏南风影响，后用未来时态给出11日至13日的气象与扩散判断。练习按文本证据属性给时序图分层。",
+          "diagnostic_questions": [
+            "geography.china-winter-regional-smog-process-emissions-weather-and-transport.r137-mee-winter-haze-basic",
+            "geography.china-winter-regional-smog-process-emissions-weather-and-transport.r137-mee-winter-haze-transfer"
+          ]
+        }
+      },
+      "parallel": {
+        "index": 4,
+        "url": "https://acp.copernicus.org/articles/21/4471/2021/acp-21-4471-2021.pdf#page=5",
+        "locator": "印刷第 4475 页 · PDF 第 5 页",
+        "previous": {
+          "name": "Atmospheric Chemistry and Physics（高三地理专题阅读）",
+          "volume": "Temporally resolved sectoral and regional contributions to air pollution in Beijing: informing short-term emission controls",
+          "grade": 12,
+          "unit": "选修4 环境保护",
+          "chapter": "北京颗粒物模拟 · 印刷第4475页 · 比较来源和时间",
+          "location": "印刷第4475页（PDF文件第5页）。图4比较2014年10月至11月不同来源区域单日排放变化对北京的模拟影响。正文举出10月22日远邻、23日近邻和25日本地的排放与一次污染过程的联系。题目另设课堂观测卡。",
+          "reference": "https://acp.copernicus.org/articles/21/4471/2021/acp-21-4471-2021.pdf#page=5",
+          "reader": "https://acp.copernicus.org/articles/21/4471/2021/",
+          "band": "高中",
+          "diagnostic_questions": [
+            "geography.china-winter-regional-smog-process-emissions-weather-and-transport.r755-p4475-basic",
+            "geography.china-winter-regional-smog-process-emissions-weather-and-transport.r755-p4475-transfer"
+          ]
+        }
+      }
+    }
+  ],
+  "geography.heavy-pollution-control-cases-emission-activity-and-weather-adjustment": [
+    {
+      "id": "V047",
+      "status": "网页未见分页",
+      "discussion": "要用模拟结果解释站点浓度变化，怎样核对车流记录、排放情景和实际风况能否对应？",
+      "registered": {
+        "index": 2,
+        "url": "https://www.mee.gov.cn/xxgk2018/xxgk/xxgk15/202002/t20200211_762584.html#:~:text=%E9%97%AE%E9%A2%98%E4%BA%8C%EF%BC%9A%E8%BD%A6%E5%81%9C%E4%BA%86%EF%BC%8C%E5%B7%A5%E5%9C%B0%E5%81%9C%E4%BA%86",
+        "locator": "问题二专家答复。车辆流量、排放估计与站点浓度各有统计条件。",
+        "previous": {
+          "name": "生态环境部、中国气象局等专家（选修配套原始资料）",
+          "volume": "京津冀及周边地区再现重污染",
+          "unit": "环境保护专题资料",
+          "chapter": "问题二 · 交通量、排放估计与在线监测 · 分别读活动水平、排放证据和环境监测",
+          "grade": 12,
+          "band": "高中",
+          "reference": "https://www.mee.gov.cn/xxgk2018/xxgk/xxgk15/202002/t20200211_762584.html",
+          "reader": "https://www.mee.gov.cn/xxgk2018/xxgk/xxgk15/202002/t20200211_762584.html#:~:text=%E9%97%AE%E9%A2%98%E4%BA%8C%EF%BC%9A%E8%BD%A6%E5%81%9C%E4%BA%86%EF%BC%8C%E5%B7%A5%E5%9C%B0%E5%81%9C%E4%BA%86",
+          "location": "问题二区分交通流量观测、排放估算、环境监测和部分连续生产设施的在线记录。用于核查某一排放类别与地面浓度证据之间的边界。",
+          "diagnostic_questions": [
+            "geography.heavy-pollution-control-cases-emission-activity-and-weather-adjustment.r137-mee-winter-haze-basic",
+            "geography.heavy-pollution-control-cases-emission-activity-and-weather-adjustment.r137-mee-winter-haze-transfer"
+          ]
+        }
+      },
+      "parallel": {
+        "index": 3,
+        "url": "https://acp.copernicus.org/articles/21/4471/2021/acp-21-4471-2021.pdf#page=10",
+        "locator": "印刷第 4480 页 · PDF 第 10 页",
+        "previous": {
+          "name": "Atmospheric Chemistry and Physics（高三地理专题阅读）",
+          "volume": "Temporally resolved sectoral and regional contributions to air pollution in Beijing: informing short-term emission controls",
+          "grade": 12,
+          "unit": "选修4 环境保护",
+          "chapter": "北京颗粒物模拟 · 印刷第4480页 · 固定条件比较治理情景",
+          "location": "印刷第4480页（PDF文件第10页）。正文比较2014年10月24日北京PM₂.₅日均浓度的模拟情景。交通排放削减60%，电力部门不变时浓度由343降至323，电力部门先减排20%时由327降至300，单位均为微克/立方米。四个值均为模型结果。",
+          "reference": "https://acp.copernicus.org/articles/21/4471/2021/acp-21-4471-2021.pdf#page=10",
+          "reader": "https://acp.copernicus.org/articles/21/4471/2021/",
+          "band": "高中",
+          "diagnostic_questions": [
+            "geography.heavy-pollution-control-cases-emission-activity-and-weather-adjustment.r755-p4480-basic",
+            "geography.heavy-pollution-control-cases-emission-activity-and-weather-adjustment.r755-p4480-transfer"
+          ]
+        }
+      }
+    }
+  ],
+  "geography.china-surface-water-monitoring-groups-denominators-and-sites": [
+    {
+      "id": "V048",
+      "status": "网页未见分页",
+      "discussion": "把年度水质资料与 11 月监测比例并列展示，怎样标注每个比例的时段和统计对象，避免误读？",
+      "registered": {
+        "index": 3,
+        "url": "https://www.mee.gov.cn/ywdt/xwfb/202601/t20260128_1142768.shtml#:~:text=%E9%87%8D%E7%82%B9%E6%B9%96%EF%BC%88%E5%BA%93%EF%BC%89%E6%B0%B4%E8%B4%A8%E7%8A%B6%E5%86%B5%E5%8F%8A%E8%90%A5%E5%85%BB%E7%8A%B6%E6%80%81",
+        "locator": "重点湖库段按季度、全年区分水质与营养状态的样本数。上方图 2 与下方表 1 均为全年资料。",
+        "previous": {
+          "name": "生态环境部（选修配套原始资料）",
+          "volume": "2025年第四季度和1—12月全国地表水环境质量状况",
+          "unit": "环境保护专题资料",
+          "chapter": "总体情况图1与重点湖（库） · 用同一监测单位核对跨期比例",
+          "grade": 12,
+          "band": "高中",
+          "reference": "https://www.mee.gov.cn/ywdt/xwfb/202601/t20260128_1142768.shtml",
+          "reader": "https://www.mee.gov.cn/ywdt/xwfb/202601/t20260128_1142768.shtml#:~:text=%E9%87%8D%E7%82%B9%E6%B9%96%EF%BC%88%E5%BA%93%EF%BC%89%E6%B0%B4%E8%B4%A8%E7%8A%B6%E5%86%B5%E5%8F%8A%E8%90%A5%E5%85%BB%E7%8A%B6%E6%80%81",
+          "location": "年度和季度报告有国家地表水考核断面比例，也有重点湖库个数比例及另一个营养状态样本数。练习检查能否做同口径比较。",
+          "diagnostic_questions": [
+            "geography.china-surface-water-monitoring-groups-denominators-and-sites.r137-mee-water-2025-basic",
+            "geography.china-surface-water-monitoring-groups-denominators-and-sites.r137-mee-water-2025-transfer"
+          ]
+        }
+      },
+      "parallel": {
+        "index": 7,
+        "url": "https://www.mee.gov.cn/hjzl/shj/dbsszyb/202512/W020251231560541398818.pdf#page=3",
+        "locator": "印刷第 1 页 · PDF 第 3 页",
+        "previous": {
+          "name": "生态环境部（月报）",
+          "volume": "2025年11月全国地表水水质月报",
+          "grade": 12,
+          "band": "高中",
+          "unit": "选修4 环境保护",
+          "chapter": "一、概况 · 图1-1 · 监测分组与月际变化",
+          "location": "印刷第1页（PDF第3页）。图1-1上方列出11月监测范围及Ⅰ类断面比例相对上月的变化。分组表为课堂设例。",
+          "reference": "https://www.mee.gov.cn/hjzl/shj/dbsszyb/202512/W020251231560541398818.pdf#page=3",
+          "reader": "https://www.mee.gov.cn/hjzl/shj/dbsszyb/202512/W020251231560541398818.pdf",
+          "diagnostic_questions": [
+            "geography.china-surface-water-monitoring-groups-denominators-and-sites.r790-v048-basic",
+            "geography.china-surface-water-monitoring-groups-denominators-and-sites.r790-v048-transfer"
+          ]
+        }
+      }
+    }
+  ],
+  "geography.china-heavy-air-pollution-metrics-regional-and-temporal-comparison": [
+    {
+      "id": "V049",
+      "status": "网页未见分页",
+      "discussion": "用 11 月报告对照全年简报，怎样给浓度和重污染天数比例分别标注单位、统计时段与沙尘处理方式？",
+      "registered": {
+        "index": 3,
+        "url": "https://www.mee.gov.cn/ywdt/xwfb/202601/t20260128_1142804.shtml#:~:text=%E5%9C%A8%E7%8E%AF%E5%A2%83%E7%A9%BA%E6%B0%94%E8%B4%A8%E9%87%8F%E6%96%B9%E9%9D%A2%EF%BC%8C%E5%85%A8%E5%9B%BD339%E4%B8%AA",
+        "locator": "第二节全国及重点区域两段。分别核对 339 城与京津冀及周边“2+36”城市年均浓度及重污染天数占比。",
+        "previous": {
+          "name": "生态环境部（选修配套原始资料）",
+          "volume": "2026年1月例行新闻发布会情况通报",
+          "grade": 12,
+          "band": "高中",
+          "unit": "环境保护专题资料",
+          "chapter": "2025年全国及重点区域空气质量 · 原始网页 · 比较全年平均浓度和重污染天数占比的不同变化",
+          "location": "官方网页原节 · 2025年全国及重点区域空气质量。生态环境部2026年1月发布会通报同节给出2025年全国339城与京津冀及周边2+36城的浓度、重度及以上天数占比和同比变化。",
+          "reference": "https://www.mee.gov.cn/ywdt/xwfb/202601/t20260128_1142804.shtml",
+          "reader": "https://www.mee.gov.cn/ywdt/xwfb/202601/t20260128_1142804.shtml#:~:text=%E5%9C%A8%E7%8E%AF%E5%A2%83%E7%A9%BA%E6%B0%94%E8%B4%A8%E9%87%8F%E6%96%B9%E9%9D%A2%EF%BC%8C%E5%85%A8%E5%9B%BD339%E4%B8%AA",
+          "diagnostic_questions": [
+            "geography.china-heavy-air-pollution-metrics-regional-and-temporal-comparison.r227-air-basic",
+            "geography.china-heavy-air-pollution-metrics-regional-and-temporal-comparison.r227-air-transfer"
+          ]
+        }
+      },
+      "parallel": {
+        "index": 6,
+        "url": "https://www.mee.gov.cn/hjzl/dqhj/cskqzlzkyb/202512/W020251231558902713253.pdf#page=8",
+        "locator": "印刷第 7 页 · PDF 第 8 页",
+        "previous": {
+          "name": "生态环境部（月报）",
+          "volume": "2025年11月全国城市空气质量报告",
+          "grade": 12,
+          "band": "高中",
+          "unit": "选修4 环境保护",
+          "chapter": "说明4 · 沙尘对浓度和污染天数统计的影响",
+          "location": "印刷第7页（PDF第8页）。说明4区分扣除沙尘影响的颗粒物浓度和保留沙尘的天数比例。全国339城的11月数据见印刷第1页（PDF第2页）。分日复核为课堂设例。",
+          "reference": "https://www.mee.gov.cn/hjzl/dqhj/cskqzlzkyb/202512/W020251231558902713253.pdf#page=8",
+          "reader": "https://www.mee.gov.cn/hjzl/dqhj/cskqzlzkyb/202512/W020251231558902713253.pdf",
+          "diagnostic_questions": [
+            "geography.china-heavy-air-pollution-metrics-regional-and-temporal-comparison.r783-v049-basic",
+            "geography.china-heavy-air-pollution-metrics-regional-and-temporal-comparison.r783-v049-transfer"
+          ]
+        }
+      }
+    }
+  ],
+  "geography.gnss-constellations-receiver-and-positioning-timing-services": [
+    {
+      "id": "V050",
+      "status": "网页未见分页",
+      "discussion": "把设备铭牌和系统频率表摆在一起，能核实接收机支持哪些系统和用途？哪些仍须查说明书？",
+      "registered": {
+        "index": 3,
+        "url": "https://www.gps.gov/other-global-navigation-satellite-systems-gnss#block-gps-content",
+        "locator": "GNSS 定义首段。往下分别展开 BeiDou 和 Galileo，对照卫星系统名称和服务类型。",
+        "previous": {
+          "name": "美国国家天基定位导航授时协调办公室（专题原始资料）",
+          "volume": "Other Global Navigation Satellite Systems",
+          "grade": 12,
+          "band": "高中",
+          "unit": "选修8 地理信息技术应用",
+          "chapter": "全球导航卫星系统的公开说明 · 原始网页 · 区分多个导航系统与同一接收端的服务栏",
+          "location": "官方网页原节 · 全球导航卫星系统的公开说明。GPS.gov 原文定义GNSS为提供定位、导航、授时的星座，另分别介绍北斗、Galileo和GLONASS的运营归属。",
+          "reference": "https://www.gps.gov/other-global-navigation-satellite-systems-gnss#block-gps-content",
+          "reader": "https://www.gps.gov/other-global-navigation-satellite-systems-gnss#block-gps-content",
+          "diagnostic_questions": [
+            "geography.gnss-constellations-receiver-and-positioning-timing-services.r227-gnss-basic",
+            "geography.gnss-constellations-receiver-and-positioning-timing-services.r227-gnss-transfer"
+          ]
+        }
+      },
+      "parallel": {
+        "index": 4,
+        "url": "https://www.gps.gov/sites/default/files/2025-07/NIST.TN_.2189.pdf#page=56",
+        "locator": "印刷第 48 页 · PDF 第 56 页",
+        "previous": {
+          "name": "美国国家标准与技术研究院（专题阅读）",
+          "volume": "NIST Technical Note 2189 · An Evaluation of Dependencies of Critical Infrastructure Timing Systems on the Global Positioning System (GPS)",
+          "grade": 12,
+          "band": "高中",
+          "unit": "选修8 地理信息技术应用",
+          "chapter": "表8 · 印刷第48页 · 辨认全球卫星导航系统与信号",
+          "location": "印刷第48页（PDF文件第56页）。表8列出四个系统，Galileo E1 与 GPS L1 的中心频率均为1.57542 GHz。报告为2021年版，题设接收机为虚构设备。表中卫星数不能作为当前在轨数。",
+          "reference": "https://www.gps.gov/sites/default/files/2025-07/NIST.TN_.2189.pdf#page=56",
+          "reader": "https://www.gps.gov/sites/default/files/2025-07/NIST.TN_.2189.pdf",
+          "diagnostic_questions": [
+            "geography.gnss-constellations-receiver-and-positioning-timing-services.r753-p48-basic",
+            "geography.gnss-constellations-receiver-and-positioning-timing-services.r753-p48-transfer"
+          ]
+        }
+      }
+    }
+  ],
+  "geography.drought-meteorological-agricultural-hydrological-lags": [
+    {
+      "id": "V051",
+      "status": "网页未见分页",
+      "discussion": "把降水、田间水分和水库记录按月排开，判断各类干旱时分别要和什么比较？",
+      "registered": {
+        "index": 4,
+        "url": "https://www.drought.gov/what-is-drought/drought-basics#types-of-drought",
+        "locator": "干旱类型前 3 项，分别查看气象、水文和农业干旱的含义。",
+        "previous": {
+          "name": "美国国家综合干旱信息系统（专题原始资料）",
+          "volume": "Drought Basics",
+          "grade": 12,
+          "band": "高中",
+          "unit": "选修3 自然灾害与防治",
+          "chapter": "Types of Drought · 原始网页 · 用记录量和先后顺序辨认三类干旱",
+          "location": "官方网页原节 · Types of Drought。美国国家综合干旱信息系统将偏干天气、水系统供水偏低和农作物受影响分别列为气象、水文和农业干旱的线索。",
+          "reference": "https://www.drought.gov/what-is-drought/drought-basics#types-of-drought",
+          "reader": "https://www.drought.gov/what-is-drought/drought-basics#types-of-drought",
+          "diagnostic_questions": [
+            "geography.drought-meteorological-agricultural-hydrological-lags.r227-drought-basic",
+            "geography.drought-meteorological-agricultural-hydrological-lags.r227-drought-transfer"
+          ]
+        }
+      },
+      "parallel": {
+        "index": 7,
+        "url": "https://www.drought.gov/sites/default/files/2020-09/NIDIS_LL_FlashDrought_2017_Final_6.6.2019.pdf#page=15",
+        "locator": "印刷第 13 页 · PDF 第 15 页",
+        "previous": {
+          "name": "美国国家海洋和大气管理局（干旱评估专题阅读）",
+          "volume": "Flash Drought: Lessons Learned from the 2017 Drought Across the U.S. Northern Plains and Canadian Prairies",
+          "grade": 12,
+          "band": "高中",
+          "unit": "选修3 自然灾害与防治",
+          "chapter": "Types of drought · 降水亏缺、作物需水和水库水位",
+          "location": "印刷第13页（PDF第15页）。图3下方左栏按当地同期降水、作物生长期需水和河库水位区分干旱类型。两地降水量及流域逐月记录均为课堂设例。",
+          "reference": "https://www.drought.gov/sites/default/files/2020-09/NIDIS_LL_FlashDrought_2017_Final_6.6.2019.pdf#page=15",
+          "reader": "https://www.drought.gov/sites/default/files/2020-09/NIDIS_LL_FlashDrought_2017_Final_6.6.2019.pdf",
+          "diagnostic_questions": [
+            "geography.drought-meteorological-agricultural-hydrological-lags.r789-v051-basic",
+            "geography.drought-meteorological-agricultural-hydrological-lags.r789-v051-transfer"
+          ]
+        }
+      }
+    }
+  ],
+  "geography.multispectral-composites-and-red-near-infrared-evidence": [
+    {
+      "id": "V052",
+      "status": "网页未见分页",
+      "discussion": "怎样对照显示通道和反射曲线，解释两片林地在屏幕上的红色深浅？",
+      "registered": {
+        "index": 3,
+        "url": "https://science.nasa.gov/earth/earth-observatory/how-to-interpret-a-false-color-satellite-image/#hds-sidebar-nav-5",
+        "locator": "常见假彩色组合。对照阿尔及利亚两图中近红外波段对应的显示通道。",
+        "previous": {
+          "name": "美国国家航空航天局（专题原始资料）",
+          "volume": "How to Interpret a False-Color Satellite Image",
+          "grade": 12,
+          "band": "高中",
+          "unit": "选修8 地理信息技术应用",
+          "chapter": "NASA 假彩色指南 · 从红光和近红外核对显示颜色",
+          "location": "原文说明显示通道可分配给近红外，并用波段组合解释植被和水体的色调。题组用原创反射值表在相同观测条件下识别较可能的植被像元。",
+          "reference": "https://science.nasa.gov/earth/earth-observatory/how-to-interpret-a-false-color-satellite-image/#hds-sidebar-nav-5",
+          "diagnostic_questions": [
+            "geography.multispectral-composites-and-red-near-infrared-evidence.q1",
+            "geography.multispectral-composites-and-red-near-infrared-evidence.q3"
+          ],
+          "reader": "https://science.nasa.gov/earth/earth-observatory/how-to-interpret-a-false-color-satellite-image/#hds-sidebar-nav-5"
+        }
+      },
+      "parallel": {
+        "index": 5,
+        "url": "https://www.dljs.net/uploads/allimg/rjxx7/31.jpg",
+        "locator": "印刷第 31 页 · 原书影第 31 图",
+        "previous": {
+          "name": "人教版（2003课标实验教材·历史版本）",
+          "volume": "选修7 地理信息技术应用",
+          "band": "高中",
+          "grade": 12,
+          "unit": "第三章第二节 遥感信息的获取和处理",
+          "chapter": "第三章第二节 遥感信息的获取和处理 · 书影31 · 选波段区分两类林地",
+          "location": "印刷第31页（PDF第35页）。图3.8比较针叶林与阔叶林的反射曲线。案例3指出可见光差别小、近红外差别较大。课堂色带和读数均为模拟。",
+          "reference": "https://geo.imnu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1955392731&wbfileid=F0398AA8A5038A70DE75EAE50EE1C07E#page=35",
+          "reader": "https://www.dljs.net/dlkb/426/15569_2.html",
+          "diagnostic_questions": [
+            "geography.multispectral-composites-and-red-near-infrared-evidence.r780-g7-31-1-basic",
+            "geography.multispectral-composites-and-red-near-infrared-evidence.r780-g7-31-1-transfer"
+          ]
+        }
+      }
+    }
+  ],
+  "geography.tulare-lake-landsat-date-match-and-flood-interpretation": [
+    {
+      "id": "V053",
+      "status": "网页未见分页",
+      "discussion": "把图莱里湖盆的两期影像交给同学复核，你会怎样标注日期、图例和对照范围，让他也能找出变化？",
+      "registered": {
+        "index": 3,
+        "url": "https://science.nasa.gov/earth/earth-observatory/tulare-lake-grows-151284/#image-details",
+        "locator": "图文说明首段以下。对照 2023 年 2 月和 4 月两幅图的拍摄日期、卫星和深蓝色所指。",
+        "previous": {
+          "name": "美国国家航空航天局（专题原始资料）",
+          "volume": "Tulare Lake Grows",
+          "grade": 12,
+          "band": "高中",
+          "unit": "选修8 地理信息技术应用",
+          "chapter": "NASA 图莱里湖 · 按两个拍摄日核对积水范围",
+          "location": "原载两期影像以同一湖盆为参照，2023 年 2 月 1 日为 Landsat 9，4 月 30 日为 Landsat 8，假彩色图中深蓝为水。题组先对齐日期和区域，再写出积水变化及所需补证。",
+          "reference": "https://science.nasa.gov/earth/earth-observatory/tulare-lake-grows-151284/",
+          "diagnostic_questions": [
+            "geography.tulare-lake-landsat-date-match-and-flood-interpretation.q1",
+            "geography.tulare-lake-landsat-date-match-and-flood-interpretation.q3"
+          ],
+          "reader": "https://science.nasa.gov/earth/earth-observatory/tulare-lake-grows-151284/#image-details"
+        }
+      },
+      "parallel": {
+        "index": 2,
+        "url": "https://jks-ai.bdfz.net/pdf/e2c5fb9c-9a73-4f1a-8fb5-10b1299c7f5c#page=124",
+        "locator": "印刷第 119 页 · PDF 第 124 页",
+        "previous": {
+          "name": "人教版（普通高中）",
+          "volume": "必修第一册",
+          "grade": 10,
+          "band": "高中",
+          "unit": "选修8 地理信息技术应用",
+          "chapter": "第四节 地理信息技术在防灾减灾中的应用 · 第119页 · 对照 NASA 图像解译美国图莱里湖盆的积水扩展",
+          "location": "印刷第 119 页 · 先看教材的舟曲两期影像如何对照。图莱里湖盆的日期、颜色与水面边界须另读 NASA 两期图像。",
+          "reference": "https://jks-ai.bdfz.net/pdf/e2c5fb9c-9a73-4f1a-8fb5-10b1299c7f5c#page=124",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=e2c5fb9c-9a73-4f1a-8fb5-10b1299c7f5c&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "geography.tulare-lake-landsat-date-match-and-flood-interpretation.q1",
+            "geography.tulare-lake-landsat-date-match-and-flood-interpretation.q3"
+          ]
+        }
+      }
+    }
+  ],
+  "geography.remote-sensing-energy-source-active-passive-and-cloud-limits": [
+    {
+      "id": "V054",
+      "status": "网页未见分页",
+      "discussion": "两幅图都标着微波观测，怎样从信号来路和当天的仪器记录核对每幅图实际用了哪些数据？",
+      "registered": {
+        "index": 3,
+        "url": "https://web.archive.org/web/20251213090523/https://www.earthdata.nasa.gov/learn/earth-observation-data-basics/remote-sensing#:~:text=Instruments%20aboard%20space%2Dbased%20platforms%20and%20aboard%20aircraft",
+        "locator": "2025-12-13 存档 · Passive and Active Instruments 节首段及下方对照图。按能量来源区分两类仪器。",
+        "previous": {
+          "name": "美国国家航空航天局（专题原始资料）",
+          "volume": "What Is Remote Sensing? · Earthdata",
+          "grade": 12,
+          "band": "高中",
+          "unit": "选修8 地理信息技术应用",
+          "chapter": "Passive and Active Instruments · 原始网页 · 跟踪照明来源并标出云遮挡的空白",
+          "location": "官方网页固定存档 · Passive and Active Instruments。用能量从何处来而不是成像载体分主动和被动，并分清光学影像遮挡和地表现象不存在。",
+          "reference": "https://www.earthdata.nasa.gov/learn/earth-observation-data-basics/remote-sensing",
+          "reader": "https://web.archive.org/web/20251213090523/https://www.earthdata.nasa.gov/learn/earth-observation-data-basics/remote-sensing#:~:text=Instruments%20aboard%20space%2Dbased%20platforms%20and%20aboard%20aircraft",
+          "diagnostic_questions": [
+            "geography.remote-sensing-energy-source-active-passive-and-cloud-limits.r234-nasa-basic",
+            "geography.remote-sensing-energy-source-active-passive-and-cloud-limits.r234-nasa-transfer"
+          ]
+        }
+      },
+      "parallel": {
+        "index": 4,
+        "url": "https://science.nasa.gov/wp-content/uploads/2023/08/tour-of-the-ems-tagged-v7-0.pdf#page=16",
+        "locator": "印刷第 12 页 · PDF 第 16 页",
+        "previous": {
+          "name": "美国国家航空航天局（电磁波谱科普读物）",
+          "volume": "Tour of the Electromagnetic Spectrum · 2016 年第 3 版",
+          "grade": 12,
+          "band": "高中",
+          "unit": "选修8 地理信息技术应用",
+          "chapter": "微波遥感 · 印刷第12页 · 追踪土壤湿度图的两路观测",
+          "location": "印刷第12页（PDF文件第16页）。原页说明微波辐射计接收地球和大气系统传来的微波，雷达自行发射微波并接收回波。土壤湿度制图可结合两种观测。课堂改用甲乙标记，并虚构一份缺测记录。",
+          "reference": "https://science.nasa.gov/wp-content/uploads/2023/08/tour-of-the-ems-tagged-v7-0.pdf#page=16",
+          "reader": "https://science.nasa.gov/wp-content/uploads/2023/08/tour-of-the-ems-tagged-v7-0.pdf",
+          "diagnostic_questions": [
+            "geography.remote-sensing-energy-source-active-passive-and-cloud-limits.r749-p12-basic",
+            "geography.remote-sensing-energy-source-active-passive-and-cloud-limits.r749-p12-transfer"
+          ]
+        }
+      }
+    }
+  ],
+  "geography.oxygen-cycle-diel-aquatic-balance-and-saturation": [
+    {
+      "id": "V056",
+      "status": "网页未见分页",
+      "discussion": "用巡访表和河站曲线检查同一条低氧判断，怎样决定看哪些时刻和哪条纵轴？",
+      "registered": {
+        "index": 5,
+        "url": "https://web.archive.org/web/20260207191210id_/https://www.usgs.gov/centers/new-jersey-water-science-center/science/diurnal-variations-water-quality-surface-water#overview",
+        "locator": "2026-02-07 存档 · 概述前两段。先看日常巡访时段，再看逐小时记录的溶解氧浓度和饱和百分数。",
+        "previous": {
+          "name": "美国地质调查局（选修配套原始资料）",
+          "volume": "新泽西水科学中心水质连续监测",
+          "grade": 12,
+          "band": "高中",
+          "unit": "环境保护专题资料",
+          "chapter": "Diurnal variations · Overview · 原始网页 · 用夜间记录检验上午读数漏掉的低值",
+          "location": "官方网页固定存档 · Diurnal variations · Overview。结合94站逐小时监测和研究限定条件，分别读取质量浓度、饱和百分数与当天最低读数。",
+          "reference": "https://www.usgs.gov/centers/new-jersey-water-science-center/science/diurnal-variations-water-quality-surface-water#overview",
+          "reader": "https://web.archive.org/web/20260207191210id_/https://www.usgs.gov/centers/new-jersey-water-science-center/science/diurnal-variations-water-quality-surface-water#overview",
+          "diagnostic_questions": [
+            "geography.oxygen-cycle-diel-aquatic-balance-and-saturation.r234-usgs-basic",
+            "geography.oxygen-cycle-diel-aquatic-balance-and-saturation.r234-usgs-transfer"
+          ]
+        }
+      },
+      "parallel": {
+        "index": 9,
+        "url": "https://pubs.usgs.gov/wdr/2001/nj-01-3/report.pdf#page=188",
+        "locator": "印刷第 170 页 · PDF 第 188 页",
+        "previous": {
+          "name": "美国地质调查局（水资源年报）",
+          "volume": "Water Resources Data—New Jersey, Water Year 2001, Volume 3",
+          "grade": 12,
+          "band": "高中",
+          "unit": "选修4 环境保护",
+          "chapter": "图38 · 同站两天早晚的溶解氧和饱和度",
+          "location": "印刷第170页（PDF第188页）。图38上两条曲线为01391500站溶解氧浓度和饱和度。读2001年7月17、18日各6时与18时，数值为图上估读。印刷第16页（PDF第34页）说明逐时观测。课堂筛查线另设。",
+          "reference": "https://pubs.usgs.gov/wdr/2001/nj-01-3/report.pdf#page=188",
+          "reader": "https://pubs.usgs.gov/wdr/2001/nj-01-3/report.pdf",
+          "diagnostic_questions": [
+            "geography.oxygen-cycle-diel-aquatic-balance-and-saturation.r783-v056-basic",
+            "geography.oxygen-cycle-diel-aquatic-balance-and-saturation.r783-v056-transfer"
+          ]
+        }
+      }
+    }
+  ],
+  "geography.migratory-insect-crop-damage-area-and-verification": [
+    {
+      "id": "V057",
+      "status": "网页未见分页",
+      "discussion": "从虫群范围图和损失表中各选一条记录，写图注时怎样交代对象、单位和核实程度？",
+      "registered": {
+        "index": 4,
+        "url": "https://web.archive.org/web/20250913142957id_/https://www.fao.org/locusts/faqs/en/#c729281",
+        "locator": "2025-09-13 存档 · 展开 What harm do locusts do? 首段，区分牲畜饲草与食用作物。旧版同号曾指向其他问答。",
+        "previous": {
+          "name": "联合国粮食及农业组织（专题原始资料）",
+          "volume": "Locust Watch",
+          "grade": 12,
+          "band": "高中",
+          "unit": "选修3 自然灾害与防治",
+          "chapter": "What harm do locusts do? · 原始网页 · 区分虫群观察、食用作物和饲草损失",
+          "location": "官方网页固定存档 · What harm do locusts do?。原问答区分可供牲畜采食的植被和供人食用的作物。练习分别记录现场可见受食、复核阶段和实际产量。",
+          "reference": "https://www.fao.org/locusts/faqs/en/#c729281",
+          "reader": "https://web.archive.org/web/20250913142957id_/https://www.fao.org/locusts/faqs/en/#c729281",
+          "diagnostic_questions": [
+            "geography.migratory-insect-crop-damage-area-and-verification.r234-fao-basic",
+            "geography.migratory-insect-crop-damage-area-and-verification.r234-fao-transfer"
+          ]
+        }
+      },
+      "parallel": {
+        "index": 5,
+        "url": "https://www.fao.org/fileadmin/user_upload/emergencies/docs/Greater%20Horn%20of%20Africa%20and%20Yemen%20%20Desert%20locust%20crisis%20appeal%20%20May%202020.pdf#page=16",
+        "locator": "印刷第 10 页 · PDF 第 16 页",
+        "previous": {
+          "name": "联合国粮食及农业组织（专题阅读）",
+          "volume": "Greater Horn of Africa and Yemen – Desert locust crisis appeal, January–December 2020",
+          "grade": 12,
+          "band": "高中",
+          "unit": "选修3 自然灾害与防治",
+          "chapter": "Forecast scenario · Greater Horn of Africa · 印刷第10页 · 埃塞俄比亚蝗灾的受影响面积、谷物损失与援助需求",
+          "location": "印刷第10页（PDF文件第16页）。FAO转述截至2020年4月埃塞俄比亚蝗灾联合评估，按地类列受影响面积，按吨列谷物损失。其后的新增紧急粮食援助需求人数为推算值。此页与Locust Watch旧问答分列。",
+          "reference": "https://www.fao.org/fileadmin/user_upload/emergencies/docs/Greater%20Horn%20of%20Africa%20and%20Yemen%20%20Desert%20locust%20crisis%20appeal%20%20May%202020.pdf#page=16",
+          "reader": "https://www.fao.org/fileadmin/user_upload/emergencies/docs/Greater%20Horn%20of%20Africa%20and%20Yemen%20%20Desert%20locust%20crisis%20appeal%20%20May%202020.pdf",
+          "diagnostic_questions": [
+            "geography.migratory-insect-crop-damage-area-and-verification.r751-p10-basic",
+            "geography.migratory-insect-crop-damage-area-and-verification.r751-p10-transfer"
+          ]
+        }
+      }
+    }
+  ],
+  "geography.landscape-transect-match-slope-cover-drainage-and-use": [
+    {
+      "id": "V058",
+      "status": "网页未见分页",
+      "discussion": "想用样带记录解释沙丘图上某块深色斑，怎样检查它和调查站点是否对应、证据够不够？",
+      "registered": {
+        "index": 3,
+        "url": "https://web.archive.org/web/20251030133238/https://www.field-studies-council.org/resources/16-18-biology/succession/sand-dunes/method/#post-125120",
+        "locator": "2025-10-30 存档 · 沙丘调查方法的 Procedure 段，核对样带、同站记录和坡折点。",
+        "previous": {
+          "name": "英国 Field Studies Council（选修拓展高中跨学科样带调查）",
+          "volume": "Biology Fieldwork 16–18：Sand Dune Succession",
+          "grade": 12,
+          "band": "高中",
+          "unit": "选修9 地理野外实习",
+          "chapter": "Method for Sand Dune Succession · Procedure · 原始网页 · 先按同站同刻配对样带上的环境记录与植被记录",
+          "location": "官方网页原节 · Method for Sand Dune Succession · Procedure。英国 Field Studies Council 的沙丘方法原文用带状样带说明观测范围，并要求将环境量与植被资料在同站和同一时段尽量对应。",
+          "reference": "https://www.field-studies-council.org/resources/16-18-biology/succession./sand-dunes/method/#post-125120",
+          "reader": "https://web.archive.org/web/20251030133238/https://www.field-studies-council.org/resources/16-18-biology/succession/sand-dunes/method/#post-125120",
+          "diagnostic_questions": [
+            "geography.landscape-transect-match-slope-cover-drainage-and-use.r230-dunes-basic",
+            "geography.landscape-transect-match-slope-cover-drainage-and-use.r230-dunes-transfer"
+          ]
+        }
+      },
+      "parallel": {
+        "index": 5,
+        "url": "https://cdn.fieldstudiescouncil.net/fsj/fs2016_weston.pdf#page=3",
+        "locator": "印刷第 3 页 · PDF 第 3 页",
+        "previous": {
+          "name": "英国 Field Studies Council（野外研究期刊）",
+          "volume": "Field Studies · Mapping Diversity in Pembrokeshire（2016 年）",
+          "grade": 12,
+          "band": "高中",
+          "unit": "选修9 地理野外实习",
+          "chapter": "沙丘样带 · 图3与地形位置",
+          "location": "印刷第3页（PDF第3页）。图3用插值表现植物物种多样性，配文比较丘顶与丘间洼地，并讨论可能影响局部差异的因素。",
+          "reference": "https://cdn.fieldstudiescouncil.net/fsj/fs2016_weston.pdf#page=3",
+          "reader": "https://www.field-studies-council.org/resources/16-18-biology/succession./sand-dunes/method/#post-125120",
+          "diagnostic_questions": [
+            "geography.landscape-transect-match-slope-cover-drainage-and-use.r776-v058-basic",
+            "geography.landscape-transect-match-slope-cover-drainage-and-use.r776-v058-transfer"
+          ]
+        }
+      }
+    }
+  ],
+  "geography.geomorphic-form-measurement-width-height-repeat-and-error": [
+    {
+      "id": "V059",
+      "status": "网页未见分页",
+      "discussion": "复测鼓丘后图上的坡看起来更陡。你会怎样用两张图的刻度和坡脚记录核对变化？",
+      "registered": {
+        "index": 2,
+        "url": "https://web.archive.org/web/20251008025504/https://www.field-studies-council.org/resources/16-18-geography/glaciation/upland-landscapes/method/#cross",
+        "locator": "2025-10-08 存档 · 3. Cross sections，核对剖面上的距离、坡角和比例。",
+        "previous": {
+          "name": "英国 Field Studies Council（选修拓展高中野外实习指导）",
+          "volume": "Geography Fieldwork 16–18：Upland Landscapes",
+          "grade": 12,
+          "band": "高中",
+          "unit": "选修9 地理野外实习",
+          "chapter": "Method 3 · Cross sections · 原始网页 · 用同一横断线和刻度核对剖面重复记录",
+          "location": "官方网页原节 · Method 3 · Cross sections。英国 Field Studies Council 在高地地貌方法的横断小节用直线横断、坡折点、相邻距离与坡角说明分段剖面证据。",
+          "reference": "https://www.field-studies-council.org/resources/16-18-geography/glaciation/upland-landscapes/method/#cross",
+          "reader": "https://web.archive.org/web/20251008025504/https://www.field-studies-council.org/resources/16-18-geography/glaciation/upland-landscapes/method/#cross",
+          "diagnostic_questions": [
+            "geography.geomorphic-form-measurement-width-height-repeat-and-error.r230-upland-cross-basic",
+            "geography.geomorphic-form-measurement-width-height-repeat-and-error.r230-upland-cross-transfer"
+          ]
+        }
+      },
+      "parallel": {
+        "index": 3,
+        "url": "https://www.aqa.org.uk/files/resources.geography.AQA-7037-TG-F_PDF/321e34cfdabf67ffc6fb3ff6fb1accb2e3f7d8a5.pdf#page=30",
+        "locator": "印刷第 30 页 · PDF 第 30 页",
+        "previous": {
+          "name": "英国 AQA（高中地理野外实习教学指南）",
+          "volume": "A-level Geography 7037 · Teaching guide: Fieldwork",
+          "grade": 12,
+          "band": "高中",
+          "unit": "选修9 地理野外实习",
+          "chapter": "鼓丘形态 · 印刷第30页 · 分清长轴、最宽横断面和高差",
+          "location": "印刷第30页（PDF文件第30页）。指南以冰川地貌鼓丘为例，分别记录长轴和最宽处宽度，比较长宽比，并用剖面表示高度和长度。课堂另给断面读数及相对高度的计算基准。",
+          "reference": "https://www.aqa.org.uk/files/resources.geography.AQA-7037-TG-F_PDF/321e34cfdabf67ffc6fb3ff6fb1accb2e3f7d8a5.pdf#page=30",
+          "reader": "https://www.aqa.org.uk/files/resources.geography.AQA-7037-TG-F_PDF/321e34cfdabf67ffc6fb3ff6fb1accb2e3f7d8a5.pdf",
+          "diagnostic_questions": [
+            "geography.geomorphic-form-measurement-width-height-repeat-and-error.r753-p30-basic",
+            "geography.geomorphic-form-measurement-width-height-repeat-and-error.r753-p30-transfer"
+          ]
+        }
+      }
+    }
+  ],
+  "geography.landscape-field-sketch-viewpoint-scale-and-feature-layers": [
+    {
+      "id": "V060",
+      "status": "网页未见分页",
+      "discussion": "在同一观景点换方向重画草图，怎样标注近景和远景？你会把地貌成因的猜想写在哪里？",
+      "registered": {
+        "index": 3,
+        "url": "https://web.archive.org/web/20251008025504/https://www.field-studies-council.org/resources/16-18-geography/glaciation/upland-landscapes/method/#sketch",
+        "locator": "2025-10-08 存档 · 1. Field sketching，核对观察位置和方向、轮廓与注记。",
+        "previous": {
+          "name": "英国 Field Studies Council（选修拓展高中野外实习指导）",
+          "volume": "Geography Fieldwork 16–18：Upland Landscapes",
+          "grade": 12,
+          "band": "高中",
+          "unit": "选修9 地理野外实习",
+          "chapter": "Methods 1–2 · Field sketching and Photographs · 原始网页 · 把观察方位、素描轮廓和成因推断分别标注",
+          "location": "官方网页原节 · Methods 1–2 · Field sketching and Photographs。英国 Field Studies Council 高地方法的素描与照片小节要求标观察点格网坐标和方向，先辨主要地物轮廓，并区分观察性注记与解释性注记。",
+          "reference": "https://www.field-studies-council.org/resources/16-18-geography/glaciation/upland-landscapes/method/#sketch",
+          "reader": "https://web.archive.org/web/20251008025504/https://www.field-studies-council.org/resources/16-18-geography/glaciation/upland-landscapes/method/#sketch",
+          "diagnostic_questions": [
+            "geography.landscape-field-sketch-viewpoint-scale-and-feature-layers.r230-upland-sketch-basic",
+            "geography.landscape-field-sketch-viewpoint-scale-and-feature-layers.r230-upland-sketch-transfer"
+          ]
+        }
+      },
+      "parallel": {
+        "index": 4,
+        "url": "https://igs.iihr.uiowa.edu/igs/publications/uploads/2015-12-17_15-12-01_es-3.pdf#page=15",
+        "locator": "印刷第 9 页 · PDF 第 15 页",
+        "previous": {
+          "name": "美国艾奥瓦州地质调查局（地貌图文资料）",
+          "volume": "A Regional Guide to Iowa Landforms",
+          "grade": 12,
+          "band": "高中",
+          "unit": "选修9 地理野外实习",
+          "chapter": "历史景观草图 · 印刷第9页 · 视点、朝向与右前景",
+          "location": "印刷第9页（PDF文件第15页）。图5的历史草图标明山脊视点、向北的视线、右前景中的湖面和日期。两题分别检验图注复原与换向后的景物对应。第二题的位置关系为课堂另设。",
+          "reference": "https://igs.iihr.uiowa.edu/igs/publications/uploads/2015-12-17_15-12-01_es-3.pdf#page=15",
+          "reader": "https://igs.iihr.uiowa.edu/igs/publications/uploads/2015-12-17_15-12-01_es-3.pdf",
+          "diagnostic_questions": [
+            "geography.landscape-field-sketch-viewpoint-scale-and-feature-layers.r753-p9-basic",
+            "geography.landscape-field-sketch-viewpoint-scale-and-feature-layers.r753-p9-transfer"
+          ]
+        }
+      }
+    }
+  ],
+  "geography.field-visit-safety-briefing-stop-criteria-and-backup": [
+    {
+      "id": "V061",
+      "status": "网页未见分页",
+      "discussion": "从旧版实习计划改为室内对照活动，怎样整理简报和照片，方便同学查到变更记录与资料出处？",
+      "registered": {
+        "index": 5,
+        "url": "https://www.rgs.org/schools/fieldwork-in-schools/fieldwork-planning/fieldwork-planning-toolkit/preparation-checklist#richTextde3",
+        "locator": "活动筹备清单 · In the week before the fieldwork，查看天气复核、装备和简报。",
+        "previous": {
+          "name": "英国皇家地理学会（选修配套中学野外实习指导）",
+          "volume": "Fieldwork Planning Toolkit：Preparation checklist",
+          "grade": 12,
+          "band": "高中",
+          "unit": "选修9 地理野外实习",
+          "chapter": "In the week before the fieldwork · 原始网页 · 在纸面活动计划中给天气更新与简报留证",
+          "location": "官方网页原节 · In the week before the fieldwork。英国皇家地理学会“活动前一周”的准备栏目分列天气预报、着装信息、活动表单、风险资料和支持人员简报。",
+          "reference": "https://www.rgs.org/schools/fieldwork-in-schools/fieldwork-planning/fieldwork-planning-toolkit/preparation-checklist#richTextde3",
+          "reader": "https://www.rgs.org/schools/fieldwork-in-schools/fieldwork-planning/fieldwork-planning-toolkit/preparation-checklist#richTextde3",
+          "diagnostic_questions": [
+            "geography.field-visit-safety-briefing-stop-criteria-and-backup.r227-checklist-basic",
+            "geography.field-visit-safety-briefing-stop-criteria-and-backup.r227-checklist-transfer"
+          ]
+        }
+      },
+      "parallel": {
+        "index": 6,
+        "url": "https://www.rgs.org/media/4cxlkeg2/lakedistrictriskassessment.pdf#page=2",
+        "locator": "印刷第 2 页 · PDF 第 2 页",
+        "previous": {
+          "name": "英国皇家地理学会（湖区实习教学案例）",
+          "volume": "Lake District Risk Assessment",
+          "grade": 12,
+          "band": "高中",
+          "unit": "选修9 地理野外实习",
+          "chapter": "湖区实习风险评估表 · 印刷第2页 · 行前简报与备用照片",
+          "location": "印刷第2页（PDF文件第2页）。表头要求说明随队成人的监督职责和出现问题时的行动。第6行列有天气复核、重新评估路线和备用照片。两题只审读历史表格与虚构的课堂档案。该案例另有文名，不能给原登记的准备清单补页码。",
+          "reference": "https://www.rgs.org/media/4cxlkeg2/lakedistrictriskassessment.pdf#page=2",
+          "reader": "https://www.rgs.org/schools/resources-for-schools/lake-district/developing-a-sense-of-place-in-the-lake-district",
+          "diagnostic_questions": [
+            "geography.field-visit-safety-briefing-stop-criteria-and-backup.r756-p2-basic",
+            "geography.field-visit-safety-briefing-stop-criteria-and-backup.r756-p2-transfer"
+          ]
+        }
+      }
+    }
+  ],
+  "politics.confucius-guidance-and-moral-understanding": [
+    {
+      "id": "V062",
+      "status": "网页未见分页",
+      "discussion": "工具按时归还、讲解员按时到岗，凭这两项记录能看出守规的动机吗？还想听他们说什么？",
+      "registered": {
+        "index": 0,
+        "url": "https://zh.wikisource.org/wiki/%E8%AB%96%E8%AA%9E/%E7%88%B2%E6%94%BF%E7%AC%AC%E4%BA%8C#%E4%BA%8C%E4%B9%8B%E4%B8%89",
+        "locator": "《论语·为政》二之三，政刑、德礼的对照。",
+        "previous": {
+          "name": "《论语》（维基文库原文）",
+          "volume": "为政第二",
+          "grade": 12,
+          "unit": "历史上的哲学家（校本选修原典）",
+          "chapter": "第3章",
+          "location": "网页正文，未核印刷页。《论语·为政》二之三，政刑、德礼的对照。",
+          "reference": "https://zh.wikisource.org/wiki/%E8%AB%96%E8%AA%9E/%E7%82%BA%E6%94%BF%E7%AC%AC%E4%BA%8C",
+          "reader": "https://zh.wikisource.org/wiki/%E8%AB%96%E8%AA%9E/%E7%88%B2%E6%94%BF%E7%AC%AC%E4%BA%8C#%E4%BA%8C%E4%B9%8B%E4%B8%89",
+          "diagnostic_questions": [
+            "politics.confucius-guidance-and-moral-understanding.r788-v062-basic",
+            "politics.confucius-guidance-and-moral-understanding.r788-v062-transfer"
+          ]
+        }
+      },
+      "parallel": {
+        "index": 2,
+        "url": "https://afe.easia.columbia.edu/ps/china/confucius_analects.pdf#page=3",
+        "locator": "印刷第 3 页 · PDF 第 3 页",
+        "previous": {
+          "name": "哥伦比亚大学 Asia for Educators（节译选读）",
+          "volume": "Selections from the Confucian Analects",
+          "band": "高中",
+          "grade": 12,
+          "unit": "《论语·为政》2.3",
+          "chapter": "比较畏罚守规和理解规范的动机",
+          "location": "印刷第 3 页，PDF 第 3 页。哥伦比亚大学节译本保留章号2.3，可据原话比较刑政、德礼与行为动机。此页属语录选译。",
+          "reference": "https://afe.easia.columbia.edu/ps/china/confucius_analects.pdf#page=3",
+          "diagnostic_questions": [
+            "politics.confucius-guidance-and-moral-understanding.reader-confucius-columbia-3-basic",
+            "politics.confucius-guidance-and-moral-understanding.course-o3-1-2-transfer"
+          ]
+        }
+      }
+    },
+    {
+      "id": "V070",
+      "status": "网页未见分页",
+      "discussion": "为孔子展板写一条生平说明、一条思想说明。两条各引哪段材料，为什么？",
+      "registered": {
+        "index": 1,
+        "url": "https://zh.wikisource.org/wiki/%E5%8F%B2%E8%A8%98_%28%E7%B6%AD%E5%9F%BA%E6%96%87%E5%BA%AB%E9%BB%9E%E6%A0%A1%E6%9C%AC%29/%E5%8D%B7047#%E5%AD%94%E4%B8%98",
+        "locator": "《史记》卷四十七《孔子世家》篇首孔丘一节。",
+        "previous": {
+          "name": "司马迁《史记》（维基文库点校电子本）",
+          "volume": "世家",
+          "grade": 12,
+          "unit": "历史上的哲学家（校本选修原典）",
+          "chapter": "卷四十七《孔子世家》篇首",
+          "location": "网页正文，未核印刷页。《史记》卷四十七《孔子世家》篇首孔丘一节。",
+          "reference": "https://zh.wikisource.org/wiki/%E5%8F%B2%E8%A8%98/%E5%8D%B7047",
+          "reader": "https://zh.wikisource.org/wiki/%E5%8F%B2%E8%A8%98_%28%E7%B6%AD%E5%9F%BA%E6%96%87%E5%BA%AB%E9%BB%9E%E6%A0%A1%E6%9C%AC%29/%E5%8D%B7047#%E5%AD%94%E4%B8%98",
+          "diagnostic_questions": [
+            "politics.confucius-guidance-and-moral-understanding.r788-v070-basic",
+            "politics.confucius-guidance-and-moral-understanding.r788-v070-transfer"
+          ]
+        }
+      },
+      "parallel": {
+        "index": 2,
+        "url": "https://afe.easia.columbia.edu/ps/china/confucius_analects.pdf#page=3",
+        "locator": "印刷第 3 页 · PDF 第 3 页",
+        "previous": {
+          "name": "哥伦比亚大学 Asia for Educators（节译选读）",
+          "volume": "Selections from the Confucian Analects",
+          "band": "高中",
+          "grade": 12,
+          "unit": "《论语·为政》2.3",
+          "chapter": "比较畏罚守规和理解规范的动机",
+          "location": "印刷第 3 页，PDF 第 3 页。哥伦比亚大学节译本保留章号2.3，可据原话比较刑政、德礼与行为动机。此页属语录选译。",
+          "reference": "https://afe.easia.columbia.edu/ps/china/confucius_analects.pdf#page=3",
+          "diagnostic_questions": [
+            "politics.confucius-guidance-and-moral-understanding.reader-confucius-columbia-3-basic",
+            "politics.confucius-guidance-and-moral-understanding.course-o3-1-2-transfer"
+          ]
+        }
+      }
+    }
+  ],
+  "politics.laozi-form-and-usable-space": [
+    {
+      "id": "V063",
+      "status": "网页未见分页",
+      "discussion": "把陶器、木套和竹管画成剖面图，分别指出哪一部分改变后，原来的用途会受影响。",
+      "registered": {
+        "index": 0,
+        "url": "https://zh.wikisource.org/wiki/%E9%81%93%E5%BE%B7%E7%B6%93_%28%E7%8E%8B%E5%BC%BC%E6%9C%AC%29#%E5%8D%81%E4%B8%80%E7%AB%A0",
+        "locator": "王弼本《道德经》十一章，车毂、器皿与居室。",
+        "previous": {
+          "name": "《道德经》（王弼本，维基文库电子本）",
+          "volume": "王弼本",
+          "grade": 12,
+          "unit": "历史上的哲学家（校本选修原典）",
+          "chapter": "第十一章",
+          "location": "网页正文，未核印刷页。王弼本《道德经》十一章，车毂、器皿与居室。",
+          "reference": "https://zh.wikisource.org/wiki/%E9%81%93%E5%BE%B7%E7%B6%93_%28%E7%8E%8B%E5%BC%BC%E6%9C%AC%29",
+          "reader": "https://zh.wikisource.org/wiki/%E9%81%93%E5%BE%B7%E7%B6%93_%28%E7%8E%8B%E5%BC%BC%E6%9C%AC%29#%E5%8D%81%E4%B8%80%E7%AB%A0",
+          "diagnostic_questions": [
+            "politics.laozi-form-and-usable-space.r788-v063-basic",
+            "politics.laozi-form-and-usable-space.r788-v063-transfer"
+          ]
+        }
+      },
+      "parallel": {
+        "index": 2,
+        "url": "https://jks-ai.bdfz.net/pdf/3b7a3baf-4e1e-4380-b2cc-3bf330d00cc3#page=53",
+        "locator": "印刷第 48 页 · PDF 第 53 页",
+        "previous": {
+          "name": "统编版普通高中语文（跨科选读）",
+          "volume": "选择性必修上册",
+          "band": "高中",
+          "grade": 11,
+          "unit": "第二单元 《老子》四章",
+          "chapter": "用陶器和屋室解释《老子》第十一章",
+          "location": "印刷第 48 页，PDF 第 53 页。正文以车毂、陶器和屋室说明形体与空处的作用，页下注释解释字词和比喻。",
+          "reference": "https://jks-ai.bdfz.net/pdf/3b7a3baf-4e1e-4380-b2cc-3bf330d00cc3#page=53",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=3b7a3baf-4e1e-4380-b2cc-3bf330d00cc3&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "politics.laozi-form-and-usable-space.reader-laozi-school-53-basic",
+            "politics.laozi-form-and-usable-space.course-o3-1-1-transfer"
+          ]
+        }
+      }
+    },
+    {
+      "id": "V072",
+      "status": "网页未见分页",
+      "discussion": "把关于老子寿数的说法和器皿的例子制成资料卡，怎样分别注明出处和可说明的问题？",
+      "registered": {
+        "index": 1,
+        "url": "https://zh.wikisource.org/wiki/%E5%8F%B2%E8%A8%98_%28%E7%B6%AD%E5%9F%BA%E6%96%87%E5%BA%AB%E9%BB%9E%E6%A0%A1%E6%9C%AC%29/%E5%8D%B7063#%E8%80%81%E5%AD%90",
+        "locator": "《史记》卷六十三《老子韩非列传》老子一节。",
+        "previous": {
+          "name": "司马迁《史记》（维基文库点校电子本）",
+          "volume": "列传",
+          "grade": 12,
+          "unit": "历史上的哲学家（校本选修原典）",
+          "chapter": "卷六十三《老子韩非列传》老子部分",
+          "location": "网页正文，未核印刷页。《史记》卷六十三《老子韩非列传》老子一节。",
+          "reference": "https://zh.wikisource.org/wiki/%E5%8F%B2%E8%A8%98/%E5%8D%B7063",
+          "reader": "https://zh.wikisource.org/wiki/%E5%8F%B2%E8%A8%98_%28%E7%B6%AD%E5%9F%BA%E6%96%87%E5%BA%AB%E9%BB%9E%E6%A0%A1%E6%9C%AC%29/%E5%8D%B7063#%E8%80%81%E5%AD%90",
+          "diagnostic_questions": [
+            "politics.laozi-form-and-usable-space.r788-v072-basic",
+            "politics.laozi-form-and-usable-space.r788-v072-transfer"
+          ]
+        }
+      },
+      "parallel": {
+        "index": 2,
+        "url": "https://jks-ai.bdfz.net/pdf/3b7a3baf-4e1e-4380-b2cc-3bf330d00cc3#page=53",
+        "locator": "印刷第 48 页 · PDF 第 53 页",
+        "previous": {
+          "name": "统编版普通高中语文（跨科选读）",
+          "volume": "选择性必修上册",
+          "band": "高中",
+          "grade": 11,
+          "unit": "第二单元 《老子》四章",
+          "chapter": "用陶器和屋室解释《老子》第十一章",
+          "location": "印刷第 48 页，PDF 第 53 页。正文以车毂、陶器和屋室说明形体与空处的作用，页下注释解释字词和比喻。",
+          "reference": "https://jks-ai.bdfz.net/pdf/3b7a3baf-4e1e-4380-b2cc-3bf330d00cc3#page=53",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=3b7a3baf-4e1e-4380-b2cc-3bf330d00cc3&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "politics.laozi-form-and-usable-space.reader-laozi-school-53-basic",
+            "politics.laozi-form-and-usable-space.course-o3-1-1-transfer"
+          ]
+        }
+      }
+    }
+  ],
+  "politics.revolution-stage-and-social-system": [
+    {
+      "id": "V065",
+      "status": "仅目录或索引",
+      "discussion": "重读海外版中记国家成立和北京庆祝活动的两条纪事。怎样在展板上标明当天所见和后来补记的进展？",
+      "registered": {
+        "index": 1,
+        "url": "https://www.ccdi.gov.cn/special/jdybzn/yaowen_jdybn/202106/t20210628_244895.html",
+        "locator": "原站未取得正文。参读新华社通稿，练习取自《人民日报海外版》。",
+        "previous": {
+          "name": "中央纪委国家监委（专题阅读）",
+          "volume": "中国共产党一百年大事记",
+          "grade": 10,
+          "unit": "必修1 中国特色社会主义",
+          "chapter": "中华人民共和国的成立与社会主义改造分期",
+          "location": "专题原始材料。可核对中华人民共和国的成立与社会主义改造分期。",
+          "reference": "https://www.ccdi.gov.cn/special/jdybzn/yaowen_jdybn/202106/t20210628_244895.html"
+        }
+      },
+      "parallel": {
+        "index": 3,
+        "url": "https://paper.people.com.cn/rmrbhwb/images/2021-06/28/11/rmrbhwb2021062811.pdf#page=1",
+        "locator": "印刷第 11 页 · PDF 第 1 页",
+        "previous": {
+          "name": "人民日报海外版（专题阅读）",
+          "volume": "2021年6月28日 · 中国共产党一百年大事记之一",
+          "grade": 10,
+          "band": "高中",
+          "unit": "必修1 中国特色社会主义",
+          "chapter": "第11版 · 用两条纪事区分国家成立和制度转变",
+          "location": "印刷第11页（PDF文件第1页）。第11版续载1949年的纪事，10月1日条记载中央人民政府成立。1956年1月15日条另记北京的庆祝活动和全国到年底的进展。年份标题跨版时回看第10版。",
+          "reference": "https://paper.people.com.cn/rmrbhwb/images/2021-06/28/11/rmrbhwb2021062811.pdf#page=1",
+          "reader": "https://paper.people.com.cn/rmrbhwb/images/2021-06/28/11/rmrbhwb2021062811.pdf",
+          "diagnostic_questions": [
+            "politics.revolution-stage-and-social-system.r756-p11-basic",
+            "politics.revolution-stage-and-social-system.r756-p11-transfer"
+          ]
+        }
+      },
+      "extra": {
+        "label": "新华社通稿",
+        "url": "https://www.xinhuanet.com/politics/2021-06/28/c_1127603399.htm"
+      }
+    }
+  ],
+  "politics.early-greek-principles-and-atomist-arrangement": [
+    {
+      "id": "V066",
+      "status": "网页未见分页",
+      "discussion": "教材中的本原说和原典中的字母例各能说明什么？若只看教材，哪种差别还需回查原典？",
+      "registered": {
+        "index": 0,
+        "url": "https://classics.mit.edu/Aristotle/metaphysics.1.i.html#202",
+        "locator": "MIT 古典文库《形而上学》卷一第 3 章，泰勒斯的水。续读第 4 章对原子论的转述。",
+        "previous": {
+          "name": "亚里士多德《形而上学》（W. D. Ross英译，MIT Internet Classics Archive）",
+          "volume": "卷一",
+          "grade": 12,
+          "unit": "历史上的哲学家（校本选修原典）",
+          "chapter": "第3章983b、第4章985b",
+          "location": "第3章回顾泰勒斯的水与赫拉克利特的火，第4章述留基伯、德谟克利特的充实和虚空，以字母说明形状、次序与位置。材料身份为古代学说见证。",
+          "reference": "https://classics.mit.edu/Aristotle/metaphysics.1.i.html",
+          "diagnostic_questions": [
+            "politics.early-greek-principles-and-atomist-arrangement.r771-v066-basic",
+            "politics.early-greek-principles-and-atomist-arrangement.r771-v066-transfer"
+          ],
+          "reader": "https://classics.mit.edu/Aristotle/metaphysics.1.i.html#202"
+        }
+      },
+      "parallel": {
+        "index": 4,
+        "url": "https://jks-ai.bdfz.net/pdf/561cdda2-8f90-4b13-b987-8d8c3bb9e554#page=23",
+        "locator": "印刷第 18 页 · PDF 第 23 页",
+        "previous": {
+          "name": "人教版普通高中思想政治（必修支撑页）",
+          "volume": "必修4 哲学与文化",
+          "grade": 12,
+          "band": "高中",
+          "unit": "第一单元 探索世界与把握规律",
+          "chapter": "第二课 探究世界的本质 · 印刷第18页 · 在古代本原并列表上标观点及材料身份",
+          "location": "印刷第 18 页（PDF 第 23 页）。「阅读与思考」同页并列泰勒斯以水为本原、德谟克利特以原子和虚空为本原。练习据教材编写的简介区分观点归属和资料身份，现代对照材料均为题设。原典另有关于排列的活动。",
+          "reference": "https://jks-ai.bdfz.net/pdf/561cdda2-8f90-4b13-b987-8d8c3bb9e554#page=23",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=561cdda2-8f90-4b13-b987-8d8c3bb9e554&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "politics.early-greek-principles-and-atomist-arrangement.pep-b4-u1-p18-basic",
+            "politics.early-greek-principles-and-atomist-arrangement.pep-b4-u1-p18-transfer"
+          ]
+        }
+      }
+    }
+  ],
+  "politics.socrates-plato-aristotle-definitions-and-forms": [
+    {
+      "id": "V067",
+      "status": "网页未见分页",
+      "discussion": "从给美下定义到说明陶杯怎样制成，论证要回答的问题变了吗？第九章追问了哪一步？",
+      "registered": {
+        "index": 0,
+        "url": "https://classics.mit.edu/Aristotle/metaphysics.1.i.html#455",
+        "locator": "同书卷一第 6 章，个别事物与理念的关系。对读第 9 章关于解释力的质疑。",
+        "previous": {
+          "name": "亚里士多德《形而上学》（W. D. Ross英译，MIT Internet Classics Archive）",
+          "volume": "卷一",
+          "grade": 12,
+          "unit": "历史上的哲学家（校本选修原典）",
+          "chapter": "第6章987b、第9章991a",
+          "location": "第6章回顾苏格拉底所求的定义及柏拉图的理念，第9章追问范本和分有如何解释具体事物。",
+          "reference": "https://classics.mit.edu/Aristotle/metaphysics.1.i.html",
+          "diagnostic_questions": [
+            "politics.socrates-plato-aristotle-definitions-and-forms.r771-v067-basic",
+            "politics.socrates-plato-aristotle-definitions-and-forms.r771-v067-transfer"
+          ],
+          "reader": "https://classics.mit.edu/Aristotle/metaphysics.1.i.html#455"
+        }
+      },
+      "parallel": {
+        "index": 3,
+        "url": "https://archive.org/download/aristotleonhisp00aris/aristotleonhisp00aris.pdf#page=132",
+        "locator": "印刷第 124 页 · PDF 第 132 页",
+        "previous": {
+          "name": "古典哲学著作英译本（选修补充）",
+          "volume": "Aristotle on His Predecessors：形而上学卷一",
+          "band": "高中",
+          "grade": 12,
+          "unit": "卷一第九章 · 理念的解释力",
+          "chapter": "辨别把理念称作范本与解释生成过程",
+          "location": "印刷第 124 页，PDF 第 132 页。页内追问将理念称为范本能否解释具体事物如何生成。这里阅读的是亚里士多德对该论证的评论。",
+          "reference": "https://archive.org/download/aristotleonhisp00aris/aristotleonhisp00aris.pdf#page=132",
+          "diagnostic_questions": [
+            "politics.socrates-plato-aristotle-definitions-and-forms.reader-aristotle-ia-132-basic",
+            "politics.socrates-plato-aristotle-definitions-and-forms.course-o3-3-2-transfer"
+          ]
+        }
+      }
+    },
+    {
+      "id": "V087",
+      "status": "网页未见分页",
+      "discussion": "把获票最多的画称为美的范本，能回答《理想国》和《形而上学》各自提出的问题吗？",
+      "registered": {
+        "index": 1,
+        "url": "https://classics.mit.edu/Plato/republic.7.vi.html#429",
+        "locator": "MIT 古典文库《理想国》卷六，区分可见的诸多美物和美本身。",
+        "previous": {
+          "name": "柏拉图《理想国》（Benjamin Jowett英译，MIT Internet Classics Archive）",
+          "volume": "卷六",
+          "grade": 12,
+          "unit": "历史上的哲学家（校本选修原典）",
+          "chapter": "507b前后，个别美物与美本身",
+          "location": "作者在对话中区分众多可感实例与相应理念，支撑试题甲乙比较中的第二段。",
+          "reference": "https://classics.mit.edu/Plato/republic.7.vi.html",
+          "diagnostic_questions": [
+            "politics.socrates-plato-aristotle-definitions-and-forms.r771-v087-basic",
+            "politics.socrates-plato-aristotle-definitions-and-forms.r771-v087-transfer"
+          ],
+          "reader": "https://classics.mit.edu/Plato/republic.7.vi.html#985"
+        }
+      },
+      "parallel": {
+        "index": 3,
+        "url": "https://archive.org/download/aristotleonhisp00aris/aristotleonhisp00aris.pdf#page=132",
+        "locator": "印刷第 124 页 · PDF 第 132 页",
+        "previous": {
+          "name": "古典哲学著作英译本（选修补充）",
+          "volume": "Aristotle on His Predecessors：形而上学卷一",
+          "band": "高中",
+          "grade": 12,
+          "unit": "卷一第九章 · 理念的解释力",
+          "chapter": "辨别把理念称作范本与解释生成过程",
+          "location": "印刷第 124 页，PDF 第 132 页。页内追问将理念称为范本能否解释具体事物如何生成。这里阅读的是亚里士多德对该论证的评论。",
+          "reference": "https://archive.org/download/aristotleonhisp00aris/aristotleonhisp00aris.pdf#page=132",
+          "diagnostic_questions": [
+            "politics.socrates-plato-aristotle-definitions-and-forms.reader-aristotle-ia-132-basic",
+            "politics.socrates-plato-aristotle-definitions-and-forms.course-o3-3-2-transfer"
+          ]
+        }
+      }
+    }
+  ],
+  "politics.hanfei-public-standard-versus-favor": [
+    {
+      "id": "V071",
+      "status": "网页未见分页",
+      "discussion": "从人物列传到教材所引《有度》，要说明韩非怎样看待赏罚，还需抓住哪个比喻？",
+      "registered": {
+        "index": 1,
+        "url": "https://zh.wikisource.org/wiki/%E5%8F%B2%E8%A8%98_%28%E7%B6%AD%E5%9F%BA%E6%96%87%E5%BA%AB%E9%BB%9E%E6%A0%A1%E6%9C%AC%29/%E5%8D%B7063#%E9%9F%93%E9%9D%9E",
+        "locator": "《史记》卷六十三《老子韩非列传》韩非一节。",
+        "previous": {
+          "name": "司马迁《史记》（维基文库点校电子本）",
+          "volume": "列传",
+          "grade": 12,
+          "unit": "历史上的哲学家（校本选修原典）",
+          "chapter": "卷六十三《老子韩非列传》韩非部分",
+          "location": "网页正文，未核印刷页。《史记》卷六十三《老子韩非列传》韩非一节。",
+          "reference": "https://zh.wikisource.org/wiki/%E5%8F%B2%E8%A8%98/%E5%8D%B7063",
+          "reader": "https://zh.wikisource.org/wiki/%E5%8F%B2%E8%A8%98_%28%E7%B6%AD%E5%9F%BA%E6%96%87%E5%BA%AB%E9%BB%9E%E6%A0%A1%E6%9C%AC%29/%E5%8D%B7063#%E9%9F%93%E9%9D%9E",
+          "diagnostic_questions": [
+            "politics.hanfei-public-standard-versus-favor.r788-v071-basic",
+            "politics.hanfei-public-standard-versus-favor.r788-v071-transfer"
+          ]
+        }
+      },
+      "parallel": {
+        "index": 2,
+        "url": "https://jks-ai.bdfz.net/pdf/7786158e-01d7-4544-a358-5759664c78ea#page=51",
+        "locator": "印刷第 46 页 · PDF 第 51 页",
+        "previous": {
+          "name": "统编版普通高中历史（跨科选读）",
+          "volume": "选择性必修1 国家制度与社会治理",
+          "band": "高中",
+          "grade": 11,
+          "unit": "第三单元 法律与教化 · 史料阅读",
+          "chapter": "根据《有度》的绳墨比喻解释同尺评判",
+          "location": "印刷第 46 页，PDF 第 51 页。教材史料栏并列《有度》与《曲礼》。辨明各自署名，再解读绳墨与统一尺度。",
+          "reference": "https://jks-ai.bdfz.net/pdf/7786158e-01d7-4544-a358-5759664c78ea#page=51",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=7786158e-01d7-4544-a358-5759664c78ea&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "politics.hanfei-public-standard-versus-favor.course-o3-1-3-basic",
+            "politics.hanfei-public-standard-versus-favor.course-o3-1-3-transfer"
+          ]
+        }
+      }
+    },
+    {
+      "id": "V106",
+      "status": "网页未见分页",
+      "discussion": "《有度》的绳墨比喻放到模型竞赛和交货验收中，分别对应什么？两处争议怎样裁定？",
+      "registered": {
+        "index": 0,
+        "url": "https://zh.wikisource.org/wiki/%E9%9F%93%E9%9D%9E%E5%AD%90/%E6%9C%89%E5%BA%A6#:~:text=%E6%B3%95%E4%B8%8D%E9%98%BF%E8%B2%B4",
+        "locator": "《韩非子·有度》篇中绳、衡与斗石的比喻，以及法与身份的对照。",
+        "previous": {
+          "name": "韩非《韩非子》（维基文库电子本）",
+          "volume": "韩非子",
+          "grade": 12,
+          "unit": "历史上的哲学家（校本选修原典）",
+          "chapter": "有度第六",
+          "location": "网页正文，未核印刷页。《韩非子·有度》篇中绳、衡与斗石的比喻，以及法与身份的对照。",
+          "reference": "https://zh.wikisource.org/wiki/%E9%9F%93%E9%9D%9E%E5%AD%90/%E6%9C%89%E5%BA%A6",
+          "reader": "https://zh.wikisource.org/wiki/%E9%9F%93%E9%9D%9E%E5%AD%90/%E6%9C%89%E5%BA%A6#:~:text=%E6%B3%95%E4%B8%8D%E9%98%BF%E8%B2%B4",
+          "diagnostic_questions": [
+            "politics.hanfei-public-standard-versus-favor.r788-v106-basic",
+            "politics.hanfei-public-standard-versus-favor.r788-v106-transfer"
+          ]
+        }
+      },
+      "parallel": {
+        "index": 2,
+        "url": "https://jks-ai.bdfz.net/pdf/7786158e-01d7-4544-a358-5759664c78ea#page=51",
+        "locator": "印刷第 46 页 · PDF 第 51 页",
+        "previous": {
+          "name": "统编版普通高中历史（跨科选读）",
+          "volume": "选择性必修1 国家制度与社会治理",
+          "band": "高中",
+          "grade": 11,
+          "unit": "第三单元 法律与教化 · 史料阅读",
+          "chapter": "根据《有度》的绳墨比喻解释同尺评判",
+          "location": "印刷第 46 页，PDF 第 51 页。教材史料栏并列《有度》与《曲礼》。辨明各自署名，再解读绳墨与统一尺度。",
+          "reference": "https://jks-ai.bdfz.net/pdf/7786158e-01d7-4544-a358-5759664c78ea#page=51",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=7786158e-01d7-4544-a358-5759664c78ea&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "politics.hanfei-public-standard-versus-favor.course-o3-1-3-basic",
+            "politics.hanfei-public-standard-versus-favor.course-o3-1-3-transfer"
+          ]
+        }
+      }
+    }
+  ],
+  "politics.reform-policy-versus-earlier-transition": [
+    {
+      "id": "V074",
+      "status": "网页未见分页",
+      "discussion": "在两份年表中找出同一条会议记录。若只摘前后的工程消息，能否说明转折的具体内容？",
+      "registered": {
+        "index": 1,
+        "url": "https://www.ndrc.gov.cn/fggz/fgjh/djzc/202107/t20210702_1285250.html#:~:text=12%E6%9C%8818%E6%97%A5%EF%BC%8D22%E6%97%A5",
+        "locator": "国家发展改革委专题选载，1978 年 12 月 18 至 22 日条，区分会议决策和同月其他活动。",
+        "previous": {
+          "name": "国家发展改革委（专题阅读）",
+          "volume": "中国共产党一百年大事记（1978年1月－2012年9月）",
+          "grade": 10,
+          "unit": "必修1 中国特色社会主义",
+          "chapter": "改革开放的历史时间线",
+          "location": "网页正文，未核印刷页。国家发展改革委专题选载，1978 年 12 月 18 至 22 日条，区分会议决策和同月其他活动。",
+          "reference": "https://www.ndrc.gov.cn/fggz/fgjh/djzc/202107/t20210702_1285250.html",
+          "reader": "https://www.ndrc.gov.cn/fggz/fgjh/djzc/202107/t20210702_1285250.html#:~:text=12%E6%9C%8818%E6%97%A5%EF%BC%8D22%E6%97%A5",
+          "diagnostic_questions": [
+            "politics.reform-policy-versus-earlier-transition.r788-v074-basic",
+            "politics.reform-policy-versus-earlier-transition.r788-v074-transfer"
+          ]
+        }
+      },
+      "parallel": {
+        "index": 3,
+        "url": "https://paper.people.com.cn/rmrbhwb/images/2021-06/29/04/rmrbhwb2021062904.pdf#page=1",
+        "locator": "印刷第 4 页 · PDF 第 1 页",
+        "previous": {
+          "name": "人民日报海外版（专题阅读）",
+          "volume": "2021年6月29日 · 中国共产党一百年大事记之二",
+          "grade": 10,
+          "band": "高中",
+          "unit": "必修1 中国特色社会主义",
+          "chapter": "第4版 · 看日期和决策内容辨别历史转折",
+          "location": "印刷第4页（PDF文件第1页）。1978年12月18日至22日条记载中共十一届三中全会及工作中心转移、实行改革开放的决策。与国家发展改革委专题选载的同一条逐字核对，整版和选载的起讫年月不同。",
+          "reference": "https://paper.people.com.cn/rmrbhwb/images/2021-06/29/04/rmrbhwb2021062904.pdf#page=1",
+          "reader": "https://paper.people.com.cn/rmrbhwb/images/2021-06/29/04/rmrbhwb2021062904.pdf",
+          "diagnostic_questions": [
+            "politics.reform-policy-versus-earlier-transition.r756-p4-basic",
+            "politics.reform-policy-versus-earlier-transition.r756-p4-transfer"
+          ]
+        }
+      }
+    }
+  ],
+  "politics.inflation-price-basket": [
+    {
+      "id": "V075",
+      "status": "网页未见分页",
+      "discussion": "比较两道购物篮题，一题给支出份额，一题给各期总价。计算前分别要核对哪些条件？",
+      "registered": {
+        "index": 1,
+        "url": "https://www.stats.gov.cn/zs/tjws/tjzb/202301/t20230101_1903757.html#:~:text=%EF%BC%88%E5%85%AD%EF%BC%89%E6%9D%83%E6%95%B0%E8%AE%BE%E7%BD%AE",
+        "locator": "国家统计局第三节第六项说明支出比重，回看第三项代表规格品。电脑和移动版含相同内容。",
+        "previous": {
+          "name": "国家统计局公开资料（专题补充）",
+          "volume": "居民消费价格指数（CPI）是如何编制的",
+          "grade": 10,
+          "unit": "统计知识",
+          "chapter": "代表规格品与权数",
+          "location": "网页正文，未核印刷页。国家统计局第三节第六项说明支出比重，回看第三项代表规格品。电脑和移动版含相同内容。",
+          "reference": "https://www.stats.gov.cn/zs/tjws/tjzb/202301/t20230101_1903757.html",
+          "reader": "https://www.stats.gov.cn/zs/tjws/tjzb/202301/t20230101_1903757.html#:~:text=%EF%BC%88%E5%85%AD%EF%BC%89%E6%9D%83%E6%95%B0%E8%AE%BE%E7%BD%AE",
+          "diagnostic_questions": [
+            "politics.inflation-price-basket.r788-v075-basic",
+            "politics.inflation-price-basket.r788-v075-transfer"
+          ]
+        }
+      },
+      "parallel": {
+        "index": 2,
+        "url": "https://assets.openstax.org/oscms-prodcms/media/documents/principles-economics-3e_-_WEB.pdf#page=548",
+        "locator": "印刷第 532 页 · PDF 第 548 页",
+        "previous": {
+          "name": "OpenStax 经济学大学教材（选修补充）",
+          "volume": "Principles of Economics 3e",
+          "band": "高中",
+          "grade": 10,
+          "unit": "第22章 物价指数",
+          "chapter": "按表22.2计算固定购物篮的价格变化",
+          "location": "印刷第 532 页，PDF 第 548 页。表22.2固定三类项目的数量，第一期总额100，第二期106.50。这是教材示例购物篮。",
+          "reference": "https://assets.openstax.org/oscms-prodcms/media/documents/principles-economics-3e_-_WEB.pdf#page=548",
+          "diagnostic_questions": [
+            "politics.inflation-price-basket.reader-econ-548-basic",
+            "politics.inflation-price-basket.q2"
+          ]
+        }
+      }
+    }
+  ],
+  "politics.compare-output-revenue-cost-and-profit": [
+    {
+      "id": "V076",
+      "status": "网页未见分页",
+      "discussion": "用商店简表的算法复核工业企业统计表，哪些项目的口径需要先确认？请举一列说明。",
+      "registered": {
+        "index": 4,
+        "url": "https://www.stats.gov.cn/sj/zxfb/202501/t20250127_1958485.html#:~:text=%E8%90%A5%E4%B8%9A%E6%94%B6%E5%85%A5137.77%E4%B8%87%E4%BA%BF%E5%85%83",
+        "locator": "国家统计局 2024 年工业企业利润发布稿的营业收入段，数字表下载见文末。电脑和移动版含相同内容。",
+        "previous": {
+          "name": "国家统计局（专题阅读）",
+          "volume": "2024年全国规模以上工业企业利润情况",
+          "grade": 12,
+          "band": "高中",
+          "unit": "选修1 财经与生活",
+          "chapter": "统计附表 · 营业收入、成本与利润总额",
+          "location": "2024年规模以上工业企业主要财务指标。查国家统计局附表1与附表3第6行总计、附表2的B6。增长率按发布稿可比口径。",
+          "reference": "https://www.stats.gov.cn/sj/zxfb/202501/P020250127324149881531.xlsx",
+          "reader": "https://www.stats.gov.cn/sj/zxfb/202501/t20250127_1958485.html#:~:text=%E8%90%A5%E4%B8%9A%E6%94%B6%E5%85%A5137.77%E4%B8%87%E4%BA%BF%E5%85%83",
+          "diagnostic_questions": [
+            "politics.compare-output-revenue-cost-and-profit.r774-v076-basic",
+            "politics.compare-output-revenue-cost-and-profit.r774-v076-transfer"
+          ]
+        }
+      },
+      "parallel": {
+        "index": 2,
+        "url": "https://assets.openstax.org/oscms-prodcms/media/documents/principles-economics-3e_-_WEB.pdf#page=197",
+        "locator": "印刷第 181 页 · PDF 第 197 页",
+        "previous": {
+          "name": "OpenStax 经济学大学教材（选修补充）",
+          "volume": "Principles of Economics 3e",
+          "band": "高中",
+          "grade": 12,
+          "unit": "第7章 生产成本与利润",
+          "chapter": "从术语表分辨销售数量、收入和利润",
+          "location": "印刷第 181 页，PDF 第 197 页。术语表将销售收入定义为单价乘以销量，区分会计利润和经济利润。课堂简表须先说明采用哪一种成本口径。",
+          "reference": "https://assets.openstax.org/oscms-prodcms/media/documents/principles-economics-3e_-_WEB.pdf#page=197",
+          "diagnostic_questions": [
+            "politics.compare-output-revenue-cost-and-profit.course-o1-4-1-basic",
+            "politics.compare-output-revenue-cost-and-profit.course-o1-4-1-transfer"
+          ]
+        }
+      },
+      "extra": {
+        "label": "下载原表（XLSX）",
+        "url": "https://www.stats.gov.cn/sj/zxfb/202501/P020250127324149881531.xlsx"
+      }
+    }
+  ],
+  "politics.read-money-functions-in-transactions": [
+    {
+      "id": "V081",
+      "status": "网页未见分页",
+      "discussion": "从检修报价到旧物交换，哪些记录能证明标过价，哪些能证明实际交付了钱？",
+      "registered": {
+        "index": 1,
+        "url": "https://www.stlouisfed.org/education/feducation-video-series/money-and-inflation-explained#:~:text=A%20medium%20of%20exchange%20means",
+        "locator": "圣路易斯联储视频的 Transcript 栏。展开后找交换媒介及用同一单位报价的例子。",
+        "previous": {
+          "name": "圣路易斯联邦储备银行（专题阅读）",
+          "volume": "货币与通货膨胀教学资料",
+          "grade": 12,
+          "unit": "选修1 财经与生活",
+          "chapter": "计价与交换媒介",
+          "location": "网页正文，未核印刷页。圣路易斯联储视频的 Transcript 栏。展开后找交换媒介及用同一单位报价的例子。",
+          "reference": "https://www.stlouisfed.org/education/feducation-video-series/money-and-inflation-explained",
+          "reader": "https://www.stlouisfed.org/education/feducation-video-series/money-and-inflation-explained#:~:text=A%20medium%20of%20exchange%20means",
+          "diagnostic_questions": [
+            "politics.read-money-functions-in-transactions.r788-v081-basic",
+            "politics.read-money-functions-in-transactions.r788-v081-transfer"
+          ]
+        }
+      },
+      "parallel": {
+        "index": 3,
+        "url": "https://fraser.stlouisfed.org/files/docs/publications/pageone/frbsl-pageone-201303-money-inflation.pdf#page=4",
+        "locator": "印刷第 4 页 · PDF 第 4 页",
+        "previous": {
+          "name": "圣路易斯联邦储备银行（高三专题阅读）",
+          "volume": "Page One Economics · Money and Inflation: A Functional Relationship（2013年3月）",
+          "grade": 12,
+          "band": "高中",
+          "unit": "选修1 财经与生活",
+          "chapter": "货币职能 · 印刷第4页 · 比较标价与实际交换",
+          "location": "印刷第4页（PDF文件第4页）。术语表说明计价单位、交换媒介和以物易物。题中物品、价格与交易记录另设，只判断计价和当场交换。",
+          "reference": "https://fraser.stlouisfed.org/files/docs/publications/pageone/frbsl-pageone-201303-money-inflation.pdf#page=4",
+          "reader": "https://www.stlouisfed.org/publications/page-one-economics/2013/03/01/money-and-inflation-a-functional-relationship",
+          "diagnostic_questions": [
+            "politics.read-money-functions-in-transactions.r756-p4-basic",
+            "politics.read-money-functions-in-transactions.r756-p4-transfer"
+          ]
+        }
+      }
+    }
+  ],
+  "politics.zhuxi-inquire-on-affairs-and-extend-knowledge": [
+    {
+      "id": "V086",
+      "status": "网页未见分页",
+      "discussion": "对照点校本和影印本，怎样找到补写说明与论证正文的分界？哪一句能用来评议抄录名称的做法？",
+      "registered": {
+        "index": 0,
+        "url": "https://zh.wikisource.org/wiki/%E5%9B%9B%E6%9B%B8%E7%AB%A0%E5%8F%A5%E9%9B%86%E8%A8%BB_%28%E7%B6%AD%E5%9F%BA%E6%96%87%E5%BA%AB%E9%BB%9E%E6%A0%A1%E6%9C%AC%29/%E5%A4%A7%E5%AD%B8%E7%AB%A0%E5%8F%A5#:~:text=%E6%89%80%E8%AC%82%E8%87%B4%E7%9F%A5%E5%9C%A8%E6%A0%BC%E7%89%A9%E8%80%85",
+        "locator": "《大学章句》传第五章后，先核对朱熹说明补写的引语，再读格物穷理的解释。",
+        "previous": {
+          "name": "朱熹《四书章句集注》（维基文库原文）",
+          "volume": "大学章句",
+          "grade": 12,
+          "unit": "历史上的哲学家（校本选修原典）",
+          "chapter": "传第五章后朱熹格物补传",
+          "location": "网页正文，未核印刷页。《大学章句》传第五章后，先核对朱熹说明补写的引语，再读格物穷理的解释。",
+          "reference": "https://zh.wikisource.org/wiki/%E5%9B%9B%E6%9B%B8%E7%AB%A0%E5%8F%A5%E9%9B%86%E8%A8%BB_%28%E7%B6%AD%E5%9F%BA%E6%96%87%E5%BA%AB%E9%BB%9E%E6%A0%A1%E6%9C%AC%29/%E5%A4%A7%E5%AD%B8%E7%AB%A0%E5%8F%A5",
+          "reader": "https://zh.wikisource.org/wiki/%E5%9B%9B%E6%9B%B8%E7%AB%A0%E5%8F%A5%E9%9B%86%E8%A8%BB_%28%E7%B6%AD%E5%9F%BA%E6%96%87%E5%BA%AB%E9%BB%9E%E6%A0%A1%E6%9C%AC%29/%E5%A4%A7%E5%AD%B8%E7%AB%A0%E5%8F%A5#:~:text=%E6%89%80%E8%AC%82%E8%87%B4%E7%9F%A5%E5%9C%A8%E6%A0%BC%E7%89%A9%E8%80%85",
+          "diagnostic_questions": [
+            "politics.zhuxi-inquire-on-affairs-and-extend-knowledge.r788-v086-basic",
+            "politics.zhuxi-inquire-on-affairs-and-extend-knowledge.r788-v086-transfer"
+          ]
+        }
+      },
+      "parallel": {
+        "index": 1,
+        "url": "https://www.seiwa.ac.jp/seiwa_kanri/wp-content/uploads/2021/01/487c6b83274860bda79452872cbbaa18.pdf#page=14",
+        "locator": "第五叶背至第六叶正 · PDF 第 14 页（合看第 13、15 页版心）",
+        "previous": {
+          "name": "清和大学公开古籍影印（哲学选读）",
+          "volume": "《大学章句》广德馆校正本",
+          "band": "高中",
+          "grade": 12,
+          "unit": "《大学章句》传五章",
+          "chapter": "从补写说明辨认格物致知补传的作者与理由",
+          "location": "PDF 第 14 页。清和大学公开的《大学章句》影印在同一展开页保留缺文、补作说明和随后的穷理论述。先辨作者身份，再读由已知继续穷理的论证。",
+          "reference": "https://www.seiwa.ac.jp/seiwa_kanri/wp-content/uploads/2021/01/487c6b83274860bda79452872cbbaa18.pdf#page=14",
+          "diagnostic_questions": [
+            "politics.zhuxi-inquire-on-affairs-and-extend-knowledge.course-o3-2-1-basic",
+            "politics.zhuxi-inquire-on-affairs-and-extend-knowledge.course-o3-2-1-transfer"
+          ]
+        }
+      }
+    }
+  ],
+  "politics.locke-descartes-origin-and-certainty": [
+    {
+      "id": "V088",
+      "status": "网页未见分页",
+      "discussion": "同样谈摸冰的感受，若分别请洛克和笛卡尔讨论，怎样把问题改写成两种问法？",
+      "registered": {
+        "index": 0,
+        "url": "https://barryfvaughan.org/text/philtext/locke/bk2/1.html#:~:text=All%20ideas%20come%20from%20sensation%20or%20reflection",
+        "locator": "洛克《人类理解论》第二卷第一章第 2 至 4 节，区分外物和心智自身活动提供的经验。",
+        "previous": {
+          "name": "洛克《人类理解论》（英文原文，Barry F. Vaughan哲学文本库）",
+          "volume": "第二卷",
+          "grade": 12,
+          "unit": "历史上的哲学家（校本选修原典）",
+          "chapter": "第一章第2至4节",
+          "location": "网页正文，未核印刷页。洛克《人类理解论》第二卷第一章第 2 至 4 节，区分外物和心智自身活动提供的经验。",
+          "reference": "https://barryfvaughan.org/text/philtext/locke/bk2/1.html",
+          "reader": "https://barryfvaughan.org/text/philtext/locke/bk2/1.html#:~:text=All%20ideas%20come%20from%20sensation%20or%20reflection",
+          "diagnostic_questions": [
+            "politics.locke-descartes-origin-and-certainty.r788-v088-basic",
+            "politics.locke-descartes-origin-and-certainty.r788-v088-transfer"
+          ]
+        }
+      },
+      "parallel": {
+        "index": 4,
+        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/%C5%92uvres_de_Descartes%2C_%C3%A9d._Cousin%2C_tome_I.djvu/page164-960px-%C5%92uvres_de_Descartes%2C_%C3%A9d._Cousin%2C_tome_I.djvu.jpg",
+        "locator": "印刷第 158 页 · DjVu 第 164 图",
+        "previous": {
+          "name": "笛卡尔《谈谈方法》（Cousin编，Levrault，巴黎1824年，卷一）",
+          "volume": "谈谈方法",
+          "grade": 12,
+          "band": "高中",
+          "unit": "历史上的哲学家（校本选修原典）",
+          "chapter": "笛卡尔 · 怀疑仍在发生 · 第158页",
+          "reference": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/%C5%92uvres_de_Descartes%2C_%C3%A9d._Cousin%2C_tome_I.djvu/page164-960px-%C5%92uvres_de_Descartes%2C_%C3%A9d._Cousin%2C_tome_I.djvu.jpg",
+          "reader": "https://fr.wikisource.org/wiki/Discours_de_la_m%C3%A9thode_%28%C3%A9d._Cousin%29/Quatri%C3%A8me_partie",
+          "location": "印刷第158页（DjVu第164图）。第四部分从怀疑所有判断的尝试转向正在思维者的存在，将其作为哲学的出发点。题内另设梦境和读书记录。",
+          "diagnostic_questions": [
+            "politics.locke-descartes-origin-and-certainty.r740-cousin-p158-basic",
+            "politics.locke-descartes-origin-and-certainty.r740-cousin-p158-transfer"
+          ]
+        }
+      }
+    }
+  ],
+  "politics.lu-wang-heart-principle-and-knowing-acting": [
+    {
+      "id": "V089",
+      "status": "网页未见分页",
+      "discussion": "把徐爱举的孝悌例换成交接物品的事例，人物说了什么、做了什么？两例的疑问是否相同？",
+      "registered": {
+        "index": 1,
+        "url": "https://zh.wikisource.org/wiki/%E5%82%B3%E7%BF%92%E9%8C%84/%E5%8D%B7%E4%B8%8A#5",
+        "locator": "《传习录》卷上，门人徐爱录第 5 节知行问答。",
+        "previous": {
+          "name": "王守仁《传习录》（维基文库原文）",
+          "volume": "卷上",
+          "grade": 12,
+          "unit": "历史上的哲学家（校本选修原典）",
+          "chapter": "门人徐爱录，知行对答第5节",
+          "location": "网页正文，未核印刷页。《传习录》卷上，门人徐爱录第 5 节知行问答。",
+          "reference": "https://zh.wikisource.org/wiki/%E5%82%B3%E7%BF%92%E9%8C%84/%E5%8D%B7%E4%B8%8A",
+          "reader": "https://zh.wikisource.org/wiki/%E5%82%B3%E7%BF%92%E9%8C%84/%E5%8D%B7%E4%B8%8A#5",
+          "diagnostic_questions": [
+            "politics.lu-wang-heart-principle-and-knowing-acting.r788-v089-basic",
+            "politics.lu-wang-heart-principle-and-knowing-acting.r788-v089-transfer"
+          ]
+        }
+      },
+      "parallel": {
+        "index": 3,
+        "url": "https://www.neea.edu.cn/res/Home/2302/fb630c06ecccba444ac991938a69b265.pdf#page=78",
+        "locator": "印刷第 78 页 · PDF 第 78 页",
+        "previous": {
+          "name": "教育考试资料（哲学选修补充）",
+          "volume": "同等学力哲学学科综合水平考试大纲补充说明",
+          "band": "高中",
+          "grade": 12,
+          "unit": "知行关系 · 王守仁",
+          "chapter": "用《传习录》引文审读知行分离的展签",
+          "location": "印刷第 78 页，PDF 第 78 页。本页引《传习录上》并论知与行的联系。与同书第64页对读，可分别说明两位思想家的问题。",
+          "reference": "https://www.neea.edu.cn/res/Home/2302/fb630c06ecccba444ac991938a69b265.pdf#page=78",
+          "diagnostic_questions": [
+            "politics.lu-wang-heart-principle-and-knowing-acting.reader-lu-exam-78-basic",
+            "politics.lu-wang-heart-principle-and-knowing-acting.course-o3-2-2-transfer"
+          ]
+        }
+      }
+    }
+  ],
+  "politics.match-financing-instrument-and-claim": [
+    {
+      "id": "V100",
+      "status": "网页未见分页",
+      "discussion": "若遮住两份凭据的名称，只保留面值、转让条件和权利条款，你会依据哪项信息归类？",
+      "registered": {
+        "index": 1,
+        "url": "https://web.archive.org/web/20251224025234id_/https://www.investor.gov/introduction-investing/investing-basics/investment-products/bonds-or-fixed-income-products/bonds#block-investor-content",
+        "locator": "Investor.gov 债券问答存档的 What are bonds 一节，核对借款、到期还本和利息的关系。",
+        "previous": {
+          "name": "美国证券交易委员会投资者教育部门（专题阅读）",
+          "volume": "债券常见问题",
+          "grade": 12,
+          "unit": "选修1 财经与生活",
+          "chapter": "债券持有人的债权及还本付息",
+          "location": "网页正文，未核印刷页。Investor.gov 债券问答存档的 What are bonds 一节，核对借款、到期还本和利息的关系。",
+          "reference": "https://www.investor.gov/introduction-investing/investing-basics/investment-products/bonds-or-fixed-income-products/bonds",
+          "reader": "https://web.archive.org/web/20251224025234id_/https://www.investor.gov/introduction-investing/investing-basics/investment-products/bonds-or-fixed-income-products/bonds#block-investor-content",
+          "diagnostic_questions": [
+            "politics.match-financing-instrument-and-claim.r788-v100-basic",
+            "politics.match-financing-instrument-and-claim.r788-v100-transfer"
+          ]
+        }
+      },
+      "parallel": {
+        "index": 2,
+        "url": "https://assets.openstax.org/oscms-prodcms/media/documents/principles-economics-3e_-_WEB.pdf#page=424",
+        "locator": "印刷第 408 页 · PDF 第 424 页",
+        "previous": {
+          "name": "OpenStax 经济学大学教材（选修补充）",
+          "volume": "Principles of Economics 3e",
+          "band": "高中",
+          "grade": 12,
+          "unit": "第17章 企业筹资",
+          "chapter": "按约定偿付与股份归属区别融资凭据",
+          "location": "印刷第 408 页，PDF 第 424 页。本页比较债券契约中的本金、利率与期限，以及股票代表的企业所有权。",
+          "reference": "https://assets.openstax.org/oscms-prodcms/media/documents/principles-economics-3e_-_WEB.pdf#page=424",
+          "diagnostic_questions": [
+            "politics.match-financing-instrument-and-claim.course-o1-3-1-basic",
+            "politics.match-financing-instrument-and-claim.course-o1-3-1-transfer"
+          ]
+        }
+      }
+    }
+  ],
+  "politics.compare-simulated-risk-liquidity-and-time": [
+    {
+      "id": "V101",
+      "status": "网页未见分页",
+      "discussion": "把申请日、到账日和预计收益填入一张表，判断能否按时取得现金时要比较哪些记录？",
+      "registered": {
+        "index": 1,
+        "url": "https://web.archive.org/web/20261104025927id_/https://www.investor.gov/introduction-investing/investing-basics/glossary/liquidity-or-marketability#block-investor-content",
+        "locator": "Investor.gov 流动性词条存档。比较出售的难易与速度，以及能否按预期价格卖出。",
+        "previous": {
+          "name": "美国证券交易委员会投资者教育部门（专题阅读）",
+          "volume": "投资术语词典",
+          "grade": 12,
+          "unit": "选修1 财经与生活",
+          "chapter": "资产出售与变现的流动性",
+          "location": "网页正文，未核印刷页。Investor.gov 流动性词条存档。比较出售的难易与速度，以及能否按预期价格卖出。",
+          "reference": "https://www.investor.gov/introduction-investing/investing-basics/glossary/liquidity-or-marketability",
+          "reader": "https://web.archive.org/web/20261104025927id_/https://www.investor.gov/introduction-investing/investing-basics/glossary/liquidity-or-marketability#block-investor-content",
+          "diagnostic_questions": [
+            "politics.compare-simulated-risk-liquidity-and-time.r788-v101-basic",
+            "politics.compare-simulated-risk-liquidity-and-time.r788-v101-transfer"
+          ]
+        }
+      },
+      "parallel": {
+        "index": 2,
+        "url": "https://assets.openstax.org/oscms-prodcms/media/documents/principles-economics-3e_-_WEB.pdf#page=437",
+        "locator": "印刷第 421 页 · PDF 第 437 页",
+        "previous": {
+          "name": "OpenStax 经济学大学教材（选修补充）",
+          "volume": "Principles of Economics 3e",
+          "band": "高中",
+          "grade": 12,
+          "unit": "第17章 收益、风险与流动性",
+          "chapter": "把比较表中的预期收益、风险和流动性分列",
+          "location": "印刷第 421 页，PDF 第 437 页。表格将三种指标并列，类别描述具有概括性。跨期收益应另行统一观察期。",
+          "reference": "https://assets.openstax.org/oscms-prodcms/media/documents/principles-economics-3e_-_WEB.pdf#page=437",
+          "diagnostic_questions": [
+            "politics.compare-simulated-risk-liquidity-and-time.reader-econ-437-basic",
+            "politics.compare-simulated-risk-liquidity-and-time.reader-econ-437-transfer"
+          ]
+        }
+      }
+    }
+  ],
+  "politics.read-public-revenue-and-expenditure": [
+    {
+      "id": "V103",
+      "status": "网页未见分页",
+      "discussion": "两张决算表的单位和统计范围有什么差别？怎样标注每个百分数的比较基准？",
+      "registered": {
+        "index": 1,
+        "url": "https://yss.mof.gov.cn/2024zyjs/202507/t20250716_3967955.htm#:~:text=%E4%BA%94%E3%80%81%E6%95%99%E8%82%B2%E6%94%AF%E5%87%BA",
+        "locator": "财政部预算司 2024 年中央本级支出决算表，按亿元读取第五项教育支出的预算数、决算数与两个百分比。",
+        "previous": {
+          "name": "财政部预算司（专题阅读）",
+          "volume": "2024年中央本级支出决算表",
+          "grade": 12,
+          "unit": "选修1 财经与生活",
+          "chapter": "按同一支出项目对读预算数与决算数",
+          "location": "网页正文，未核印刷页。财政部预算司 2024 年中央本级支出决算表，按亿元读取第五项教育支出的预算数、决算数与两个百分比。",
+          "reference": "https://yss.mof.gov.cn/2024zyjs/202507/t20250716_3967955.htm",
+          "reader": "https://yss.mof.gov.cn/2024zyjs/202507/t20250716_3967955.htm#:~:text=%E4%BA%94%E3%80%81%E6%95%99%E8%82%B2%E6%94%AF%E5%87%BA",
+          "diagnostic_questions": [
+            "politics.read-public-revenue-and-expenditure.r788-v103-basic",
+            "politics.read-public-revenue-and-expenditure.r788-v103-transfer"
+          ]
+        }
+      },
+      "parallel": {
+        "index": 2,
+        "url": "https://bgt.mof.gov.cn/zhuantilanmu/rdwyh/ysjs/zybmyjs/zybmjs/202507/P020251216538380535589.pdf#page=35",
+        "locator": "印刷第 32 页 · PDF 第 35 页",
+        "previous": {
+          "name": "财政部公开决算（统计资料）",
+          "volume": "财政部2024年度部门决算",
+          "band": "高中",
+          "grade": 12,
+          "unit": "一般公共预算财政拨款支出决算",
+          "chapter": "区别部门决算的预算数、实支数和完成率",
+          "location": "印刷第 32 页，PDF 第 35 页。本部门一般公共预算财政拨款支出年初预算585397.5万元、决算614133.67万元、完成年初预算104.9%。下面分项列明差异原因。",
+          "reference": "https://bgt.mof.gov.cn/zhuantilanmu/rdwyh/ysjs/zybmyjs/zybmjs/202507/P020251216538380535589.pdf#page=35",
+          "diagnostic_questions": [
+            "politics.read-public-revenue-and-expenditure.reader-state-budget-35-basic",
+            "politics.read-public-revenue-and-expenditure.course-o1-2-3-transfer"
+          ]
+        }
+      }
+    }
+  ],
+  "biology.biotech-responsible-science-communication-audience-and-uncertainty": [
+    {
+      "id": "V124",
+      "status": "网页未见分页",
+      "discussion": "把两份调查的对象和范围写在标题下。遇到家长留言，哪条信息可以直接答复，哪条还要查证？",
+      "registered": {
+        "index": 3,
+        "url": "https://www.who.int/news-room/questions-and-answers/item/emergencies-risk-communication#accordion-region-3",
+        "locator": "世界卫生组织风险沟通问答第 3 问。核对说明已知与未知信息的段落。",
+        "previous": {
+          "name": "世界卫生组织公众教育原始问答",
+          "volume": "公开配套资料（课堂应用）",
+          "grade": 11,
+          "unit": "机构配套案例",
+          "chapter": "Emergencies: Risk communication · public information and trust · 用证据的适用范围改写标题",
+          "location": "机构网页原节。问答讨论如实说明已知事实和不确定之处与建立信任的联系。",
+          "reference": "https://www.who.int/news-room/questions-and-answers/item/emergencies-risk-communication#accordion-region-3",
+          "band": "高中",
+          "reader": "https://www.who.int/news-room/questions-and-answers/item/emergencies-risk-communication#accordion-region-3",
+          "diagnostic_questions": [
+            "biology.biotech-responsible-science-communication-audience-and-uncertainty.public-records-r228-limits-basic",
+            "biology.biotech-responsible-science-communication-audience-and-uncertainty.public-records-r228-limits-transfer"
+          ]
+        }
+      },
+      "parallel": {
+        "index": 4,
+        "url": "https://cdn.who.int/media/docs/default-source/documents/publications/an-introduction-to-risk-communication266a5b8a-da53-4e24-a231-479e02eda627.pdf?download=true#page=6",
+        "locator": "印刷第 6 页 · PDF 第 6 页",
+        "previous": {
+          "name": "世界卫生组织网站（风险沟通专题阅读）",
+          "volume": "An Introduction to Risk Communication · 2014",
+          "grade": 11,
+          "band": "高中",
+          "unit": "公众沟通与证据",
+          "chapter": "受众如何判断可信度 · 印刷第6页 · 说明已知范围并回应疑问",
+          "location": "印刷第6页（PDF文件第6页）。第6页分列受众判断可信度的依据，包括信息是否完整、能否回应受众关切。两题另设学校科普展情境。2014年介绍稿与2020年问答第3项分开登记。",
+          "reference": "https://www.who.int/docs/default-source/documents/publications/an-introduction-to-risk-communication.pdf#page=6",
+          "reader": "https://www.who.int/docs/default-source/documents/publications/an-introduction-to-risk-communication.pdf",
+          "diagnostic_questions": [
+            "biology.biotech-responsible-science-communication-audience-and-uncertainty.r757-p6-basic",
+            "biology.biotech-responsible-science-communication-audience-and-uncertainty.r757-p6-transfer"
+          ]
+        }
+      }
+    }
+  ],
+  "biology.biotech-risk-governance-distinguish-oversight-and-emergency-roles": [
+    {
+      "id": "V125",
+      "status": "网页未见分页",
+      "discussion": "把两组展览记录分为收集意见、修订说明和作出决定。每一步由谁负责？",
+      "registered": {
+        "index": 2,
+        "url": "https://www.who.int/news-room/questions-and-answers/item/emergencies-risk-communication#accordion-region-1",
+        "locator": "世界卫生组织风险沟通问答第 1 问。核对沟通双方与交流内容。",
+        "previous": {
+          "name": "世界卫生组织公众教育原始问答",
+          "volume": "公开配套资料（课堂应用）",
+          "grade": 11,
+          "unit": "机构配套案例",
+          "chapter": "Emergencies: Risk communication · public information and trust · 把意见收集与事前审核分开",
+          "location": "机构网页原节。问答将公众与专业人员之间的信息和意见交换列为沟通的一部分。",
+          "reference": "https://www.who.int/news-room/questions-and-answers/item/emergencies-risk-communication#accordion-region-1",
+          "band": "高中",
+          "reader": "https://www.who.int/news-room/questions-and-answers/item/emergencies-risk-communication#accordion-region-1",
+          "diagnostic_questions": [
+            "biology.biotech-risk-governance-distinguish-oversight-and-emergency-roles.public-records-r228-feedback-basic",
+            "biology.biotech-risk-governance-distinguish-oversight-and-emergency-roles.public-records-r228-feedback-transfer"
+          ]
+        }
+      },
+      "parallel": {
+        "index": 3,
+        "url": "https://cdn.who.int/media/docs/default-source/documents/emergencies/emergency-risk-communication-training/emergency-risk-communication-training-module-a-introduction.pdf#page=7",
+        "locator": "印刷第 7 页 · PDF 第 7 页",
+        "previous": {
+          "name": "世界卫生组织（风险沟通课程导读）",
+          "volume": "WHO Emergency Risk Communication · Course Introduction · Module A",
+          "grade": 11,
+          "band": "高中",
+          "unit": "信息交流与职责边界",
+          "chapter": "风险沟通的含义 · 印刷第7页 · 区分信息交流和审核决定",
+          "location": "印刷第7页（PDF文件第7页）。第7页的定义强调专家或相关人员与受影响者交换信息，帮助对方作出知情选择。审核分工和活动规则由题设给出。2016年课件与2020年问答第1项的措辞有差异。",
+          "reference": "https://cdn.who.int/media/docs/default-source/documents/emergencies/emergency-risk-communication-training/emergency-risk-communication-training-module-a-introduction.pdf#page=7",
+          "reader": "https://cdn.who.int/media/docs/default-source/documents/emergencies/emergency-risk-communication-training/emergency-risk-communication-training-module-a-introduction.pdf",
+          "diagnostic_questions": [
+            "biology.biotech-risk-governance-distinguish-oversight-and-emergency-roles.r757-p7-basic",
+            "biology.biotech-risk-governance-distinguish-oversight-and-emergency-roles.r757-p7-transfer"
+          ]
+        }
+      }
+    }
+  ],
+  "biology.evolution-antibiotic-stewardship-selection-observation": [
+    {
+      "id": "V129",
+      "status": "网页未见分页",
+      "discussion": "在两次统计之间新加入了哪些报告单位？比较地区或年份前，先列出各自覆盖的人群。",
+      "registered": {
+        "index": 0,
+        "url": "https://www.who.int/news/item/25-09-2025-updated-who-dashboard-offers-new-insights-on-antimicrobial-resistance-and-use#PageContent_T0643CD2A003_Col00",
+        "locator": "世界卫生组织 2025 年 9 月 25 日仪表板更新消息。正文第 2 段列出统计时段和报告国家、领地与地区总数。",
+        "previous": {
+          "name": "世界卫生组织监测数据公众说明",
+          "volume": "公开配套资料（课堂应用）",
+          "grade": 10,
+          "unit": "机构配套案例",
+          "chapter": "2025公共仪表板更新 · antibiotic use and antimicrobial resistance",
+          "location": "世界卫生组织 2025 年 9 月 25 日 GLASS 更新说明开头。辨认统计时段、报告地区总数和各指标的覆盖范围。",
+          "reference": "https://www.who.int/news/item/25-09-2025-updated-who-dashboard-offers-new-insights-on-antimicrobial-resistance-and-use",
+          "diagnostic_questions": [
+            "biology.evolution-antibiotic-stewardship-selection-observation.r770-v129-basic",
+            "biology.evolution-antibiotic-stewardship-selection-observation.r770-v129-transfer"
+          ],
+          "reader": "https://www.who.int/news/item/25-09-2025-updated-who-dashboard-offers-new-insights-on-antimicrobial-resistance-and-use#PageContent_T0643CD2A003_Col00"
+        }
+      },
+      "parallel": {
+        "index": 4,
+        "url": "https://www.jefferson.edu/content/dam/academic/nursing/cipas/resources/who.antibiotic.resistance.2025.pdf#page=12",
+        "locator": "印刷第 12 页 · PDF 第 12 页",
+        "previous": {
+          "name": "世界卫生组织（监测报告摘要）",
+          "volume": "Global antibiotic resistance surveillance report 2025 · Summary",
+          "grade": 10,
+          "band": "高中",
+          "unit": "必修2 遗传与进化",
+          "chapter": "图4 · 用报告范围判断样本代表性",
+          "location": "印刷第12页（PDF第12页）。图4下方说明，少数大型转诊医院的记录可能偏向病情较重的人群。两地区和两年的例子是课堂假设。",
+          "reference": "https://www.jefferson.edu/content/dam/academic/nursing/cipas/resources/who.antibiotic.resistance.2025.pdf#page=12",
+          "reader": "https://www.who.int/publications/i/item/9789240116337",
+          "diagnostic_questions": [
+            "biology.evolution-antibiotic-stewardship-selection-observation.r759-coverage-basic",
+            "biology.evolution-antibiotic-stewardship-selection-observation.r759-coverage-transfer"
+          ]
+        }
+      }
+    }
+  ],
+  "biology.elective-immunization-record-eligible-denominator": [
+    {
+      "id": "V130",
+      "status": "网页未见分页",
+      "discussion": "两次公布的登记数一样，换了目标人数估计后，比例会怎样变化？应保留哪一版分母的说明？",
+      "registered": {
+        "index": 4,
+        "url": "https://www.who.int/teams/immunization-vaccines-and-biologicals/immunization-analysis-and-insights/global-monitoring/immunization-coverage/administrative-method#PageContent_C076_Col01",
+        "locator": "世界卫生组织行政统计说明。首段区分目标人群的登记剂次和估计目标人数，后文说明分母误差。",
+        "previous": {
+          "name": "世界卫生组织（高中选修专题资料）",
+          "volume": "免疫覆盖率的行政统计方法",
+          "grade": 12,
+          "unit": "传染病与防控",
+          "chapter": "目标人群分母和接种登记分子 · 查出分母更新造成的比例变化",
+          "location": "机构网页原节。原文说明行政统计所用的目标人群剂次和估计的目标人群总数。",
+          "reference": "https://www.who.int/teams/immunization-vaccines-and-biologicals/immunization-analysis-and-insights/global-monitoring/immunization-coverage/administrative-method#PageContent_C076_Col01",
+          "band": "高中",
+          "reader": "https://www.who.int/teams/immunization-vaccines-and-biologicals/immunization-analysis-and-insights/global-monitoring/immunization-coverage/administrative-method#PageContent_C076_Col01",
+          "diagnostic_questions": [
+            "biology.elective-immunization-record-eligible-denominator.public-records-r228-eligible-basic",
+            "biology.elective-immunization-record-eligible-denominator.public-records-r228-eligible-transfer"
+          ]
+        }
+      },
+      "parallel": {
+        "index": 5,
+        "url": "https://cdn.who.int/media/docs/default-source/immunization/immunization-coverage/gather_checklist.pdf#page=7",
+        "locator": "印刷第 7 页 · PDF 第 7 页",
+        "previous": {
+          "name": "世界卫生组织与联合国儿童基金会（统计专题阅读）",
+          "volume": "GATHER Compliance: WHO/UNICEF Estimates of National Immunization Coverage (WUENIC), 2018",
+          "grade": 12,
+          "band": "高中",
+          "unit": "现实生活应用",
+          "chapter": "行政统计中的偏差 · 印刷第7页 · 核对报告完整性和目标人群",
+          "location": "印刷第7页（PDF文件第7页）。第6项a说明指定时期内的登记剂次数、相应目标人群和可能的统计偏差。题目只读虚构汇总表，限定每人至多计一次。2018年报告的页码不适用于原登记的行政统计网页。",
+          "reference": "https://www.who.int/docs/default-source/immunization/immunization-coverage/gather_checklist.pdf#page=7",
+          "reader": "https://www.who.int/docs/default-source/immunization/immunization-coverage/gather_checklist.pdf",
+          "diagnostic_questions": [
+            "biology.elective-immunization-record-eligible-denominator.r757-p7-basic",
+            "biology.elective-immunization-record-eligible-denominator.r757-p7-transfer"
+          ]
+        }
+      }
+    }
+  ],
+  "biology.biotech-technology-choice-evidence-target-and-domain": [
+    {
+      "id": "V131",
+      "status": "网页未见分页",
+      "discussion": "为两组展品各写一张资料卡，分清词典给出的定义、标签给出的数量和仍需讨论的价值判断。",
+      "registered": {
+        "index": 0,
+        "url": "https://www.canada.ca/en/health-canada/services/science-research/emerging-technology/biotechnology/about-biotechnology/glossary-biotechnology.html#b",
+        "locator": "加拿大卫生部词汇表 B 栏。对读 Bioethics 和 Bioinformatics 两项，后者另有 b07 锚点。",
+        "previous": {
+          "name": "加拿大卫生部公众科学词典",
+          "volume": "公开配套资料（课堂应用）",
+          "grade": 11,
+          "unit": "机构配套案例",
+          "chapter": "Glossary of biotechnology · 全书各词目与对象",
+          "location": "加拿大卫生部生物技术词典 B 栏。对照 Bioethics 与 Bioinformatics 两项，分别辨认伦理问题和资料管理问题。",
+          "reference": "https://www.canada.ca/en/health-canada/services/science-research/emerging-technology/biotechnology/about-biotechnology/glossary-biotechnology.html",
+          "diagnostic_questions": [
+            "biology.biotech-technology-choice-evidence-target-and-domain.r770-v131-basic",
+            "biology.biotech-technology-choice-evidence-target-and-domain.r770-v131-transfer"
+          ],
+          "reader": "https://www.canada.ca/en/health-canada/services/science-research/emerging-technology/biotechnology/about-biotechnology/glossary-biotechnology.html#b"
+        }
+      },
+      "parallel": {
+        "index": 5,
+        "url": "https://www.fao.org/4/k6993e/k6993e.pdf#page=4",
+        "locator": "印刷第 4 页 · PDF 第 4 页",
+        "previous": {
+          "name": "联合国粮农组织（食品科学专题阅读）",
+          "volume": "Current status and options for biotechnologies in food processing and in food safety in developing countries · ABDC-10/7.1",
+          "grade": 11,
+          "band": "高中",
+          "unit": "食品成品资料阅读",
+          "chapter": "发酵食品的成品特征 · 印刷第4页 · 区分风味、质地和营养标签",
+          "location": "印刷第4页（PDF文件第4页）。引言第2段列举风味、气味、质地和营养价值等食品特征。题目只比较虚构成品说明、营养标签和统计单位。该页属于粮农组织背景文件，不能替代加拿大卫生部的词典原页。",
+          "reference": "https://www.fao.org/4/k6993e/k6993e.pdf#page=4",
+          "reader": "https://www.fao.org/4/k6993e/k6993e.pdf",
+          "diagnostic_questions": [
+            "biology.biotech-technology-choice-evidence-target-and-domain.r757-p4-basic",
+            "biology.biotech-technology-choice-evidence-target-and-domain.r757-p4-transfer"
+          ]
+        }
+      }
+    }
+  ],
+  "biology.biotech-medium-purpose-versus-evidence-of-identity": [
+    {
+      "id": "V134",
+      "status": "网页未见分页",
+      "discussion": "一张卡上有名称和编号，一张统计图上有年份和文章数。要认定两条记录指同一对象，哪一项更值得查？",
+      "registered": {
+        "index": 0,
+        "url": "https://www.cellosaurus.org/CVCL_1906#:~:text=Problematic%20cell%20line%3A%20Contaminated.",
+        "locator": "Cellosaurus 登录号 CVCL_1906。对照记录首部的名称与 Comments 栏首条问题说明。",
+        "previous": {
+          "name": "瑞士生物信息学研究所（专题案例）",
+          "grade": 11,
+          "volume": "Cellosaurus 细胞资料库",
+          "unit": "专题资料与概念辨析",
+          "chapter": "名称与实际来源",
+          "location": "Cellosaurus 记录 CVCL_1906。对读 HEp-2 名称、登录号和问题说明，区分检索标识与来源更正。",
+          "reference": "https://www.cellosaurus.org/CVCL_1906",
+          "diagnostic_questions": [
+            "biology.biotech-medium-purpose-versus-evidence-of-identity.r770-v134-basic",
+            "biology.biotech-medium-purpose-versus-evidence-of-identity.r770-v134-transfer"
+          ],
+          "reader": "https://www.cellosaurus.org/CVCL_1906#:~:text=Problematic%20cell%20line%3A%20Contaminated."
+        }
+      },
+      "parallel": {
+        "index": 5,
+        "url": "https://journals.plos.org/plosbiology/article/file?id=10.1371/journal.pbio.2001438&type=printable#page=4",
+        "locator": "印刷第 4 页 · PDF 第 4 页",
+        "previous": {
+          "name": "PLOS Biology（科学史与文献阅读）",
+          "volume": "2017 年第 15 卷第 4 期 · e2001438",
+          "grade": 11,
+          "band": "高中",
+          "unit": "科学思维 · 资料判读",
+          "chapter": "图1 · 印刷第4页 · 文献篇数和来源记录",
+          "location": "印刷第4页（PDF第4页，页脚4 / 13）。图1按年份统计检索到的期刊文章篇数，颜色区分五类名称和来源标注的组合。图例把沿用的名称与核正的来源并列。两题只辨别记载、观察和推断。两张档案卡与展签均为课堂设例。文章数量不能当作样本数量或独立核查次数。",
+          "reference": "https://journals.plos.org/plosbiology/article/file?id=10.1371/journal.pbio.2001438&type=printable#page=4",
+          "reader": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.2001438",
+          "diagnostic_questions": [
+            "biology.biotech-medium-purpose-versus-evidence-of-identity.r766-p4-basic",
+            "biology.biotech-medium-purpose-versus-evidence-of-identity.r766-p4-transfer"
+          ]
+        }
+      }
+    },
+    {
+      "id": "V143",
+      "status": "网页未见分页",
+      "discussion": "词典解释、馆藏编号与论文篇数各回答什么问题？给展签上的每一句话找一份能支持它的记录。",
+      "registered": {
+        "index": 1,
+        "url": "https://webapis.cancer.gov/glossary/v1/Terms/cancer.gov/Patient/en/556412",
+        "locator": "美国国家癌症研究所患者版词条 · 编号 556412（原站结构化正文）",
+        "previous": {
+          "name": "美国国家癌症研究所（概念读物）",
+          "grade": 11,
+          "volume": "癌症术语词典",
+          "unit": "专题资料与概念辨析",
+          "chapter": "细胞培养的含义",
+          "location": "美国国家癌症研究所患者版词典 cell culture 条目 556412。区分通用定义、用途举例和个别材料的身份记录。",
+          "reference": "https://www.cancer.gov/publications/dictionaries/cancer-terms/def/cell-culture",
+          "diagnostic_questions": [
+            "biology.biotech-medium-purpose-versus-evidence-of-identity.r770-v143-basic",
+            "biology.biotech-medium-purpose-versus-evidence-of-identity.r770-v143-transfer"
+          ],
+          "reader": "https://www.cancer.gov/publications/dictionaries/cancer-terms/def/cell-culture#NCI-glossary-app-root"
+        }
+      },
+      "parallel": {
+        "index": 5,
+        "url": "https://journals.plos.org/plosbiology/article/file?id=10.1371/journal.pbio.2001438&type=printable#page=4",
+        "locator": "印刷第 4 页 · PDF 第 4 页",
+        "previous": {
+          "name": "PLOS Biology（科学史与文献阅读）",
+          "volume": "2017 年第 15 卷第 4 期 · e2001438",
+          "grade": 11,
+          "band": "高中",
+          "unit": "科学思维 · 资料判读",
+          "chapter": "图1 · 印刷第4页 · 文献篇数和来源记录",
+          "location": "印刷第4页（PDF第4页，页脚4 / 13）。图1按年份统计检索到的期刊文章篇数，颜色区分五类名称和来源标注的组合。图例把沿用的名称与核正的来源并列。两题只辨别记载、观察和推断。两张档案卡与展签均为课堂设例。文章数量不能当作样本数量或独立核查次数。",
+          "reference": "https://journals.plos.org/plosbiology/article/file?id=10.1371/journal.pbio.2001438&type=printable#page=4",
+          "reader": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.2001438",
+          "diagnostic_questions": [
+            "biology.biotech-medium-purpose-versus-evidence-of-identity.r766-p4-basic",
+            "biology.biotech-medium-purpose-versus-evidence-of-identity.r766-p4-transfer"
+          ]
+        }
+      }
+    }
+  ],
+  "biology.protected-species-observation-and-reporting": [
+    {
+      "id": "V135",
+      "status": "网页未见分页",
+      "discussion": "整理动物名录和植物园记录时，分别在卡片上填入发布机关、适用地区和实际观察地点。哪些栏还缺资料？",
+      "registered": {
+        "index": 3,
+        "url": "https://lyj.fujian.gov.cn/gzcy/tzxx/cjwt_12380/202310/t20231016_6273847.htm#detailCont",
+        "locator": "福建省林业局常见问题正文。区分国家与福建省名录，并查阅森林保护栏目的指引。",
+        "previous": {
+          "name": "福建省林业局保护名录查询说明",
+          "volume": "公开配套资料（课堂应用）",
+          "grade": 8,
+          "band": "初中",
+          "unit": "机构配套案例",
+          "chapter": "国家一级、二级、地方重点保护名录的查询入口 · 按名录的对象和发布范围核对查询入口",
+          "location": "机构官方原文章节。福建省林业局2023年问答分别列出国家和福建省的野生动物名录，以及国家野生植物名录，并指明森林保护栏目。题给材料用于练习选择查询途径和保留出处。",
+          "reader": "https://lyj.fujian.gov.cn/gzcy/tzxx/cjwt_12380/202310/t20231016_6273847.htm#detailCont",
+          "reference": "https://lyj.fujian.gov.cn/gzcy/tzxx/cjwt_12380/202310/t20231016_6273847.htm#detailCont",
+          "diagnostic_questions": [
+            "biology.protected-species-observation-and-reporting.r158-fujian-forestry-basic",
+            "biology.protected-species-observation-and-reporting.r158-fujian-forestry-transfer"
+          ]
+        }
+      },
+      "parallel": {
+        "index": 4,
+        "url": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/419f1199-3dfc-48fd-816f-76c465725d09.t/zh-CN/1772437403356/transcode/image/129.jpg",
+        "locator": "印刷第 120 页 · 国家平台第 129 图",
+        "previous": {
+          "name": "济南版生物学（平台教材）",
+          "volume": "八年级下册",
+          "grade": 8,
+          "band": "初中",
+          "unit": "第八单元 生物与环境",
+          "chapter": "第三章 生物多样性是人类生存和发展的基础 · 第二节 保护生物多样性是每个人的责任 · 国家植物园与调查报告",
+          "location": "印刷第120页（国家平台第129图）。学业检测第2题以国家植物园为例辨认保护方式。页末“进度提醒”要求查阅法规，记录调查过程、结果及保护建议。具体植物、样地和调查情境为课堂设例。",
+          "reference": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/419f1199-3dfc-48fd-816f-76c465725d09.t/zh-CN/1772437403356/transcode/image/129.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=419f1199-3dfc-48fd-816f-76c465725d09&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "biology.protected-species-observation-and-reporting.r789-v135-basic",
+            "biology.protected-species-observation-and-reporting.r789-v135-transfer"
+          ]
+        }
+      }
+    }
+  ],
+  "biology.biotech-amplification-concept-and-signal-limits": [
+    {
+      "id": "V140",
+      "status": "网页未见分页",
+      "discussion": "把词条、档案摘录和图的纵轴分成三栏。每一栏可以支持怎样的陈述，哪一项推断超出了记录？",
+      "registered": {
+        "index": 0,
+        "url": "https://medlineplus.gov/lab-tests/pcr-tests/#start",
+        "locator": "MedlinePlus 读本标题下首节 What are PCR tests?。定位开篇概念和检测对象。",
+        "previous": {
+          "name": "美国国家医学图书馆公众读本",
+          "volume": "公开配套资料（课堂应用）",
+          "grade": 11,
+          "unit": "机构配套案例",
+          "chapter": "PCR Tests · What are PCR tests?",
+          "location": "MedlinePlus《PCR Tests》首节 What are PCR tests?。区分开篇提到的遗传物质和读者另外推断的信息。",
+          "reference": "https://medlineplus.gov/lab-tests/pcr-tests/",
+          "diagnostic_questions": [
+            "biology.biotech-amplification-concept-and-signal-limits.r770-v140-basic",
+            "biology.biotech-amplification-concept-and-signal-limits.r770-v140-transfer"
+          ],
+          "reader": "https://medlineplus.gov/lab-tests/pcr-tests/#start"
+        }
+      },
+      "parallel": {
+        "index": 1,
+        "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11748555.1/PMC11748555.1.pdf#page=10",
+        "locator": "印刷第 10 页 · PDF 第 10 页",
+        "previous": {
+          "name": "中国农业大学等 · 已发表食品资料（课堂补充阅读）",
+          "volume": "刺梨汁与饮料的成品记录 · 2025",
+          "grade": 11,
+          "band": "高中",
+          "unit": "期刊第10页 · 刺梨成品图3",
+          "chapter": "区分刺梨成品图中的累积信号与原样含量",
+          "location": "印刷第10页（PDF第10页）。图3A纵轴为荧光，曲线读数不能直接当作原饮料中的质量或生物功能。题目只要求解释已给图表。",
+          "reference": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11748555.1/PMC11748555.1.pdf#page=10",
+          "reader": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11748555/figure/Fig3/",
+          "diagnostic_questions": [
+            "biology.biotech-amplification-concept-and-signal-limits.fruit-read-signal-axis",
+            "biology.biotech-amplification-concept-and-signal-limits.fruit-report-function-limit"
+          ]
+        }
+      }
+    }
+  ],
+  "biology.biotech-cell-fusion-dual-contribution-and-clonal-origin": [
+    {
+      "id": "V141",
+      "status": "网页未见分页",
+      "discussion": "同一条目可以有多个别名，谱系图也可以分出多支。名称的数量与起点的数量各要怎样核对？",
+      "registered": {
+        "index": 0,
+        "url": "https://meshb.nlm.nih.gov/record/ui?ui=D000911#scopeNote",
+        "locator": "美国国家医学图书馆 MeSH 词条 D000911 详情页。对照范围注释和下方的其他名称。",
+        "previous": {
+          "name": "美国国家医学图书馆（医学主题词）",
+          "grade": 11,
+          "volume": "MeSH 词表",
+          "unit": "专题资料与概念辨析",
+          "chapter": "单克隆抗体的名称与来源",
+          "location": "美国国家医学图书馆 MeSH 词条 D000911。对照范围注释与其他名称栏，区分概念定义和检索用名。",
+          "reference": "https://meshb.nlm.nih.gov/record/ui?ui=D000911",
+          "diagnostic_questions": [
+            "biology.biotech-cell-fusion-dual-contribution-and-clonal-origin.r770-v141-basic",
+            "biology.biotech-cell-fusion-dual-contribution-and-clonal-origin.r770-v141-transfer"
+          ],
+          "reader": "https://meshb.nlm.nih.gov/record/ui?ui=D000911#scopeNote"
+        }
+      },
+      "parallel": {
+        "index": 5,
+        "url": "https://www.genome.gov/sites/default/files/media/files/2022-05/NHGRI-Talking-Glossary.pdf#page=4",
+        "locator": "印刷第 4 页 · PDF 第 4 页",
+        "previous": {
+          "name": "美国国家人类基因组研究所（概念读物）",
+          "volume": "遗传学术语词典",
+          "grade": 11,
+          "unit": "专题资料与概念辨析",
+          "chapter": "Cloning · 印刷第4页 · 来源标记与谱系起点",
+          "location": "印刷第4页（PDF文件第4页）。NHGRI 2022 年 4 月术语词典。词条用遗传相同或近似来说明克隆。课堂图的标记、分支与遮挡另设。区分图中可见的来源符号和谱系起点。",
+          "reference": "https://www.genome.gov/sites/default/files/media/files/2022-05/NHGRI-Talking-Glossary.pdf#page=4",
+          "reader": "https://www.genome.gov/genetics-glossary/Cloning",
+          "band": "高中",
+          "diagnostic_questions": [
+            "biology.biotech-cell-fusion-dual-contribution-and-clonal-origin.supplement-386-26-basic",
+            "biology.biotech-cell-fusion-dual-contribution-and-clonal-origin.supplement-386-26-transfer"
+          ]
+        }
+      }
+    }
+  ],
+  "biology.inheritance-screening-versus-confirmation-and-base-rate": [
+    {
+      "id": "V142",
+      "status": "网页未见分页",
+      "discussion": "把每份模拟表按全体、被请回复查、后续确认三层圈起来。两问分别以哪一层作分母？",
+      "registered": {
+        "index": 3,
+        "url": "https://www.cancer.gov/about-cancer/screening/patient-screening-overview-pdq#_53",
+        "locator": "美国国家癌症研究所患者版筛查读本。核对假阳性小标题及紧随的说明段。课堂统计表为另设。",
+        "previous": {
+          "name": "美国国家癌症研究所公众教育读本",
+          "volume": "公开配套资料（课堂应用）",
+          "grade": 10,
+          "band": "高中",
+          "unit": "机构配套案例",
+          "chapter": "Cancer Screening Overview · False-positive test results · 分清初筛记录和后续核实记录",
+          "location": "官方网页原节 · Cancer Screening Overview · False-positive test results。原文解释假阳性。课堂表格使用虚构数据，先核对各组人数，再计算指定组内的占比。",
+          "reference": "https://www.cancer.gov/about-cancer/screening/patient-screening-overview-pdq#_53",
+          "reader": "https://www.cancer.gov/about-cancer/screening/patient-screening-overview-pdq#_53",
+          "diagnostic_questions": [
+            "biology.inheritance-screening-versus-confirmation-and-base-rate.r294-nci-basic",
+            "biology.inheritance-screening-versus-confirmation-and-base-rate.r294-nci-transfer"
+          ]
+        }
+      },
+      "parallel": {
+        "index": 5,
+        "url": "https://phescreening.blog.gov.uk/wp-content/uploads/sites/152/2021/02/BSP01-plain-text-A4-PDF-Feb-2021.pdf#page=3",
+        "locator": "印刷第 3 页 · PDF 第 3 页",
+        "previous": {
+          "name": "英格兰公共卫生署（为英国 NHS 编制的公众读本）",
+          "volume": "NHS breast screening: Helping you decide · February 2021",
+          "grade": 10,
+          "unit": "匿名统计资料阅读",
+          "chapter": "Breast screening results · 印刷第3页 · 辨别复查人数与后续确认人数",
+          "location": "印刷第3页（PDF文件第3页）。该页举例说明每100人中约4人被请回复查，其中1人获后续确认。基础题辨别人数的包含关系，迁移题另设两组匿名计数。只读这份历史读本的统计示例，不推断个人情况或提供医学建议。第3页属于英国读本，不给美国国家癌症研究所网页补页码。",
+          "reference": "https://phescreening.blog.gov.uk/wp-content/uploads/sites/152/2021/02/BSP01-plain-text-A4-PDF-Feb-2021.pdf#page=3",
+          "reader": "https://phescreening.blog.gov.uk/wp-content/uploads/sites/152/2021/02/BSP01-plain-text-A4-PDF-Feb-2021.pdf",
+          "band": "高中",
+          "diagnostic_questions": [
+            "biology.inheritance-screening-versus-confirmation-and-base-rate.r755-p3-basic",
+            "biology.inheritance-screening-versus-confirmation-and-base-rate.r755-p3-transfer"
+          ]
+        }
+      }
+    }
+  ],
+  "biology.biotech-embryo-technology-goals-and-evidence-layers": [
+    {
+      "id": "V145",
+      "status": "网页未见分页",
+      "discussion": "把两张概念卡排在时间线上。对照两份材料，哪些时间点有记录，哪些只能留空？",
+      "registered": {
+        "index": 0,
+        "url": "https://www.hfea.gov.uk/about-us/a-z-fertility-glossary/#glossary-e",
+        "locator": "英国 HFEA 公众词典 E 栏。对读 Embryo transfer 与下一栏 Fertilisation，区分字母排序与事件顺序。",
+        "previous": {
+          "name": "英国人类受精与胚胎管理局公众词典",
+          "volume": "公开配套资料（课堂应用）",
+          "grade": 11,
+          "unit": "机构配套案例",
+          "chapter": "A–Z fertility glossary · embryo transfer and fertilisation",
+          "location": "英国 HFEA 生育术语表。分读 Embryo transfer 和 Fertilisation 两个词目，区别字母排序与事件先后。",
+          "reference": "https://www.hfea.gov.uk/about-us/a-z-fertility-glossary/",
+          "diagnostic_questions": [
+            "biology.biotech-embryo-technology-goals-and-evidence-layers.r770-v145-basic",
+            "biology.biotech-embryo-technology-goals-and-evidence-layers.r770-v145-transfer"
+          ],
+          "reader": "https://www.hfea.gov.uk/about-us/a-z-fertility-glossary/#glossary-e"
+        }
+      },
+      "parallel": {
+        "index": 5,
+        "url": "https://www.hfea.gov.uk/media/2920/commissioning-guidance-may-2019-final-version.pdf#page=14",
+        "locator": "印刷第 14 页 · PDF 第 14 页",
+        "previous": {
+          "name": "英国人类受精与胚胎管理局等（术语表）",
+          "volume": "Commissioning guidance for fertility treatment",
+          "grade": 11,
+          "band": "高中",
+          "unit": "选择性必修3 生物技术与工程",
+          "chapter": "术语表第14页 · 分清受精和胚胎移植所指的事件",
+          "location": "印刷第14页（PDF第14页）。术语表相邻两行按所指对象区分受精和胚胎移植。课堂时间轴只说明已记录的事件，不能据此补写后续结局。",
+          "reference": "https://www.hfea.gov.uk/media/2920/commissioning-guidance-may-2019-final-version.pdf#page=14",
+          "reader": "https://www.hfea.gov.uk/about-us/a-z-fertility-glossary/",
+          "diagnostic_questions": [
+            "biology.biotech-embryo-technology-goals-and-evidence-layers.supplement-386-36-basic",
+            "biology.biotech-embryo-technology-goals-and-evidence-layers.supplement-386-36-transfer"
+          ]
+        }
+      }
+    }
+  ],
+  "biology.biotech-history-bioharm-evidence-humanitarian-and-public-trust": [
+    {
+      "id": "V146",
+      "status": "网页未见分页",
+      "discussion": "给纪念活动、报道发表和名单核实各留一个日期栏。同一报道的网页转录能否多算一次独立记录？",
+      "registered": {
+        "index": 2,
+        "url": "https://wlt.hlj.gov.cn/wlt/c114165/202412/c00_31793121.shtml#detailContent",
+        "locator": "黑龙江省文化和旅游厅 2024 年 12 月 16 日转载报道。正文第 1 项为名单墙恢复展出，核对来源与纪念范围。",
+        "previous": {
+          "grade": 11,
+          "band": "高中",
+          "name": "黑龙江省文化和旅游厅（纪念馆展陈报道）",
+          "volume": "七三一部队罪证陈列馆 · 名单墙",
+          "unit": "人道教育与证据",
+          "chapter": "从名单墙核查史料来源和统计范围",
+          "location": "2024 年 12 月 16 日网页「原有“殉难者名单墙”恢复展出」。查阅资料来源、纪念范围与尚未查明身份者的说明。",
+          "reference": "https://wlt.hlj.gov.cn/wlt/c114165/202412/c00_31793121.shtml",
+          "reader": "https://wlt.hlj.gov.cn/wlt/c114165/202412/c00_31793121.shtml#detailContent",
+          "diagnostic_questions": [
+            "biology.biotech-history-bioharm-evidence-humanitarian-and-public-trust.memorial-basic",
+            "biology.biotech-history-bioharm-evidence-humanitarian-and-public-trust.memorial-transfer"
+          ]
+        }
+      },
+      "parallel": {
+        "index": 3,
+        "url": "https://paper.people.com.cn/rmrb/pc/attachement/202412/14/31e533b8-4876-46ca-8352-b399e3522eb2.pdf#page=1",
+        "locator": "印刷第 4 页 · PDF 第 1 页",
+        "previous": {
+          "name": "人民日报（纪念活动报道）",
+          "volume": "2024年12月14日 · 珍爱和平 开创未来",
+          "grade": 11,
+          "band": "高中",
+          "unit": "选择性必修3 生物技术与工程",
+          "chapter": "第04版 · 分清纪念现场、报道日期与档案证据",
+          "location": "印刷第4页（PDF第1页）。哈尔滨段记述12月13日名单墙前的悼念活动。此段没有逐人列出受害者档案。转载情境由题目另设。",
+          "reference": "https://paper.people.com.cn/rmrb/pc/attachement/202412/14/31e533b8-4876-46ca-8352-b399e3522eb2.pdf#page=1",
+          "reader": "https://paper.people.com.cn/rmrb/pc/content/202412/14/content_30046218.html",
+          "diagnostic_questions": [
+            "biology.biotech-history-bioharm-evidence-humanitarian-and-public-trust.r759-memorial-basic",
+            "biology.biotech-history-bioharm-evidence-humanitarian-and-public-trust.r759-memorial-transfer"
+          ]
+        }
+      }
+    }
+  ],
+  "science.ephemeral-tide-repeat-record": [
+    {
+      "id": "V206",
+      "status": "仅观测数据",
+      "discussion": "把每分钟记录、小时值和表中的极值分栏。哪一列可以和课堂中的整点序列逐时对照？",
+      "registered": {
+        "index": 2,
+        "url": "https://uhslc.soest.hawaii.edu/erddap/tabledap/global_hourly_rqds.csv?time,sea_level,station_name,record_id&record_id=3292&time%3E=2023-06-01T00%3A00%3A00Z&time%3C=2023-06-01T12%3A00%3A00Z",
+        "locator": "鲗鱼涌站 · 记录 3292 · 香港时间 2023 年 6 月 1 日 08–20 时，13 个整点。",
+        "previous": {
+          "name": "香港潮位站观测资料（小学科学拓展）",
+          "volume": "香港鲗鱼涌站逐小时实测水位",
+          "grade": 6,
+          "unit": "地球系统",
+          "chapter": "潮位读数与采样间隔",
+          "location": "2023年6月1日8–20时（香港时间），鲗鱼涌站号329，B段记录编号3292。原表单位毫米，图中换算为厘米。",
+          "reference": "https://uhslc.soest.hawaii.edu/erddap/tabledap/global_hourly_rqds.csv?time,sea_level,station_name,record_id&record_id=3292&time%3E=2023-06-01T00%3A00%3A00Z&time%3C=2023-06-01T12%3A00%3A00Z",
+          "reader": "https://uhslc.soest.hawaii.edu/erddap/tabledap/global_hourly_rqds.html",
+          "diagnostic_questions": [
+            "science.ephemeral-tide-repeat-record.quarry-bay-hourly-01",
+            "science.ephemeral-tide-repeat-record.quarry-bay-hourly-02"
+          ]
+        }
+      },
+      "parallel": {
+        "index": 5,
+        "url": "https://www.hko.gov.hk/tc/publica/smo/files/SMO2023.pdf#page=16",
+        "locator": "印刷第 16 页 · PDF 第 16 页",
+        "previous": {
+          "name": "香港天文台（小学科学拓展阅读）",
+          "volume": "《香港氣象及潮水觀測摘要》2023",
+          "band": "小学",
+          "unit": "地球系统",
+          "chapter": "潮水观测 · 印刷第16页 · 小时值与最高水位出现的时刻",
+          "location": "印刷第16页（PDF第16页）。年报说明每分钟取样，小时值取该小时最后五分钟的平均。统计最高高潮和最低低潮时使用每分钟的记录。第126页（PDF第126页）表26(a)列出鲗鱼涌站2023年6月有719个小时值，按香港时间记载的最高高潮为6日08时48分的2.60米。年报说明观测与统计方法，未逐行刊出6月1日的13个读数。逐小时序列另查研究档案。练习只讨论如何读记录。",
+          "reference": "https://www.hko.gov.hk/tc/publica/smo/files/SMO2023.pdf#page=16",
+          "reader": "https://www.hko.gov.hk/tc/publica/smo/files/SMO2023.pdf",
+          "diagnostic_questions": [
+            "science.ephemeral-tide-repeat-record.r767-p16-basic",
+            "science.ephemeral-tide-repeat-record.r767-p16-transfer"
+          ],
+          "grade": 6
+        }
+      }
+    }
+  ]
+}

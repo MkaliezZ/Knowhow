@@ -2,6 +2,14 @@
 
 [返回首页](../README.md)
 
+## R802 按登记号查原件和练习
+
+在本地学习页搜索 `V053`，打开命中的知识点。原件对读区分别列出高三 NASA 原稿和高一人教版第 119 页。两侧题号相同，选一边作答即可。切换到 `V020`，对照出版社目录和适用于高一至高二的另册。离线版可按任一侧用书年级或定位方式筛选，见[交接说明](../handoff/R802/README.md)和[编号表](../handoff/R802/sources.csv)。
+
+`GET /api/topics?q=V053` 支持完整编号，不区分大小写，保留现有学科和年级筛选。知识点详情中的 `source_pairs` 按登记号列出 `registered` 和 `parallel`。两侧的 `index` 分别指向 `topic.editions`，用 `url` 打开读本，按 `locator` 定位。原登记没有实印页码时，另册的页码只显示在另册一栏。
+
+创建诊断时，`reading` 与 `topic`、`scope`、`page`、`section` 五选一。`reading` 内传入知识点编号 `topic`、对读编号 `code`、材料侧 `side`、登记索引 `index`，并从该教材登记原样复制 `reference` 和 `diagnostic_questions`。勿用阅读跳转地址替代登记地址。服务核对版本、索引、题号和顺序，未配题或不匹配时拒绝启动。该入口不改变按页或按栏目练习的资格。
+
 ## R801 高中生物按页选练
 
 解压[离线练习包](../handoff/R801/Knowhow-R801-handoff.zip)。学生打开 `index.html`，搜索 `S0771`。教师打开 `teacher.html`，点“逐页阅读”，选“跳页”，搜索 `S0099`。阅读页为书中第 47、48、101 页，另页练习在书中第 92 页。向学生分发时只复制 `index.html`、`reader.css` 和 `reader.js`。详见[交接说明](../handoff/R801/README.md)。

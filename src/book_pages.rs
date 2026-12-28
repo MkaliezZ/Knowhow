@@ -186,3 +186,115 @@ pub(crate) fn passages(topic: &Topic) -> BTreeMap<usize, &'static Passage> {
         })
         .collect()
 }
+
+// A comparison ties two independently registered sources to the same topic.
+// Keep it separate from Page and Passage: one side can be unpaginated and
+// the other can use a different book grade or even a folio instead of a page.
+#[derive(Deserialize, Serialize)]
+pub(crate) struct SourceSide {
+    pub index: usize,
+    url: String,
+    locator: String,
+    #[serde(skip_serializing)]
+    previous: Edition,
+}
+
+#[derive(Deserialize, Serialize)]
+struct Extra {
+    label: String,
+    url: String,
+}
+
+#[derive(Deserialize, Serialize)]
+pub(crate) struct SourcePair {
+    pub id: String,
+    status: String,
+    discussion: String,
+    pub registered: SourceSide,
+    pub parallel: SourceSide,
+    #[serde(skip_serializing_if = "Option::is_none")]
+    extra: Option<Extra>,
+}
+
+static PAIRS: LazyLock<BTreeMap<String, Vec<SourcePair>>> = LazyLock::new(|| {
+    serde_json::from_str(include_str!("../content/textbooks/source-pairs.json"))
+        .expect("读取原件对读索引失败")
+});
+
+pub(crate) fn source_pairs(topic: &Topic) -> &[SourcePair] {
+    let Some(pairs) = PAIRS.get(&topic.id) else {
+        return &[];
+    };
+    // Reject stale indexes, even if two editions use the same URL or questions.
+    if pairs.iter().all(|p| {
+        p.registered.index != p.parallel.index
+            && [&p.registered, &p.parallel]
+                .into_iter()
+                .all(|s| topic.editions.get(s.index) == Some(&s.previous))
+    }) {
+        pairs
+    } else {
+        &[]
+    }
+}
+
+pub(crate) fn check_pairs(graph: &crate::catalog::Catalog) -> anyhow::Result<()> {
+    let mut codes = BTreeSet::new();
+    for id in PAIRS.keys() {
+        let topic = graph
+            .topics
+            .get(id)
+            .ok_or_else(|| anyhow::anyhow!("原件对读缺知识点 {id}"))?;
+        let pairs = source_pairs(topic);
+        anyhow::ensure!(!pairs.is_empty(), "原件对读索引与登记不符 {id}");
+        for pair in pairs {
+            anyhow::ensure!(codes.insert(&pair.id), "重复的原件对读编号 {}", pair.id);
+            for side in [&pair.registered, &pair.parallel] {
+                let n = side.previous.diagnostic_questions.len();
+                anyhow::ensure!(
+                    side.previous.reference.is_some()
+                        && !side.locator.is_empty()
+                        && (side.url.starts_with("https://") || side.url.starts_with("http://"))
+                        && (n == 2 || (n == 0 && side.index == pair.registered.index)),
+                    "对读材料缺少定位或配题 {}",
+                    pair.id
+                );
+            }
+        }
+    }
+    Ok(())
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+    use crate::catalog::{Catalog, Filter};
+
+    #[test]
+    fn paired_readings_keep_catalog_identity_and_grade() {
+        let graph = Catalog::embedded().unwrap();
+        check_pairs(&graph).unwrap();
+        let mut codes = 0;
+        let mut sides = BTreeSet::new();
+        for id in PAIRS.keys() {
+            let topic = &graph.topics[id];
+            for pair in source_pairs(topic) {
+                codes += 1;
+                let results = graph.search(&Filter {
+                    q: pair.id.to_lowercase(),
+                    ..Default::default()
+                });
+                assert!(results.iter().any(|item| item.id == *id));
+                for side in [&pair.registered, &pair.parallel] {
+                    if !topic.editions[side.index].diagnostic_questions.is_empty() {
+                        sides.insert((id, side.index));
+                    }
+                    let mut stale = topic.clone();
+                    stale.editions[side.index].grade = Some(0);
+                    assert!(source_pairs(&stale).is_empty());
+                }
+            }
+        }
+        assert_eq!((PAIRS.len(), codes, sides.len()), (70, 76, 145));
+    }
+}

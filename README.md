@@ -19,9 +19,15 @@ cargo run --release --locked -- serve knowhow.sqlite 8799
 
 打开 [本地学习页](http://127.0.0.1:8799/)。诊断记录保存在本机的 `knowhow.sqlite`。详见[运行与接口参考](docs/usage.md)。
 
-## 当前进度 · R801（开发版）
+## 当前进度 · R802（开发版）
 
 九科图谱收录 **27,434 个知识点**、**157,048 道诊断题**和 **57,670 条关联**，涵盖语文、数学、英语、物理、化学、生物、历史、地理和道德与法治。高中思想政治另有 154 个知识点、582 道诊断题。
+
+**R802 七科原件定位与书页对读**　[下载离线练习包](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R802/Knowhow-R802-handoff.zip) · [使用说明](handoff/R802/README.md) · [原件与另册](handoff/R802/sources.csv) · [题组](handoff/R797/review.csv) · [课标对应](handoff/R797/standards.csv)
+
+**图注写着左右，图片却上下排列，哪张拍于 2 月？** 解压后打开 `index.html`，搜索 `V053`。展开原登记下的活动，对照[加州报告图 4-3](https://www.waterboards.ca.gov/water_issues/programs/sgma/docs/tulare-lake/202403-tulare-lake-pbh-final-staff-report.pdf#page=184)和 [NASA 两期影像](handoff/R802/atlas.md)，用湖岸轮廓核日期。教师打开 `teacher.html` 查看解析。另可试试[北京空气质量的两个峰值](handoff/R802/air.md)和[两个下载地址能否算两份证据](handoff/R802/chemistry.md)。
+
+本地学习页也能按编号搜索。**76 组对读**覆盖 **70 个知识点、288 道已有题目**，其中理科 55 组。原登记和另册分别显示用书年级、来源和配题。本轮逐页核对了另册的 **70 个不同位置**，其中 69 处有页码、版号或幻灯片编号，1 处按古籍版心定位。原登记仍按网页、目录或数据记录查找，[原版页码待核清单](handoff/R792/remaining.csv)保留 111 处。
 
 **R801 高中生物原页选练**　[下载离线练习包](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R801/Knowhow-R801-handoff.zip) · [使用说明](handoff/R801/README.md) · [题组](handoff/R801/review.csv) · [教材原页](handoff/R801/folios.csv) · [逐页阅读](handoff/R801/spans.csv) · [课标对应](handoff/R801/standards.csv)
 
@@ -643,6 +649,7 @@ R686 为高中生物学 20 条、地理 15 条和地理图册 25 条记录新增
 
 ## 开发与交接
 
+- [R802 交接说明](handoff/R802/README.md) · [七科原件对读练习包](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R802/Knowhow-R802-handoff.zip) · [原件与另册定位](handoff/R802/sources.csv)
 - [R801 交接说明](handoff/R801/README.md) · [高中生物离线练习包](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R801/Knowhow-R801-handoff.zip) · [逐页阅读](handoff/R801/spans.csv) · [课标分页索引](handoff/R801/rule-pages.csv)
 - [R800 交接说明](handoff/R800/README.md) · [高中化学与地理离线练习包](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R800/Knowhow-R800-handoff.zip) · [同册选练](handoff/R800/routes.csv) · [化学印次核对](handoff/R800/printings.csv) · [地理读图](handoff/R800/geography.md)
 - [R799 交接说明](handoff/R799/README.md) · [高中物理离线练习包](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R799/Knowhow-R799-handoff.zip) · [同册选练](handoff/R799/routes.csv) · [站外资料](handoff/R799/outside.md)

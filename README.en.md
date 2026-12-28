@@ -19,9 +19,15 @@ cargo run --release --locked -- serve knowhow.sqlite 8799
 
 Open the [local learning interface](http://127.0.0.1:8799/). Sessions are stored locally in `knowhow.sqlite`. See the [API and setup guide in Chinese](docs/usage.md).
 
-## Current status · R801 (development)
+## Current status · R802 (development)
 
 The core graph contains **27,434 topics**, **157,048 diagnostic questions** and **57,670 links** across Chinese, mathematics, English, physics, chemistry, biology, history, geography and civics. The senior politics supplement adds 154 topics and 582 diagnostic questions.
+
+**R802 Compare original sources and textbook pages across seven subjects** · [Download the offline workbook](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R802/Knowhow-R802-handoff.zip) · [Guide](handoff/R802/README.md) · [Source index](handoff/R802/sources.csv) · [Question pairs](handoff/R797/review.csv) · [Standards](handoff/R797/standards.csv)
+
+**The caption says left and right, but the images are stacked. Which one was taken in February?** Unzip the workbook, open `index.html` and search for `V053`. Expand the activity and use the shoreline to match [Figure 4-3 in California’s report](https://www.waterboards.ca.gov/water_issues/programs/sgma/docs/tulare-lake/202403-tulare-lake-pbh-final-staff-report.pdf#page=184) to [NASA’s dated images](handoff/R802/atlas.md). Teachers can open `teacher.html` for explanations. Other activities compare [two air quality peaks in Beijing](handoff/R802/air.md) and [two downloads of the same checklist](handoff/R802/chemistry.md).
+
+The local app now accepts source codes in search. **76 comparisons** cover **70 topics and 288 existing questions**, including 55 science and technology comparisons. Each source has its own grade, link and practice entry where available. We checked **70 distinct locations** in the companion materials, using 69 printed page, newspaper or slide numbers and one traditional folio reference. Those numbers apply only to the companion works. [111 original references](handoff/R792/remaining.csv) still lack verified print locations.
 
 **R801 Biology by textbook page, Grades 10–12** · [Download the offline workbook](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R801/Knowhow-R801-handoff.zip) · [Guide](handoff/R801/README.md) · [Question pairs](handoff/R801/review.csv) · [Textbook pages](handoff/R801/folios.csv) · [Reading pages](handoff/R801/spans.csv) · [Standards](handoff/R801/standards.csv)
 
@@ -643,6 +649,7 @@ R686 added **60 topics and 120 questions** for 20 senior biology textbooks, 15 g
 
 ## Development and handoff
 
+- [R802 handoff](handoff/R802/README.md) · [Seven-subject comparison workbook](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R802/Knowhow-R802-handoff.zip) · [Source index](handoff/R802/sources.csv)
 - [R801 handoff](handoff/R801/README.md) · [Offline biology workbook](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R801/Knowhow-R801-handoff.zip) · [Reading pages](handoff/R801/spans.csv) · [Standards by page](handoff/R801/rule-pages.csv)
 - [R800 handoff](handoff/R800/README.md) · [Offline chemistry and geography workbook](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R800/Knowhow-R800-handoff.zip) · [Practice by volume](handoff/R800/routes.csv) · [Chemistry printings](handoff/R800/printings.csv) · [Reading geography figures](handoff/R800/geography.md)
 - [R799 handoff](handoff/R799/README.md) · [Offline physics workbook](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R799/Knowhow-R799-handoff.zip) · [Same-volume exercises](handoff/R799/routes.csv) · [Source comparison](handoff/R799/outside.md)

@@ -140,6 +140,24 @@ pub(crate) struct PracticeSelection {
     diagnostic_questions: Vec<String>,
 }
 
+#[derive(Deserialize)]
+#[serde(deny_unknown_fields)]
+pub(crate) struct ReadingSelection {
+    topic: String,
+    code: String,
+    side: ReadingSide,
+    index: usize,
+    reference: String,
+    diagnostic_questions: Vec<String>,
+}
+
+#[derive(Deserialize)]
+#[serde(rename_all = "lowercase")]
+enum ReadingSide {
+    Registered,
+    Parallel,
+}
+
 /// A section can refer to a public sample, reading platform or original exercise.
 /// It must never be presented as a fixed textbook page.
 #[derive(Clone, Copy, PartialEq, Eq)]
@@ -372,6 +390,45 @@ impl Session {
                 PracticeKind::Section => "未找到这一栏的配套题组，请刷新知识点后重新选栏",
             })?;
         let questions = page.diagnostic_questions.iter().cloned().collect();
+        Self::start_with_questions(
+            graph,
+            vec![topic.id.clone()],
+            budget,
+            question_seed,
+            BTreeMap::from([(topic.id.clone(), questions)]),
+            BTreeMap::new(),
+        )
+    }
+
+    // The original may be a web section or a contents page. Its questions
+    // never earn page eligibility from the book displayed alongside it.
+    pub(crate) fn start_at_reading(
+        graph: &Catalog,
+        choice: ReadingSelection,
+        budget: usize,
+        question_seed: Option<u64>,
+    ) -> Result<Self> {
+        let topic = graph
+            .topics
+            .get(&choice.topic)
+            .context("请选择有效的知识点")?;
+        let pair = crate::book_pages::source_pairs(topic)
+            .iter()
+            .find(|pair| pair.id == choice.code)
+            .context("未找到这一组对读材料")?;
+        let index = match choice.side {
+            ReadingSide::Registered => pair.registered.index,
+            ReadingSide::Parallel => pair.parallel.index,
+        };
+        let entry = &topic.editions[index];
+        ensure!(
+            choice.index == index
+                && entry.reference.as_ref() == Some(&choice.reference)
+                && entry.diagnostic_questions.len() == 2
+                && entry.diagnostic_questions == choice.diagnostic_questions,
+            "材料未配题或登记有变，请重新选择对读材料"
+        );
+        let questions = entry.diagnostic_questions.iter().cloned().collect();
         Self::start_with_questions(
             graph,
             vec![topic.id.clone()],

@@ -22,6 +22,7 @@ async fn main() -> Result<()> {
     let graph = Catalog::embedded()?;
     match args.as_slice() {
         [cmd] if cmd == "check" => {
+            crate::book_pages::check_pairs(&graph)?;
             let requirements = standards::check(&graph)?;
             let (early_topics, early_observations) = early_learning::check(&graph)?;
             let (arts_modules, arts_topics) = arts_standalone::check(&graph)?;

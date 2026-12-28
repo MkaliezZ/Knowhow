@@ -1,6 +1,7 @@
 use crate::catalog::{AnswerKey, Catalog, Filter};
 use crate::diagnosis::{
-    PracticeKind, PracticeSelection, Session, Submission, VisibleQuestion, practice_entries,
+    PracticeKind, PracticeSelection, ReadingSelection, Session, Submission, VisibleQuestion,
+    practice_entries,
 };
 use anyhow::{Context, Result, ensure};
 use axum::extract::{Path, Query, State};
@@ -1206,6 +1207,10 @@ async fn detail(State(app): State<App>, Path(id): Path<String>) -> Api {
         "sample_questions": samples, "practice_pages": indices(PracticeKind::Page),
         "practice_sections": indices(PracticeKind::Section),
     });
+    let pairs = crate::book_pages::source_pairs(topic);
+    if !pairs.is_empty() {
+        data["source_pairs"] = json!(pairs);
+    }
     if topic.subject == "科学" {
         // A platform image number alone is not a reliable PDF page identifier.
         let pages: BTreeMap<_, _> = topic
@@ -1365,6 +1370,7 @@ struct Start {
     scope: Option<Filter>,
     page: Option<PracticeSelection>,
     section: Option<PracticeSelection>,
+    reading: Option<ReadingSelection>,
     budget: Option<usize>,
 }
 
@@ -1372,20 +1378,31 @@ async fn start(State(app): State<App>, Path(learner): Path<Uuid>, Json(input): J
     let id = Uuid::new_v4();
     let budget = input.budget.unwrap_or(16);
     let seed = Some(id.as_u128() as u64);
-    let session = match (input.topic, input.scope, input.page, input.section) {
-        (Some(topic), None, None, None) => Session::start(&app.graph, vec![topic], budget, seed),
-        (None, Some(scope), None, None) => {
+    let session = match (
+        input.topic,
+        input.scope,
+        input.page,
+        input.section,
+        input.reading,
+    ) {
+        (Some(topic), None, None, None, None) => {
+            Session::start(&app.graph, vec![topic], budget, seed)
+        }
+        (None, Some(scope), None, None, None) => {
             Session::start_in_scope(&app.graph, &scope, budget, seed)
         }
-        (None, None, Some(page), None) => {
+        (None, None, Some(page), None, None) => {
             Session::start_at_entry(&app.graph, page, PracticeKind::Page, budget, seed)
         }
-        (None, None, None, Some(section)) => {
+        (None, None, None, Some(section), None) => {
             Session::start_at_entry(&app.graph, section, PracticeKind::Section, budget, seed)
+        }
+        (None, None, None, None, Some(reading)) => {
+            Session::start_at_reading(&app.graph, reading, budget, seed)
         }
         _ => {
             return Err(ApiError::invalid(
-                "请选择单个知识点、一页教材、一个栏目或一个筛选范围",
+                "请选择单个知识点、一页教材、一个栏目、一份对读材料或一个筛选范围",
             ));
         }
     }

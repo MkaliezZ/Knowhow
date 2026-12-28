@@ -93,7 +93,7 @@ pub struct Observation {
     pub support: String,
 }
 
-#[derive(Clone, Deserialize, Serialize)]
+#[derive(Clone, Deserialize, Serialize, PartialEq)]
 pub struct Edition {
     pub name: String,
     pub volume: String,
@@ -1380,6 +1380,11 @@ impl Catalog {
                         self.search_terms[&node.id]
                             .iter()
                             .any(|term| term.contains(word))
+                            || (word.len() == 4
+                                && word.starts_with('v')
+                                && crate::book_pages::source_pairs(node)
+                                    .iter()
+                                    .any(|p| p.id.eq_ignore_ascii_case(word)))
                     })
             })
             .collect();

@@ -1,0 +1,101 @@
+[
+  {
+    "id": "V051",
+    "topic": "geography.drought-meteorological-agricultural-hydrological-lags",
+    "grade": 12,
+    "reference": "https://www.drought.gov/what-is-drought/drought-basics#types-of-drought",
+    "questions": [
+      "geography.drought-meteorological-agricultural-hydrological-lags.r227-drought-basic",
+      "geography.drought-meteorological-agricultural-hydrological-lags.r227-drought-transfer"
+    ],
+    "section": "高中选修3 · 自然灾害与防治 · 3.3",
+    "checked": "2026-12-28",
+    "printed": null,
+    "pdf": null,
+    "counts_as_original_page": false,
+    "level": "有印刷页的署名改写表",
+    "title": "干旱分类表能确定先后次序吗？",
+    "limit": "脚注84指向原站，五类次序一致。报告给各行加上 Occurs，气象类 an 改为 the，社会经济类 is 改为 are。原表和改写表都没有给出各类干旱的发生时间。",
+    "sources": [
+      {
+        "url": "https://www.drought.gov/what-is-drought/drought-basics#types-of-drought",
+        "file": "atlas/drought.html",
+        "sha256": "30dbd7f2b72d73989106f53d13768cb8344e76f449a76afc0619b33405521ec6",
+        "printed": null,
+        "pdf": null,
+        "locator": "Drought Basics · Types of Drought 五类说明"
+      },
+      {
+        "url": "https://onondaga.gov/planning/wp-content/uploads/sites/260/2026/05/Onondaga-County-HMP-Volume-1_new.pdf",
+        "file": "atlas/drought.pdf",
+        "sha256": "845a12fb723f7020c067554e97ff5615cbde41d52b386575faad282b4d91c690",
+        "printed": "4-17",
+        "pdf": 99,
+        "locator": "纽约州奥农达加县 2025 Hazard Mitigation Plan，第 1 卷第 4 章 4.6.1.1，表 4-22 和脚注 84。页脚 4-17 为章内页号。",
+        "pages": 417
+      }
+    ]
+  },
+  {
+    "id": "V053",
+    "topic": "geography.tulare-lake-landsat-date-match-and-flood-interpretation",
+    "grade": 12,
+    "reference": "https://science.nasa.gov/earth/earth-observatory/tulare-lake-grows-151284/",
+    "questions": [
+      "geography.tulare-lake-landsat-date-match-and-flood-interpretation.q1",
+      "geography.tulare-lake-landsat-date-match-and-flood-interpretation.q3"
+    ],
+    "section": "高中选修8 · 地理信息技术应用 · 8.8",
+    "checked": "2026-12-28",
+    "printed": null,
+    "pdf": null,
+    "counts_as_original_page": false,
+    "level": "无印刷页的同图重排",
+    "title": "图注写左右，版面却是上下，怎样定日期？",
+    "limit": "报告署名 NASA Earth Observatory。图 4-3 将原稿的左右双图改成上下排列，图注仍写左右。以同景地标和颜色分布核对日期，卫星和仪器名称须回原稿核对，不能从图中直接读出水深。",
+    "sources": [
+      {
+        "url": "https://science.nasa.gov/earth/earth-observatory/tulare-lake-grows-151284/",
+        "file": "atlas/tulare.html",
+        "sha256": "a172167e2a5814e69ce031002621b677020ccb98daa7c3db0340e03bb3d5edc6",
+        "printed": null,
+        "pdf": null,
+        "locator": "Tulare Lake Grows 首组双图和 Landsat 说明。NASA Earth Observatory，Emily Cassidy 撰文，Lauren Dauphin 制图，数据来自 USGS。"
+      },
+      {
+        "url": "https://www.waterboards.ca.gov/water_issues/programs/sgma/docs/tulare-lake/202403-tulare-lake-pbh-final-staff-report.pdf",
+        "file": "atlas/tulare.pdf",
+        "sha256": "4b1c44aeb8c632cde7e310473aefccbed856d2f88bcf3407be61b092e8e59d79",
+        "printed": null,
+        "pdf": 184,
+        "locator": "加州水资源控制委员会，Tulare Lake Subbasin Probationary Hearing Final Staff Report，2024 年 3 月，图 4-3。图页页脚有报告名称与月份，未印页号。",
+        "pages": 196
+      },
+      {
+        "url": "https://assets.science.nasa.gov/content/dam/science/esd/eo/images/imagerecords/151000/151284/tulare653_oli2_2023032_lrg.jpg",
+        "file": "atlas/tulare653_oli2_2023032.jpg",
+        "sha256": "c4e0ad39316ce99e4365fa84592dc54ffeeddad498500d0f220ba46aedb749c7",
+        "printed": null,
+        "pdf": null,
+        "locator": "首组左图。2023-02-01，Landsat 9 · OLI-2。",
+        "position": "上",
+        "date": "2023-02-01",
+        "platform": "LANDSAT_9",
+        "instrument": "OLI-2"
+      },
+      {
+        "url": "https://assets.science.nasa.gov/content/dam/science/esd/eo/images/imagerecords/151000/151284/tulare653_oli_2023120_lrg.jpg",
+        "file": "atlas/tulare653_oli_2023120.jpg",
+        "sha256": "7b6deafc287a249b7d3f47409c26cdac91354a833c6b930868c2ee63025838b1",
+        "printed": null,
+        "pdf": null,
+        "locator": "首组右图。2023-04-30，Landsat 8 · OLI。",
+        "position": "下",
+        "date": "2023-04-30",
+        "platform": "LANDSAT_8",
+        "instrument": "OLI"
+      }
+    ],
+    "comparison": "将报告中按上下坐标排列的两幅 660×596 内嵌图，与 NASA 两幅 1741×1572 原图各自缩放到 72×65。按 RGB 各通道逐像素求绝对差后整体取平均，同期小于 2，异期大于 30。用于识别重新排版的图像，不表示文件相同。"
+  }
+]
