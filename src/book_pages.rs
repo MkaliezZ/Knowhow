@@ -94,9 +94,21 @@ pub(crate) fn lookup(topic: &Topic, entry: &Edition) -> Option<&'static Page> {
         serde_json::from_str(include_str!("../content/textbooks/chemistry-pages.json"))
             .expect("读取初中化学原页索引失败")
     });
+    static SENIOR_CHEMISTRY: LazyLock<Index> = LazyLock::new(|| {
+        serde_json::from_str(include_str!(
+            "../content/textbooks/chemistry-senior-pages.json"
+        ))
+        .expect("读取高中化学原页索引失败")
+    });
     static GEOGRAPHY: LazyLock<Index> = LazyLock::new(|| {
         serde_json::from_str(include_str!("../content/textbooks/geography-pages.json"))
             .expect("读取初中地理原页索引失败")
+    });
+    static SENIOR_GEOGRAPHY: LazyLock<Index> = LazyLock::new(|| {
+        serde_json::from_str(include_str!(
+            "../content/textbooks/geography-senior-pages.json"
+        ))
+        .expect("读取高中地理原页索引失败")
     });
     static BIOLOGY: LazyLock<Index> = LazyLock::new(|| {
         serde_json::from_str(include_str!("../content/textbooks/biology-pages.json"))
@@ -112,8 +124,10 @@ pub(crate) fn lookup(topic: &Topic, entry: &Edition) -> Option<&'static Page> {
         },
         ("物理", 10..=12) => SENIOR_PHYSICS.get(reference),
         ("化学", 8 | 9) => CHEMISTRY.get(reference),
+        ("化学", 10..=12) => SENIOR_CHEMISTRY.get(reference),
         // Includes the shared curriculum and grade 6 of the five-four system.
         ("地理", 6..=8) => GEOGRAPHY.get(reference),
+        ("地理", 10..=12) => SENIOR_GEOGRAPHY.get(reference),
         ("生物", 6..=8) => BIOLOGY.get(reference),
         ("科学", 1..=9) if SHARED.get(&topic.id)?.contains(reference) => {
             CORE.science.get(reference)

@@ -194,7 +194,10 @@ function passageLinks(parent, passage) {
   for (const page of passage.supplements) append('补读', page);
 }
 
-function physicsFolio(page) {
+const seniorBooks = new Set(['物理', '化学', '地理']);
+
+function bookFolio(page) {
+  if (page.printed === 0 && page.note?.startsWith('卷末独立图版')) return '卷末独立图版 · 元素周期表';
   if (page.note?.startsWith('绪论单独编页')) return '绪论第 ' + page.printed + ' 页';
   if (page.note?.startsWith('目录列第 1 页，页脚实印 3')) return '目录第 1 页 · 实印 3';
   return '第 ' + page.printed + ' 页';
@@ -208,8 +211,8 @@ function physicsReading(parent, entry, page, inPicker = false) {
     : (page.pdf ? '正文印刷' : '书影');
   const map = page.note?.match(/^(附图 [12]) 未印页码/);
   const folio = map ? map[1] + ' · 册内序号 ' + page.printed
-    : (/^(绪论单独编页|目录列第 1 页，页脚实印 3)/.test(page.note) ? '' : label) + physicsFolio(page);
-  const number = element('strong', page.printed === 0
+    : (page.printed === 0 || /^(绪论单独编页|目录列第 1 页，页脚实印 3)/.test(page.note) ? '' : label) + bookFolio(page);
+  const number = element('strong', page.printed === 0 && !page.note?.startsWith('卷末独立图版')
     ? '目录后导问 · PDF第' + page.pdf + '页'
     : folio + (page.pdf ? ' · 整册 PDF 第 ' + page.pdf + ' 页' : ''));
   const addLink = (url, content) => {
@@ -248,7 +251,7 @@ function matchesUnit(scope, topic, entry) {
 
 // A section opener may refer to several exercises on later pages. Select the
 // actual exercise registration so a read-only reference can never start a test.
-function physicsExercises(parent, topic, reading, indices, pages) {
+function seniorExercises(parent, topic, reading, indices, pages) {
   const grade = reading.grade ?? topic.grade;
   if (grade < 10 || reading.diagnostic_questions?.length) return;
   const scope = filterValues();
@@ -262,7 +265,7 @@ function physicsExercises(parent, topic, reading, indices, pages) {
     const key = JSON.stringify([entry.reference, [...entry.diagnostic_questions].sort()]);
     if (seen.has(key)) continue;
     seen.add(key);
-    choices.push({ entry, page: physicsFolio(pages[index]) });
+    choices.push({ entry, page: bookFolio(pages[index]) });
   }
   choices.forEach(({entry, page}, i) => {
     const caption = choices.length === 1 ? '同册练习' : '同册练习 ' + (i + 1);
@@ -287,7 +290,7 @@ function pagePicker(topic, indices, kind, pick, sciencePages, curriculum = false
     if ((it || secondary) && !matchesUnit(scope, topic, entry)) continue;
     const year = entry.grade ?? topic.grade;
     const [low, high] = entry.grade_range ?? [year, year];
-    for (let grade = low; grade <= Math.min(it || topic.subject === '物理' ? 12 : 9, high); grade++) {
+    for (let grade = low; grade <= Math.min(it || seniorBooks.has(topic.subject) ? 12 : 9, high); grade++) {
       const band = entry.band ?? (grade <= 6 ? '小学' : grade <= 9 ? '初中' : '高中');
       if (!matchesBook(scope, entry, grade, band)) continue;
       const label = [grade + ' 年级', band, entry.name, entry.volume].join(' · ');
@@ -453,7 +456,7 @@ async function select(id, updateHash = true, pick = null) {
       if (pdf && link !== pdf) location.append(' · ', pdf);
       if (itPage) itReading(location, edition, itPage);
       if (reading) physicsReading(location, edition, reading);
-      if (reading && topic.subject === '物理') physicsExercises(location, topic, edition, textbooks, bookPages);
+      if (reading && seniorBooks.has(topic.subject)) seniorExercises(location, topic, edition, textbooks, bookPages);
       const passage = result.reading_pages?.[index];
       if (passage) passageLinks(location, passage);
       if (edition.reader) {

@@ -19,9 +19,17 @@ cargo run --release --locked -- serve knowhow.sqlite 8799
 
 Open the [local learning interface](http://127.0.0.1:8799/). Sessions are stored locally in `knowhow.sqlite`. See the [API and setup guide in Chinese](docs/usage.md).
 
-## Current status · R799 (development)
+## Current status · R800 (development)
 
 The core graph contains **27,434 topics**, **157,048 diagnostic questions** and **57,670 links** across Chinese, mathematics, English, physics, chemistry, biology, history, geography and civics. The senior politics supplement adds 154 topics and 582 diagnostic questions.
+
+**R800 Chemistry and geography by textbook page, Grades 10–12** · [Download the offline workbook](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R800/Knowhow-R800-handoff.zip) · [Guide](handoff/R800/README.md) · [Practice sets](handoff/R800/review.csv) · [Chemistry pages](handoff/R800/folios.csv) · [Geography pages](handoff/R800/geo-folios.csv) · [Curriculum alignment](handoff/R800/standards.csv)
+
+**If both reference lines have shifted to the right, how should you compare wavelengths?** Unzip the workbook, open `index.html` and search for `C0599`. The scan of page 11 in PEP’s second selective compulsory chemistry volume omits the spectrum’s background colors. Open [PDF page 14](https://jks-ai.bdfz.net/pdf/b82cefe7-d631-4bde-baf9-352ca033cba4#page=14) and use the two reference lines to check the scale before comparing absorption lines. For geography, search for `G0033` and find the missing color bands and labels in the [geologic time scale](https://jks-ai.bdfz.net/pdf/e2c5fb9c-9a73-4f1a-8fb5-10b1299c7f5c#page=21). Teachers can open `teacher.html` for answers and explanations.
+
+We checked **2,041 pages** in [19 chemistry textbooks](handoff/R800/books.csv) and [50 geography textbooks and atlases](handoff/R800/geo-books.csv). Printed numbers are visible on 1,963 pages. We located 73 more using contents or adjacent pages and kept five end-of-book tables unnumbered. **2,208 practice sets** cover **1,707 topics and 4,371 existing questions**. Of the [680 reading entries](handoff/R800/routes.csv), 667 link to exercises for the same grade in the same volume. The other 13 remain available for reading only.
+
+The [source register](handoff/R800/recheck.csv) lists working links and [passage locators](handoff/R800/recheck.md) for 55 outstanding science entries. Printed page numbers for those editions remain unverified.
 
 **R799 Physics by textbook page, Grades 10–12** · [Download the offline workbook](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R799/Knowhow-R799-handoff.zip) · [Guide](handoff/R799/README.md) · [Practice sets](handoff/R799/review.csv) · [Page checks](handoff/R799/folios.csv) · [Curriculum alignment](handoff/R799/standards.csv)
 
@@ -627,6 +635,7 @@ R686 added **60 topics and 120 questions** for 20 senior biology textbooks, 15 g
 
 ## Development and handoff
 
+- [R800 handoff](handoff/R800/README.md) · [Offline chemistry and geography workbook](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R800/Knowhow-R800-handoff.zip) · [Practice by volume](handoff/R800/routes.csv) · [Chemistry printings](handoff/R800/printings.csv) · [Reading geography figures](handoff/R800/geography.md)
 - [R799 handoff](handoff/R799/README.md) · [Offline physics workbook](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R799/Knowhow-R799-handoff.zip) · [Same-volume exercises](handoff/R799/routes.csv) · [Source comparison](handoff/R799/outside.md)
 - [R798 handoff](handoff/R798/README.md) · [Offline biology workbook](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R798/Knowhow-R798-handoff.zip) · [Page checks](handoff/R798/folios.csv) · [Physics and science readings](handoff/R798/legacy.md)
 - [R797 handoff](handoff/R797/README.md) · [Offline workbook for seven subjects](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R797/Knowhow-R797-handoff.zip) · [Source checks](handoff/R797/proof.json) · [Curriculum alignment](handoff/R797/standards.csv)

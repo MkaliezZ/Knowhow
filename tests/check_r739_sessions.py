@@ -31,18 +31,27 @@ CORE_SCIENCE = {
 }
 
 
-@lru_cache(maxsize=1)
-def senior_physics_pages():
-    return read(ROOT / 'content/textbooks/physics-senior-pages.json')
+@lru_cache(maxsize=3)
+def senior_book_pages(subject):
+    stem = {'物理': 'physics', '化学': 'chemistry', '地理': 'geography'}[subject]
+    return read(ROOT / 'content/textbooks' / f'{stem}-senior-pages.json')
 
 
-def senior_physics_readings(topic):
+def senior_book_readings(topic):
     """Append only verified senior books when replaying junior entry checks."""
-    if topic['subject'] != '物理':
+    if topic['subject'] not in ('物理', '化学', '地理'):
         return {}
     return {str(i): page for i, e in enumerate(topic['editions'])
             if 10 <= e.get('grade', topic['grade']) <= 12
-            and (page := senior_physics_pages().get(e.get('reference'))) is not None}
+            and (page := senior_book_pages(topic['subject']).get(e.get('reference'))) is not None}
+
+
+def senior_physics_pages():
+    return senior_book_pages('物理')
+
+
+def senior_physics_readings(topic):
+    return senior_book_readings(topic) if topic['subject'] == '物理' else {}
 
 
 def exact_science_page(topic, index):
@@ -50,8 +59,11 @@ def exact_science_page(topic, index):
     if topic['subject'] not in ('科学', '信息科技', '物理', '化学', '地理', '生物'):
         return False
     entry = topic['editions'][index]
-    if (topic['subject'] in ('物理', '化学') and entry.get('grade', topic['grade']) not in (8, 9)
-            and str(index) not in senior_physics_readings(topic)):
+    grade = entry.get('grade', topic['grade'])
+    if topic['subject'] in ('物理', '化学', '地理') and grade >= 10:
+        return bool(str(index) in senior_book_readings(topic) and entry.get('unit')
+                    and entry.get('chapter') and has_page(entry) and entry.get('diagnostic_questions'))
+    if topic['subject'] in ('物理', '化学') and grade not in (8, 9):
         return False
     pages = {'地理': GEOGRAPHY_PAGES, '生物': BIOLOGY_PAGES}.get(topic['subject'])
     if pages is not None and (entry.get('grade', topic['grade']) not in (6, 7, 8)

@@ -12,7 +12,7 @@ from check_r727_sessions import selection
 from check_r728_sessions import submit
 from check_r729_sessions import check_entry, reject
 from check_r731_sessions import saved
-from check_r739_sessions import reject_answer
+from check_r739_sessions import reject_answer, senior_book_readings
 from check_r793_sessions import verify_item
 from page_reference import has_page
 
@@ -77,7 +77,8 @@ def records():
 def verify_topic(api, base, topic, indices, pages):
     key = topic['id']
     detail = api('topics/' + key)
-    expected = {}
+    expected = senior_book_readings(topic)
+    active = set(indices) | {int(i) for i in expected if topic['editions'][int(i)].get('diagnostic_questions')}
     sample = topic['editions'][next(iter(indices))]['diagnostic_questions']
     for i, e in enumerate(topic['editions']):
         grade = e.get('grade', topic['grade'])
@@ -88,12 +89,13 @@ def verify_topic(api, base, topic, indices, pages):
         # Neither a reading-only source nor a senior book can borrow a junior pair.
         code = f'{key}/{i}'
         choice = selection(key, grade, dict(e, diagnostic_questions=e.get('diagnostic_questions', [])))
-        reject(api, base, code, page=choice)
+        if i not in active:
+            reject(api, base, code, page=choice)
         if not choice['diagnostic_questions']:
             reject(api, base, code, page=dict(choice, diagnostic_questions=sample))
         if grade > 9:
             reject(api, base, code, page=dict(choice, grade=7))
-    if (detail.get('geography_pages') != expected or detail['practice_pages'] != list(indices)
+    if (detail.get('geography_pages') != expected or detail['practice_pages'] != sorted(active)
             or detail['practice_sections'] or any(field in detail for field in (
                 'it_pages', 'primary_pages', 'science_pages', 'physics_pages', 'chemistry_pages'))
             or any(detail['topic'][k] != topic[k] for k in ('id', 'grade', 'subject', 'editions'))):

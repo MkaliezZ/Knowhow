@@ -12,7 +12,7 @@ from check_r727_sessions import selection
 from check_r728_sessions import submit
 from check_r729_sessions import check_entry, reject
 from check_r731_sessions import saved
-from check_r739_sessions import reject_answer, senior_physics_readings
+from check_r739_sessions import reject_answer, senior_book_readings
 from check_r793_sessions import verify_item
 from page_reference import has_page
 
@@ -107,7 +107,7 @@ def reject_shared_aliases(api, base):
 def verify_topic(api, base, t, indices, expected):
     key, subject = t['id'], t['subject']
     detail = api('topics/' + key)
-    senior = senior_physics_readings(t)
+    senior = senior_book_readings(t)
     expected = {**expected, **senior}
     active = set(indices) | {int(i) for i in senior if t['editions'][int(i)].get('diagnostic_questions')}
     if (detail.get(FIELDS[subject], {}) != expected
