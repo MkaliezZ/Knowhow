@@ -7,6 +7,7 @@ from check_r689_sessions import serve
 from check_r692_sessions import ROOT, read
 from check_r727_sessions import selection
 from check_r729_sessions import reject
+from check_r739_sessions import senior_physics_readings
 
 
 def records():
@@ -56,13 +57,15 @@ def run(executable):
                 continue
             fields = ('scope', 'printed', 'pdf', 'url', 'note', 'supplements')
             expected = {str(i): {f: row[f] for f in fields} for i, row in groups[key].items()}
+            senior = senior_physics_readings(topic)
             active = [i for i, e in enumerate(topic['editions']) if e.get('diagnostic_questions')
-                      and e['reference'] in core[key.split('.')[0]]]
+                      and (e['reference'] in core[key.split('.')[0]] or str(i) in senior)]
             if (detail.get('reading_pages') != expected or detail['practice_pages'] != active
                     or detail['practice_sections'] or detail['topic']['editions'] != topic['editions']):
                 raise ValueError(f'{key}: public links or practice changed')
             for i, row in groups[key].items():
-                if i in active or row['practice']['index'] not in active:
+                if (i in active or row['practice']['index'] not in active
+                        or str(row['practice']['index']) in senior):
                     raise ValueError(f'{key}/{i}: reading and exercise conflated')
                 old = row['previous']
                 entry = dict(old, unit=old.get('unit', row['unit']), chapter=old.get('chapter', row['chapter']),

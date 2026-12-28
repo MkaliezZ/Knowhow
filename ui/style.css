@@ -85,7 +85,7 @@ summary { cursor: pointer; padding: 9px 0; font-weight: 650; }
 .detail .lesson-title { font-size: clamp(1.45rem, 3vw, 2rem); margin: 8px 0 12px; }
 .source { font-size: .86rem; color: var(--quiet); }
 .it-note { display: block; margin-top: .28rem; color: var(--ink); }
-.source-copy { padding: 2px 7px; font-size: inherit; }
+.source-copy, .source-practice { padding: 2px 7px; font-size: inherit; }
 #notice { background: #fce9d6; color: #5e340c; padding: 10px 14px; border-radius: 6px; margin-top: 18px; }
 #graph-area { border-top: 1px solid var(--border); margin-top: 24px; padding-top: 18px; }
 .graph-title, .graph-controls { display: flex; align-items: center; gap: 7px; flex-wrap: wrap; }

@@ -1,0 +1,59 @@
+{
+  "topic": "physics.interpret-x-ray-projection-contrast-as-transmitted-intensity-through-overlapping-materials",
+  "index": 2,
+  "original": {
+    "file": "other/ct.html",
+    "url": "https://www.nibib.nih.gov/science-education/science-topics/computed-tomography-ct",
+    "sha256": "9a95bf660ff73f2605746f4834ab828d7e28028514104a671fb39af77b19e475"
+  },
+  "bundle": {
+    "file": "other/ctbund.zip",
+    "url": "https://www.nibib.nih.gov/sites/default/files/2020-09/Science_Topics_Fact_Sheets.zip",
+    "sha256": "0a415b55628c3605395ddfec51754063c7966f5add6ef0e1ef57a9973103f4ba"
+  },
+  "member": "Fact-Sheet-CT-July-2025.pdf",
+  "document": {
+    "file": "other/ct25.pdf",
+    "sha256": "e36820c09934c9e53e1822e0238df131555b289ef572710437c87fa3fe864417",
+    "title": "Computed Tomography",
+    "date": "July 2025",
+    "printed": null,
+    "pdf": 1
+  },
+  "prior": {
+    "file": "external/4.pdf",
+    "url": "https://www.nibib.nih.gov/sites/default/files/2022-04/Fact-Sheet-Computed-Tomography.pdf",
+    "sha256": "be2be9694d00c5a5ce628f72dcf8e6cf7cdf0639d0d2464272dc2318ad84d037",
+    "date": "Dec. 2019",
+    "printed": null,
+    "pdf": 1,
+    "indexes": [
+      5,
+      6,
+      7
+    ],
+    "reader": "https://www.nibib.nih.gov/sites/default/files/2022-04/Fact-Sheet-Computed-Tomography.pdf#page=1"
+  },
+  "method": "网页去标签并解码 HTML 实体。对网页正文及两册 PDF 首页提取文字作 NFKC、小写、仅取英文字母 a-z 归一，用 2025 年 7 月简报首尾锚点（均含）截取两处，验证为原网页连续子串，计算 UTF-8 SHA-256。",
+  "comparisons": [
+    {
+      "heading": "How does CT work?",
+      "start": "unlikeaconventional",
+      "end": "transmittedtoacomputer",
+      "letters": 470,
+      "sha256": "db90c1cb9fa2eaa8e42ba356862bbf478d740e3ea0955f3bc41d66f133aff459",
+      "matches_web": true,
+      "matches_2019": true
+    },
+    {
+      "heading": "What is a CT contrast agent?",
+      "start": "aswithallxrays",
+      "end": "difficulttosee",
+      "letters": 152,
+      "sha256": "50f025b06e4cb8873569f7967d010023ee28da2f3ab2388d611a31d9e566e0e7",
+      "matches_web": true,
+      "matches_2019": false
+    }
+  ],
+  "scope": "以题头年月区分简报版本。对读只核射线采集与材料衰减两处，整篇是否相同未作认定。官网无页码，两份简报的文件第 1 页均未印页码。"
+}

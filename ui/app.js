@@ -194,6 +194,12 @@ function passageLinks(parent, passage) {
   for (const page of passage.supplements) append('补读', page);
 }
 
+function physicsFolio(page) {
+  if (page.note?.startsWith('绪论单独编页')) return '绪论第 ' + page.printed + ' 页';
+  if (page.note?.startsWith('目录列第 1 页，页脚实印 3')) return '目录第 1 页 · 实印 3';
+  return '第 ' + page.printed + ' 页';
+}
+
 function physicsReading(parent, entry, page, inPicker = false) {
   if (!page) return;
   if (page.note) parent.append(element('span', page.note, 'it-note'));
@@ -201,7 +207,8 @@ function physicsReading(parent, entry, page, inPicker = false) {
     ? (page.note.includes('目录') ? '目录与邻页定位' : '相邻定位')
     : (page.pdf ? '正文印刷' : '书影');
   const map = page.note?.match(/^(附图 [12]) 未印页码/);
-  const folio = map ? map[1] + ' · 册内序号 ' + page.printed : label + '第 ' + page.printed + ' 页';
+  const folio = map ? map[1] + ' · 册内序号 ' + page.printed
+    : (/^(绪论单独编页|目录列第 1 页，页脚实印 3)/.test(page.note) ? '' : label) + physicsFolio(page);
   const number = element('strong', page.printed === 0
     ? '目录后导问 · PDF第' + page.pdf + '页'
     : folio + (page.pdf ? ' · 整册 PDF 第 ' + page.pdf + ' 页' : ''));
@@ -229,6 +236,45 @@ function physicsReading(parent, entry, page, inPicker = false) {
   }
 }
 
+function matchesBook(scope, entry, grade, band) {
+  return (!scope.grade || Number(scope.grade) === grade) && (!scope.band || scope.band === band)
+    && (!scope.edition || scope.edition === entry.name) && (!scope.volume || scope.volume === entry.volume);
+}
+
+function matchesUnit(scope, topic, entry) {
+  return !(scope.edition || scope.volume) || !scope.unit
+    || scope.unit === (entry.unit || topic.unit) || scope.unit === entry.chapter;
+}
+
+// A section opener may refer to several exercises on later pages. Select the
+// actual exercise registration so a read-only reference can never start a test.
+function physicsExercises(parent, topic, reading, indices, pages) {
+  const grade = reading.grade ?? topic.grade;
+  if (grade < 10 || reading.diagnostic_questions?.length) return;
+  const scope = filterValues();
+  const seen = new Set();
+  const choices = [];
+  for (const index of indices) {
+    const entry = topic.editions[index];
+    if ((entry.grade ?? topic.grade) !== grade || entry.name !== reading.name
+        || entry.volume !== reading.volume || !pages[index]) continue;
+    if (!matchesBook(scope, entry, grade, entry.band ?? '高中') || !matchesUnit(scope, topic, entry)) continue;
+    const key = JSON.stringify([entry.reference, [...entry.diagnostic_questions].sort()]);
+    if (seen.has(key)) continue;
+    seen.add(key);
+    choices.push({ entry, page: physicsFolio(pages[index]) });
+  }
+  choices.forEach(({entry, page}, i) => {
+    const caption = choices.length === 1 ? '同册练习' : '同册练习 ' + (i + 1);
+    const open = button(caption + ' · ' + page, async () => {
+      await select(topic.id, true, practiceKey('page', entry, grade));
+      byId('detail').querySelector('.page-picker button.primary')?.focus();
+    }, 'source-practice');
+    open.title = entry.location;
+    parent.append(' ', open);
+  });
+}
+
 function pagePicker(topic, indices, kind, pick, sciencePages, curriculum = false, bookPages) {
   const fixed = kind === 'page';
   const it = topic.subject === '信息科技';
@@ -238,14 +284,12 @@ function pagePicker(topic, indices, kind, pick, sciencePages, curriculum = false
   const groups = new Map();
   for (const index of indices) {
     const entry = topic.editions[index];
-    if ((it || secondary) && (scope.edition || scope.volume) && scope.unit
-      && scope.unit !== (entry.unit || topic.unit) && scope.unit !== entry.chapter) continue;
+    if ((it || secondary) && !matchesUnit(scope, topic, entry)) continue;
     const year = entry.grade ?? topic.grade;
     const [low, high] = entry.grade_range ?? [year, year];
-    for (let grade = low; grade <= Math.min(it ? 12 : 9, high); grade++) {
+    for (let grade = low; grade <= Math.min(it || topic.subject === '物理' ? 12 : 9, high); grade++) {
       const band = entry.band ?? (grade <= 6 ? '小学' : grade <= 9 ? '初中' : '高中');
-      if ((scope.grade && Number(scope.grade) !== grade) || (scope.band && scope.band !== band)
-        || (scope.edition && scope.edition !== entry.name) || (scope.volume && scope.volume !== entry.volume)) continue;
+      if (!matchesBook(scope, entry, grade, band)) continue;
       const label = [grade + ' 年级', band, entry.name, entry.volume].join(' · ');
       if (!groups.has(label)) groups.set(label, []);
       const rows = groups.get(label);
@@ -409,6 +453,7 @@ async function select(id, updateHash = true, pick = null) {
       if (pdf && link !== pdf) location.append(' · ', pdf);
       if (itPage) itReading(location, edition, itPage);
       if (reading) physicsReading(location, edition, reading);
+      if (reading && topic.subject === '物理') physicsExercises(location, topic, edition, textbooks, bookPages);
       const passage = result.reading_pages?.[index];
       if (passage) passageLinks(location, passage);
       if (edition.reader) {

@@ -13,7 +13,7 @@ from check_r727_sessions import selection
 from check_r728_sessions import submit
 from check_r729_sessions import check_entry, reject
 from check_r731_sessions import saved
-from check_r739_sessions import reject_answer
+from check_r739_sessions import reject_answer, senior_physics_readings
 from check_r793_sessions import verify_item
 from page_reference import has_page
 
@@ -59,21 +59,25 @@ def verify_topic(api, base, topic, indices, pages):
     key = topic['id']
     detail = api('topics/' + key)
     public = detail['topic']
-    expected = {}
+    expected = senior_physics_readings(topic)
+    active = set(indices)
     for i, e in enumerate(topic['editions']):
         grade = e.get('grade', topic['grade'])
         if grade in (8, 9):
             expected[str(i)] = pages[e['reference']]
         if i in indices:
             continue
-        # Include unpaired sources and senior textbooks of these same topics.
+        # Senior selectors on a shared topic still cannot be used with a junior grade.
         other = dict(e, unit=e.get('unit', ''), chapter=e.get('chapter', ''),
                      diagnostic_questions=e.get('diagnostic_questions', []))
         choice = selection(key, grade, other)
-        reject(api, base, f'{key}/{i}', page=choice)
+        if grade > 9 and str(i) in expected and choice['diagnostic_questions']:
+            active.add(i)
+        else:
+            reject(api, base, f'{key}/{i}', page=choice)
         if grade > 9 and choice['diagnostic_questions']:
             reject(api, base, f'{key}/{i}', page=dict(choice, grade=9))
-    if (detail.get('physics_pages') != expected or detail['practice_pages'] != list(indices)
+    if (detail.get('physics_pages') != expected or detail['practice_pages'] != sorted(active)
             or detail['practice_sections'] or 'it_pages' in detail or 'science_pages' in detail
             or any(public[k] != topic[k] for k in ('id', 'grade', 'subject', 'editions'))):
         raise ValueError(f'{key}: incorrect page map, public placements or selectors')

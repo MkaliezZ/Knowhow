@@ -84,6 +84,12 @@ pub(crate) fn lookup(topic: &Topic, entry: &Edition) -> Option<&'static Page> {
         serde_json::from_str(include_str!("../content/textbooks/physics-pages.json"))
             .expect("读取初中物理原页索引失败")
     });
+    static SENIOR_PHYSICS: LazyLock<Index> = LazyLock::new(|| {
+        serde_json::from_str(include_str!(
+            "../content/textbooks/physics-senior-pages.json"
+        ))
+        .expect("读取高中物理原页索引失败")
+    });
     static CHEMISTRY: LazyLock<Index> = LazyLock::new(|| {
         serde_json::from_str(include_str!("../content/textbooks/chemistry-pages.json"))
             .expect("读取初中化学原页索引失败")
@@ -104,6 +110,7 @@ pub(crate) fn lookup(topic: &Topic, entry: &Edition) -> Option<&'static Page> {
             Some(_) => None,
             None => PHYSICS.get(reference),
         },
+        ("物理", 10..=12) => SENIOR_PHYSICS.get(reference),
         ("化学", 8 | 9) => CHEMISTRY.get(reference),
         // Includes the shared curriculum and grade 6 of the five-four system.
         ("地理", 6..=8) => GEOGRAPHY.get(reference),

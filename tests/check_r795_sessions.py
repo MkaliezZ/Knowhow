@@ -12,7 +12,7 @@ from check_r727_sessions import selection
 from check_r728_sessions import submit
 from check_r729_sessions import check_entry, reject
 from check_r731_sessions import saved
-from check_r739_sessions import reject_answer
+from check_r739_sessions import reject_answer, senior_physics_readings
 from check_r793_sessions import verify_item
 from page_reference import has_page
 
@@ -107,11 +107,14 @@ def reject_shared_aliases(api, base):
 def verify_topic(api, base, t, indices, expected):
     key, subject = t['id'], t['subject']
     detail = api('topics/' + key)
+    senior = senior_physics_readings(t)
+    expected = {**expected, **senior}
+    active = set(indices) | {int(i) for i in senior if t['editions'][int(i)].get('diagnostic_questions')}
     if (detail.get(FIELDS[subject], {}) != expected
             or any(k in detail for k in (*FIELDS.values(), 'it_pages', 'science_pages')
                    if k != FIELDS[subject])
             or any(detail['topic'][k] != t[k] for k in ('id', 'grade', 'subject', 'editions'))
-            or detail['practice_pages'] != list(indices) or detail['practice_sections']):
+            or detail['practice_pages'] != sorted(active) or detail['practice_sections']):
         raise ValueError(f'{key}: wrong public edition, page map, or practice eligibility')
     for i, e in enumerate(t['editions']):
         if i in indices:
@@ -120,7 +123,8 @@ def verify_topic(api, base, t, indices, expected):
         other = dict(e, unit=e.get('unit', ''), chapter=e.get('chapter', ''),
                      diagnostic_questions=e.get('diagnostic_questions', []))
         choice = selection(key, grade, other)
-        reject(api, base, f'{key}/{i}', page=choice)
+        if i not in active:
+            reject(api, base, f'{key}/{i}', page=choice)
         if grade > 9 and choice['diagnostic_questions']:
             reject(api, base, f'{key}/{i}', page=dict(choice, grade=9))
 

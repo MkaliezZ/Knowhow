@@ -149,7 +149,7 @@ pub(crate) enum PracticeKind {
 }
 
 fn practice_grade_limit(topic: &Topic) -> u8 {
-    if topic.subject == "信息科技" {
+    if matches!(topic.subject.as_str(), "信息科技" | "物理") {
         12
     } else {
         9
@@ -1028,6 +1028,9 @@ mod tests {
         assert_eq!(counts[&("化学", 9)], 1204);
         assert_eq!(counts[&("物理", 8)], 1191);
         assert_eq!(counts[&("物理", 9)], 617);
+        assert_eq!(counts[&("物理", 10)], 886);
+        assert_eq!(counts[&("物理", 11)], 568);
+        assert_eq!(counts[&("物理", 12)], 336);
         assert_eq!(counts[&("地理", 6)], 92);
         assert_eq!(counts[&("地理", 7)], 814);
         assert_eq!(counts[&("地理", 8)], 748);

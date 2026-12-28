@@ -10,6 +10,7 @@ const data = file => JSON.parse(read(file));
 const { rows } = data('handoff/R798/legacy.json');
 const books = data('content/textbooks/reading-pages.json');
 const core = data('content/textbooks/core-pages.json');
+const senior = data('content/textbooks/physics-senior-pages.json');
 const topics = data('content/curriculum.json').topics.filter(t => books[t.id]);
 const { window: w } = new JSDOM(read('ui/index.html'), { url: 'https://localhost/', runScripts: 'outside-only' });
 const all = selector => Array.from(w.document.querySelectorAll(selector));
@@ -36,8 +37,17 @@ async function check() {
   for (const topic of topics) {
     const { id, editions } = topic;
     const pages = core[id.split('.')[0]];
-    const practice_pages = editions.flatMap((e, i) => e.diagnostic_questions?.length && pages[e.reference] ? [i] : []);
+    const physics_pages = {};
+    if (topic.subject === '物理') {
+      editions.forEach((e, i) => {
+        const page = ((e.grade ?? topic.grade) > 9 ? senior : pages)[e.reference];
+        if (page) physics_pages[i] = page;
+      });
+    }
+    const practice_pages = editions.flatMap((e, i) =>
+      e.diagnostic_questions?.length && (physics_pages[i] || pages[e.reference]) ? [i] : []);
     detail = { topic, practice_pages, practice_sections: [], source: { url: '/', label: '课标' }, sample_questions: [] };
+    if (topic.subject === '物理') detail.physics_pages = physics_pages;
     const pickers = () => all('#detail .page-picker').map(node => node.outerHTML);
     await w.select(id, false);
     const before = pickers();

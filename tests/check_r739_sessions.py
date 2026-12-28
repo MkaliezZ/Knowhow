@@ -2,6 +2,7 @@
 import argparse
 from collections import Counter
 from contextlib import nullcontext
+from functools import lru_cache
 from pathlib import Path
 import tempfile
 from unittest.mock import patch
@@ -30,12 +31,27 @@ CORE_SCIENCE = {
 }
 
 
+@lru_cache(maxsize=1)
+def senior_physics_pages():
+    return read(ROOT / 'content/textbooks/physics-senior-pages.json')
+
+
+def senior_physics_readings(topic):
+    """Append only verified senior books when replaying junior entry checks."""
+    if topic['subject'] != '物理':
+        return {}
+    return {str(i): page for i, e in enumerate(topic['editions'])
+            if 10 <= e.get('grade', topic['grade']) <= 12
+            and (page := senior_physics_pages().get(e.get('reference'))) is not None}
+
+
 def exact_science_page(topic, index):
     """Check fixed pages alongside the original by-chapter classroom routes."""
     if topic['subject'] not in ('科学', '信息科技', '物理', '化学', '地理', '生物'):
         return False
     entry = topic['editions'][index]
-    if topic['subject'] in ('物理', '化学') and entry.get('grade', topic['grade']) not in (8, 9):
+    if (topic['subject'] in ('物理', '化学') and entry.get('grade', topic['grade']) not in (8, 9)
+            and str(index) not in senior_physics_readings(topic)):
         return False
     pages = {'地理': GEOGRAPHY_PAGES, '生物': BIOLOGY_PAGES}.get(topic['subject'])
     if pages is not None and (entry.get('grade', topic['grade']) not in (6, 7, 8)

@@ -2,6 +2,14 @@
 
 [返回首页](../README.md)
 
+## R799 高中物理按页选练
+
+解压[高中物理练习包](../handoff/R799/Knowhow-R799-handoff.zip)，在 `index.html` 搜索 `H0470`，对照整册 PDF 第 7 页判断钢球离开弯道的方向。教师打开 `teacher.html` 可查看原件、判分和下载[同册选练表](../handoff/R799/routes.csv)。搜索 `绪论1` 和 `H0336` 可分别查看粤教版必修第一册的绪论起页和正文起页。学生分发和查证方法见[交接说明](../handoff/R799/README.md)。
+
+本地学习页的高中物理阅读条目可点“同册练习”跳到对应的配题登记。同册按知识点、教材、册次和用书年级匹配。原登记没有题时只能阅读。发起按页诊断需使用有题登记的原地址及原题号，补充书影和整册链接仅供核查。`physics_pages` 用登记索引定位，`printed` 在无可见页码或重号处表示书中页序，请一并显示 `note`。整册的 `pdf` 从 1 起算，只有书影时为 `null`。
+
+同一包内的[化学附卷](../handoff/R799/plates.md)可独立打印。学生打开 `plates.html`，教师打开 `teacher/plates.html`。文件页仅用于查阅卷末图版。
+
 ## R798 六至八年级生物按页选练
 
 解压[生物练习包](../handoff/R798/Knowhow-R798-handoff.zip)，打开 `index.html`，搜索 `B0589`，在整册 PDF 第 17 页比较三株玉米。搜索 `B0682`，补看书影未显示的气管横切面和管壁局部图。教师可在 `teacher.html` 查看解析、对应条款和资料差异。学生分发及用书年级见[交接说明](../handoff/R798/README.md)。拓展卷 `outside.html` 可单独发给学生，配套教师卷 `teacher/outside.html` 附有答案与原件提示。

@@ -19,9 +19,19 @@ cargo run --release --locked -- serve knowhow.sqlite 8799
 
 Open the [local learning interface](http://127.0.0.1:8799/). Sessions are stored locally in `knowhow.sqlite`. See the [API and setup guide in Chinese](docs/usage.md).
 
-## Current status · R798 (development)
+## Current status · R799 (development)
 
 The core graph contains **27,434 topics**, **157,048 diagnostic questions** and **57,670 links** across Chinese, mathematics, English, physics, chemistry, biology, history, geography and civics. The senior politics supplement adds 154 topics and 582 diagnostic questions.
+
+**R799 Physics by textbook page, Grades 10–12** · [Download the offline workbook](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R799/Knowhow-R799-handoff.zip) · [Guide](handoff/R799/README.md) · [Practice sets](handoff/R799/review.csv) · [Page checks](handoff/R799/folios.csv) · [Curriculum alignment](handoff/R799/standards.csv)
+
+**Which way does the steel ball move as it leaves the curved track?** Unzip the workbook, open `index.html` and search for `H0470`. The platform scan of page 2 in PEP’s second compulsory volume omits the ball. Open [PDF page 7](https://jks-ai.bdfz.net/pdf/55baa3cc-156f-4358-8e28-bfa21a864450#page=7), find the point where the ball leaves the track in Figure 5.1-1 and draw the tangent there. Teachers can open `teacher.html` for answers, explanations and notes on the images.
+
+We checked **1,541 pages** in [41 textbooks](handoff/R799/books.csv) covering **1,301 physics topics**. We could read the printed number on 1,469 pages and located another 71 using contents or nearby pages. One page has a duplicate number that conflicts with the contents. The learning interface links [633 reading entries](handoff/R799/routes.csv) to exercises in the same volume. The [1,790 practice entries](handoff/R799/readings.csv) yield **1,734 sets with 3,397 distinct existing questions**.
+
+The workbook also includes [six chemistry worksheets](handoff/R799/plates.md) with 12 existing questions on the periodic table. Students open `plates.html` and teachers open `teacher/plates.html`. All five textbooks put the table on an unnumbered plate. The [source list](handoff/R799/plates.csv) gives the PDF position and scan for each volume.
+
+The [source comparison](handoff/R799/outside.md) covers another 224 senior physics references and four WHO entries. It distinguishes printed pages, PDF positions and web passages. The [original pagination checklist](handoff/R792/remaining.csv) still has 111 open entries, including 55 in STEM.
 
 **R798 Biology by textbook page, Grades 6–8** · [Download the offline workbook](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R798/Knowhow-R798-handoff.zip) · [Guide](handoff/R798/README.md) · [Practice sets](handoff/R798/review.csv) · [Page checks](handoff/R798/folios.csv) · [Curriculum alignment](handoff/R798/standards.csv)
 
@@ -617,6 +627,7 @@ R686 added **60 topics and 120 questions** for 20 senior biology textbooks, 15 g
 
 ## Development and handoff
 
+- [R799 handoff](handoff/R799/README.md) · [Offline physics workbook](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R799/Knowhow-R799-handoff.zip) · [Same-volume exercises](handoff/R799/routes.csv) · [Source comparison](handoff/R799/outside.md)
 - [R798 handoff](handoff/R798/README.md) · [Offline biology workbook](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R798/Knowhow-R798-handoff.zip) · [Page checks](handoff/R798/folios.csv) · [Physics and science readings](handoff/R798/legacy.md)
 - [R797 handoff](handoff/R797/README.md) · [Offline workbook for seven subjects](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R797/Knowhow-R797-handoff.zip) · [Source checks](handoff/R797/proof.json) · [Curriculum alignment](handoff/R797/standards.csv)
 - [R796 handoff](handoff/R796/README.md) · [Geography workbook for Grades 6–8](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R796/Knowhow-R796-handoff.zip) · [Books](handoff/R796/books.csv) · [Page checks](handoff/R796/folios.csv)
