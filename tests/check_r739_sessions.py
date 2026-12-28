@@ -20,16 +20,24 @@ from r761_placements import before_r792
 
 BATCH = ROOT / 'handoff/R739'
 SCIENCE_PAGES = read(ROOT / 'content/textbooks/science-pages.json')
+SHARED_PAGES = read(ROOT / 'content/textbooks/core-pages.json')['science']
+CORE_SCIENCE = {
+    (t['id'], i, e['reference']) for t in read(ROOT / 'content/curriculum.json')['topics']
+    if t['subject'] == '科学' for i, e in enumerate(t['editions'])
+    if e.get('reference') in SHARED_PAGES
+}
 
 
 def exact_science_page(topic, index):
     """Check fixed pages alongside the original by-chapter classroom routes."""
-    if topic['subject'] not in ('科学', '信息科技', '物理'):
+    if topic['subject'] not in ('科学', '信息科技', '物理', '化学'):
         return False
     entry = topic['editions'][index]
-    if topic['subject'] == '物理' and entry.get('grade', topic['grade']) not in (8, 9):
+    if topic['subject'] in ('物理', '化学') and entry.get('grade', topic['grade']) not in (8, 9):
         return False
-    if topic['subject'] in ('信息科技', '物理'):
+    if (topic['id'], index, entry.get('reference')) in CORE_SCIENCE:
+        return bool(entry.get('unit') and entry.get('chapter') and entry.get('diagnostic_questions'))
+    if topic['subject'] in ('信息科技', '物理', '化学'):
         return bool(entry.get('unit') and entry.get('chapter') and has_page(entry)
                     and entry.get('diagnostic_questions'))
     return bool(entry.get('diagnostic_questions') and has_page(entry)
@@ -117,7 +125,8 @@ def start(api, owner, scope, choice, index, book, other, bank):
     detail = api('topics/' + key)
     found = api('topics?' + urlencode(scope))
     if (detail['topic']['id'] != key or detail['topic']['editions'][index] != book
-            or (not has_page(book) and index in detail['practice_pages']) or found['total'] != 1
+            or (not has_page(book) and (key, index, book.get('reference')) not in CORE_SCIENCE
+                and index in detail['practice_pages']) or found['total'] != 1
             or [item['id'] for item in found['items']] != [key]):
         raise ValueError(f'{key}: incorrect public chapter or search result')
     base = f'learners/{owner}/diagnoses'

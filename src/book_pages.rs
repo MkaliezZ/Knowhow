@@ -1,8 +1,8 @@
 //! A textbook reference may point to a contents page shared by several topics.
 //! Resolve those entries by registration, keeping the original image as a check.
-use crate::catalog::Topic;
+use crate::catalog::{Content, Edition, Topic};
 use serde::{Deserialize, Serialize};
-use std::collections::BTreeMap;
+use std::collections::{BTreeMap, BTreeSet};
 use std::sync::LazyLock;
 
 #[derive(Deserialize, Serialize)]
@@ -49,28 +49,66 @@ pub(crate) fn it(topic: &Topic) -> BTreeMap<usize, &'static Page> {
         .collect()
 }
 
-fn physics_index() -> &'static BTreeMap<String, Page> {
-    static PAGES: LazyLock<BTreeMap<String, Page>> = LazyLock::new(|| {
+type Index = BTreeMap<String, Page>;
+
+#[derive(Deserialize)]
+struct Core {
+    physics: Index,
+    science: Index,
+}
+
+static CORE: LazyLock<Core> = LazyLock::new(|| {
+    serde_json::from_str(include_str!("../content/textbooks/core-pages.json"))
+        .expect("读取共用题库原页索引失败")
+});
+
+// A page can also be cited for another topic in the subject pack. The
+// supplementary notes and practice eligibility apply to the shared entries only.
+static SHARED: LazyLock<BTreeMap<String, BTreeSet<String>>> = LazyLock::new(|| {
+    let content: Content = serde_json::from_str(include_str!("../content/curriculum.json"))
+        .expect("读取共用题库教材登记失败");
+    content
+        .topics
+        .into_iter()
+        .filter(|t| matches!(t.subject.as_str(), "物理" | "科学"))
+        .map(|t| {
+            let references = t.editions.into_iter().filter_map(|e| e.reference).collect();
+            (t.id, references)
+        })
+        .collect()
+});
+
+/// Keep the book grade separate from the grade at which the topic is taught.
+pub(crate) fn lookup(topic: &Topic, entry: &Edition) -> Option<&'static Page> {
+    static PHYSICS: LazyLock<Index> = LazyLock::new(|| {
         serde_json::from_str(include_str!("../content/textbooks/physics-pages.json"))
             .expect("读取初中物理原页索引失败")
     });
-    &PAGES
+    static CHEMISTRY: LazyLock<Index> = LazyLock::new(|| {
+        serde_json::from_str(include_str!("../content/textbooks/chemistry-pages.json"))
+            .expect("读取初中化学原页索引失败")
+    });
+    let reference = entry.reference.as_deref()?;
+    let grade = entry.grade.unwrap_or(topic.grade);
+    match (topic.subject.as_str(), grade) {
+        ("物理", 8 | 9) => match SHARED.get(&topic.id) {
+            Some(refs) if refs.contains(reference) => CORE.physics.get(reference),
+            Some(_) => None,
+            None => PHYSICS.get(reference),
+        },
+        ("化学", 8 | 9) => CHEMISTRY.get(reference),
+        ("科学", 1..=9) if SHARED.get(&topic.id)?.contains(reference) => {
+            CORE.science.get(reference)
+        }
+        _ => None,
+    }
 }
 
-pub(crate) fn physics_page(reference: &str) -> Option<&'static Page> {
-    physics_index().get(reference)
-}
-
-pub(crate) fn physics(topic: &Topic) -> BTreeMap<usize, &'static Page> {
+pub(crate) fn readings(topic: &Topic) -> BTreeMap<usize, &'static Page> {
     topic
         .editions
         .iter()
         .enumerate()
-        .filter_map(|(index, entry)| {
-            if !matches!(entry.grade.unwrap_or(topic.grade), 8 | 9) {
-                return None;
-            }
-            Some((index, physics_page(entry.reference.as_deref()?)?))
-        })
+        .filter_map(|(index, entry)| Some((index, lookup(topic, entry)?)))
         .collect()
 }

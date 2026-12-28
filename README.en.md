@@ -19,9 +19,17 @@ cargo run --release --locked -- serve knowhow.sqlite 8799
 
 Open the [local learning interface](http://127.0.0.1:8799/). Sessions are stored locally in `knowhow.sqlite`. See the [API and setup guide in Chinese](docs/usage.md).
 
-## Current status · R794 (development)
+## Current status · R795 (development)
 
 The core graph contains **27,434 topics**, **157,048 diagnostic questions** and **57,670 links** across Chinese, mathematics, English, physics, chemistry, biology, history, geography and civics. The senior politics supplement adds 154 topics and 582 diagnostic questions.
+
+**R795 Chemistry, physics and science by textbook page** · [Download the offline workbook](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R795/Knowhow-R795-handoff.zip) · [Guide](handoff/R795/README.md) · [Practice sets](handoff/R795/review.csv) · [Page checks](handoff/R795/folios.csv) · [Standards](handoff/R795/standards.csv)
+
+**How can you recognize a decomposition reaction from the reactants and products?** Unzip the workbook, open `index.html` and search for `C0528`. The platform image of page 55 of the Shanghai Education Press chemistry book omits the summary and exercises. Read them on [PDF page 62](https://jks-ai.bdfz.net/pdf/9b5f1f01-f928-4f5e-bc43-d5269d106e1d#page=62). Teachers can open `teacher.html` for explanations.
+
+Grade 8–9 chemistry textbooks provide practice for **788 chemistry topics**, including one Grade 12 review topic. We checked **1,271 distinct pages** across [18 volumes](handoff/R795/books.csv), including 45 located using the contents and neighboring pages. For 77 pages, notes flag differences between the platform image and the complete PDF. The [1,392 chemistry entries](handoff/R795/readings.csv) cover **1,104 sets and 2,203 distinct existing questions**. The [three senior chemistry readings](handoff/R795/chem.md) retain their web references alongside the original figures.
+
+The shared question bank adds [23 Grade 8 physics sets](handoff/R795/physics.md) and [six science sets](handoff/R795/primary.md). Search for `S0001` to check whether students can spot a fair comparison in two investigations involving soil types and melting ice.
 
 **R794 Physics by textbook page, Grades 8–9** · [Download the offline workbook](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R794/Knowhow-R794-handoff.zip) · [Guide](handoff/R794/README.md) · [Practice sets](handoff/R794/review.csv) · [Page checks](handoff/R794/folios.csv) · [Curriculum links](handoff/R794/standards.csv)
 
@@ -585,6 +593,7 @@ R686 added **60 topics and 120 questions** for 20 senior biology textbooks, 15 g
 
 ## Development and handoff
 
+- [R795 handoff](handoff/R795/README.md) · [Chemistry, physics and science workbook](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R795/Knowhow-R795-handoff.zip) · [Books](handoff/R795/books.csv) · [Page checks](handoff/R795/folios.csv)
 - [R794 handoff](handoff/R794/README.md) · [Physics workbook](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R794/Knowhow-R794-handoff.zip) · [Books](handoff/R794/books.csv) · [Page checks](handoff/R794/folios.csv)
 - [R793 handoff](handoff/R793/README.md) · [IT workbook](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R793/Knowhow-R793-handoff.zip) · [Page checks](handoff/R793/folios.csv) · [Contents and text](handoff/R793/contents.csv) · [Geography worksheet](handoff/R793/field.md)
 - [R792 handoff](handoff/R792/README.md) · [Science standards and student books](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R792/Knowhow-R792-handoff.zip) · [Source pages](handoff/R792/readings.csv) · [Curriculum links](handoff/R792/standards.csv) · [Open entries](handoff/R792/remaining.csv)

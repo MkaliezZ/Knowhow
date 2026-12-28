@@ -1,6 +1,8 @@
 # 复制给 Windows Codex
 
-> 当前主分支先读 [R794 物理原页选练](../R794/README.md)。运行 `python -B handoff/R794/verify.py`、`python -B handoff/R794/build.py`、`node tests/check_r794_ui.js` 和 `python -B tests/check_r794_sessions.py target/release/jenny-knowledge.exe`。按教材年级检查 1,778 个入口，确认 43 处间接定位、补充书影和重启续答。
+> 当前主分支先读 [R795 化学、物理与科学原页选练](../R795/README.md)。运行 `python -B handoff/R795/verify.py`、`python -B handoff/R795/build.py`、`node tests/check_r795_ui.js` 和 `python -B tests/check_r795_sessions.py target/release/jenny-knowledge.exe`。按教材年级检查 1,433 处配题登记、14 处四题登记和重启续答。
+
+> 物理回归请读 [R794 物理原页选练](../R794/README.md)。运行 `python -B handoff/R794/verify.py`、`python -B handoff/R794/build.py`、`node tests/check_r794_ui.js` 和 `python -B tests/check_r794_sessions.py target/release/jenny-knowledge.exe`。按教材年级检查 1,778 个入口，确认 43 处间接定位、补充书影和重启续答。
 
 > 信息科技回归请读 [R793 信息科技原页选练](../R793/README.md)。依次运行 `python -B handoff/R793/verify.py`、`python -B handoff/R793/build.py`、`node tests/check_r793_ui.js` 和 `python -B tests/check_r793_sessions.py target/release/jenny-knowledge.exe`。检查 IT395 跨册切换，以及 64 处目录的正文链接和选题边界。
 

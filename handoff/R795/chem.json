@@ -1,0 +1,225 @@
+{
+  "items": [
+    {
+      "id": "V031",
+      "subject": "化学",
+      "topic": "chemistry.distinguish-single-pass-conversion-and-net-fresh-feed-utilization-in-a-recycle-simulation",
+      "grade": 12,
+      "index": 6,
+      "reference": "https://learncheme.com/quiz-yourself/interactive-self-study-modules/recycle-mass-balances/recycle-mass-balances-screencasts/",
+      "reader": "https://learncheme.com/quiz-yourself/interactive-self-study-modules/recycle-mass-balances/recycle-mass-balances-screencasts/#:~:text=Overall%20conversion%20for%20a%20process",
+      "questions": [
+        "chemistry.distinguish-single-pass-conversion-and-net-fresh-feed-utilization-in-a-recycle-simulation.r739-web-recycle-basic",
+        "chemistry.distinguish-single-pass-conversion-and-net-fresh-feed-utilization-in-a-recycle-simulation.r739-web-recycle-transfer"
+      ],
+      "printed": null,
+      "pdf": null,
+      "counts_as_original_page": false,
+      "standard": "moe-senior-chemistry-2025",
+      "section": "选修系列1 实验化学 · 内容建议主题3 化工生产过程模拟实验（第 53 页）",
+      "sources": [
+        "lecture",
+        "simulation",
+        "model"
+      ],
+      "scope": "讲解以 B 为产物。互动图另列 B、C 两个产物。两图中单程分母都是进入反应器的 A，全流程分母都是外来的新料 A。用图例核对口径，题中数值另给。"
+    },
+    {
+      "id": "V032",
+      "subject": "化学",
+      "topic": "chemistry.read-a-chemical-process-flow-sheet-by-distinguishing-reaction-separation-and-recycle-streams",
+      "grade": 12,
+      "index": 6,
+      "reference": "https://learncheme.com/quiz-yourself/interactive-self-study-modules/recycle-mass-balances/recycle-mass-balances-screencasts/",
+      "reader": "https://learncheme.com/quiz-yourself/interactive-self-study-modules/recycle-mass-balances/recycle-mass-balances-screencasts/#:~:text=mixed%20with%20a%20recycle%20stream",
+      "questions": [
+        "chemistry.read-a-chemical-process-flow-sheet-by-distinguishing-reaction-separation-and-recycle-streams.r739-web-recycle-basic",
+        "chemistry.read-a-chemical-process-flow-sheet-by-distinguishing-reaction-separation-and-recycle-streams.r739-web-recycle-transfer"
+      ],
+      "printed": null,
+      "pdf": null,
+      "counts_as_original_page": false,
+      "standard": "moe-senior-chemistry-2025",
+      "section": "选修系列1 实验化学 · 内容建议主题3 化工生产过程模拟实验（第 53 页）",
+      "sources": [
+        "lecture",
+        "concept",
+        "diagram",
+        "summary",
+        "key"
+      ],
+      "scope": "概念题 2 的盒外箭头可辨新料 F、外出 E 和回流 R。官方答案选 C，R 与 F 大小不定。盒内未标分离和分流细节，原登记两题的单元和数量以各自题设为准。"
+    },
+    {
+      "id": "V033",
+      "subject": "化学",
+      "topic": "chemistry.choose-an-electrochemical-storage-system-by-power-limit-and-usable-energy-over-the-required-duration",
+      "grade": 12,
+      "index": 9,
+      "reference": "https://www.eia.gov/todayinenergy/detail.php?id=34432",
+      "reader": "https://www.eia.gov/todayinenergy/detail.php?id=34432#:~:text=A%20battery%E2%80%99s%20duration",
+      "questions": [
+        "chemistry.choose-an-electrochemical-storage-system-by-power-limit-and-usable-energy-over-the-required-duration.r739-web-eia-basic",
+        "chemistry.choose-an-electrochemical-storage-system-by-power-limit-and-usable-energy-over-the-required-duration.r739-web-eia-transfer"
+      ],
+      "printed": null,
+      "pdf": null,
+      "counts_as_original_page": false,
+      "standard": "moe-senior-chemistry-2025",
+      "section": "选修系列3 发展中的化学科学 · 内容建议主题2 作为交叉学科的化学（第 59–60 页）",
+      "sources": [
+        "article",
+        "repost",
+        "annual",
+        "map",
+        "inventory",
+        "report"
+      ],
+      "scope": "原文和转发网页的两幅图都直接引用同一组 EIA 图片网址，不构成两次观测。柱图及地图都表示功率。另册区域双图将功率和能量分列，未给出题库中的电池规格。"
+    }
+  ],
+  "sources": {
+    "lecture": {
+      "file": "chem/screencasts.html",
+      "url": "https://learncheme.com/quiz-yourself/interactive-self-study-modules/recycle-mass-balances/recycle-mass-balances-screencasts/",
+      "sha256": "76463f9f0c9bf12f02fe60c01b536f2843220d8fe8e503732b78348c1ac230c4",
+      "locator": "LearnChemE 讲解与例题，含转化率两式和通往模拟栏的链接。",
+      "printed": null,
+      "pdf": null
+    },
+    "simulation": {
+      "file": "chem/simulations.html",
+      "url": "https://learncheme.com/quiz-yourself/interactive-self-study-modules/recycle-mass-balances/recycle-mass-balances-simulations/",
+      "sha256": "82468c5b04f72a4cca2b3d8cf5317cb718a49faae45209ca76b99185b6c66d31",
+      "locator": "Reactor with Recycle Stream 内嵌教学图。",
+      "printed": null,
+      "pdf": null
+    },
+    "model": {
+      "file": "chem/reactor.html",
+      "url": "https://learncheme.github.io/demos/ReactorWithRecycleStream/index.html",
+      "sha256": "02a0484560025e554e5ffd973d5029126d073b76eaeb2b036ad15b8a414c9277",
+      "locator": "Details 中 x_S 与 x_O 的分式及 Symbols 表。",
+      "printed": null,
+      "pdf": null
+    },
+    "concept": {
+      "file": "chem/conceptests2.html",
+      "url": "https://learncheme.com/quiz-yourself/interactive-self-study-modules/recycle-mass-balances/recycle-mass-balances-conceptests2/",
+      "sha256": "85b0d35fbe6446a7e990e744fb1ecc42f587b1b0d72cd1584adad8f8c530bc63",
+      "locator": "ConcepTest 2 原题的响应式图源，取 1349 像素宽一档。",
+      "printed": null,
+      "pdf": null
+    },
+    "diagram": {
+      "file": "chem/q2full.png",
+      "url": "https://learncheme.com/wp-content/uploads/2021/04/recyclemassbalanceconcept2.png",
+      "sha256": "87dd896dde294d2fdca5fa08c703cc742ce0e77a9dae8865fe3eda52b5089b8a",
+      "locator": "盒外有 F、E、R 三个标记，返回线从出口侧指向入口侧。",
+      "printed": null,
+      "pdf": null
+    },
+    "summary": {
+      "file": "chem/summary.html",
+      "url": "https://learncheme.com/quiz-yourself/interactive-self-study-modules/recycle-mass-balances/recycle-mass-balances-summary/",
+      "sha256": "bae0dc17dbd2fef8b6162686a93a0aee21014bc2ac21388e4ff535e10a4f730f",
+      "locator": "小结中的 ConcepTest 2 Answer 链接。",
+      "printed": null,
+      "pdf": null
+    },
+    "key": {
+      "file": "chem/a2.png",
+      "url": "https://learncheme.com/wp-content/uploads/2021/04/recyclemassbalanceconcept2answer.png",
+      "sha256": "a1bd385120d358331db739b30c28f71e03f14469ec3b34c57f1ee05b4fdca050",
+      "locator": "概念题 2 的答案图。图下红框解释三种大小关系都有可能。",
+      "printed": null,
+      "pdf": null
+    },
+    "article": {
+      "file": "chem/article.html",
+      "url": "https://www.eia.gov/todayinenergy/detail.php?id=34432",
+      "sha256": "24440afeeff9aed6b5c93e90cbe487d14d2e00388ee03c1d984d744ddfbf7492",
+      "locator": "EIA 2018 年 1 月 8 日文章，首图下方注释和首段区分投运与计划。",
+      "printed": null,
+      "pdf": null
+    },
+    "repost": {
+      "file": "chem/rep.html",
+      "url": "https://goldstar-energy.com/april-2018/",
+      "sha256": "9945fef1088d82154ed72430e06cd34df466cd4879fec469a708121086e4fb12",
+      "locator": "Goldstar 2018 年 4 月转载。比对两幅图的 img src，不追溯历史像素。",
+      "printed": null,
+      "pdf": null
+    },
+    "annual": {
+      "file": "chem/main.png",
+      "url": "https://www.eia.gov/todayinenergy/images/2018.01.08/main.png",
+      "sha256": "f0109a01fed971302d9518844909e2042bbf379959e05f5e6b2f36c896732977",
+      "locator": "年度新增功率。2017 年深色记 1–10 月，浅色为其余月份的计划，2018 年全为计划。",
+      "printed": null,
+      "pdf": null
+    },
+    "map": {
+      "file": "chem/chart2.png",
+      "url": "https://www.eia.gov/todayinenergy/images/2018.01.08/chart2.png",
+      "sha256": "42f808ae1c8d076ad3f275644fe73798e940c30fbea621f0a1487f0961a34c85",
+      "locator": "功率分布图。颜色区分 2017 年 10 月在运和截至 2018 年的计划，图例标有 1 MW 与 40 MW。",
+      "printed": null,
+      "pdf": null
+    },
+    "inventory": {
+      "file": "chem/oct2017.xlsx",
+      "url": "https://www.eia.gov/electricity/data/eia860m/archive/xls/october_generator2017.xlsx",
+      "sha256": "ad8623f9a1fb486a0f5984d072410937e4d412ba338a13444780b9a99ca9c094",
+      "locator": "EIA-860M 2017 年 10 月。Operating、Planned 表自第 3 行取 L=Batteries、N=BA，按 O 月与 P 年分组，合计 I 列铭牌功率（MW）。",
+      "printed": null,
+      "pdf": null
+    },
+    "report": {
+      "file": "chem/may.pdf",
+      "url": "https://www.eia.gov/analysis/studies/electricity/batterystorage/archive/2018/pdf/battery_storage.pdf#page=11",
+      "sha256": "54474d2e989d6c85a526ff046e7dc7562036da62f573db7cbf7e31e541d23bfd",
+      "locator": "2018 年 5 月报告图 2，2017 年分区图。上图 MW，下图 MWh。图下注明 2017 年安装设备的能量数据为初估。",
+      "printed": 5,
+      "pdf": 11
+    }
+  },
+  "capacity": {
+    "operating_2017_jan_oct": {
+      "count": 18,
+      "mw": 132.7
+    },
+    "planned_2017_nov_dec": {
+      "rows": [
+        24,
+        63,
+        123,
+        124
+      ],
+      "mw": 22.3
+    },
+    "planned_2018": {
+      "rows": [
+        339,
+        520,
+        521,
+        537,
+        538,
+        587,
+        615,
+        635
+      ],
+      "mw": 69
+    }
+  },
+  "regions": {
+    "PJM": {
+      "mw": 278,
+      "mwh": 269
+    },
+    "CAISO": {
+      "mw": 130,
+      "mwh": 381
+    }
+  }
+}

@@ -1225,11 +1225,16 @@ async fn detail(State(app): State<App>, Path(id): Path<String>) -> Api {
         if !pages.is_empty() {
             data["it_pages"] = json!(pages);
         }
-    } else if topic.subject == "物理" {
-        let pages = crate::book_pages::physics(topic);
-        if !pages.is_empty() {
-            data["physics_pages"] = json!(pages);
-        }
+    }
+    let field = match topic.subject.as_str() {
+        "物理" => "physics_pages",
+        "化学" => "chemistry_pages",
+        "科学" => "primary_pages",
+        _ => return Ok(Json(data)),
+    };
+    let pages = crate::book_pages::readings(topic);
+    if !pages.is_empty() {
+        data[field] = json!(pages);
     }
     Ok(Json(data))
 }

@@ -219,6 +219,22 @@ class Workbook(unittest.TestCase):
             self.assertNotIn(qid, science[section])
             self.assertEqual((self.bank[qid]['topic'], self.bank[qid]['transfer']), (topic, bool(transfer)))
             added[qid] = section
+        # R795 mapped an existing grade-three pair split between the two banks.
+        shared = json.loads((ROOT / 'content/curriculum.json').read_bytes())
+        topic = 'science.control-variables'
+        section = '第二学段 · 印刷第12页 · 学段目标：探究实践（1）'
+        pair = [topic + '.re3l19-p17-basic', topic + '.bank-02']
+        point, = [t for t in shared['topics'] if t['id'] == topic]
+        self.assertEqual([e['diagnostic_questions'] for e in point['editions']
+                          if e.get('grade') == 3 and e.get('diagnostic_questions')], [pair, pair])
+        self.assertEqual(live[section]['topics'][-1], topic)
+        self.assertEqual(live[section]['questions'][-2:], pair)
+        basic, = [q for q in shared['questions'] if q['id'] == pair[0]]
+        for transfer, q in enumerate((basic, self.bank[pair[1]])):
+            self.assertEqual((q['topic'], bool(q.get('transfer'))), (topic, bool(transfer)))
+            self.assertNotIn(q['id'], science[section])
+            self.assertNotIn(q['id'], added)
+            added[q['id']] = section
         self.assertCountEqual(added.items(), ((q, s) for s, c in live.items()
                                               for q in c['questions'] if q in added))
         self.assertEqual(science, {s: [q for q in c['questions'] if q not in added]

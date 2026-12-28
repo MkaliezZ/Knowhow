@@ -162,40 +162,30 @@ pub(crate) fn practice_entries(
 ) -> impl Iterator<Item = (usize, &Edition)> {
     let limit = practice_grade_limit(topic);
     topic.editions.iter().enumerate().filter(move |(_, page)| {
-        // A science curriculum image is a source in its own right. It has no
-        // student-book PDF and must still pass the fixed-page and pair checks.
+        let reference = page.reference.as_deref().unwrap_or_default();
+        let checked = crate::book_pages::lookup(topic, page).is_some();
         let eligible = match topic.subject.as_str() {
             "数学" | "英语" => true,
             "信息科技" => kind == PracticeKind::Page,
-            // The book grade controls selection. Four junior pages are also
-            // referenced by senior topics, whose own grades stay unchanged.
-            "物理" => {
-                kind == PracticeKind::Page
-                    && matches!(page.grade.unwrap_or(topic.grade), 8 | 9)
-                    && page
-                        .reference
-                        .as_deref()
-                        .and_then(crate::book_pages::physics_page)
-                        .is_some()
-            }
+            "物理" | "化学" => kind == PracticeKind::Page && checked,
             "科学" => {
                 kind == PracticeKind::Page
-                    && (page.name == "Knowhow 义教科学课标补充"
-                        || page
-                            .reference
-                            .as_deref()
-                            .and_then(crate::science_pages::lookup)
-                            .is_some())
+                    && (checked
+                        || page.name == "Knowhow 义教科学课标补充"
+                        || crate::science_pages::lookup(reference).is_some())
             }
             _ => false,
         };
-        (topic.subject == "物理" || (1..=limit).contains(&topic.grade))
+        // Two checked platform readers locate a page with a query parameter.
+        // Do not treat unverified web queries as printed textbook references.
+        let fixed = page.has_page_reference() || (topic.subject == "科学" && checked);
+        (matches!(topic.subject.as_str(), "物理" | "化学") || (1..=limit).contains(&topic.grade))
             && eligible
             && grades(topic, page)[0] <= limit
             && page.unit.is_some()
             && page.chapter.is_some()
             && !page.diagnostic_questions.is_empty()
-            && page.has_page_reference() == (kind == PracticeKind::Page)
+            && fixed == (kind == PracticeKind::Page)
     })
 }
 
@@ -978,17 +968,23 @@ mod tests {
                         assert!(crate::science_pages::lookup(reference).is_none());
                         science_standards += 1;
                     } else {
-                        assert!(crate::science_pages::lookup(reference).is_some());
+                        assert!(
+                            crate::science_pages::lookup(reference).is_some()
+                                || crate::book_pages::lookup(topic, page).is_some()
+                        );
                     }
                 } else {
                     assert!(matches!(
                         topic.subject.as_str(),
-                        "数学" | "英语" | "信息科技" | "物理"
+                        "数学" | "英语" | "信息科技" | "物理" | "化学"
                     ));
                 }
                 let limit = practice_grade_limit(topic);
-                assert!(topic.subject == "物理" || topic.grade <= limit);
-                assert!(page.has_page_reference());
+                assert!(matches!(topic.subject.as_str(), "物理" | "化学") || topic.grade <= limit);
+                if !page.has_page_reference() {
+                    assert_eq!(topic.subject, "科学");
+                    assert!(page.reference.as_deref().unwrap().contains("&page="));
+                }
                 let [low, high] = grades(topic, page);
                 for grade in low..=high.min(limit) {
                     let choice = PracticeSelection {
@@ -1024,7 +1020,9 @@ mod tests {
             }
         }
         assert_eq!(science_standards, 31);
-        assert_eq!(counts[&("物理", 8)], 1161);
+        assert_eq!(counts[&("化学", 8)], 188);
+        assert_eq!(counts[&("化学", 9)], 1204);
+        assert_eq!(counts[&("物理", 8)], 1191);
         assert_eq!(counts[&("物理", 9)], 617);
         assert_eq!(
             (1..=12)
@@ -1032,7 +1030,11 @@ mod tests {
                 .collect::<Vec<_>>(),
             [22, 16, 74, 68, 69, 91, 84, 76, 136, 54, 168, 15]
         );
-        assert!((1..=9).all(|grade| counts.get(&("科学", grade)).is_some_and(|n| *n > 0)));
+        // 580 checked textbook placements, 31 curriculum entries and 11 shared placements.
+        assert_eq!(
+            (1..=9).map(|g| counts[&("科学", g)]).collect::<Vec<_>>(),
+            [5, 25, 30, 35, 57, 52, 127, 201, 90]
+        );
         eprintln!("Grade-expanded practice records {:?}", counts);
     }
 

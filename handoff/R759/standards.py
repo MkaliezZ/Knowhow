@@ -70,6 +70,18 @@ def restore_science(clauses, archived):
     """Undo only the exact section/question registrations added after the requested pack."""
     if archived is not True and archived != 'R760':
         raise ValueError('Unknown curriculum archive')
+    # R795 registered the grade-three pair only. The other books share the topic.
+    control = 'science.control-variables'
+    pair = [control + '.re3l19-p17-basic', control + '.bank-02']
+    goal, = [c for c in clauses if c.get('stage_goal') == 'S2-P1']
+    if (goal['section'] != '第二学段 · 印刷第12页 · 学段目标：探究实践（1）'
+            or goal['printed_pages'] != [12] or goal['topics'][-1:] != [control]
+            or goal['questions'][-2:] != pair
+            or sum(c['topics'].count(control) for c in clauses) != 1
+            or [q for c in clauses for q in c['questions'] if q.startswith(control + '.')] != pair):
+        raise ValueError('Invalid R795 science registration for S0001')
+    goal['topics'].pop()
+    del goal['questions'][-2:]
     # R767 mapped both the original unpaginated readings and a separate printed pair.
     tide, = [p for p in json.loads((HERE.parent / 'R767/alternates.json').read_bytes())
              if p['id'] == 'V206']
