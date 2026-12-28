@@ -1,0 +1,260 @@
+{
+  "id": "V206",
+  "subject": "科学",
+  "topic": "science.ephemeral-tide-repeat-record",
+  "title": "鲗鱼涌的13个整点怎样复核？",
+  "reference": "https://uhslc.soest.hawaii.edu/erddap/tabledap/global_hourly_rqds.csv?time,sea_level,station_name,record_id&record_id=3292&time%3E=2023-06-01T00%3A00%3A00Z&time%3C=2023-06-01T12%3A00%3A00Z",
+  "primary": "https://www.ncei.noaa.gov/data/oceans/archive/arc0237/0308688/1.1/data/0-data/2025/hourly/i329b23.dat",
+  "kind": "data",
+  "printed": null,
+  "pdf": null,
+  "counts_as_original_page": false,
+  "citation": {
+    "archive": "0308688",
+    "version": "1.1",
+    "published": "2025-11-25",
+    "authors": [
+      "Genz, Ayesha",
+      "Thompson, Philip",
+      "Widlansky, Matthew"
+    ],
+    "collection": "JIMAR-JASL",
+    "doi": "10.7289/V5V40S7W",
+    "accessed": "2026-12-28"
+  },
+  "station": {
+    "uhslc_id": 329,
+    "version": "B",
+    "record_id": 3292,
+    "name": "Quarry Bay",
+    "originator": "Hong Kong Observatory",
+    "originator_id": "OHQUB",
+    "gloss_id": 77,
+    "ssc_id": "quar",
+    "datum": "station zero",
+    "offset_mm": 0,
+    "unit": "mm",
+    "gmt_offset_hours": 0,
+    "hkt_offset_hours": 8
+  },
+  "comparison": [
+    {
+      "utc": "2023-06-01T00:00:00Z",
+      "hkt": "2023-06-01 08:00",
+      "noaa_line": 304,
+      "slot": 1,
+      "station_line": 327961,
+      "mm": 1960
+    },
+    {
+      "utc": "2023-06-01T01:00:00Z",
+      "hkt": "2023-06-01 09:00",
+      "noaa_line": 304,
+      "slot": 2,
+      "station_line": 327962,
+      "mm": 1720
+    },
+    {
+      "utc": "2023-06-01T02:00:00Z",
+      "hkt": "2023-06-01 10:00",
+      "noaa_line": 304,
+      "slot": 3,
+      "station_line": 327963,
+      "mm": 1470
+    },
+    {
+      "utc": "2023-06-01T03:00:00Z",
+      "hkt": "2023-06-01 11:00",
+      "noaa_line": 304,
+      "slot": 4,
+      "station_line": 327964,
+      "mm": 1240
+    },
+    {
+      "utc": "2023-06-01T04:00:00Z",
+      "hkt": "2023-06-01 12:00",
+      "noaa_line": 304,
+      "slot": 5,
+      "station_line": 327965,
+      "mm": 1100
+    },
+    {
+      "utc": "2023-06-01T05:00:00Z",
+      "hkt": "2023-06-01 13:00",
+      "noaa_line": 304,
+      "slot": 6,
+      "station_line": 327966,
+      "mm": 1090
+    },
+    {
+      "utc": "2023-06-01T06:00:00Z",
+      "hkt": "2023-06-01 14:00",
+      "noaa_line": 304,
+      "slot": 7,
+      "station_line": 327967,
+      "mm": 1200
+    },
+    {
+      "utc": "2023-06-01T07:00:00Z",
+      "hkt": "2023-06-01 15:00",
+      "noaa_line": 304,
+      "slot": 8,
+      "station_line": 327968,
+      "mm": 1320
+    },
+    {
+      "utc": "2023-06-01T08:00:00Z",
+      "hkt": "2023-06-01 16:00",
+      "noaa_line": 304,
+      "slot": 9,
+      "station_line": 327969,
+      "mm": 1430
+    },
+    {
+      "utc": "2023-06-01T09:00:00Z",
+      "hkt": "2023-06-01 17:00",
+      "noaa_line": 304,
+      "slot": 10,
+      "station_line": 327970,
+      "mm": 1540
+    },
+    {
+      "utc": "2023-06-01T10:00:00Z",
+      "hkt": "2023-06-01 18:00",
+      "noaa_line": 304,
+      "slot": 11,
+      "station_line": 327971,
+      "mm": 1600
+    },
+    {
+      "utc": "2023-06-01T11:00:00Z",
+      "hkt": "2023-06-01 19:00",
+      "noaa_line": 304,
+      "slot": 12,
+      "station_line": 327972,
+      "mm": 1680
+    },
+    {
+      "utc": "2023-06-01T12:00:00Z",
+      "hkt": "2023-06-01 20:00",
+      "noaa_line": 305,
+      "slot": 1,
+      "station_line": 327973,
+      "mm": 1640
+    }
+  ],
+  "check": {
+    "station_rows": 341872,
+    "station_start": "1986-01-01T00:00:00Z",
+    "station_end": "2024-12-31T15:00:00Z",
+    "annual_slots": 8760,
+    "valid": 8759,
+    "missing": "2023-06-26T08:00:00Z",
+    "noaa_line": 354,
+    "station_line": 328569,
+    "dat_flag": 9999,
+    "netcdf_fill": -32767,
+    "erddap": "NaN",
+    "noaa_method": 3,
+    "uhslc_zip_method": 1
+  },
+  "boundary": "两份年档的小时字段相同，但第70字节方法码不同。不同文件并非独立观测，不推断具体采样方式、跨产品基准或准确潮时。年度统计、观测说明及资料页码不移给数据行。",
+  "sources": [
+    {
+      "file": "tide/archive.html",
+      "url": "https://www.ncei.noaa.gov/archive/accession/0308688",
+      "sha256": "2dd0434161597b4fffdc606d93dcdba8d1dba911eef2871b40282ef2be4daace",
+      "locator": "NOAA NCEI，Dataset Citation、Time Period 和 Processing Steps，0308688 v1.1。"
+    },
+    {
+      "file": "tide/doi.html",
+      "url": "https://doi.org/10.7289/V5V40S7W",
+      "sha256": "8d8a19fffee12a8c146ec8cb7d48e382840d188d29d8c5804e5124f6aec5ddc4",
+      "locator": "JASL 集合引用，Dataset Identifiers 与关联数据档 0308688。"
+    },
+    {
+      "file": "tide/nclist.csv",
+      "url": "https://www.ncei.noaa.gov/data/oceans/archive/arc0237/0308688/1.1/data/0-data/2025/JASL_processList.csv",
+      "sha256": "025ba75bab5a5c20db95df72ca13a17f770ff1262cb1a6a7a737a2f9d0f1bb86",
+      "locator": "第409行，329b，Hong Kong-B，香港天文台提供，1986至2024年。"
+    },
+    {
+      "file": "tide/i329b23.dat",
+      "url": "https://www.ncei.noaa.gov/data/oceans/archive/arc0237/0308688/1.1/data/0-data/2025/hourly/i329b23.dat",
+      "sha256": "21181d9fa45d12f8b393e083dd0817af8d93b216b0f1945e430754672526dbf4",
+      "locator": "NOAA 2023 年档，第1行头，第304行及305行首个数值。第354行第9个数值为缺测。"
+    },
+    {
+      "file": "tide/nc-format.txt",
+      "url": "https://www.ncei.noaa.gov/data/oceans/archive/arc0237/0308688/1.1/data/0-data/2025/hourly_format.txt",
+      "sha256": "6cea49758a0b95dce0a8f772492858efc889149b98589bf41ae9d136161ac2f1",
+      "locator": "小时档格式，头记录第65至80字节，数据行第12字节起为日期、半日码与12个定宽数字。"
+    },
+    {
+      "file": "tide/ncmeta.yaml",
+      "url": "https://www.ncei.noaa.gov/data/oceans/archive/arc0237/0308688/1.1/data/0-data/2025/metadata/329Bmeta.yaml",
+      "sha256": "2252780923b110adbf699eddc36d7ae8f24f090f9de9e0a53fdfebce19c88c1c",
+      "locator": "第6至25行，站点、起止日、来源。第48至59行和313至318行，缺测标记、基准及2023年质控概况。"
+    },
+    {
+      "file": "tide/rq.html",
+      "url": "https://uhslc.soest.hawaii.edu/data/rq.html",
+      "sha256": "210cd62244e35fe80fd3b2cb68a8be0980e3f9d6137479c614f176d4c28a3db3",
+      "locator": "表行 000329b，UHSLC 329、GLOSS 077、B段，年度压缩档、整站 CSV、NetCDF 和元数据入口。"
+    },
+    {
+      "file": "tide/329Bmeta.yaml",
+      "url": "https://uhslc.soest.hawaii.edu/rqds/metadata_yaml/329Bmeta.yaml",
+      "sha256": "2252780923b110adbf699eddc36d7ae8f24f090f9de9e0a53fdfebce19c88c1c",
+      "locator": "2025-09-03 版，与 NOAA 归档同摘要。第55行的 Distribution 仍止于2018年，不用作最新数据截止日期。"
+    },
+    {
+      "file": "tide/h329b.csv",
+      "url": "https://uhslc.soest.hawaii.edu/data/csv/rqds/pacific/hourly/h329b.csv",
+      "sha256": "b9677903cbe7fc7904dcb800ab8265790267d2b596623ffb4325890c262047cc",
+      "locator": "整站小时序列无表头，第327961至327973行。第328569行是另一日缺测样例。"
+    },
+    {
+      "file": "tide/h329b.nc",
+      "url": "https://uhslc.soest.hawaii.edu/data/netcdf/rqds/pacific/hourly/h329b.nc",
+      "sha256": "704922202bb73583c77caa829af31b0cb3cb2f2fb56849f3bed10e0d44ccf2dd",
+      "locator": "变量 sea_level[0,327960:327973]，时间轴按1800-01-01起的日数。站号、段号、记录号与参考面在同一文件内。"
+    },
+    {
+      "file": "tide/global.csv",
+      "url": "https://uhslc.soest.hawaii.edu/erddap/info/global_hourly_rqds/index.csv",
+      "sha256": "bec1db499d3f38e76549d38a00691f2fa9bba632d5c042a303cc9542932393f4",
+      "locator": "字段定义 sea_level、record_id、uhslc_id、version。"
+    },
+    {
+      "file": "tide/hourly.csv",
+      "url": "https://uhslc.soest.hawaii.edu/erddap/tabledap/global_hourly_rqds.csv?time,sea_level,station_name,record_id,uhslc_id,version,reference_datum&record_id=3292&time%3E=2023-06-01T00%3A00%3A00Z&time%3C=2023-06-01T12%3A00%3A00Z",
+      "sha256": "66925e67d4ab7673482860efeb609268e78f7e903ff5cc089c1d18472450ad28",
+      "locator": "ERDDAP 研究档原时段加查站点与参考面，第3至15行。"
+    },
+    {
+      "file": "tide/missing.csv",
+      "url": "https://uhslc.soest.hawaii.edu/erddap/tabledap/global_hourly_rqds.csv?time,sea_level,station_name,record_id,uhslc_id,version,reference_datum&record_id=3292&time%3E=2023-06-26T07%3A00%3A00Z&time%3C=2023-06-26T09%3A00%3A00Z",
+      "sha256": "6b6c47555504d8bbf13446a95e619ff0de3af444ff1d7b75c596d7e5e5726bc4",
+      "locator": "同一研究档，6月26日07至09时 UTC 的三行，第4行缺测。"
+    },
+    {
+      "file": "tide/h329b.zip",
+      "url": "https://uhslc.soest.hawaii.edu/rqds/pacific/hourly/h329b.zip",
+      "sha256": "d3d98724be6290a1a1a11a88ae30fbdbd2343ef65c16b76fccd8391b96259e5e",
+      "locator": "R767 已核 UHSLC 站档，内含同名 i329b23.dat，文件头与 NOAA 归档有异。"
+    },
+    {
+      "file": "tide/info.html",
+      "url": "https://uhslc.soest.hawaii.edu/datainfo/",
+      "sha256": "e7646463eb17c02f7cd275dd5de5c5f160970c38183b93ab89c5fe0e3eaac485",
+      "locator": "UHSLC 站点的旧版引用范例，0019568、5.5。"
+    },
+    {
+      "file": "tide/NCEI.html",
+      "url": "https://www.ncei.noaa.gov/archive/accession/0019568",
+      "sha256": "3d05583fb6ff3fe5a6d2963311145cf0f5773625a7085adffdb1339106b139b8",
+      "locator": "NCEI 0019568 的 Time Period 截至2019-07-30，不能作2023年记录的版本号。"
+    }
+  ]
+}

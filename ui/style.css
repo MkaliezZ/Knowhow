@@ -157,14 +157,18 @@ summary { cursor: pointer; padding: 9px 0; font-weight: 650; }
 .page-picker select { min-width: 0; text-overflow: ellipsis; }
 .page-picker button:disabled { cursor: not-allowed; }
 
-.source-pair {
+.standard-pages, .source-pair {
   margin: 14px 0;
   border: 1px solid var(--border);
   border-radius: 10px;
   overflow-wrap: anywhere;
   font-size: .9rem;
 }
-.source-pair summary { color: var(--accent); font-weight: 650; cursor: pointer; padding: 12px 14px; }
+.standard-pages summary, .source-pair summary { color: var(--accent); font-weight: 650; cursor: pointer; padding: 12px 14px; }
+.standard-pages section { border-top: 1px solid var(--border); padding: 12px 14px; }
+.standard-pages h3 { font-size: 1rem; margin: 6px 0; }
+.standard-pages p { margin: 0; }
+.standard-pages .source { display: flex; flex-wrap: wrap; gap: 4px 12px; margin-top: 8px; }
 .source-columns {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(min(100%, 205px), 1fr));

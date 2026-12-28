@@ -19,9 +19,15 @@ cargo run --release --locked -- serve knowhow.sqlite 8799
 
 Open the [local learning interface](http://127.0.0.1:8799/). Sessions are stored locally in `knowhow.sqlite`. See the [API and setup guide in Chinese](docs/usage.md).
 
-## Current status · R802 (development)
+## Current status · R803 (development)
 
 The core graph contains **27,434 topics**, **157,048 diagnostic questions** and **57,670 links** across Chinese, mathematics, English, physics, chemistry, biology, history, geography and civics. The senior politics supplement adds 154 topics and 582 diagnostic questions.
+
+**R803 Practice by curriculum page in four subjects** · [Download the offline workbook](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R803/Knowhow-R803-handoff.zip) · [Guide](handoff/R803/README.md) · [Page index](handoff/R803/rules.csv) · [105 source records](handoff/R803/originals.csv) · [Information technology examples](handoff/R803/it.md) · [Science scans](handoff/R803/science.md)
+
+**Why does a search for page 16 find a requirement that starts on page 15?** The three experiments in senior chemistry requirement 2.7 span two pages. Unzip the workbook, open `index.html`, select “普通高中化学”, enter printed page `16` and search for `2.7`. The parent entry links to both [page 15](https://www.hxzxs.cn/uploads/soft/%EF%BC%882017%E5%B9%B4%E7%89%882025%E5%B9%B4%E4%BF%AE%E8%AE%A2%EF%BC%89%E6%99%AE%E9%80%9A%E9%AB%98%E4%B8%AD%E5%8C%96%E5%AD%A6%E8%AF%BE%E7%A8%8B%E6%A0%87%E5%87%86.pdf#page=18) and [page 16](https://www.hxzxs.cn/uploads/soft/%EF%BC%882017%E5%B9%B4%E7%89%882025%E5%B9%B4%E4%BF%AE%E8%AE%A2%EF%BC%89%E6%99%AE%E9%80%9A%E9%AB%98%E4%B8%AD%E5%8C%96%E5%AD%A6%E8%AF%BE%E7%A8%8B%E6%A0%87%E5%87%86.pdf#page=19). Open `teacher.html` for answers and explanations.
+
+Six revised standards for physics, chemistry, information technology and science cover **1,282 requirements on 238 verified printed pages**, including 64 requirements that span two pages. Filter **4,956 topics and 13,269 existing questions** by topic grade. The local app also links to the original standards. Textbook references stay separate. The [two IT electives](handoff/R803/books.md) still need matching student editions and remain on the [pending list](handoff/R792/remaining.csv).
 
 **R802 Compare original sources and textbook pages across seven subjects** · [Download the offline workbook](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R802/Knowhow-R802-handoff.zip) · [Guide](handoff/R802/README.md) · [Source index](handoff/R802/sources.csv) · [Question pairs](handoff/R797/review.csv) · [Standards](handoff/R797/standards.csv)
 
@@ -649,6 +655,7 @@ R686 added **60 topics and 120 questions** for 20 senior biology textbooks, 15 g
 
 ## Development and handoff
 
+- [R803 handoff](handoff/R803/README.md) · [Four-subject workbook](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R803/Knowhow-R803-handoff.zip) · [Page index](handoff/R803/rules.csv) · [Cloud atlas](handoff/R803/cloud.md) · [Tide records](handoff/R803/tide.md)
 - [R802 handoff](handoff/R802/README.md) · [Seven-subject comparison workbook](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R802/Knowhow-R802-handoff.zip) · [Source index](handoff/R802/sources.csv)
 - [R801 handoff](handoff/R801/README.md) · [Offline biology workbook](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R801/Knowhow-R801-handoff.zip) · [Reading pages](handoff/R801/spans.csv) · [Standards by page](handoff/R801/rule-pages.csv)
 - [R800 handoff](handoff/R800/README.md) · [Offline chemistry and geography workbook](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R800/Knowhow-R800-handoff.zip) · [Practice by volume](handoff/R800/routes.csv) · [Chemistry printings](handoff/R800/printings.csv) · [Reading geography figures](handoff/R800/geography.md)

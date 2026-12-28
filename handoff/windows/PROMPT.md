@@ -1,6 +1,8 @@
 # 复制给 Windows Codex
 
-> 当前主分支先读 [R802 七科原件定位与书页对读](../R802/README.md)。运行 `python -B handoff/R802/build.py`、`python -B handoff/R802/offline.py` 和 `python -B -m unittest discover -s tests -p "test_r802_*.py"`。在学习页搜索 V053 核对两侧年级，V065 原登记只读。
+> 当前主分支先读 [R803 四科课标原页选练](../R803/README.md)。运行 `python -B handoff/R803/build.py`、`python -B handoff/R803/verify_science.py` 和 `python -B -m unittest discover -s tests -p "test_r803_*.py"`。解压后查高中化学印刷第 16 页，核对 2.7 总条目和分项。学生分发清单见交接说明。
+
+> 上一版见 [R802 七科原件定位与书页对读](../R802/README.md)。运行 `python -B handoff/R802/build.py`、`python -B handoff/R802/offline.py` 和 `python -B -m unittest discover -s tests -p "test_r802_*.py"`。在学习页搜索 V053 核对两侧年级，V065 原登记只读。
 
 > 上一版见 [R801 高中生物原页选练](../R801/README.md)。依次运行 `python -B handoff/R801/verify.py`、`python -B handoff/R801/ap.py`、`python -B handoff/R801/build.py`、`python -B handoff/R801/rules.py` 和 `python -B -m unittest discover -s tests -p "test_r801_*.py"`。核对 S0771 章首页序和 S0099 跳页阅读。
 

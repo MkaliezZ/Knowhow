@@ -1,20 +1,22 @@
 # 义务教育信息科技课标逐项对照
 
+R803 逐项复核了教育部制定的《义务教育信息科技课程标准（2022 年版 2025 年修订）》日常修订版，使用[浉河区教学教研信息化中心](https://shjyxxzx.tianyuyun.com/index.php?r=space/org/content/view&sid=83b0fc096649400b87cdf4a44ae65da4&id=4417455&cid=552112)发布的[70 页扫描件](https://whty-ypt-public-source-1256736654-cdn.huijiaoyun.com/999999/uploads/ue/2025/12/19/69450661cb7f4/1766131297_8334_24048.pdf)。174 个条目涉及 28 个不同的印刷页，原登记页码均与正文相符。PDF 页序为印刷页加 3。课标编号仍为 `moe-information-technology-2025`，本次文件 SHA-256 为 `10ed7fba6a229582dd401852ef9a5bfdd1ad5e875b346da68e7ec24c775850cc`。[按教材题号查课标原页](../../handoff/R803/it.md)
+
 R745 为八年级《物联网实践与探索》[第 145 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/167cf7ca-4827-0c39-aa65-e338569f9e46.t/zh-CN/1795595578182/transcode/image/146.jpg)补入两题。28.2 第 2 项说明数据保护取决于取得密文的人能否还原内容。题目另给文件转交与凭据保管规则，要求判断谁能还原数据。三至六年级和八年级五册指南的 157 处知识点登记至此均有同页双题。
 
-本组对应第四学段《互联网应用与创新》内容要求（6）。[教育部 2022 年版印刷第 35 页](https://www.moe.gov.cn/srcsite/A26/s8001/202204/W020220420582361024968.pdf#page=42)与[2025 年修订本公开转录](https://www.kebiao.org/standards/IT-S4-IN-04)的身份核验和重要信息加密要求相符。转录中的 04.1 是网站分组编号。修订本原 PDF 本次仍未取得。
+V017 两题都直接对应[第四学段《互联网应用与创新》内容要求（6），印刷第 35 页，PDF 第 38 页](https://whty-ypt-public-source-1256736654-cdn.huijiaoyun.com/999999/uploads/ue/2025/12/19/69450661cb7f4/1766131297_8334_24048.pdf#page=38)。R745 当时对照[教育部 2022 年版印刷第 35 页](https://www.moe.gov.cn/srcsite/A26/s8001/202204/W020220420582361024968.pdf#page=42)和[公开转录](https://www.kebiao.org/standards/IT-S4-IN-04)。转录中的 04.1 是网站分组编号。
 
-[R740 两组五年级练习](../../handoff/R740/pages.json)采用科学教材第 102、103 页，练习整理证据和根据反馈修改作品。信息科技第三学段课标沿用原登记，并对照公开转录。原 PDF 返回 403，条款页码仍需原件复核。
+[R740 两组五年级练习](../../handoff/R740/pages.json)采用科学教材第 102、103 页。整理测量证据对应信息科技第三学段[信息意识（3），印刷第 8 页](https://whty-ypt-public-source-1256736654-cdn.huijiaoyun.com/999999/uploads/ue/2025/12/19/69450661cb7f4/1766131297_8334_24048.pdf#page=11)，根据反馈修改作品对应[数字化学习与创新（3），印刷第 10 页](https://whty-ypt-public-source-1256736654-cdn.huijiaoyun.com/999999/uploads/ue/2025/12/19/69450661cb7f4/1766131297_8334_24048.pdf#page=13)。R740 当时仅能用公开转录复核，两组现已核到修订本原页。
 
-[三至六年级和八年级五册教学指南](../../handoff/R702/it.md)新增 12 组原页选练，涉及资源查找、编码、任务分解、过程控制和物联网。原有入口及知识点主年级保留。R702 当时已有 156/157 处分册登记配题，[八年级余下 1 处](../../handoff/R702/deferred.json)缺少文件与解密凭据分开保管的直接页证。课标原站返回 403，本次核对了指南原图，课标沿用库内逐项记录。
+[三至六年级和八年级五册教学指南](../../handoff/R702/it.md)新增 12 组原页选练，涉及资源查找、编码、任务分解、过程控制和物联网。原有入口及知识点主年级保留。R702 当时已有 156/157 处分册登记配题，[八年级余下 1 处](../../handoff/R702/deferred.json)缺少文件与解密凭据分开保管的直接页证。
 
-四年级和七年级教学指南各增加 1 组原页练习。课标原站本次返回 403，条款、印刷页和整件摘要沿用此前的核验记录。[题目与原页](../../handoff/R689/pages.json)
+[R689 题目与原页](../../handoff/R689/pages.json)包括四年级和七年级教学指南各 1 组原页练习。R689 和 R702 核查时，课标原站返回 403，两批均沿用当时的条款记录。
 
 一年级《信息交流与分享》和二年级《信息隐私与安全》的 17 个登记知识点现有 19 项同页选练。可按印刷页检查听读工具、录像步骤、交流范围、个人信息与文件管理。两册原目录分别有 18 和 20 个活动名，已收录其中 7 和 8 个。[一、二年级原页选练](../textbooks/information-technology-first-stage-guides.md)
 
 国家平台三册教学指南增加 11 项原页选练，涉及资料副本、数字身份、消息核对、网站复测和反馈规则。 [信息科技三册](../textbooks/information-technology-three-guides-page-practice.md)
 
-本库采用教育部制定的《义务教育信息科技课程标准（2022 年版 2025 年修订）》日常修订版。上海市青浦区凤溪中学公布了修订本扫描件，共 70 页，PDF 阅读器页序为印刷页加 3。SHA-256 为 `bf3eebf2fea614b2a6f80d1e284862cec0230547fdc3bd9080f3aa251d269914`。题库的课标出处统一登记为 `moe-information-technology-2025`。[修订本发布页](https://fxzx.qpedu.cn/jhzx/kcjs/kcbz/511631.htm) · [课标原件](https://fxzx.qpedu.cn/wcm.files/upload/CMSfxzx/202603/202603180409032.pdf)
+[上海市青浦区凤溪中学](https://fxzx.qpedu.cn/jhzx/kcjs/kcbz/511631.htm)的[历史扫描件](https://fxzx.qpedu.cn/wcm.files/upload/CMSfxzx/202603/202603180409032.pdf)曾登记 SHA-256 `bf3eebf2fea614b2a6f80d1e284862cec0230547fdc3bd9080f3aa251d269914`。两份文件摘要不同，核对文件时请使用各自的摘要。
 
 共登记 174 项。印刷第 6–7 页的 4 项课程总目标跨越四个学段，分别从低学段到初中选取题证。学段内另有 170 项，其中 57 条编号内容要求按原件九个模块分别登记。每个模块的学业要求和表 5 各学段的学业质量描述按原分段保留。正文的 48 项学段目标与附录 1 的 52 项表现特征各有独立编号，同一诊断题可为多条要求提供证据，题量按 ID 去重。附录 2 详写的“在线数字气象站”也是正文 17 个跨学科活动中的一项。[条款、印刷页和题号](information-technology.json) · [知识点、题目与答案反馈](../subjects/information-technology.json)
 

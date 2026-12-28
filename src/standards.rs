@@ -1,3 +1,5 @@
+pub(crate) mod pages;
+
 use crate::catalog::{AnswerKey, Catalog, Edition, Topic};
 use crate::vocabulary::{
     Audit, COMPULSORY_EDITION, FLTRP_GRADE_3_LOWER_ASSET, FLTRP_GRADE_3_UPPER_ASSET,
@@ -8082,6 +8084,7 @@ fn check_russian_compulsory_requirements(graph: &Catalog, rows: &[Requirement]) 
 }
 
 pub fn check(graph: &Catalog) -> Result<usize> {
+    pages::check(graph)?;
     let integrated_practice = crate::integrated_practice::check(graph)?;
     let civics = check_subject(
         graph,

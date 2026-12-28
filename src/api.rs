@@ -1207,6 +1207,15 @@ async fn detail(State(app): State<App>, Path(id): Path<String>) -> Api {
         "sample_questions": samples, "practice_pages": indices(PracticeKind::Page),
         "practice_sections": indices(PracticeKind::Section),
     });
+    if matches!(
+        topic.subject.as_str(),
+        "物理" | "化学" | "信息科技" | "科学"
+    ) {
+        let clauses = crate::standards::pages::lookup(&app.graph, id);
+        if !clauses.is_empty() {
+            data["standard_pages"] = json!(clauses);
+        }
+    }
     let pairs = crate::book_pages::source_pairs(topic);
     if !pairs.is_empty() {
         data["source_pairs"] = json!(pairs);

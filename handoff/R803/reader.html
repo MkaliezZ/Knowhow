@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>课标原页选练 · @@view@@版 · Knowhow</title>
+<link rel="stylesheet" href="reader.css">
+<header><span>Knowhow　/　R803　/　@@view@@版</span>
+<h1>按课标找练习</h1>
+<p>选课标、印刷页或知识点，再从条款中选题。练习可离线使用，查看原件需要联网。</p></header>
+<main>
+<nav aria-label="查找条款">
+<label>课标<select id="subject"><option value="">全部课标</option></select></label>
+<label>课标印刷页<input id="printed" type="number" min="1" step="1" placeholder="含续页"></label>
+<label>知识点年级<select id="grade"><option value="">全部年级</option></select></label>
+<label>搜索条款、知识点、册名或题号<input id="find" type="search" placeholder="例如 2.7 学生必做实验"></label>
+<button id="reset">清空筛选</button>
+</nav>
+<p id="status" role="status"></p>
+<div id="layout">
+<aside>
+<label>条款<select id="rule" size="9"></select></label>
+<label>对应知识点<select id="topic" size="6"></select></label>
+</aside>
+<article>
+<section id="detail"></section>
+<div id="tools"><button id="print">打印本组</button><button id="clear">重新练习</button></div>
+<p class="guide">切换条款或知识点会清空作答。@@view@@版不保存学习记录。</p>
+<div id="questions"></div>
+</article>
+</div>
+</main>
+<script src="data.js"></script>
+<!--keys-->
+<script src="reader.js"></script>
+</html>

@@ -19,9 +19,15 @@ cargo run --release --locked -- serve knowhow.sqlite 8799
 
 打开 [本地学习页](http://127.0.0.1:8799/)。诊断记录保存在本机的 `knowhow.sqlite`。详见[运行与接口参考](docs/usage.md)。
 
-## 当前进度 · R802（开发版）
+## 当前进度 · R803（开发版）
 
 九科图谱收录 **27,434 个知识点**、**157,048 道诊断题**和 **57,670 条关联**，涵盖语文、数学、英语、物理、化学、生物、历史、地理和道德与法治。高中思想政治另有 154 个知识点、582 道诊断题。
+
+**R803 四科课标原页选练**　[下载离线练习包](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R803/Knowhow-R803-handoff.zip) · [使用说明](handoff/R803/README.md) · [逐条查页](handoff/R803/rules.csv) · [105 项来源记录](handoff/R803/originals.csv) · [信息科技题号对照](handoff/R803/it.md) · [科学书影核对](handoff/R803/science.md)
+
+**按第 16 页查，为什么能找到第 15 页的条款？** 高中化学必修 2.7 的三项实验分列两页。解压后打开 `index.html`，选“普通高中化学”，输入印刷页 `16`，再查 `2.7`。总条目同时链接[第 15 页](https://www.hxzxs.cn/uploads/soft/%EF%BC%882017%E5%B9%B4%E7%89%882025%E5%B9%B4%E4%BF%AE%E8%AE%A2%EF%BC%89%E6%99%AE%E9%80%9A%E9%AB%98%E4%B8%AD%E5%8C%96%E5%AD%A6%E8%AF%BE%E7%A8%8B%E6%A0%87%E5%87%86.pdf#page=18)和[第 16 页](https://www.hxzxs.cn/uploads/soft/%EF%BC%882017%E5%B9%B4%E7%89%882025%E5%B9%B4%E4%BF%AE%E8%AE%A2%EF%BC%89%E6%99%AE%E9%80%9A%E9%AB%98%E4%B8%AD%E5%8C%96%E5%AD%A6%E8%AF%BE%E7%A8%8B%E6%A0%87%E5%87%86.pdf#page=19)。教师可打开 `teacher.html` 查看答案和解析。
+
+物理、化学、信息科技和科学的六份修订课标共核对 **238 个印刷页、1,282 条要求**，其中 64 条跨页。可按知识点年级筛选 **4,956 个知识点、13,269 道已有题**。本地学习页也能从知识点打开课标原页。教材与资料的原登记单列，[两册信息技术选修书](handoff/R803/books.md)仍缺同版正文，未用课标页抵扣[待核教材页](handoff/R792/remaining.csv)。
 
 **R802 七科原件定位与书页对读**　[下载离线练习包](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R802/Knowhow-R802-handoff.zip) · [使用说明](handoff/R802/README.md) · [原件与另册](handoff/R802/sources.csv) · [题组](handoff/R797/review.csv) · [课标对应](handoff/R797/standards.csv)
 
@@ -649,6 +655,7 @@ R686 为高中生物学 20 条、地理 15 条和地理图册 25 条记录新增
 
 ## 开发与交接
 
+- [R803 交接说明](handoff/R803/README.md) · [四科课标选练包](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R803/Knowhow-R803-handoff.zip) · [逐条查页](handoff/R803/rules.csv) · [积云原节](handoff/R803/cloud.md) · [潮位年档](handoff/R803/tide.md)
 - [R802 交接说明](handoff/R802/README.md) · [七科原件对读练习包](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R802/Knowhow-R802-handoff.zip) · [原件与另册定位](handoff/R802/sources.csv)
 - [R801 交接说明](handoff/R801/README.md) · [高中生物离线练习包](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R801/Knowhow-R801-handoff.zip) · [逐页阅读](handoff/R801/spans.csv) · [课标分页索引](handoff/R801/rule-pages.csv)
 - [R800 交接说明](handoff/R800/README.md) · [高中化学与地理离线练习包](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R800/Knowhow-R800-handoff.zip) · [同册选练](handoff/R800/routes.csv) · [化学印次核对](handoff/R800/printings.csv) · [地理读图](handoff/R800/geography.md)

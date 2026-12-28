@@ -1,0 +1,83 @@
+{
+  "id": "V016",
+  "topic": "it.senior-verify-a-mobile-prototype-with-an-emulator-test-path",
+  "reference": "https://runestone.academy/ns/books/published/mobilecsp/Unit1-Getting-Started/App-Inventor-Setup.html",
+  "section": "1.4.2",
+  "printed": null,
+  "pdf": null,
+  "counts_as_original_page": false,
+  "sources": [
+    {
+      "file": "review/archive.html",
+      "url": "https://web.archive.org/web/20250807232312id_/https://runestone.academy/ns/books/published/mobilecsp/Unit1-Getting-Started/App-Inventor-Setup.html",
+      "sha256": "a4147a52da54030042c4173121dab90f3667d311a5c3bc1881b64241a3de16b1",
+      "capture": "2025-08-07T23:23:12Z",
+      "runestone_version": "7.9.4",
+      "build_info": "unknown"
+    },
+    {
+      "file": "review/3.rst",
+      "url": "https://raw.githubusercontent.com/MobileCSP/MobileCSP/baef9917ca568229900af904f4aaecb623c5a14b/_sources/Unit1-Getting-Started/App-Inventor-Setup.rst",
+      "sha256": "d0901c5924937816ed0c7ae7574b92dd9099fc915f9ec5f07299749f2d4334e2",
+      "commit": "baef9917ca568229900af904f4aaecb623c5a14b",
+      "date": "2023-09-02"
+    },
+    {
+      "file": "review/0.rst",
+      "url": "https://raw.githubusercontent.com/MobileCSP/MobileCSP/a2a17347b9619df8728594b17bb83af2a78a7d1e/_sources/Unit1-Getting-Started/App-Inventor-Setup.rst",
+      "sha256": "b12e73db5e8f5d90c03d09d621119cf7527502b94d64e26da0eb73ba05ea046c",
+      "commit": "a2a17347b9619df8728594b17bb83af2a78a7d1e",
+      "date": "2026-08-13"
+    }
+  ],
+  "method": "行号从 1 起且含首尾。每行单独 strip，空行保留，以 LF 连接，不补末尾换行，取 UTF-8 的 SHA-256。保留 HTML 标签及链接。",
+  "matches": [
+    {
+      "range": "学习活动正文",
+      "archive": [
+        445,
+        519
+      ],
+      "earlier": [
+        33,
+        107
+      ],
+      "bytes": 7593,
+      "sha256": "3748e8b2bbfe39e3ac95e22667bec0ba6f98e232041d9b4bc1462c20e7c0346c"
+    },
+    {
+      "range": "模拟器与排障",
+      "archive": [
+        505,
+        519
+      ],
+      "earlier": [
+        93,
+        107
+      ],
+      "later": [
+        92,
+        106
+      ],
+      "bytes": 1662,
+      "sha256": "b4bbc686b781882798798a786c6c85e9eeb2620f530333c9194c3be517adc68f"
+    }
+  ],
+  "changes": [
+    {
+      "earlier": 43,
+      "later": null,
+      "note": "删去一种第三方模拟器链接。"
+    },
+    {
+      "earlier": 55,
+      "later": 54,
+      "note": "更换模板的入口主机名。"
+    },
+    {
+      "earlier": 83,
+      "later": 82,
+      "note": "删去一段 Android 备用安装和启动说明。"
+    }
+  ]
+}

@@ -1,0 +1,166 @@
+{
+  "id": "V036",
+  "subject": "地理",
+  "grade": 12,
+  "topic": "geography.field-cloud-observation-shape-sequence-and-weather-evidence",
+  "reference": "https://cloudatlas.wmo.int/en/explanatory-remarks-and-special-clouds-cumulus.html",
+  "reader": "https://cloudatlas.wmo.int/en/explanatory-remarks-and-special-clouds-cumulus.html#printableArea",
+  "checked": "2026-12-28",
+  "kind": "web",
+  "printed": null,
+  "pdf": null,
+  "counts_as_original_page": false,
+  "title": "积云说明怎样引用到节？",
+  "edition": "International Cloud Atlas (WMO-No. 407), 2017 Edition",
+  "section": "2.3.9.8",
+  "reason": "原站以节号定位。发布资料证明 2017 年推出首个网站版，未找到该版该节的实印页，不能由此断定其后从未另印。引用指南、技术规则与发布简报各有独立页序。",
+  "indexes": {
+    "reading": 0,
+    "practice": 2
+  },
+  "questions": [
+    "geography.field-cloud-observation-shape-sequence-and-weather-evidence.r137-wmo-cumulus-basic",
+    "geography.field-cloud-observation-shape-sequence-and-weather-evidence.r137-wmo-cumulus-transfer"
+  ],
+  "evidence": [
+    {
+      "lines": [
+        398,
+        401
+      ],
+      "note": "基础题比较陆地和开阔海面的积云日变化。上下午时窗和记录安排取自课堂题设，原文另列沿岸。"
+    },
+    {
+      "lines": [
+        389,
+        396
+      ],
+      "note": "迁移题辨认稳定层对垂直发展的影响。云顶铺展可以作为线索，单凭形态不能量出稳定层高度。"
+    }
+  ],
+  "sources": {
+    "home": {
+      "url": "https://cloudatlas.wmo.int/en/home.html",
+      "file": "cloud/home.html",
+      "sha256": "b48562f01c52d64ac468193cee82c5a9c01c152b25bab6b7efd26b7f1df42d5a",
+      "locator": "英文首页第 409 行，核对书名、副题和 WMO-No. 407。",
+      "printed": null,
+      "pdf": null
+    },
+    "foreword": {
+      "url": "https://cloudatlas.wmo.int/en/foreword-to-the-2017-edition.html",
+      "file": "cloud/foreword-to-the-2017-edition.html",
+      "sha256": "3afb3887e06961487b235d025484effc1bd012e38e7b632a9f6a527e0c001967",
+      "locator": "2017 年版前言第 371、374 行，对比原有纸本和首次制成网站的版本，并说明香港天文台的开发和维护职责。",
+      "printed": null,
+      "pdf": null
+    },
+    "clouds": {
+      "url": "https://cloudatlas.wmo.int/en/clouds.html",
+      "file": "cloud/clouds.html",
+      "sha256": "e6d60a5286938ab8a3435fd84f36f76f0c40dd78861bbbbe1f2d37befd12a16d",
+      "locator": "云，页面首个节号。",
+      "printed": null,
+      "pdf": null,
+      "section": "2.0"
+    },
+    "descriptions": {
+      "url": "https://cloudatlas.wmo.int/en/descriptions-of-clouds.html",
+      "file": "cloud/descriptions-of-clouds.html",
+      "sha256": "879c848053fe2fcc54209ae2a00415e322d8e0c4a219e0f6ca0d9da6792576d5",
+      "locator": "云的描述，页面首个节号。",
+      "printed": null,
+      "pdf": null,
+      "section": "2.3"
+    },
+    "genus": {
+      "url": "https://cloudatlas.wmo.int/en/cumulus-cu.html",
+      "file": "cloud/cumulus-cu.html",
+      "sha256": "8ce6a55705a75f7ecd97370200d0f643fad08564816d03ecd98d1f1d0d4b19ec",
+      "locator": "积云。第 367–368 行为父节，随后另起 2.3.9.1 灰底定义框。",
+      "printed": null,
+      "pdf": null,
+      "section": "2.3.9"
+    },
+    "article": {
+      "url": "https://cloudatlas.wmo.int/en/explanatory-remarks-and-special-clouds-cumulus.html",
+      "file": "cloud/cumulus.html",
+      "sha256": "f75372da78b6e05eefe8c1c0bc24d5e8db687b78d9818bd983559a358ea86a2b",
+      "locator": "积云的补充说明与特殊云。第 362 行导航，第 379–380 行节号，第 417 行相邻章节入口，第 452 行版本。",
+      "printed": null,
+      "pdf": null,
+      "section": "2.3.9.8"
+    },
+    "previous": {
+      "url": "https://cloudatlas.wmo.int/en/physical-constitution-cumulus.html",
+      "file": "cloud/previous.html",
+      "sha256": "58cee1feb4c3c16612afd5a84c592472306d254b55d5fb7a811745f3988006d1",
+      "locator": "积云的物理组成。下一节返回登记原节。",
+      "printed": null,
+      "pdf": null,
+      "section": "2.3.9.7"
+    },
+    "next": {
+      "url": "https://cloudatlas.wmo.int/en/cumulonimbus-cb.html",
+      "file": "cloud/next.html",
+      "sha256": "0720bca5869c013d4402b2ec1985aa374b27d4c2995ac45afcd192f4edaf1d4d",
+      "locator": "积雨云。上一节返回登记原节。",
+      "printed": null,
+      "pdf": null,
+      "section": "2.3.10"
+    },
+    "style": {
+      "url": "https://wmo.int/sites/default/files/WMO_Style_Guide_2014_en.pdf",
+      "file": "cloud/style.pdf",
+      "sha256": "b1664405713cc4768973f4770c7b32561f518d2f142033fc7940c4c420643d89",
+      "locator": "WMO Style Guide，2014 年，第 10 章说明正文引文从刊名和编号起，依次列具体层级。第 11 章分别见网络地址复核与网络书章示例。",
+      "printed": 36,
+      "pdf": 38,
+      "pages": 72,
+      "additional": [
+        {
+          "printed": 38,
+          "pdf": 40
+        },
+        {
+          "printed": 40,
+          "pdf": 42
+        }
+      ]
+    },
+    "regulations": {
+      "url": "https://etrp.wmo.int/pluginfile.php/17441/mod_resource/content/0/49_I-2015-2017_en.pdf",
+      "file": "cloud/regulations.pdf",
+      "sha256": "f3ebe3f821a360755bc0a16ef62e9f0583cfcf5e7a4e7efdd972c2cb2647b41c",
+      "locator": "WMO-No. 49 第一卷，2015 年版、2017 年更新，附件与附录地位第 9 条 I 项。在 2.3.1 至 2.3.10 各云属中取前四小节，不含积云第八小节。页码 x 为印刷罗马数字。",
+      "printed": "x",
+      "pdf": 12,
+      "pages": 64
+    },
+    "launch": {
+      "url": "https://www.hko.gov.hk/en/press/files/speech20170323e.pdf",
+      "file": "cloud/launch.pdf",
+      "sha256": "c607e4886491f28f87d828a6797296f225a7e66e286ca42ced882cdcc42603ba",
+      "locator": "香港天文台台长岑智明 2017 年 3 月 23 日讲稿。文件第 1 页记当时纸本上次更新在 1987 年，及当日 WMO 发布安排。文件第 6 页图 3 展示网页和手机界面，均未见印刷页号。",
+      "printed": null,
+      "pdf": 1,
+      "pages": 23,
+      "additional": [
+        {
+          "printed": null,
+          "pdf": 6,
+          "figure": 3
+        }
+      ]
+    },
+    "bulletin": {
+      "url": "https://www.hko.gov.hk/en/education/friends_hko/newsletter/Vol66_e/files/Vol66-e_p1.pdf",
+      "file": "cloud/newsletter.pdf",
+      "sha256": "c58bf875758a3a9526ad5a257435d1a63cc90f3ce5e6fda087c0288d489f4a0f",
+      "locator": "香港天文台英文通讯第 66 期，第 1 页下半部 Chan Ying-wa 署名报道，明确网页版本由天文台代 WMO 开发，2017 年 3 月 23 日正式上线。右下角为实印页号。",
+      "printed": 1,
+      "pdf": 1,
+      "pages": 1
+    }
+  }
+}

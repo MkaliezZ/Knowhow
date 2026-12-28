@@ -385,6 +385,30 @@ function pagePicker(topic, indices, kind, pick, sciencePages, curriculum = false
   return box;
 }
 
+function standardPanel(clauses) {
+  const panel = element('details', undefined, 'standard-pages');
+  const count = new Set(clauses.flatMap(row => row.questions)).size;
+  panel.append(element('summary', `查看课标原页 · ${clauses.length} 条要求 · 本知识点 ${count} 题`));
+  for (const row of clauses) {
+    const item = element('section');
+    // Strip the historical page label. The checked span may include a continuation.
+    const name = row.section.replace(/（(?:印刷)?第 *[\d–—-]+ *页）$| · 印刷第[\d–—-]+页/g, '');
+    item.append(element('p', row.title, 'meta'), element('h3', name), element('p', row.outcome));
+    const refs = element('p', undefined, 'source');
+    for (const page of row.pages) {
+      const link = element('a', `印刷第 ${page.printed} 页（PDF ${page.pdf}）`);
+      link.href = page.url;
+      link.target = '_blank';
+      link.rel = 'noopener noreferrer';
+      refs.append(link);
+    }
+    refs.append(element('span', `直接对应 ${row.questions.length} 题`));
+    item.append(refs);
+    panel.append(item);
+  }
+  return panel;
+}
+
 // Printed locations only belong to the parallel source. Sessions always post
 // the catalog reference, which may differ from the current reading URL.
 function sourcePair(topic, pair, open) {
@@ -450,6 +474,7 @@ async function select(id, updateHash = true, pick = null) {
   url.referrerPolicy = 'no-referrer';
   citation.append(url, ` · ${topic.section}`);
   detail.append(citation);
+  if (result.standard_pages?.length) detail.append(standardPanel(result.standard_pages));
   if (result.source_pairs?.length) {
     const code = filters.elements.q.value.trim().toUpperCase();
     const pairs = result.source_pairs;
