@@ -132,6 +132,8 @@ async function check() {
   await tick();
   notice();
   const codes = new Set();
+  const supplements = [];
+  let locators = 0;
   for (const topic of [...topics.values(), unrelated]) {
     detail = response(topic);
     const entries = detail.source_pairs || [];
@@ -151,11 +153,28 @@ async function check() {
       includes(card, pair.status);
       includes(card, pair.discussion);
       assert.equal(card.querySelectorAll('.source-side').length, 2);
+      const more = card.querySelector('.source-supplement');
+      assert.equal(Boolean(more), Boolean(pair.supplement), pair.id);
+      if (more) {
+        supplements.push(pair.id);
+        assert.equal(more.open, false);
+        assert.equal(more.closest('.source-side'), null);
+        includes(more.querySelector('summary'), pair.supplement.title);
+        more.querySelector('summary').click();
+        assert.equal(more.open, true);
+        includes(more, pair.supplement.note);
+        assert.deepEqual(Array.from(more.querySelectorAll('a'), a => [a.textContent, a.href]),
+          pair.supplement.links.map(l => [l.label, l.url]));
+        locators += more.querySelectorAll('a').length;
+        assert.equal(more.querySelector('button'), null);
+      }
       assert.equal(card.textContent.includes('题号相同'), pair.id === 'V053');
       for (const side of sides) await checkSide(card, pair, side);
     }
   }
   assert.equal(codes.size, 76);
+  assert.deepEqual(supplements.sort(), ['V031', 'V032', 'V041', 'V042', 'V044', 'V048', 'V049']);
+  assert.equal(locators, 19);
   assert.equal(posted.length, 151);
   assert.equal(new Set(posted.map(({ reading: r }) => r.topic + '/' + r.index)).size, 145);
   assert.equal(new Set(posted.map(p => p.reading.diagnostic_questions.join(','))).size, 144);

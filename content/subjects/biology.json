@@ -84153,7 +84153,7 @@
       "prerequisite": "biology.chloroplast-evidence-by-plant-tissue",
       "unlocks": "biology.plant-tissues-function-trace",
       "strength": "helpful",
-      "reason": "从叶肉细胞和根尖细胞中叶绿体的有无入手，结合材料所在部位与功能，判断图示属于哪种植物组织。"
+      "reason": "叶肉含叶绿体可佐证制造有机物的任务。识别叶脉中的输导组织要看运输证据，不能只凭颜色。"
     },
     {
       "prerequisite": "biology.north-r354-what-follows-from-a-mismatch",
@@ -84567,25 +84567,25 @@
       "prerequisite": "biology.dominant-heterozygote",
       "unlocks": "biology.adaptation-selection-variation",
       "strength": "helpful",
-      "reason": "具体遗传性状可以作为理解可遗传差异的例子。"
+      "reason": "高茎豌豆的例子说明相同表现可能来自不同基因型。解释耐旱性状的跨代变化，只需题设支持差异可遗传和后代贡献不同。"
     },
     {
       "prerequisite": "biology.co2-plants",
       "unlocks": "biology.vascular-xylem-phloem",
       "strength": "helpful",
-      "reason": "叶片产生有机物，产生的位置和利用位置可能不同。"
+      "reason": "知道绿叶能合成有机物有助于理解糖为何从叶运往果实。辨认筛管看运送的物质，无需先比较昼夜气体交换。"
     },
     {
       "prerequisite": "biology.food-chain",
       "unlocks": "biology.ecology-decomposer-recycling",
       "strength": "helpful",
-      "reason": "理解取食关系之后可进一步追踪死去的生物材料如何参与循环。"
+      "reason": "从草、蚱蜢和青蛙的取食关系可继续追问残体的去向。解释落叶分解和物质回到环境，无需先画取食链。"
     },
     {
       "prerequisite": "biology.alveolar-diffusion",
       "unlocks": "biology.heart-vessel-flow-direction",
       "strength": "helpful",
-      "reason": "比较肺与心脏之间的血液方向有助于分清命名与含氧量。"
+      "reason": "肺泡交换可解释肺静脉血含氧较高。判定静脉的依据是血流回心脏，含氧量只能作背景。"
     },
     {
       "prerequisite": "math.sample-representativeness",
@@ -84668,14 +84668,14 @@
     {
       "prerequisite": "biology.chloroplast-evidence-by-plant-tissue",
       "unlocks": "biology.cell-basic-plan-comparison",
-      "strength": "helpful",
-      "reason": "叶绿体的观察结果需要结合植物取材部位。"
+      "strength": "required",
+      "reason": "修正“所有植物细胞都有叶绿体”的表格，须知道叶肉和表皮等部位的细胞可能不同，不能用一种样本概括全部。"
     },
     {
       "prerequisite": "biology.cell-basic-plan-comparison",
       "unlocks": "biology.membrane-selective-exchange",
       "strength": "required",
-      "reason": "先确认细胞膜是细胞与外界之间的一道边界。"
+      "reason": "必须认出典型动植物细胞共有的细胞膜，才能说明是哪道边界调节物质进出，并纠正完全密封的模型。"
     },
     {
       "prerequisite": "biology.chloroplast-evidence-by-plant-tissue",
@@ -84687,7 +84687,7 @@
       "prerequisite": "biology.cell-basic-plan-comparison",
       "unlocks": "biology.cell-division-versus-growth",
       "strength": "helpful",
-      "reason": "先用基本轮廓确定独立细胞，连续计数才有明确对象。"
+      "reason": "细胞轮廓有助于明确计数对象。已给出细胞数和平均体积的变化时，可直接分辨分裂与生长。"
     },
     {
       "prerequisite": "biology.cell-division-versus-growth",
@@ -84705,7 +84705,7 @@
       "prerequisite": "biology.cell-division-versus-growth",
       "unlocks": "biology.cell-differentiation-function-evidence",
       "strength": "required",
-      "reason": "分裂和单个细胞长大是需要区分的其他变化。"
+      "reason": "要把形成保护层和运输结构认作分化，须区别稳定的结构与功能分工、单个细胞长大和细胞数增加。"
     },
     {
       "prerequisite": "biology.cell-differentiation-function-evidence",
@@ -84722,8 +84722,8 @@
     {
       "prerequisite": "biology.cell-differentiation-function-evidence",
       "unlocks": "biology.plant-tissues-function-trace",
-      "strength": "required",
-      "reason": "植物细胞形成不同组织时出现稳定分工。"
+      "strength": "helpful",
+      "reason": "分化能解释同一植株为何出现不同分工。按现有图中分裂、运输或合成有机物的证据即可判别组织类型。"
     },
     {
       "prerequisite": "biology.plant-tissues-function-trace",
@@ -84807,7 +84807,7 @@
       "prerequisite": "biology.classify-shared-traits",
       "unlocks": "biology.invertebrate-absence-vertebral-column",
       "strength": "helpful",
-      "reason": "分类之前需把依据固定在能区分目标类群的特征上。"
+      "reason": "海豚按重要特征分类的例子提示不能只看外形。区分鱼和螃蟹时，直接检查有无脊柱即可。"
     },
     {
       "prerequisite": "biology.invertebrate-absence-vertebral-column",
@@ -84884,8 +84884,8 @@
     {
       "prerequisite": "biology.bacterial-nucleoid-and-cell-structure",
       "unlocks": "biology.fungi-cell-types-and-hyphae",
-      "strength": "required",
-      "reason": "细菌和真菌可能都微小，核结构是区分的重要证据。"
+      "strength": "helpful",
+      "reason": "细菌无成形细胞核可作对照。辨认教材中的酵母与蘑菇，可直接看题给的有核细胞和菌丝等形态证据。"
     },
     {
       "prerequisite": "biology.fungi-cell-types-and-hyphae",
@@ -84903,13 +84903,13 @@
       "prerequisite": "biology.bacterial-nucleoid-and-cell-structure",
       "unlocks": "biology.virus-noncellular-structure-comparison",
       "strength": "required",
-      "reason": "先明确细菌虽小且无成形核，仍有细胞结构。"
+      "reason": "比较细菌和病毒时须分清无成形细胞核与无完整细胞结构。细菌仍有细胞结构，图中小点的尺寸不足以判定类别。"
     },
     {
       "prerequisite": "biology.fungi-cell-types-and-hyphae",
       "unlocks": "biology.virus-noncellular-structure-comparison",
       "strength": "helpful",
-      "reason": "用有成形核的真菌代表补足三类微观对象的结构对照。"
+      "reason": "酵母可作有核细胞的对照。判读病毒结构图要看有无完整细胞结构，不必先分清各类真菌的形态。"
     },
     {
       "prerequisite": "biology.virus-noncellular-structure-comparison",
@@ -84956,8 +84956,8 @@
     {
       "prerequisite": "biology.classify-shared-traits",
       "unlocks": "biology.taxonomic-rank-nested-and-species",
-      "strength": "required",
-      "reason": "更细的等级建立在有依据的共享特征及分类记录上。"
+      "strength": "helpful",
+      "reason": "从共享特征可理解分类依据。给定同科不同属、同属不同种的记录后，按科、属、种的包含关系即可比较。"
     },
     {
       "prerequisite": "biology.taxonomic-rank-nested-and-species",
@@ -84974,8 +84974,8 @@
     {
       "prerequisite": "biology.plant-tissues-function-trace",
       "unlocks": "biology.vascular-xylem-phloem",
-      "strength": "required",
-      "reason": "先识别叶脉和茎中的输导组织，再区分同一组织大类中的输水和输送有机物两种任务。"
+      "strength": "helpful",
+      "reason": "先认出输导组织可把导管和筛管归为一类。区分两者直接看水和糖各经何处运输，不依赖其他组织的分类。"
     },
     {
       "prerequisite": "biology.chloroplast-mitochondrion-energy-roles",
@@ -84993,7 +84993,7 @@
       "prerequisite": "biology.fungi-cell-types-and-hyphae",
       "unlocks": "biology.ecology-decomposer-recycling",
       "strength": "helpful",
-      "reason": "认识真菌在所依附材料中的菌丝后，可进一步解释一些真菌作为分解者与物质循环的关系。"
+      "reason": "菌丝示意图能帮助联系落叶上的真菌。认定分解者须有分解残体的功能证据，仅有真菌形态还不够。"
     },
     {
       "prerequisite": "biology.bacterial-binary-fission-evidence",
@@ -85011,7 +85011,7 @@
       "prerequisite": "biology.membrane-selective-exchange",
       "unlocks": "biology.alveolar-diffusion",
       "strength": "helpful",
-      "reason": "用边界两侧物质变化思考方向，再区分跨细胞边界与跨整个肺泡壁的交换。"
+      "reason": "从细胞内外交换可类比边界两侧的物质变化。肺泡与血液间的气体方向取决于分压差，不能只用膜的选择性推断。"
     },
     {
       "prerequisite": "science.control-variables",
@@ -85059,7 +85059,7 @@
       "prerequisite": "biology.seed-coat-embryo-stored-food",
       "unlocks": "biology.germination-embryo-sequence",
       "strength": "required",
-      "reason": "先区分种皮、胚和养分来源，才能追踪各部分之后的去向。"
+      "reason": "追踪幼根和幼芽须先认清胚与种子的其他部分。最先出现的根来自胚根，子叶是否出土不能单独说明萌发成败。"
     },
     {
       "prerequisite": "biology.cell-division-versus-growth",
@@ -85107,7 +85107,7 @@
       "prerequisite": "biology.flower-structure-reproduction-map",
       "unlocks": "biology.pollination-distinguished-from-fertilization",
       "strength": "required",
-      "reason": "认清花药、柱头和胚珠的位置，才能沿路径区分两步。"
+      "reason": "区分传粉与受精须先认出花药、柱头和胚珠。柱头上的花粉能说明传粉，不能证明胚珠内已发生受精。"
     },
     {
       "prerequisite": "science.flower-visitor-pollen-route",
@@ -85119,13 +85119,13 @@
       "prerequisite": "biology.pollination-distinguished-from-fertilization",
       "unlocks": "biology.ovary-ovule-embryo-fate",
       "strength": "required",
-      "reason": "区分受精过程和之后发生的果实、种子发育。"
+      "reason": "将受精卵与胚相连，须明确受精形成了新的细胞。仅有花粉到达柱头，尚不能推出胚已形成。"
     },
     {
       "prerequisite": "biology.seed-coat-embryo-stored-food",
       "unlocks": "biology.ovary-ovule-embryo-fate",
       "strength": "helpful",
-      "reason": "认识种子内的胚后，可继续追溯胚的形成。"
+      "reason": "认识胚是种子的一部分有助于发现连线图把整体与部分调换。具体来源还要按花到果实的发育关系判断。"
     },
     {
       "prerequisite": "biology.vascular-xylem-phloem",
@@ -85197,7 +85197,7 @@
       "prerequisite": "biology.co2-plants",
       "unlocks": "biology.plant-carbon-and-oxygen-systems",
       "strength": "required",
-      "reason": "先区分同一植株的两类过程，再分析系统中相反的通量。"
+      "reason": "追踪碳和氧的净变化须区分光合作用与呼吸作用的相反通量。代表题侧重碳与有机物，该任务的 q3 用放氧 19、耗氧 7 核对净值。"
     },
     {
       "prerequisite": "science.ecosystem-producers-biomass-input",
@@ -85305,7 +85305,7 @@
       "prerequisite": "biology.physical-digestion-versus-enzymatic-breakdown",
       "unlocks": "biology.digestive-site-and-nutrient-journey",
       "strength": "required",
-      "reason": "分清剪碎与分解，才能用科学术语追踪不同消化起点。"
+      "reason": "要解释淀粉在口腔开始分解、蛋白质在胃开始分解，须把酶改变分子与咀嚼改变颗粒大小区分开。"
     },
     {
       "prerequisite": "biology.digestive-tract-versus-glands",
@@ -85353,13 +85353,13 @@
       "prerequisite": "biology.ventilation-pressure-volume-chain",
       "unlocks": "biology.airflow-versus-gas-exchange-compartments",
       "strength": "required",
-      "reason": "先建立空气怎样进入肺的因果链。"
+      "reason": "区分空气进出与跨壁交换，须认出呼吸肌带来的容积变化和压差驱动整股空气沿气道进入肺泡。"
     },
     {
       "prerequisite": "biology.alveolar-diffusion",
       "unlocks": "biology.airflow-versus-gas-exchange-compartments",
       "strength": "required",
-      "reason": "气体跨肺泡壁的方向与整股空气进出不同。"
+      "reason": "气流正常而血氧增加不明显时，须另看氧从肺泡到血液的扩散，不能由气道通畅直接推定交换正常。"
     },
     {
       "prerequisite": "biology.animal-tissue-by-primary-function",
@@ -85395,13 +85395,13 @@
       "prerequisite": "biology.heart-vessel-flow-direction",
       "unlocks": "biology.heart-chambers-valves-directed-flow",
       "strength": "required",
-      "reason": "先辨何处是动脉和静脉，再判断进入心房、离开心室的路线。"
+      "reason": "追踪静脉回心房、心室向动脉泵血，须以相对心脏的流向为准。两道代表题只定位心腔，该任务的 q1、q3 补查回流和瓣膜。"
     },
     {
       "prerequisite": "biology.heart-chambers-valves-directed-flow",
       "unlocks": "biology.pulmonary-systemic-loops-trace",
       "strength": "required",
-      "reason": "先识别心腔连接和心内流向，才能分别接上两条循环路径。"
+      "reason": "将肺循环接到体循环，必须知道肺静脉回左心房后流向左心室，才能继续沿正确的心腔和血管追踪。"
     },
     {
       "prerequisite": "science.lungs-to-blood-to-tissues-route",
@@ -85431,7 +85431,7 @@
       "prerequisite": "biology.glomerular-filtration-versus-reabsorption",
       "unlocks": "biology.urine-data-comparing-fluid-spots",
       "strength": "required",
-      "reason": "知道两步的部位与方向，再从表格的组成逆推取样位置。"
+      "reason": "由蛋白质和葡萄糖的分布区别血浆、原尿与尿液，须知道滤过与重吸收的方向。单项异常不足以定位具体原因。"
     },
     {
       "prerequisite": "biology.urinary-organs-route-and-functions",
@@ -85526,8 +85526,8 @@
     {
       "prerequisite": "biology.digestive-site-and-nutrient-journey",
       "unlocks": "biology.digestive-absorption-villi",
-      "strength": "required",
-      "reason": "先明确小肠承担吸收任务，再解释其表面的绒毛为什么有利于交换。"
+      "strength": "helpful",
+      "reason": "消化路径能说明为何关注小肠。比较等长模型时只需判断褶皱和绒毛如何增大接触面积，不必先掌握各类营养物的消化起点。"
     },
     {
       "prerequisite": "biology.plant-carbon-and-oxygen-systems",
@@ -85568,8 +85568,8 @@
     {
       "prerequisite": "biology.photosynthesis-inputs-products-energy",
       "unlocks": "biology.co2-plants",
-      "strength": "helpful",
-      "reason": "从物质出入入手，再比较同一叶片受光时的两类生命活动。"
+      "strength": "required",
+      "reason": "解释白天净吸收二氧化碳仍有呼吸，须知道光合作用吸收二氧化碳，才能把吸收量与呼吸释放量相抵。"
     },
     {
       "prerequisite": "physics.convex-lens-image",
@@ -85647,7 +85647,7 @@
       "prerequisite": "biology.pulmonary-systemic-loops-trace",
       "unlocks": "biology.hormone-blood-route-versus-nerve",
       "strength": "helpful",
-      "reason": "循环系统为激素分布提供运输通路。"
+      "reason": "两路循环能帮助追踪血液运送的信号。区分激素和神经调节，认清信号经血流还是沿神经通路传递即可。"
     },
     {
       "prerequisite": "biology.neural-system-central-peripheral-roles",
@@ -85659,7 +85659,7 @@
       "prerequisite": "biology.hormone-blood-route-versus-nerve",
       "unlocks": "biology.endocrine-gland-hormone-target-map",
       "strength": "required",
-      "reason": "掌握激素随血运输，才可把来源与响应部位分开。"
+      "reason": "要纠正“胰岛素只在胰岛周围作用”，须知道激素可随血流到达多处，并区分分泌组织与能作出响应的组织。"
     },
     {
       "prerequisite": "biology.endocrine-gland-hormone-target-map",
@@ -85707,7 +85707,7 @@
       "prerequisite": "biology.immune-specificity-response",
       "unlocks": "biology.immune-barriers-and-innate-response",
       "strength": "helpful",
-      "reason": "已有的屏障与特异性区分可进一步用于分析屏障之后的防御。"
+      "reason": "皮肤对多种对象形成屏障可引出先天防御。区分黏膜阻挡和进入后的清除，主要看发生位置与防御方式。"
     },
     {
       "prerequisite": "biology.blood-components-structure-roles",
@@ -85719,7 +85719,7 @@
       "prerequisite": "biology.immune-specificity-response",
       "unlocks": "biology.antigen-response-specificity-and-memory",
       "strength": "required",
-      "reason": "先认识特异性与一般屏障的差别，再比较同一目标再次出现的结果。"
+      "reason": "比较再次接触时的反应，必须先辨认针对的抗原是否相同。接触次序相同不能代替对特异识别的判断。"
     },
     {
       "prerequisite": "biology.antigen-response-specificity-and-memory",
@@ -85863,7 +85863,7 @@
       "prerequisite": "biology.food-chain",
       "unlocks": "biology.food-web-multi-path-indirect-effects",
       "strength": "required",
-      "reason": "先明确箭头从被取食者指向取食者，才能沿网找多个路径。"
+      "reason": "从草指向甲和乙的两条箭头判断直接影响，须先读懂箭头从被取食者指向取食者。再往后一环只能提出可能的间接影响。"
     },
     {
       "prerequisite": "science.food-web-shared-prey-change",
@@ -85874,8 +85874,8 @@
     {
       "prerequisite": "biology.plant-carbon-and-oxygen-systems",
       "unlocks": "biology.ecosystem-energy-flow-versus-material-cycle",
-      "strength": "required",
-      "reason": "先能追踪物质在光合作用和呼吸中的不同路径，再比较能量的去向。"
+      "strength": "helpful",
+      "reason": "碳由空气进入有机物再返回是物质循环的一个例子。用水循环对照光能输入和热量散出时，无需计算植物的净气体交换。"
     },
     {
       "prerequisite": "science.energy-chain-device-outputs",
@@ -86073,7 +86073,7 @@
       "prerequisite": "biology.ecology-decomposer-recycling",
       "unlocks": "biology.ecosystem-role-by-actual-function",
       "strength": "required",
-      "reason": "理解残体如何回到环境之后，可以按实际功能对比三个角色。"
+      "reason": "区分三类生态功能时，必须知道分解者使残体中的物质返回环境。两道代表题偏重生产者，该任务的 q2 直接核对枯叶分解。"
     },
     {
       "prerequisite": "science.ecosystem-producers-biomass-input",
@@ -86103,7 +86103,7 @@
       "prerequisite": "biology.ecosystem-role-by-actual-function",
       "unlocks": "biology.ecosystem-energy-flow-versus-material-cycle",
       "strength": "helpful",
-      "reason": "判断生产与分解的功能有助于区分能量和物质经过各角色时的去向。"
+      "reason": "区分生产者和分解者便于沿图追踪不同路径。判断能量能否循环还要看持续输入和热量散出，不能单凭角色名称。"
     },
     {
       "prerequisite": "biology.ecosystem-components-boundary-and-interaction",
@@ -86120,8 +86120,8 @@
     {
       "prerequisite": "biology.sexual-asexual-offspring",
       "unlocks": "biology.vegetative-origin-root-stem-leaf",
-      "strength": "required",
-      "reason": "先按有无生殖细胞融合区分繁殖方式，再识别无性繁殖的具体来源。"
+      "strength": "helpful",
+      "reason": "区分有性与无性繁殖有助于说明新株来源。连续图已标出块茎芽眼或独立种子时，按图追踪起点即可。"
     },
     {
       "prerequisite": "science.leaf-bud-seed-spread-plant-part",
@@ -86133,7 +86133,7 @@
       "prerequisite": "biology.sexual-asexual-offspring",
       "unlocks": "biology.asexual-offspring-similarity-limits",
       "strength": "required",
-      "reason": "理解不经精卵结合之后，才能讨论后代遗传来源。"
+      "reason": "解释同一植株不同枝段产生的新株为何常有相似性状，须明确遗传信息主要来自同一亲本。相似不排除环境造成的差异。"
     },
     {
       "prerequisite": "biology.vegetative-origin-root-stem-leaf",
@@ -86343,7 +86343,7 @@
       "prerequisite": "biology.adaptation-selection-variation",
       "unlocks": "biology.selection-frequency-multi-generation-data",
       "strength": "required",
-      "reason": "先掌握已有遗传差异与繁殖机会不同的机制，再沿数据核验。"
+      "reason": "比例从 30% 升至 40% 只描述变化。解释自然选择须有原先可遗传的差异及后代贡献不同的证据，可补看该任务的 q2、q4。"
     },
     {
       "prerequisite": "math.frequency-and-relative-frequency-with-known-denominators",
@@ -86390,8 +86390,8 @@
     {
       "prerequisite": "biology.taxonomic-rank-nested-and-species",
       "unlocks": "biology.biodiversity-levels-species-genes-ecosystems",
-      "strength": "required",
-      "reason": "先识别是否属于同一个物种，才能区别同种遗传差异和多物种。"
+      "strength": "helpful",
+      "reason": "分类表能帮助判断是否同种。题中已说明是同一种作物的不同品系，区分遗传多样性与物种多样性无需比较科属层级。"
     },
     {
       "prerequisite": "math.survey-define-population-observation-unit-and-target-window",
@@ -86409,7 +86409,7 @@
       "prerequisite": "biology.biodiversity-levels-species-genes-ecosystems",
       "unlocks": "biology.genetic-diversity-stability-and-resource",
       "strength": "required",
-      "reason": "先区别种内遗传多样性与物种数。"
+      "reason": "要说明仅保留一种高产品系可能遗漏什么，须先分清同一物种内部的遗传差异与物种数量。"
     },
     {
       "prerequisite": "biology.evolution-tree-shared-node-versus-tip",
@@ -86432,8 +86432,8 @@
     {
       "prerequisite": "biology.biodiversity-levels-species-genes-ecosystems",
       "unlocks": "biology.conservation-in-situ-ex-situ-complement",
-      "strength": "required",
-      "reason": "选措施先明确要保护物种、遗传来源还是整个系统。"
+      "strength": "helpful",
+      "reason": "多样性层次有助于说明保护对象。区分原湿地维护和异地保存时，直接核对保护地点及原生境状况即可。"
     },
     {
       "prerequisite": "science.introduced-species-impact-evidence",
@@ -86499,13 +86499,13 @@
       "prerequisite": "biology.dominant-heterozygote",
       "unlocks": "biology.dominance-is-not-prevalence-or-fitness",
       "strength": "required",
-      "reason": "需要先把显性的判断落到杂合组合表现上。"
+      "reason": "在完全显性模型中判断显性关系，须先看杂合子的表现。性状出现的频率、具有该性状的个体留下的后代数，都不能判定显性。"
     },
     {
       "prerequisite": "biology.adaptation-selection-variation",
       "unlocks": "biology.dominance-is-not-prevalence-or-fitness",
       "strength": "helpful",
-      "reason": "繁殖优势属于选择机制，可与显性概念对照。"
+      "reason": "自然选择说明特定环境下的繁殖优势。判断某性状能否既隐性又有优势，只需区分杂合表现与后代数量两类证据。"
     },
     {
       "prerequisite": "biology.trait-observation-consistent-definition",
@@ -86528,8 +86528,8 @@
     {
       "prerequisite": "biology.selection-frequency-multi-generation-data",
       "unlocks": "biology.selection-claims-reproduction-survival-distinction",
-      "strength": "required",
-      "reason": "先会比较世代组成，才能核验差异来自哪个环节。"
+      "strength": "helpful",
+      "reason": "多代比例可用来核对群体组成的变化。判断存活记录能否代表繁殖贡献，只需分清活到某阶段和实际留下后代。"
     },
     {
       "prerequisite": "biology.species-richness-count-and-sampling-effort",
@@ -86847,7 +86847,7 @@
       "prerequisite": "biology.cell-passive-diffusion-route-and-saturation-evidence",
       "unlocks": "biology.cell-active-transport-gradient-energy-and-carriers",
       "strength": "required",
-      "reason": "通过方向与蛋白证据区分协助扩散。"
+      "reason": "膜蛋白也可参与顺梯度的协助扩散。要排除这种解释，须核对溶质自身的梯度方向和能量来源，不能只看有无载体。"
     },
     {
       "prerequisite": "biology.cell-atp-energy-coupling-and-turnover",
@@ -86889,7 +86889,7 @@
       "prerequisite": "biology.cell-enzyme-activation-barrier-energy-diagram",
       "unlocks": "biology.cell-enzyme-substrate-specificity-and-indicator-confounds",
       "strength": "helpful",
-      "reason": "结合催化定义解释比较的速率数据。"
+      "reason": "能量图能说明催化改变反应快慢。题给配对表是否支持专一性，要看不同底物的结果和检测信号是否可信。"
     },
     {
       "prerequisite": "biology.cell-protein-folding-versus-sequence-change",
@@ -87063,7 +87063,7 @@
       "prerequisite": "biology.cell-differentiation-function-evidence",
       "unlocks": "biology.cell-differentiation-selective-expression-evidence",
       "strength": "required",
-      "reason": "先用结构和功能辨认分化的稳定差异。"
+      "reason": "解释分化与表达的联系须先辨认细胞在结构和功能上的稳定分工。一次未检出产物不能证明基因已经丢失。"
     },
     {
       "prerequisite": "biology.cell-nucleus-compartment-traffic-and-chromatin",
@@ -87237,7 +87237,7 @@
       "prerequisite": "biology.inheritance-homologous-chromosomes-versus-sister-chromatids",
       "unlocks": "biology.inheritance-meiosis-first-second-division-identity",
       "strength": "required",
-      "reason": "先能区分第一轮与第二轮的两个分离对象。"
+      "reason": "区别两轮减数分裂必须按来源认清同源染色体与姐妹染色单体，才能判断先分开的是哪一对结构。"
     },
     {
       "prerequisite": "biology.inheritance-meiosis-first-second-division-identity",
@@ -87429,7 +87429,7 @@
       "prerequisite": "biology.cell-differentiation-selective-expression-evidence",
       "unlocks": "biology.inheritance-expression-quantity-versus-protein-functional-change",
       "strength": "required",
-      "reason": "用已有的分化案例区分DNA存在与实际产物。"
+      "reason": "比较 DNA、RNA 和蛋白质记录，须先分清基因存在与实际表达。该任务的 q2 对照相同 DNA 下的 RNA 差异，代表题进一步区分蛋白含量与单位活性。"
     },
     {
       "prerequisite": "biology.inheritance-translation-reading-frame-and-stop-role",

@@ -181,6 +181,9 @@ summary { cursor: pointer; padding: 9px 0; font-weight: 650; }
 .source-side p { margin: 0; }
 .source-side button { margin-top: auto; padding: 6px 10px; }
 .source-pair > p { margin: 10px 14px; }
+.source-supplement { border-top: 1px solid var(--border); }
+.source-reading { display: grid; gap: 8px; padding: 0 14px 16px; overflow-wrap: anywhere; }
+.source-reading p { margin: 0; }
 .comparison-prompt { color: var(--accent); }
 /* Knowledge essentials */
 #essentials { max-width: 1100px; margin: 0 auto 48px; }

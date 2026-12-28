@@ -2983,7 +2983,7 @@
       "prerequisite": "tech.match-material-and-joint-to-service-and-repair",
       "unlocks": "tech.choose-a-fabrication-process-from-part-function",
       "strength": "helpful",
-      "reason": "材料和接合要求约束可采用的加工及检验方法。"
+      "reason": "插接方式影响轮廓和槽宽的要求，打样还要核对公差和重复性。"
     },
     {
       "prerequisite": "math.map-drawing-select-scale-to-fit-paper",
@@ -3025,7 +3025,7 @@
       "prerequisite": "tech.trace-load-through-a-structure-and-its-supports",
       "unlocks": "tech.separate-tipping-from-material-or-joint-failure",
       "strength": "helpful",
-      "reason": "载荷路径有助于找出试验中最先失效的部件。"
+      "reason": "载荷传到支撑处有助于定位失稳风险，抗倾覆还要比较重心投影和支撑范围。"
     },
     {
       "prerequisite": "tech.separate-tipping-from-material-or-joint-failure",
@@ -3043,7 +3043,7 @@
       "prerequisite": "tech.read-a-process-by-prerequisites-and-resource-sharing",
       "unlocks": "tech.optimize-a-workflow-using-actual-queue-and-rework-evidence",
       "strength": "helpful",
-      "reason": "有了先后与资源信息，才能定位等待为何发生。"
+      "reason": "流程图帮助查找排队点，判断改进需同时比较等待时间和返工量。"
     },
     {
       "prerequisite": "tech.set-a-system-boundary-and-track-shared-resources",
@@ -3073,7 +3073,7 @@
       "prerequisite": "tech.locate-the-feedback-sensor-and-disturbance-in-a-control-loop",
       "unlocks": "tech.evaluate-a-controller-with-a-setpoint-and-repeatable-disturbance",
       "strength": "helpful",
-      "reason": "能识别回路每一环节后，才可区分调参、异常测量与真实环境变化。"
+      "reason": "识别测量点和干扰可帮助设计开盖试验，验收要比较相同扰动后的恢复表现。"
     },
     {
       "prerequisite": "tech.trace-a-technology-shift-through-work-and-resources",
@@ -3102,8 +3102,8 @@
     {
       "prerequisite": "tech.read-a-process-by-prerequisites-and-resource-sharing",
       "unlocks": "tech.separate-critical-dependencies-from-staff-scheduling",
-      "strength": "helpful",
-      "reason": "工程排程前要明确工序先后和共用资源。"
+      "strength": "required",
+      "reason": "先明确组装要等哪些前置工作，才能确定最早开工时间，之后还要核查共享工作台。"
     },
     {
       "prerequisite": "tech.locate-the-feedback-sensor-and-disturbance-in-a-control-loop",
@@ -3115,7 +3115,7 @@
       "prerequisite": "tech.match-material-and-joint-to-service-and-repair",
       "unlocks": "tech.compare-equivalent-service-over-a-product-lifecycle",
       "strength": "helpful",
-      "reason": "连接方式会改变维修、更换和回收选项，应计入长期比较。"
+      "reason": "连接方式影响内袋能否单换，比较材料消耗时还要统一服务期限。"
     },
     {
       "prerequisite": "chemistry.compare-material-options-with-a-shared-service-unit-and-disposal-conditions",
@@ -3391,7 +3391,7 @@
       "prerequisite": "tech.separate-critical-dependencies-from-staff-scheduling",
       "unlocks": "tech.read-actual-progress-against-dependencies-and-slack-in-a-gantt-chart",
       "strength": "helpful",
-      "reason": "关键路径上的余量和资源限制决定实际延误是否推迟总工期。"
+      "reason": "理解前后依赖有助于判断测试延误是否影响安装，横条重叠不能证明相互独立。"
     },
     {
       "prerequisite": "tech.judge-where-automation-still-needs-a-human-decision",
@@ -3486,7 +3486,7 @@
     {
       "prerequisite": "tech.compare-equivalent-service-over-a-product-lifecycle",
       "unlocks": "tech.estimate-a-cost-break-even-over-a-shared-service-period",
-      "reason": "先为两种挂袋确定同样的服务容量与使用期，清点各自更换次数。比较制作方案时，用同样的交付数量核对租用次数和总费用。",
+      "reason": "按相同服务量比较的原则也适用于材料盒，工具寿命有限时还要重算租用次数。",
       "strength": "helpful"
     },
     {
@@ -3571,7 +3571,7 @@
       "prerequisite": "tech.screen-designs-by-hard-constraints-then-weigh-tradeoffs",
       "unlocks": "tech.choose-a-fabrication-process-from-part-function",
       "strength": "helpful",
-      "reason": "在比较工时前，先核对每种加工方法能否满足零件材料、形状和尺寸的硬性要求。"
+      "reason": "只有满足槽宽公差的方案才有可比性，之后再比较时间和重复加工成本。"
     },
     {
       "prerequisite": "math.check-an-individual-tolerance-before-comparing-summary-performance",

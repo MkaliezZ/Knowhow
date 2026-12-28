@@ -285284,43 +285284,43 @@
       "prerequisite": "math.place-value",
       "unlocks": "math.decimal-place-alignment",
       "strength": "helpful",
-      "reason": "理解数位上的计数单位能解释小数点为何对齐。"
+      "reason": "从 406 中的 4 表示四个百，类推 4.3 中的 3 表示三个十分之一。小数加减对齐同一数位，无需先拆写整个整数。"
     },
     {
       "prerequisite": "math.factor-multiple",
       "unlocks": "math.common-multiple",
       "strength": "required",
-      "reason": "识别倍数是寻找共同周期的基础。"
+      "reason": "要找两个计时器下次同响的时间，必须判断经过的分钟数能否同时被 6 和 8 整除，再取最小正值。"
     },
     {
       "prerequisite": "math.common-multiple",
       "unlocks": "math.fraction-common-denominator",
       "strength": "helpful",
-      "reason": "可用公倍数选择通分时共同的分母。"
+      "reason": "把四分之一与六分之一都改写成十二分之几最简便，选 24 作分母也能相加，不必先求最小公倍数。"
     },
     {
       "prerequisite": "math.fraction-common-denominator",
       "unlocks": "math.percent-original-price",
       "strength": "helpful",
-      "reason": "在部分量与整体之间切换时经常比较分数表示。"
+      "reason": "降价 20 元占原价 80 元的四分之一，可改写成百分之二十五。直接用降价额除以原价也能求出降幅。"
     },
     {
       "prerequisite": "math.perimeter-boundary",
       "unlocks": "math.circumference",
       "strength": "helpful",
-      "reason": "周长概念可迁移到曲线边界。"
+      "reason": "量纸框时沿外边走一圈的经验可用于量杯口，计算圆周长时无需处理拼接图形的公共边。"
     },
     {
       "prerequisite": "math.convert-area-units",
       "unlocks": "math.area-decomposition",
       "strength": "helpful",
-      "reason": "各块面积需要先统一单位，才能相加。"
+      "reason": "拼合各块前应统一面积单位，草地与缺角的边长都以米给出时，可直接相减两块的平方米数。"
     },
     {
       "prerequisite": "math.triangle-area-origin",
       "unlocks": "math.area-decomposition",
       "strength": "helpful",
-      "reason": "拆分图形后可以用底高求三角形面积。"
+      "reason": "拆出三角形且要算具体面积时要找对应的底和高。判断能否直接相加，只需看两块内部有无重叠。"
     },
     {
       "prerequisite": "math.brackets-negative-factor",
@@ -285332,19 +285332,19 @@
       "prerequisite": "math.linear-balance",
       "unlocks": "math.system-elimination",
       "strength": "required",
-      "reason": "消元时需保持等式两侧做相同运算。"
+      "reason": "两式相加消去 y 后得到 2x＝18，还要保持等式两边相等，把两边同除以 2 才能求出 x。"
     },
     {
       "prerequisite": "math.system-elimination",
       "unlocks": "math.quadratic-vertex",
       "strength": "helpful",
-      "reason": "求系数或顶点时有时要联立坐标条件。"
+      "reason": "用几个点确定未知系数时可联立方程。已给出 −(t−3)²＋7 时，直接令平方项为零就能读出最高值。"
     },
     {
       "prerequisite": "math.slope-as-rate",
       "unlocks": "math.derivative-tangent-slope",
       "strength": "required",
-      "reason": "导数概念用到割线和切线斜率的几何意义。"
+      "reason": "理解瞬时变化率，要把两点间的平均变化率看作割线斜率，再考察两点靠近时斜率的极限。"
     },
     {
       "prerequisite": "math.one-to-one-count",
@@ -285374,7 +285374,7 @@
       "prerequisite": "math.ordered-pair-coordinate",
       "unlocks": "math.slope-as-rate",
       "strength": "required",
-      "reason": "算斜率需要分别读输入和输出坐标。"
+      "reason": "由 (1,4) 与 (4,10) 求斜率，必须按顺序取横、纵坐标，才能用纵向变化量 6 除以横向变化量 3。"
     },
     {
       "prerequisite": "math.segment-ray-line",
@@ -285386,7 +285386,7 @@
       "prerequisite": "math.geometric-sequence-ratio",
       "unlocks": "math.sequence-arithmetic-difference",
       "strength": "helpful",
-      "reason": "对比相邻项的固定倍数与固定差。"
+      "reason": "在展作品总数每天变为前一天的 1.5 倍，与数列每项增加 5 的规律不同。求公差只用项差和间隔数。"
     },
     {
       "prerequisite": "math.count-cardinality",
@@ -285434,7 +285434,7 @@
       "prerequisite": "math.fraction-unit",
       "unlocks": "math.multiply-fraction-of",
       "strength": "required",
-      "reason": "先理解单位整体等分后，再求部分的部分。"
+      "reason": "求剩下的五分之三米的三分之一，须把这段剩余长度当作整体，等分成三份后取一份。"
     },
     {
       "prerequisite": "math.fraction-unit",
@@ -285452,13 +285452,13 @@
       "prerequisite": "math.radius-diameter",
       "unlocks": "math.circle-area-sector-rearrange",
       "strength": "required",
-      "reason": "面积计算使用半径而非直径。"
+      "reason": "扇形拼图的高接近从圆心到圆周的距离。必须认出这段是半径，给出直径时先折半再代入面积式。"
     },
     {
       "prerequisite": "math.circumference",
       "unlocks": "math.circle-area-sector-rearrange",
       "strength": "required",
-      "reason": "知道圆周长怎样由直径求出，才能解释等扇形错位拼成的近似长方形以半个圆周长为底。"
+      "reason": "解释重排后长边为何接近 πr，要看两排弧各占半个圆周，并用圆周长 2πr 求出一半。"
     },
     {
       "prerequisite": "math.circumference",
@@ -285476,37 +285476,37 @@
       "prerequisite": "math.integer-axis",
       "unlocks": "math.signed-addition-net",
       "strength": "helpful",
-      "reason": "正负方向和位置距离帮助解释互相抵消。"
+      "reason": "在数轴上向左走 8 格再向右走 3 格可看出净下降 5 层。直接抵消相反方向的变化也能算出结果。"
     },
     {
       "prerequisite": "math.exponent-base-parentheses",
       "unlocks": "math.square-difference-factorization",
       "strength": "helpful",
-      "reason": "掌握底数与平方位置便于找到平方差的两项。"
+      "reason": "看清平方作用的范围能避免符号错误。把 51×49 写成 50²−1²，只需认出两因数是同两数的和与差。"
     },
     {
       "prerequisite": "math.rational-expression-domain",
       "unlocks": "math.fraction-equation-extraneous",
       "strength": "required",
-      "reason": "去分母变形之前要知道原式在哪些输入有意义。"
+      "reason": "去分母后得到的候选值仍须满足原式的限制。x＝2 使原分母 x−2 为零，必须剔除。"
     },
     {
       "prerequisite": "math.linear-inequality-sign",
       "unlocks": "math.inequality-integer-endpoint",
       "strength": "helpful",
-      "reason": "先解一般不等式，再将区间转成整数可行解。"
+      "reason": "若未知数的系数为负，解出范围前要反向。已知整数 n＞4 时，只需看端点 4 能否取到。"
     },
     {
       "prerequisite": "math.principal-square-root",
       "unlocks": "math.quadratic-discriminant-count",
       "strength": "required",
-      "reason": "判别式的符号决定求根式是否能在实数内取根号。"
+      "reason": "要解释判别式为负时无实根、为零时两根重合，须知道实数平方非负，且零只有一个平方根。"
     },
     {
       "prerequisite": "math.factor-common-term",
       "unlocks": "math.quadratic-zero-product",
       "strength": "helpful",
-      "reason": "有些二次方程可以先用公因式分解。"
+      "reason": "各项都有 x 时可先提取 x。题中已给出 (x−1)(x−4)＝0，可直接按零乘积求根，再检查长大于宽的条件。"
     },
     {
       "prerequisite": "math.vertical-angle-proof",
@@ -285524,7 +285524,7 @@
       "prerequisite": "math.circle-inscribed-angle-arc",
       "unlocks": "math.circle-tangent-radius-perpendicular",
       "strength": "helpful",
-      "reason": "可以在同一构图中区分圆周处的不同直角条件。"
+      "reason": "直径所对圆周角与切点处的直角可作对照。作切线只需过圆上的点 P 作半径 OP 的垂线。"
     },
     {
       "prerequisite": "math.circle-area-sector-rearrange",
@@ -285548,13 +285548,13 @@
       "prerequisite": "math.sets-union-intersection",
       "unlocks": "math.function-as-unique-output",
       "strength": "helpful",
-      "reason": "集合给出允许输入和可能输出的数学表达。"
+      "reason": "可用集合分别列出输入和输出。判断同一输入 1 对应 3 和 5 是否合规，只须检查输出的唯一性。"
     },
     {
       "prerequisite": "math.principal-square-root",
       "unlocks": "math.radical-denominator-domain",
       "strength": "required",
-      "reason": "清楚何时根号有值以后才能同时检查分母。"
+      "reason": "实数范围内先要求被开方数非负。根式作分母时须剔除零，所以 1/√(x−3) 要求 x＞3。"
     },
     {
       "prerequisite": "math.function-as-unique-output",
@@ -285578,13 +285578,13 @@
       "prerequisite": "math.exponential-change-factor",
       "unlocks": "math.logarithm-exponent-equivalent",
       "strength": "helpful",
-      "reason": "明确指数表达式中指数的含义，有助于用对数求达到目标倍率所需的时长。"
+      "reason": "连续指数模型中的半小时倍率能帮助理解分数指数。把 10³＝1000 写成对数式只用到幂的含义。"
     },
     {
       "prerequisite": "math.logarithm-exponent-equivalent",
       "unlocks": "math.log-product-quotient-laws",
       "strength": "required",
-      "reason": "转换成指数关系便于推导对数积商性质。"
+      "reason": "推导对数积商规则须先把两个正真数表示为同底的幂，再用指数的加减解释积与商，底数须为正且不等于 1。"
     },
     {
       "prerequisite": "math.unit-circle-trig-sign",
@@ -285596,7 +285596,7 @@
       "prerequisite": "math.vector-components-addition",
       "unlocks": "math.dot-product-orthogonality",
       "strength": "helpful",
-      "reason": "先写清各方向的两个分量，再计算数量积。"
+      "reason": "写位移分量的经验可避免横纵分量错位。判断两个非零向量垂直要算对应分量的乘积之和，无需先求合向量。"
     },
     {
       "prerequisite": "math.quadratic-zero-product",
@@ -285620,7 +285620,7 @@
       "prerequisite": "math.derivative-tangent-slope",
       "unlocks": "math.derivative-sign-monotonic-turn",
       "strength": "required",
-      "reason": "以切线斜率解释导数符号后才能判断函数增减。"
+      "reason": "须把导数正负解释为局部变化方向，才能由左增右减判定极大值。只知道某点导数为零还不够。"
     },
     {
       "prerequisite": "math.function-monotonic-order",
@@ -286502,7 +286502,7 @@
       "prerequisite": "math.rectangle-area-unit-squares-rows-columns",
       "unlocks": "math.convert-area-units",
       "strength": "required",
-      "reason": "每行格数与行数各扩大十倍，说明用较小平方单位计数时，覆盖同一块正方形所需的格数会扩大一百倍。"
+      "reason": "要解释面积进率，须按每行格数和行数一起计数。边长 1 米的正方形用边长 1 分米的方格铺满，每行 10 格，共 10 行。"
     },
     {
       "prerequisite": "math.rectangle-area-unit-squares-rows-columns",
@@ -288764,7 +288764,7 @@
       "prerequisite": "math.signed-addition-net",
       "unlocks": "math.combine-like-terms-same-variables-and-exponents",
       "strength": "helpful",
-      "reason": "对已经归到同一类的项，用带符号的加减合并它们的系数。"
+      "reason": "同类项含异号系数时可用正负抵消求和。判断 x²y 和 xy² 能否合并，先看各字母的次数即可。"
     },
     {
       "prerequisite": "math.combine-like-terms-same-variables-and-exponents",
@@ -292850,7 +292850,7 @@
       "prerequisite": "math.square-difference-factorization",
       "unlocks": "math.rational-expression-domain",
       "strength": "helpful",
-      "reason": "当分母为平方差时，分解可以完整找出令其为零的两个值。"
+      "reason": "分母为 x²−49 时可用平方差找出 7 和 −7 两个禁值。分母只有 x−5 时直接令它为零即可。"
     },
     {
       "prerequisite": "math.rational-expression-domain",
@@ -295322,7 +295322,7 @@
       "prerequisite": "math.parallelogram-diagonals-bisect",
       "unlocks": "math.prove-and-use-equal-rectangle-diagonals-and-their-four-equal-half-lengths",
       "strength": "required",
-      "reason": "完整对角线已等长后，再利用它们互相平分推出各半段全部等长。"
+      "reason": "由矩形对角线 AC 长 16 推得另一条 BD 也长 16，还必须用交点平分 BD，才能算出 OD 长 8。"
     },
     {
       "prerequisite": "math.derive-the-diagonal-length-of-a-rectangle-or-a-square",
@@ -297098,13 +297098,13 @@
       "prerequisite": "math.combine-like-terms-same-variables-and-exponents",
       "unlocks": "math.recognize-a-quadratic-equation-after-collecting-terms",
       "strength": "required",
-      "reason": "只有按正确的幂次合并同类项，才能判断二次项是否留下。"
+      "reason": "判断 (x＋2)²＝x²＋5 的次数，必须展开并合并两边的同类项，确认 x² 抵消后只剩一次项。"
     },
     {
       "prerequisite": "math.rational-expression-domain",
       "unlocks": "math.recognize-a-quadratic-equation-after-collecting-terms",
       "strength": "helpful",
-      "reason": "出现含未知数的分母时，先标明定义限制，再判断原等式的类型。"
+      "reason": "若未知数出现在分母中，应先辨别原方程是否为整式方程。两道代表题只需整理整式、检查未知数个数和次数。"
     },
     {
       "prerequisite": "math.recognize-a-quadratic-equation-after-collecting-terms",
@@ -328579,8 +328579,8 @@
     {
       "prerequisite": "math.cuboid-layered-volume",
       "unlocks": "math.base-area-height",
-      "strength": "helpful",
-      "reason": "把按层计数的思路倒过来，从总体积和一层大小求高度。"
+      "strength": "required",
+      "reason": "由体积 144 立方厘米和底面积 24 平方厘米反求高，必须逆用体积等于底面积乘高的关系，得到 6 厘米。"
     },
     {
       "prerequisite": "science.capacity-scale-calibration-shape",
@@ -339745,8 +339745,8 @@
     {
       "prerequisite": "math.pythagoras-right",
       "unlocks": "math.bnu-eight-upper-terms",
-      "strength": "helpful",
-      "reason": "把勾股弦代进三边平方关系求差。"
+      "strength": "required",
+      "reason": "读出弦为斜边、勾为一条直角边后，还须用三边平方关系计算，股长为 √(13²−5²)＝12。"
     },
     {
       "prerequisite": "math.prove-pythagoras-from-one-square-and-four-congruent-right-triangles",
@@ -339925,8 +339925,8 @@
     {
       "prerequisite": "math.principal-square-root",
       "unlocks": "math.bnu-eight-upper-pair",
-      "strength": "helpful",
-      "reason": "通过平方结果的符号排除负数。"
+      "strength": "required",
+      "reason": "数清 16 的实平方根须同时计入 4 与 −4。迁移题还要用两个不同平方根互为相反数，才可由差 18 求出 9。"
     },
     {
       "prerequisite": "math.real-cube-root-unique-and-signed",
@@ -342529,8 +342529,8 @@
     {
       "prerequisite": "math.parallelogram-diagonals-bisect",
       "unlocks": "math.bnu-eight-lower-halves",
-      "strength": "helpful",
-      "reason": "用共同中点表达两对半段各自相等。"
+      "strength": "required",
+      "reason": "计算 AO 与 BO 的差要用交点分别平分两条对角线，26 与 18 各取一半得到 13 与 9，不能把四段都看作等长。"
     },
     {
       "prerequisite": "math.prove-a-central-chord-through-a-parallelogram-diagonal-intersection-is-bisected",
@@ -343934,7 +343934,7 @@
       "prerequisite": "math.signed-addition-net",
       "unlocks": "math.bnu-seven-upper-separation",
       "strength": "helpful",
-      "reason": "反向的路段相抵后可取绝对值得到距离。"
+      "reason": "把往返位移按方向相加能求起终点的净变化。也可直接取两点坐标差的绝对值，再与分段路程比较。"
     },
     {
       "prerequisite": "math.extend-a-product-table-past-zero-by-fixed-differences",
@@ -370921,8 +370921,8 @@
     {
       "prerequisite": "math.percent-original-price",
       "unlocks": "math.label-local-percent",
-      "strength": "helpful",
-      "reason": "明确百分数的整体，是判断应该用哪个量乘百分数的第一步。"
+      "strength": "required",
+      "reason": "须先认出标签上的 80% 以填充物 200 克为整体，才能算出棉重 160 克。仅知整件衣服的质量无法确定这个结果。"
     },
     {
       "prerequisite": "civics.check-product-labels-against-a-specific-buying-need",
@@ -375992,7 +375992,7 @@
       "prerequisite": "math.multiplication-distribution",
       "unlocks": "math.combine-like-terms-same-variables-and-exponents",
       "strength": "helpful",
-      "reason": "把3份同价商品与1份同价商品的费用写成3x＋1x。用分配律合成（3＋1）x，说明为什么只加系数。"
+      "reason": "分配律能解释为何同类项只合并系数。两道代表题先辨别各字母的指数是否相同，无需展开或提取公因式。"
     },
     {
       "prerequisite": "english.jieli6a-convert-short-replies-into-a-room-inventory",

@@ -17586,7 +17586,7 @@
       "prerequisite": "it.check-a-surprising-message-with-a-known-source",
       "unlocks": "it.select-an-information-source-for-place-and-date",
       "strength": "helpful",
-      "reason": "会回查原通知后，可以进一步比较不同发布者、时间和适用地点。"
+      "reason": "回查原通知后，还要核对日期和校名，才能判断截图里的地点是否适用。"
     },
     {
       "prerequisite": "it.verify-a-copy-on-the-destination-device",
@@ -17598,7 +17598,7 @@
       "prerequisite": "it.choose-a-medium-that-preserves-the-observation",
       "unlocks": "it.assemble-media-to-answer-a-specific-audience-question",
       "strength": "helpful",
-      "reason": "知道声音和图像各能保留什么特征，才便于为同一受众编排不同素材。"
+      "reason": "照片保留场景，编排相册还要检查每幅画面和标题是否配对。"
     },
     {
       "prerequisite": "it.save-and-reopen-the-intended-digital-file",
@@ -17622,7 +17622,7 @@
       "prerequisite": "it.pause-before-sharing-a-private-detail",
       "unlocks": "it.limit-profile-details-to-the-sharing-purpose",
       "strength": "helpful",
-      "reason": "能认出敏感细节，有助于在切换分享范围前检查整份资料。"
+      "reason": "公开展示前再看照片边缘，家庭接送信息也可能暴露隐私。"
     },
     {
       "prerequisite": "it.express-a-feeling-with-a-symbol-the-recipient-can-interpret",
@@ -17724,7 +17724,7 @@
       "prerequisite": "it.verify-a-copy-on-the-destination-device",
       "unlocks": "it.recover-from-a-tested-independent-copy",
       "strength": "helpful",
-      "reason": "会在另一处试开副本以后，才能进一步验证是否可独立恢复。"
+      "reason": "试开副本能发现复制失败，误删后能否取回还取决于副本会不会同步删除。"
     },
     {
       "prerequisite": "it.recognize-maintenance-control-in-an-online-service",
@@ -17736,7 +17736,7 @@
       "prerequisite": "it.identify-recorded-data-in-a-familiar-system",
       "unlocks": "it.structure-collected-observations-as-comparable-rows",
       "strength": "helpful",
-      "reason": "解释清楚记录的对象、项目与单位，才能设计意义一致的列。"
+      "reason": "记录高度要标厘米，合并不同星期的表还要把“周一”换成确切日期。"
     },
     {
       "prerequisite": "it.translate-between-symbols-and-a-shared-codebook",
@@ -17748,7 +17748,7 @@
       "prerequisite": "it.translate-between-symbols-and-a-shared-codebook",
       "unlocks": "it.count-code-capacity-with-a-fixed-symbol-set",
       "strength": "helpful",
-      "reason": "先明确每位可使用的符号，才能枚举位数改变后的组合数量。"
+      "reason": "代码表规定各位能用哪些符号，编号容量还取决于位数和是否允许前导零。"
     },
     {
       "prerequisite": "it.assign-separate-copy-identifiers-for-circulation",
@@ -17801,8 +17801,8 @@
     {
       "prerequisite": "it.flowchart-read-decision-exits",
       "unlocks": "it.trace-branch-and-loop-exit",
-      "strength": "helpful",
-      "reason": "逐个标明判断出口的去向，可用来追踪一轮操作之后是返回判断还是退出。"
+      "strength": "required",
+      "reason": "判断循环在何时退出，须先分清条件成立与不成立各走哪个出口，才能解释“小于 5”为何漏掉 5。"
     },
     {
       "prerequisite": "it.trace-order-of-updates",
@@ -17945,7 +17945,7 @@
     {
       "prerequisite": "it.trace-sensor-gateway-display",
       "unlocks": "it.verify-prototype-message-identity-time-and-unit",
-      "reason": "能画出数据来路后，可以在原型的发送与接收两端按来源和时间核对同一读数。",
+      "reason": "追踪探头到显示端的路径可定位信号来源，还要核对模块和量纲。",
       "strength": "helpful"
     },
     {
@@ -17999,7 +17999,7 @@
     {
       "prerequisite": "it.compare-model-and-rule-on-held-out-cases",
       "unlocks": "it.audit-unequal-errors-and-provide-review",
-      "reason": "共同检验材料留下的错例，还应按使用群体分别复核错误是否集中。",
+      "reason": "用同一批检验样本便于比较模型，检查偏差还要用各组错例数除以各组总数。",
       "strength": "helpful"
     },
     {
@@ -18084,13 +18084,13 @@
       "prerequisite": "it.structure-collected-observations-as-comparable-rows",
       "unlocks": "it.verify-prototype-message-identity-time-and-unit",
       "strength": "helpful",
-      "reason": "采集表每一行代表何时何处的一次观察，这一约定可用于核对多设备传来的记录。"
+      "reason": "沿用原始记录的字段检查两端数值，两个“36”可能来自不同仪器。"
     },
     {
       "prerequisite": "it.structure-collected-observations-as-comparable-rows",
       "unlocks": "it.separate-ai-data-algorithm-compute",
       "strength": "helpful",
-      "reason": "能检查样本字段和记录的范围后，才方便判断模型错误是否源于缺少某类训练材料。"
+      "reason": "检查表格中是否缺少某类样本，可帮助区分训练材料不足和硬件耗时。"
     },
     {
       "prerequisite": "it.algorithm-make-each-step-executable",
@@ -18624,7 +18624,7 @@
       "prerequisite": "it.resolve-hostname-before-requesting-web-content",
       "unlocks": "it.trace-a-web-request-to-the-named-resource",
       "strength": "helpful",
-      "reason": "名称解析确定要联系的地址后，还需分辨请求的是该服务上的哪份资源。"
+      "reason": "域名帮助定位服务，区分同站资源还要比较路径，无须实际查询地址。"
     },
     {
       "prerequisite": "it.trace-a-web-request-to-the-named-resource",
@@ -18696,7 +18696,7 @@
       "prerequisite": "it.verify-prototype-message-identity-time-and-unit",
       "unlocks": "it.verify-the-time-of-an-api-reading",
       "strength": "helpful",
-      "reason": "已能核对记录的来源、时刻和单位，再区分服务器回应时刻与原始采样时刻。"
+      "reason": "区分设备时间和接收时间可识别旧读数，重新请求成功也可能拿到旧值。"
     },
     {
       "prerequisite": "it.trace-sensor-gateway-display",
@@ -19704,7 +19704,7 @@
       "prerequisite": "it.identify-recorded-data-in-a-familiar-system",
       "unlocks": "it.translate-between-symbols-and-a-shared-codebook",
       "strength": "helpful",
-      "reason": "先说清一格代表一盏灯、数据记的是亮灭，才能给每格选对记录符号。"
+      "reason": "记录对象决定符号指代，点和线能否读回还取决于分隔规则。"
     },
     {
       "prerequisite": "math.scaled-pictograph-use-key-interval",
@@ -19752,7 +19752,7 @@
       "prerequisite": "it.check-a-surprising-message-with-a-known-source",
       "unlocks": "it.check-a-live-caption-against-the-original-speech",
       "strength": "helpful",
-      "reason": "看到让人疑惑的说法先寻找可信原文，能避免把工具生成的内容当作原始证据。"
+      "reason": "把自动字幕还原到原声和画面核对，可发现同音错字。"
     },
     {
       "prerequisite": "chinese.test-a-poem-footnotes-meaning-by-rebuilding-the-same-scene",

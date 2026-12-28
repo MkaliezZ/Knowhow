@@ -45471,7 +45471,7 @@
       "prerequisite": "science.control-variables",
       "unlocks": "science.seed-germination-needs",
       "strength": "required",
-      "reason": "单因素的发芽试验依赖公平比较。"
+      "reason": "比较干湿两组的萌发粒数，必须让种子批次、温度、通气及观察时长一致，才能单独考察水分的影响。"
     },
     {
       "prerequisite": "science.control-variables",
@@ -45525,7 +45525,7 @@
       "prerequisite": "science.moon-reflected-light",
       "unlocks": "science.moon-phase-viewing-geometry",
       "strength": "required",
-      "reason": "先知道月球的可见亮光来自太阳照射，才能追踪受光面的变化。"
+      "reason": "要解释换个位置为何看到不同大小的月面亮区，须先分清太阳照亮月面和月面反射的光进入眼睛这两步。"
     },
     {
       "prerequisite": "science.compare-liquid-volume-level",
@@ -45537,7 +45537,7 @@
       "prerequisite": "science.water-cycle-condensation",
       "unlocks": "science.water-cloud-rain-growth",
       "strength": "required",
-      "reason": "先解释空气中的水蒸气怎样变成小水滴，再分析为什么不一定成雨。"
+      "reason": "判断云滴为何还没形成落地的雨，须先区分看不见的水蒸气和凝结成的小水滴，再考虑水滴能否长大并落到地面。"
     },
     {
       "prerequisite": "science.soil-water-drainage",
@@ -45597,7 +45597,7 @@
       "prerequisite": "science.simple-circuit-closed",
       "unlocks": "science.switch-bridge-open-gap",
       "strength": "required",
-      "reason": "判断开关效果依赖能追踪单回路的通断。"
+      "reason": "合上开关只接通两触点之间的缺口。要解释导线脱落时灯仍不亮，必须沿整个回路检查能否回到电池另一端。"
     },
     {
       "prerequisite": "science.switch-bridge-open-gap",
@@ -45753,7 +45753,7 @@
       "prerequisite": "science.dissolve-vs-disappear",
       "unlocks": "science.separation-salt-sand-two-step",
       "strength": "required",
-      "reason": "先知道溶解后的盐仍存在，才会保留滤液并考虑回收。"
+      "reason": "保留滤液回收盐的前提是明白盐粒虽看不见，盐仍溶在水中。加水后沙和溶解的盐才可通过过滤分开。"
     },
     {
       "prerequisite": "science.separation-salt-sand-two-step",
@@ -45975,7 +45975,7 @@
       "prerequisite": "science.water-cloud-rain-growth",
       "unlocks": "science.connected-water-cycle-route",
       "strength": "helpful",
-      "reason": "先解释空气中的水怎样形成降水，再把这一步连入完整循环。"
+      "reason": "云滴长大落下有助于解释雨水如何到达山坡。题中已给降雨，补画径流和下渗可直接追踪水的去向。"
     },
     {
       "prerequisite": "science.runoff-ground-cover-compare",
@@ -46185,7 +46185,7 @@
       "prerequisite": "science.day-night-earth-spin",
       "unlocks": "science.orbit-rotation-cycle-distinct",
       "strength": "helpful",
-      "reason": "先熟悉由自转造成一日变化，再分辨与公转一年的时间尺度。"
+      "reason": "让地球仪上的标记由暗转亮能演示自转。辨认公转还要看球体是否整体绕灯移动，单看昼夜交替无法确定。"
     },
     {
       "prerequisite": "science.orbit-rotation-cycle-distinct",
@@ -46335,7 +46335,7 @@
       "prerequisite": "science.read-temperature-scale",
       "unlocks": "science.scale-resolution-can-observe-change",
       "strength": "required",
-      "reason": "要判断微小变化能否读出，需先知道仪器的一小格或显示步长代表的量值。"
+      "reason": "按整格分辨 0.3 ℃ 必须读懂每格代表的温度。每格 0.1 ℃ 时相差三格，还要检查量程能否覆盖前后读数。"
     },
     {
       "prerequisite": "science.weather-temperature-range-observed",
@@ -46371,7 +46371,7 @@
       "prerequisite": "science.shadow-blocking-path-start",
       "unlocks": "science.shadow-size-vary-one-distance",
       "strength": "required",
-      "reason": "比较影形大小之前需能说明局部暗区是遮挡改变了到达屏面的光。"
+      "reason": "先确定屏上暗区来自纸片挡光，才能在灯和屏固定时，把纸片移近小灯与屏上被挡光的范围变大联系起来。"
     },
     {
       "prerequisite": "science.shadow-blocking-path-start",
@@ -46653,13 +46653,13 @@
       "prerequisite": "science.moon-phase-viewing-geometry",
       "unlocks": "science.eclipse-sun-earth-moon-alignment",
       "strength": "required",
-      "reason": "要把月食和月相分开，需先知道正常月相来自可见受光面而非地球遮挡。"
+      "reason": "完整区分月相与月食须理解可见亮面会随观察位置变化。两道模型题只测遮挡位置，未直接检验通常月相的解释。"
     },
     {
       "prerequisite": "science.shadow-blocking-path-start",
       "unlocks": "science.eclipse-sun-earth-moon-alignment",
-      "strength": "helpful",
-      "reason": "先能由光源、遮挡物与影区确定挡光角色，再把灯和球替换成天体关系。"
+      "strength": "required",
+      "reason": "判断日食、月食必须沿光路找到遮挡物和影区。月球即使到了地球背向太阳的一侧，错开地影仍不会发生月食。"
     },
     {
       "prerequisite": "math.division-sharing-vs-grouping",
@@ -47955,7 +47955,7 @@
       "prerequisite": "science.condensation-on-cold-surface",
       "unlocks": "science.water-cycle-condensation",
       "strength": "helpful",
-      "reason": "先用冷热表面对比认识凝结，再用冷凝解释白雾和水滴。"
+      "reason": "冷热玻璃片的对照有助于解释冰杯外壁的水滴来自周围空气，呼气白雾则说明水滴也能悬浮在空气中。"
     },
     {
       "prerequisite": "science.boiling-temperature-and-state-change",
@@ -48243,7 +48243,7 @@
       "prerequisite": "science.lever-types-and-balance",
       "unlocks": "science.lever-support-effort-load-locate",
       "strength": "helpful",
-      "reason": "先认识杠杆三要素和平衡，再在常见器具中定位支点、施力点和负载接触处。"
+      "reason": "杠杆三点的名称可帮助标出跷跷板和夹臂的部位，直接观察转动处和夹纸接触处也能定位，无须先比较力臂。"
     },
     {
       "prerequisite": "science.pulley-systems-and-force",
@@ -49683,7 +49683,7 @@
       "prerequisite": "science.sediment-deposition-current-model",
       "unlocks": "science.running-water-erosion-and-landforms",
       "strength": "helpful",
-      "reason": "比较泥沙沉积位置与流速后，再结合上游侵蚀和下游沉积解释地形差别。"
+      "reason": "水流减慢时泥沙沉落的实验能解释部分河段容易堆积，还须结合当地坡度和流速，不能只凭上下游位置判断。"
     },
     {
       "prerequisite": "science.sensory-organs-stimulus-response",
@@ -51081,7 +51081,7 @@
       "prerequisite": "science.magnet-attraction-through-spacer",
       "unlocks": "science.magnet-poles-test",
       "strength": "helpful",
-      "reason": "先由隔物磁吸记录辨认不接触也会发生相互作用，再用面对面的磁极配对记录区分吸引和推开。"
+      "reason": "隔纸吸引铁夹能提示磁作用无须接触。辨认未知磁极还要用已知磁极试验，只有吸引铁夹的记录无法判极。"
     },
     {
       "prerequisite": "science.magnet-poles-test",
@@ -52815,7 +52815,7 @@
       "prerequisite": "science.water-cycle-condensation",
       "unlocks": "science.connected-water-cycle-route",
       "strength": "helpful",
-      "reason": "知道水蒸气遇冷会凝结成小水滴，才能补上池水蒸发后到云中小水滴之间的一段经历。"
+      "reason": "水蒸气凝结有助于连接蒸发与成云的路径。题中已画出凝结和降雨，补出地下水支路要另看下渗和补给资料。"
     },
     {
       "prerequisite": "chinese.connect-a-storys-water-form-change-to-the-narrative-evidence",
@@ -52959,7 +52959,7 @@
       "prerequisite": "science.ruler-offset-endpoint-length",
       "unlocks": "science.read-temperature-scale",
       "strength": "helpful",
-      "reason": "尺子上两端刻度相减得到中间那一段长度。读温度计时也要先求两条数字刻线之间相差几摄氏度。"
+      "reason": "直尺上用终点减起点的办法可迁移到温度计。求每格温度还要将标注的温差除以间隔数。"
     },
     {
       "prerequisite": "math.sequence-gap-count-vs-mark-count-endpoints",
@@ -53211,7 +53211,7 @@
       "prerequisite": "science.ruler-offset-endpoint-length",
       "unlocks": "science.scale-resolution-can-observe-change",
       "strength": "helpful",
-      "reason": "先从刻线间距读出一小格表示的量，再核对小变化会跨过几格。"
+      "reason": "从直尺两端读数求差可迁移到比较前后温度。选表还要把温差同分度值比较，并确认两次温度都在量程内。"
     },
     {
       "prerequisite": "math.choose-a-grid-step-that-fits-the-largest-bar-with-exact-grid-tops",

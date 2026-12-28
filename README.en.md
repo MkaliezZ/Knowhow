@@ -6,7 +6,7 @@
 >
 > Workbook · [Offline audio](https://github.com/MkaliezZ/Knowhow/releases/download/R744/Knowhow-R744-handoff-offline.zip) · [Online audio](https://github.com/MkaliezZ/Knowhow/releases/download/R744/Knowhow-R744-handoff.zip)　|　Grade worksheets · [Offline audio](https://github.com/MkaliezZ/Knowhow/releases/download/R744/Knowhow-R744-grades-1-9-offline.zip) · [Online audio](https://github.com/MkaliezZ/Knowhow/releases/download/R744/Knowhow-R744-grades-1-9.zip)　|　[SHA-256 checksums](https://github.com/MkaliezZ/Knowhow/releases/download/R744/SHA256SUMS.txt) · [Grade 9 math correction for Q21216](handoff/R744/README.md#q21216)
 
-> **R811 concise edition** · [Download the nine-subject guide](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R811/Knowhow-R811.zip) · [Scope and checks](handoff/R811/README.md)
+> **R812 concise edition** · [Download the nine-subject guide](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R812/Knowhow-R812.zip) · [Scope and checks](handoff/R812/README.md)
 
 Knowhow links K–12 topics to textbook references and diagnostic questions. Teachers can choose a grade and volume, check basic understanding, then use transfer questions to see how learners apply an idea in a new setting.
 
@@ -21,16 +21,22 @@ cargo run --release --locked -- serve knowhow.sqlite 8799
 
 Open the [local learning interface](http://127.0.0.1:8799/). Sessions are stored locally in `knowhow.sqlite`. See the [API and setup guide in Chinese](docs/usage.md).
 
-## Current status · R811 (development)
+## Current status · R812 (development)
+
+**R812 Practice links and standards** · [Download the concise guide](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R812/Knowhow-R812.zip) · [Practice pairs](handoff/R812/practice.csv) · [Within-subject review](handoff/R812/same-subject.csv) · [Cross-subject review](handoff/R811/cross-practice.csv)
+
+Open `index.html` after unzipping. The Chinese-language guide keeps **215 concepts across nine subjects**. Search for `勾股定理` (the Pythagorean theorem), expand the card and select **查课标与关联** to see which skills each exercise needs. The review covers all **289 within-subject and 34 cross-subject links** between the 486 selected tasks. We promoted 14 links to prerequisites and moved 30 to supporting material.
+
+We changed three mathematics pairs and five English pairs. All 164 pairs in these two subjects now have both questions listed under a shared standard in the catalog. Across all nine subjects, 436 of 486 pairs meet that test. [The guide](handoff/R812/README.md) distinguishes the other 50 by the evidence available. [All 21 original page references](handoff/R812/priority.md) still await matching editions. Separate links to reports and a lecture appear in the local app.
+
+<details>
+<summary>Question bank totals and updates through R811 (topics count catalog entries)</summary>
 
 **R811 Core concepts and source pages** · [Download](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R811/Knowhow-R811.zip) · [Practice pairs](handoff/R811/practice.csv) · [Concept links](handoff/R811/relations.csv) · [Page references](handoff/R811/pages.csv)
 
 Open `index.html` after unzipping. The Chinese-language guide keeps **215 concepts across nine subjects**. Search for `平均速度` (average speed), expand the card and choose “查原页”. The textbook shows page 23 and the PDF viewer shows page 30. Reading the guide works offline. Opening an external scan or PDF requires a connection.
 
 We reviewed all 78 study links and revised 21 explanations. A [separate review](handoff/R811/cross-practice.csv) distinguishes prerequisites from optional links between practice tasks. The seven science and technology subjects now have source references for 322 practice entries. The [21 outstanding page requests](handoff/R811/priority.md) remain open. The new English slides do not establish printed page numbers.
-
-<details>
-<summary>Question bank totals and updates through R810 (topics count catalog entries)</summary>
 
 **R810 Core concepts** · [Download the nine-subject guide](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R810/Knowhow-R810.zip) · [Guide](handoff/R810/README.md) · [Practice links](handoff/R810/practice.csv) · [Cross-subject review](handoff/R810/cross-review.csv)
 
@@ -712,6 +718,7 @@ R686 added **60 topics and 120 questions** for 20 senior biology textbooks, 15 g
 
 ## Development and handoff
 
+- [R812 guide and link review](handoff/R812/README.md) · [Practice and standards](handoff/R812/practice.csv) · [Source checks](handoff/R812/priority.md)
 - [R811 guide and review](handoff/R811/README.md) · [Practice links](handoff/R811/cross-practice.csv) · [Source checks](handoff/R811/priority.md)
 - [R810 guide and link review](handoff/R810/README.md) · [Concept data](content/essentials/) · [Math and English checks](handoff/R810/grades.csv)
 

@@ -230,6 +230,15 @@ struct Extra {
     url: String,
 }
 
+// Supplemental page and time links are read-only. They never supply the
+// registration or question IDs used by the two practice sessions.
+#[derive(Deserialize, Serialize)]
+struct Supplement {
+    title: String,
+    note: String,
+    links: Vec<Extra>,
+}
+
 #[derive(Deserialize, Serialize)]
 pub(crate) struct SourcePair {
     pub id: String,
@@ -239,6 +248,8 @@ pub(crate) struct SourcePair {
     pub parallel: SourceSide,
     #[serde(skip_serializing_if = "Option::is_none")]
     extra: Option<Extra>,
+    #[serde(skip_serializing_if = "Option::is_none")]
+    supplement: Option<Supplement>,
 }
 
 static PAIRS: LazyLock<BTreeMap<String, Vec<SourcePair>>> = LazyLock::new(|| {
@@ -274,6 +285,18 @@ pub(crate) fn check_pairs(graph: &crate::catalog::Catalog) -> anyhow::Result<()>
         anyhow::ensure!(!pairs.is_empty(), "原件对读索引与登记不符 {id}");
         for pair in pairs {
             anyhow::ensure!(codes.insert(&pair.id), "重复的原件对读编号 {}", pair.id);
+            if let Some(s) = &pair.supplement {
+                anyhow::ensure!(
+                    !s.title.is_empty()
+                        && !s.note.is_empty()
+                        && !s.links.is_empty()
+                        && s.links.iter().all(|link| !link.label.is_empty()
+                            && (link.url.starts_with("https://")
+                                || link.url.starts_with("http://"))),
+                    "补充资料缺少定位 {}",
+                    pair.id
+                );
+            }
             for side in [&pair.registered, &pair.parallel] {
                 let n = side.previous.diagnostic_questions.len();
                 anyhow::ensure!(

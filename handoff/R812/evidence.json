@@ -1,0 +1,161 @@
+{
+  "assets": {
+    "lecture.mp4": {
+      "name": "LearnChemE 原课视频",
+      "url": "https://learncheme.com/wp-content/uploads/2021/08/video_K7cd3At6LUA.mp4",
+      "length": 135,
+      "sha256": "0bcd52742cd98a050806685581851e1408a646efa47e012f2dbbecd62204fc04"
+    },
+    "ecology.pdf": {
+      "name": "2025 中国生态环境状况公报",
+      "url": "https://www.mee.gov.cn/hjzl/sthjzk/zghjzkgb/202606/P020260604583244574595.pdf",
+      "length": 147,
+      "sha256": "093784208ef1993cd6a68bd649626aa0e4103444732dae53636589e26a2b709a"
+    },
+    "water.pdf": {
+      "name": "中国水资源公报2025",
+      "url": "http://www.mwr.gov.cn/sj/tjgb/szygb/202606/P020260629575584931085.pdf",
+      "length": 42,
+      "sha256": "fa6e63ce33231c940f0858293710bc7ecd7b01c2b03434363636cf2b303e8c88"
+    }
+  },
+  "readings": {
+    "V031": {
+      "asset": "lecture.mp4",
+      "note": "视频中的 R 是回流量，带有流量单位。网页中的回流比没有单位。两种转化率的定义请看原网页公式区。",
+      "locations": [
+        {
+          "label": "物流标注",
+          "file": 92,
+          "printed": null
+        },
+        {
+          "label": "核对回流量的单位",
+          "file": 117,
+          "printed": null
+        }
+      ]
+    },
+    "V032": {
+      "asset": "lecture.mp4",
+      "note": "先分清新料、回流和混合后的入口流量。视频只画反应器与分离器，独立分流器是练习另加的条件。",
+      "locations": [
+        {
+          "label": "反应与分离",
+          "file": 32,
+          "printed": null
+        },
+        {
+          "label": "物流去向",
+          "file": 92,
+          "printed": null
+        },
+        {
+          "label": "回流量",
+          "file": 117,
+          "printed": null
+        }
+      ]
+    },
+    "V041": {
+      "asset": "ecology.pdf",
+      "note": "原通报链接定位到第三节。向上读第二节，对比海河流域主汛期洪水与华南秋台风。单年记录不能推断长期频率。",
+      "locations": [
+        {
+          "label": "自然灾害 · 第 1 项",
+          "file": 127,
+          "printed": 123
+        }
+      ]
+    },
+    "V042": {
+      "asset": "ecology.pdf",
+      "note": "第 3 项给出全国地质灾害起数。西南的起数、死亡失踪人数和经济损失占比要分别查原通报。",
+      "locations": [
+        {
+          "label": "自然灾害 · 第 3 项",
+          "file": 127,
+          "printed": 123
+        }
+      ]
+    },
+    "V044": {
+      "asset": "water.pdf",
+      "note": "先核对地下水与地表水不重复量，再查表 9 全国行的“其中”栏。冷却用水已经计入工业用水。",
+      "locations": [
+        {
+          "label": "水资源总量",
+          "file": 16,
+          "printed": 11
+        },
+        {
+          "label": "表 9 · 用水量",
+          "file": 27,
+          "printed": 22
+        },
+        {
+          "label": "编写说明 · 统计口径",
+          "file": 34,
+          "printed": 29
+        }
+      ]
+    },
+    "V048": {
+      "asset": "ecology.pdf",
+      "note": "先查印刷第 55、56 页的全年水质和营养状态监测湖库数。图 2-12 和两组流域的断面数只作拓展。合并比例仍用题设的两组数据。",
+      "locations": [
+        {
+          "label": "图 2-12 · 各流域",
+          "file": 50,
+          "printed": 46
+        },
+        {
+          "label": "珠江流域",
+          "file": 52,
+          "printed": 48
+        },
+        {
+          "label": "西南诸河与湖库水质",
+          "file": 59,
+          "printed": 55
+        },
+        {
+          "label": "湖库营养状态",
+          "file": 60,
+          "printed": 56
+        }
+      ]
+    },
+    "V049": {
+      "asset": "ecology.pdf",
+      "note": "用图 1-5 最后两年的浓度复算同比变化。重度及以上污染天数占比另查原通报，不能用超标天数占比代替。",
+      "locations": [
+        {
+          "label": "全国城市范围",
+          "file": 11,
+          "printed": 7
+        },
+        {
+          "label": "空气质量天数",
+          "file": 12,
+          "printed": 8
+        },
+        {
+          "label": "图 1-5 · 年均浓度",
+          "file": 15,
+          "printed": 11
+        },
+        {
+          "label": "京津冀及周边 · 天数",
+          "file": 24,
+          "printed": 20
+        },
+        {
+          "label": "京津冀及周边 · 浓度",
+          "file": 26,
+          "printed": 22
+        }
+      ]
+    }
+  }
+}

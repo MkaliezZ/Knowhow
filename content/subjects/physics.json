@@ -104772,61 +104772,61 @@
       "prerequisite": "physics.sound-medium",
       "unlocks": "physics.sound-reflection-delay",
       "strength": "helpful",
-      "reason": "确定传播介质后可选择合适的声速。"
+      "reason": "识别传声介质有助于选取声速。题中已给声速，求墙距的关键是将声音往返路程折半。"
     },
     {
       "prerequisite": "physics.light-ray-occlusion",
       "unlocks": "physics.light-reflection-angle",
       "strength": "helpful",
-      "reason": "能用光线表示传播路径，便于画反射图。"
+      "reason": "从灯到墙追踪直射光的画法可用于表示入射光线。换算反射角还要找准法线，不能把镜面当作量角起点。"
     },
     {
       "prerequisite": "physics.light-reflection-angle",
       "unlocks": "physics.mirror-virtual-image",
-      "strength": "required",
-      "reason": "延长反射光线可确定虚像位置。"
+      "strength": "helpful",
+      "reason": "按反射定律作图可解释虚像位置。由镜面对称关系也能直接求物像距离，白纸不能接像则因光线未在虚像处会聚。"
     },
     {
       "prerequisite": "physics.refraction-air-water",
       "unlocks": "physics.convex-lens-image",
       "strength": "helpful",
-      "reason": "透镜改变光束方向依赖折射。"
+      "reason": "空气与水的界面能演示光路偏折。判断凸透镜能否把灯片成像在屏上，可直接比较物距与焦距。"
     },
     {
       "prerequisite": "physics.phase-change-melting",
       "unlocks": "physics.boiling-pressure",
       "strength": "helpful",
-      "reason": "可比较两种物态变化中的临界条件。"
+      "reason": "冰水共存可提示持续吸热时温度未必上升。比较高山和压力锅中的沸点，还须独立考察液面气压。"
     },
     {
       "prerequisite": "physics.work-aligned-force",
       "unlocks": "physics.power-work-rate",
       "strength": "required",
-      "reason": "计算平均功率需要先确定所做的功。"
+      "reason": "计算平均功率必须确定一段时间内做了多少功。同样的提升任务若做功相同，用时减半才有功率加倍。"
     },
     {
       "prerequisite": "physics.work-aligned-force",
       "unlocks": "physics.kinetic-potential-tradeoff",
       "strength": "helpful",
-      "reason": "分析摩擦做功能帮助解释机械能变化。"
+      "reason": "从力与位移的方向可判断摩擦力对下滑物体做负功，帮助解释坡底速度偏小。自由落体也可直接从高度和速度比较能量。"
     },
     {
       "prerequisite": "physics.circuit-parallel-voltage",
       "unlocks": "physics.ohm-test-fixed-resistor",
       "strength": "helpful",
-      "reason": "改变支路电阻时需要确认两端电压。"
+      "reason": "并联支路共用两端节点可说明何时电压相等。单个电阻题已说明电压固定，可直接考察电阻增大对电流的影响。"
     },
     {
       "prerequisite": "physics.ohm-test-fixed-resistor",
       "unlocks": "physics.electric-energy-power-time",
       "strength": "helpful",
-      "reason": "电路中有时先用电压和电阻推算功率所需的电流。"
+      "reason": "若已知电压和电阻，可先求电流再算电功率。本题直接给出千瓦数和使用时长，求耗电量无须推算电流。"
     },
     {
       "prerequisite": "physics.electromagnet-current-effect",
       "unlocks": "physics.induction-flux-change",
       "strength": "helpful",
-      "reason": "能够对比电流的磁效应和由磁通变化产生电流。"
+      "reason": "电流使线圈产生磁场，可与磁铁插入闭合线圈时产生电流对照。判断共同平移能否感应，还要检查穿过线圈的磁通量。"
     },
     {
       "prerequisite": "physics.action-reaction",
@@ -104837,20 +104837,20 @@
     {
       "prerequisite": "physics.acceleration-direction",
       "unlocks": "physics.circular-acceleration-direction",
-      "strength": "required",
-      "reason": "需理解改变量包含速度方向的变化。"
+      "strength": "helpful",
+      "reason": "速度变化决定加速度的思路可以迁移，直线上的正负号却无法表示切线转向，判断向心方向还需比较速度矢量。"
     },
     {
       "prerequisite": "physics.net-force",
       "unlocks": "physics.two-force-balance-object",
       "strength": "helpful",
-      "reason": "会沿同一方向求合力，有助于认识二力抵消。"
+      "reason": "共线反向力相加为零可用来检验平衡。吊灯题也可直接按二力平衡条件，先找出都作用在灯上的两个力。"
     },
     {
       "prerequisite": "physics.mass-per-volume",
       "unlocks": "physics.pattern-liquid-depth",
       "strength": "helpful",
-      "reason": "液体密度用于比较不同液体压强。在同一种液体的定性观察里单独逐步增加深度就可发现变化。"
+      "reason": "液面气压相同时，可按密度比较不同液体同一深度的压强。两题都用水，只需比较测点距液面的深度。"
     },
     {
       "prerequisite": "physics.light-reflection-angle",
@@ -104862,7 +104862,7 @@
       "prerequisite": "physics.ohm-test-fixed-resistor",
       "unlocks": "physics.series-resistance-equivalent",
       "strength": "required",
-      "reason": "从各电阻的电压与电流关系推出等效阻值。"
+      "reason": "用同一电流说明串联总阻值时，须用欧姆定律将各段电压写成电流乘电阻，才能由电压相加推出电阻相加。"
     },
     {
       "prerequisite": "physics.circuit-series-current",
@@ -104874,7 +104874,7 @@
       "prerequisite": "physics.temperature-thermal-transfer",
       "unlocks": "physics.specific-heat-comparison",
       "strength": "helpful",
-      "reason": "先确定热传递方向，再比较同样传入热量的温升。"
+      "reason": "热量自发地由高温物体传向低温物体，有助于理解热水袋放热。比较同质量液体吸收相同热量后的温升，还要看比热容。"
     },
     {
       "prerequisite": "physics.momentum-system-boundary",
@@ -104886,7 +104886,7 @@
       "prerequisite": "physics.acceleration-direction",
       "unlocks": "physics.uniform-acceleration-velocity-time",
       "strength": "required",
-      "reason": "先能用正负表示速度及其变化，再代入带符号的速度公式。"
+      "reason": "判断滑块首次停下须统一速度和加速度的正方向，才能把每秒的速度变化与初速度相加，求出速度降到零的时刻。"
     },
     {
       "prerequisite": "physics.uniform-acceleration-velocity-time",
@@ -104934,7 +104934,7 @@
       "prerequisite": "physics.electric-field-test-charge",
       "unlocks": "physics.electric-field-vector-superposition",
       "strength": "required",
-      "reason": "合成前先能找出每个场源在同一点产生的电场方向。"
+      "reason": "合成中点场强前须确定各场的方向，按正试探电荷的受力判向，才能区分等量同号电荷的抵消和异号电荷的叠加。"
     },
     {
       "prerequisite": "physics.electric-field-test-charge",
@@ -106584,7 +106584,7 @@
       "prerequisite": "physics.induction-flux-change",
       "unlocks": "physics.compare-induced-current-polarity-using-motion-and-field-reversal-in-a-generator-demo",
       "strength": "required",
-      "reason": "先判断是否具备闭合回路和有效磁场变化，再比较有感应时电流方向如何改变。"
+      "reason": "比较检流计的偏转方向须先确保回路闭合且磁通量发生变化。其余条件相同时，单独反转运动或磁场方向会使偏转反向，两者同时反转则偏向不变。"
     },
     {
       "prerequisite": "physics.read-an-ammeter-using-its-selected-range-and-stable-deflection",
@@ -108972,13 +108972,13 @@
       "prerequisite": "physics.mechanical-wave-speed-wavelength",
       "unlocks": "physics.track-frequency-continuity-and-wavelength-changes-across-a-stationary-wave-boundary",
       "strength": "required",
-      "reason": "用 λ＝v/f 比较不同介质上的透射波参数。"
+      "reason": "静止界面两侧透射波与入射波频率相同，必须用波速等于波长乘频率，才能从波速减半推出波长减半。"
     },
     {
       "prerequisite": "physics.refraction-air-water",
       "unlocks": "physics.track-frequency-continuity-and-wavelength-changes-across-a-stationary-wave-boundary",
       "strength": "helpful",
-      "reason": "借用同一波前跨界改变方向的图示习惯，实际速度由相应介质给定。"
+      "reason": "光的折射能提示介质交界处要分别看两边的传播条件。水槽题只需根据固定频率和波峰间距判断波速变化。"
     },
     {
       "prerequisite": "physics.distinguish-transverse-and-longitudinal-motion-by-local-displacement-and-propagation",
@@ -111773,8 +111773,8 @@
     {
       "prerequisite": "physics.circuit-series-current",
       "unlocks": "physics.series-resistance-equivalent",
-      "strength": "helpful",
-      "reason": "第83页把两段的电压分别写成同一电流乘各自的电阻，再合并为总电压；同路电流相等是此推导的条件。"
+      "strength": "required",
+      "reason": "推导串联等效电阻必须用到稳定电路中各段电流相同，才可在各段电压之和中提取同一个电流因子。"
     },
     {
       "prerequisite": "physics.meter-series-parallel",
@@ -111786,7 +111786,7 @@
       "prerequisite": "physics.power-work-rate",
       "unlocks": "physics.electric-energy-power-time",
       "strength": "helpful",
-      "reason": "先理解单位时间做功的含义，才能从功率与实际使用时长反求累计能量，并分清瓦与千瓦时。"
+      "reason": "同样的功用时越短，平均功率越大。同理，两盏灯每次耗电相同，点亮时间较短的灯平均功率较大。"
     },
     {
       "prerequisite": "physics.classify-electromagnetic-spectrum-uses-by-signal-band-and-material-response",
@@ -127475,8 +127475,8 @@
     {
       "prerequisite": "physics.circuit-parallel-voltage",
       "unlocks": "physics.suke9-upper-parallel-current-ratio",
-      "strength": "helpful",
-      "reason": "根据并联两端电压相等列出各支路电流与电阻的乘积。"
+      "strength": "required",
+      "reason": "两电阻支路的电流比等于电阻比的倒数，前提是两端电压相同且非零。由十欧支路求出的六伏也适用于二十欧支路。"
     },
     {
       "prerequisite": "math.identify-inverse-proportion-by-a-fixed-product-in-comparable-rows",

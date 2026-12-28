@@ -1,6 +1,8 @@
 # 复制给 Windows Codex
 
-> 先看 [R811 提要与原页核验](../R811/README.md)，运行 `python -B handoff/R811/pages.py`。提要之间的学习联系与题库先修要求分开检查，书影、印刷页和文件页分别记录。
+> 先看 [R812 练习与关联复核](../R812/README.md)。用 `python -B handoff/R812/guide.py` 核对关联方向和课标题号，用 `python -B handoff/R812/verify.py` 核对公报页及视频时间点。
+>
+> 原页见 [R811 提要与原页核验](../R811/README.md)，运行 `python -B handoff/R811/pages.py`。提要之间的学习联系与题库先修要求分开检查，书影、印刷页和文件页分别记录。
 
 > 再看 [R810 九科知识提要](../R810/README.md)。运行 `python -B handoff/R810/audit.py` 和 `python -B handoff/R810/build.py`。提要概括可迁移的方法、适用条件和易错点。具体词项、教材版本和换情境练习沿用题库编号。必要先修须有目标和题证支持。
 

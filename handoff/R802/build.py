@@ -18,6 +18,7 @@ read = V['read']
 
 def sources():
     # Original and parallel are independently bound to exact catalog entries.
+    supplements = run_path(str(HERE.parent / 'R812/verify.py'))['supplements']()
     items = read(BASE / 'proof.json')
     registry = defaultdict(list)
     for p, gap, t, first, second, _ in V['verified'](items):
@@ -49,7 +50,11 @@ def sources():
                                    url='https://github.com/MobileCSP/MobileCSP/blob/'
                                        'a2a17347b9619df8728594b17bb83af2a78a7d1e/'
                                        '_sources/Unit1-Getting-Started/App-Inventor-Setup.rst#L92-L106')
+        if code in supplements:
+            record['supplement'] = supplements.pop(code)
         registry[t['id']].append(record)
+    if supplements:
+        raise ValueError('Unknown source codes: ' + str(sorted(supplements)))
     return registry
 
 

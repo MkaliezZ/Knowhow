@@ -81589,31 +81589,31 @@
       "prerequisite": "chemistry.classify-pure-mixture",
       "unlocks": "chemistry.separate-distillation",
       "strength": "helpful",
-      "reason": "理解原样含多种成分，再选择分离所依赖的差异。"
+      "reason": "盐水含多种成分，但决定能否蒸馏回收水的是各成分的挥发性差异。"
     },
     {
       "prerequisite": "chemistry.chemical-symbol-index",
       "unlocks": "chemistry.conservation-count",
       "strength": "required",
-      "reason": "配平前应能由化学式和系数统计原子数。"
+      "reason": "统计氢、氧原子数时，下标属于化学式，配平只能调整式前系数。"
     },
     {
       "prerequisite": "chemistry.conservation-count",
       "unlocks": "chemistry.conservation-open-system",
       "strength": "helpful",
-      "reason": "用反应中原子数关系解释称量边界。"
+      "reason": "原子数守恒有助于解释总质量，秤上读数还取决于逸出的气体是否计入。"
     },
     {
       "prerequisite": "chemistry.classify-pure-mixture",
       "unlocks": "chemistry.element-compound-classification",
       "strength": "required",
-      "reason": "先判断是否为纯净物，再用元素种类作下一层分类。"
+      "reason": "先确认只有一种物质，才能按元素种类区分单质与化合物。"
     },
     {
       "prerequisite": "chemistry.atomic-number-protons",
       "unlocks": "chemistry.ion-charge-electrons",
       "strength": "helpful",
-      "reason": "离子形成时可区分未变的核内质子数与变化的电子数。"
+      "reason": "得失电子不改变元素身份，电荷要用质子数和电子数的差求出。"
     },
     {
       "prerequisite": "science.material-flex-fit-purpose",
@@ -81625,7 +81625,7 @@
       "prerequisite": "chemistry.reaction-evidence-differentiate",
       "unlocks": "chemistry.distinguish-a-physical-property-measurement-from-a-chemical-property-test",
       "strength": "helpful",
-      "reason": "观察到气泡等现象后，先检验是否有生成新物质的证据。"
+      "reason": "判断性质是否涉及生成新物质时，可沿用检查气泡证据的思路。"
     },
     {
       "prerequisite": "science.food-nutrient-indicator-test-evidence",
@@ -81691,7 +81691,7 @@
       "prerequisite": "chemistry.classify-pure-mixture",
       "unlocks": "chemistry.compute-a-dry-air-component-volume-with-the-correct-mixture-denominator",
       "strength": "helpful",
-      "reason": "先辨认空气由多种成分构成。"
+      "reason": "空气的混合物组成有助于找出分母，干燥空气的体积分数不能计入水蒸气。"
     },
     {
       "prerequisite": "chemistry.compute-a-dry-air-component-volume-with-the-correct-mixture-denominator",
@@ -81703,13 +81703,13 @@
       "prerequisite": "chemistry.reaction-evidence-differentiate",
       "unlocks": "chemistry.separate-oxygen-supporting-oxidation-from-being-a-fuel",
       "strength": "helpful",
-      "reason": "能从现象中寻找参与反应或生成物的证据。"
+      "reason": "燃烧更明显只是一种现象，还需核对燃料质量等条件是否保持一致。"
     },
     {
       "prerequisite": "chemistry.combustion-evidence",
       "unlocks": "chemistry.separate-oxygen-supporting-oxidation-from-being-a-fuel",
       "strength": "helpful",
-      "reason": "联系可燃物、氧气和温度的条件判断。"
+      "reason": "知道氧气是燃烧条件有助于区分助燃物和燃料，比较强弱还要控制其他条件。"
     },
     {
       "prerequisite": "chemistry.separate-oxygen-supporting-oxidation-from-being-a-fuel",
@@ -81877,13 +81877,13 @@
       "prerequisite": "chemistry.element-compound-classification",
       "unlocks": "chemistry.explain-water-composition-from-product-identities-and-conditions-of-volume-inference",
       "strength": "helpful",
-      "reason": "由产物的元素组成推回水的组成，单质分类有帮助，另有守恒证据可直接建立判断。"
+      "reason": "识别单质有助于从氢气和氧气推断水的组成，单看有气泡无法鉴定产物。"
     },
     {
       "prerequisite": "chemistry.conservation-count",
       "unlocks": "chemistry.explain-water-composition-from-product-identities-and-conditions-of-volume-inference",
       "strength": "helpful",
-      "reason": "用原子数守恒说明体积比与物质组成的关系。"
+      "reason": "由配平关系可预计产物的体积比，实际收集损失会改变读数。"
     },
     {
       "prerequisite": "chemistry.chemical-symbol-index",
@@ -81901,7 +81901,7 @@
       "prerequisite": "chemistry.chemical-symbol-index",
       "unlocks": "chemistry.calculate-relative-formula-mass-by-counting-atoms-and-keeping-coefficients-out",
       "strength": "required",
-      "reason": "用式中的下标辨认每个分子中各原子数，分开式前的分子个数。"
+      "reason": "求一个分子的相对质量要读准式中下标，式前系数不能算进去。"
     },
     {
       "prerequisite": "chemistry.calculate-relative-formula-mass-by-counting-atoms-and-keeping-coefficients-out",
@@ -81919,7 +81919,7 @@
       "prerequisite": "chemistry.explain-water-composition-from-product-identities-and-conditions-of-volume-inference",
       "unlocks": "chemistry.evaluate-water-composition-by-pairing-decomposition-and-formation-evidence",
       "strength": "required",
-      "reason": "先能判断电解产物和组成推断的证据。"
+      "reason": "比较分解与形成两条证据前，要先分辨产物已经鉴定还是只看到了气泡。"
     },
     {
       "prerequisite": "chemistry.match-settling-filtration-and-adsorption-to-distinct-water-quality-problems",
@@ -81949,13 +81949,13 @@
       "prerequisite": "chemistry.calculate-relative-formula-mass-by-counting-atoms-and-keeping-coefficients-out",
       "unlocks": "chemistry.convert-balanced-equation-particle-ratios-into-mass-ratios-before-scaling",
       "strength": "required",
-      "reason": "先对单个化学式求相对质量，再乘式前系数。"
+      "reason": "每份物质的相对质量要乘对应系数，才能从粒子数比得到质量比。"
     },
     {
       "prerequisite": "chemistry.conservation-count",
       "unlocks": "chemistry.convert-balanced-equation-particle-ratios-into-mass-ratios-before-scaling",
       "strength": "helpful",
-      "reason": "配平后才有可比较的粒子数比。"
+      "reason": "题目已给配平方程式，可以直接取系数比，另行配平有助于复查。"
     },
     {
       "prerequisite": "chemistry.track-molecular-identity-through-phase-change-and-chemical-rearrangement",
@@ -82003,7 +82003,7 @@
       "prerequisite": "chemistry.ph-relative-neutral",
       "unlocks": "chemistry.distinguish-carbon-dioxide-identification-from-water-response-and-dilution",
       "strength": "helpful",
-      "reason": "用酸碱性读数的变化解释二氧化碳对水性介质的一种影响。"
+      "reason": "酸碱指示变化可支持溶液性质改变，单凭它无法判定气体身份。"
     },
     {
       "prerequisite": "biology.co2-plants",
@@ -82147,7 +82147,7 @@
       "prerequisite": "chemistry.reaction-evidence-differentiate",
       "unlocks": "chemistry.infer-a-partial-metal-activity-order-from-displacement-of-metal-ions",
       "strength": "helpful",
-      "reason": "置换是否发生已由可靠记录确认时，活动性排序使用置换方向和偏序关系。"
+      "reason": "判断置换前要看析出物证据，置换事实已知时可按置换方向排序。"
     },
     {
       "prerequisite": "chemistry.element-compound-classification",
@@ -82405,7 +82405,7 @@
       "prerequisite": "chemistry.convert-balanced-equation-particle-ratios-into-mass-ratios-before-scaling",
       "unlocks": "chemistry.infer-neutralization-and-excess-from-the-reaction-evidence-and-amounts",
       "strength": "helpful",
-      "reason": "判断“恰好”要根据同一份配平关系中的消耗量。"
+      "reason": "计量关系能解释为什么有剩余，题给恰好反应的用量时可直接比较。"
     },
     {
       "prerequisite": "chemistry.write-a-neutral-formula-from-two-given-valences-in-the-simplest-integer-ratio",
@@ -82429,7 +82429,7 @@
       "prerequisite": "chemistry.infer-neutralization-and-excess-from-the-reaction-evidence-and-amounts",
       "unlocks": "chemistry.predict-whether-ion-exchange-in-water-has-a-precipitate-gas-or-water-evidence",
       "strength": "helpful",
-      "reason": "用生成水的实例理解一种常见反应条件。"
+      "reason": "生成水是一种反应条件，另两类还要分别看沉淀和气体的证据。"
     },
     {
       "prerequisite": "chemistry.predict-whether-ion-exchange-in-water-has-a-precipitate-gas-or-water-evidence",
@@ -82483,13 +82483,13 @@
       "prerequisite": "chemistry.concentration-fraction",
       "unlocks": "chemistry.compute-active-reactant-in-a-solution-before-applying-a-balanced-mass-ratio",
       "strength": "required",
-      "reason": "正确从溶液总质量和分数得到参与计量的溶质质量。"
+      "reason": "先用质量分数从溶液中算出反应物的质量，不能把溶液总质量直接代入。"
     },
     {
       "prerequisite": "chemistry.convert-balanced-equation-particle-ratios-into-mass-ratios-before-scaling",
       "unlocks": "chemistry.compute-active-reactant-in-a-solution-before-applying-a-balanced-mass-ratio",
       "strength": "required",
-      "reason": "只将有效反应物的质量代入已配平关系。"
+      "reason": "按实际消耗的质量和反应质量比求产量，不能把剩余量也算入消耗。"
     },
     {
       "prerequisite": "chemistry.recognize-a-chemical-salt-by-its-ion-pair-and-distinguish-it-from-food-salt",
@@ -82651,13 +82651,13 @@
       "prerequisite": "chemistry.predict-whether-ion-exchange-in-water-has-a-precipitate-gas-or-water-evidence",
       "unlocks": "chemistry.derive-a-net-ionic-equation-by-cancelling-only-identical-spectator-ions",
       "strength": "helpful",
-      "reason": "判断哪一部分确有新物质形成。"
+      "reason": "判断是否生成沉淀有助于定位变化的离子，书写净离子式还要保留固体。"
     },
     {
       "prerequisite": "chemistry.derive-a-net-ionic-equation-by-cancelling-only-identical-spectator-ions",
       "unlocks": "chemistry.distinguish-an-ion-that-reacts-from-a-spectator-with-comparison-records",
       "strength": "required",
-      "reason": "先能从前后粒子看出未参与净变化的离子。"
+      "reason": "用替换对照判断哪些离子真正反应，要排除反应前后未变的旁观离子。"
     },
     {
       "prerequisite": "chemistry.derive-a-net-ionic-equation-by-cancelling-only-identical-spectator-ions",
@@ -82699,7 +82699,7 @@
       "prerequisite": "chemistry.conservation-count",
       "unlocks": "chemistry.balance-electron-loss-and-gain-using-atom-counts-in-a-given-redox-equation",
       "strength": "helpful",
-      "reason": "最后仍需按元素逐种核对总的化学配平。"
+      "reason": "逐个核对原子数能避免漏乘个数，电子收支还要结合每个原子的价态变化。"
     },
     {
       "prerequisite": "chemistry.balance-electron-loss-and-gain-using-atom-counts-in-a-given-redox-equation",
@@ -82777,13 +82777,13 @@
       "prerequisite": "chemistry.conservation-count",
       "unlocks": "chemistry.convert-reactant-masses-to-moles-before-using-stoichiometric-coefficients",
       "strength": "helpful",
-      "reason": "先确认使用的是已配平的方程式。"
+      "reason": "由已配平的方程式可直接读出物质的量比，配平技能可用于复查。"
     },
     {
       "prerequisite": "chemistry.convert-reactant-masses-to-moles-before-using-stoichiometric-coefficients",
       "unlocks": "chemistry.find-a-limiting-reactant-by-comparing-available-moles-per-coefficient",
       "strength": "required",
-      "reason": "先能把不同投入统一换算为可比较的物质的量。"
+      "reason": "把各反应物的物质的量分别除以对应系数才能比较可反应的份数。"
     },
     {
       "prerequisite": "math.ratio-batch-limiting-material-and-feasible-scale",
@@ -89821,7 +89821,7 @@
       "prerequisite": "chemistry.assign-galvanic-anode-cathode-and-external-electron-direction-from-half-processes",
       "unlocks": "chemistry.external-electron-direction",
       "strength": "helpful",
-      "reason": "由得失电子的记录识别原电池两极。"
+      "reason": "得失电子能定位两极，若已给电子方向，直接取反向就是约定电流方向。"
     },
     {
       "prerequisite": "chemistry.compare-chemical-cell-output-from-voltage-current-and-discharge-duration-under-a-common-load",

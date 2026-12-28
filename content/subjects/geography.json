@@ -91600,25 +91600,25 @@
       "prerequisite": "geography.map-orientation-arrow",
       "unlocks": "geography.map-scale",
       "strength": "helpful",
-      "reason": "分别用方向和比例尺描述地理位置，避免混淆。"
+      "reason": "指向标能说明两地相对方位，整张图旋转后线段长度不变，仍可按原比例尺换算。"
     },
     {
       "prerequisite": "geography.latitude-longitude-labels",
       "unlocks": "geography.earth-orbit-seasons",
       "strength": "helpful",
-      "reason": "需要区分讨论的地点位于哪个半球。"
+      "reason": "由坐标确定南北半球适用于未标半球的观测点。题中已限定北半球，可直接依据日长和太阳高度判断季节。"
     },
     {
       "prerequisite": "geography.contour-slope",
       "unlocks": "geography.terrain-river-gradient",
       "strength": "helpful",
-      "reason": "读取地势高低有助于推断河流流向。"
+      "reason": "等高线疏密可以提示坡陡坡缓，河道上各断面的高程次序已能指出通常的下游方向。"
     },
     {
       "prerequisite": "geography.weather-climate",
       "unlocks": "geography.monsoon-seasonal-rain",
       "strength": "helpful",
-      "reason": "长期的季节分布不能用一天的天气代表。"
+      "reason": "区分天气和气候能防止把一次降雨当成雨季。题中已给全年雨量集中的月份，可直接判断季节性供水问题。"
     },
     {
       "prerequisite": "geography.terrain-river-gradient",
@@ -91630,7 +91630,7 @@
       "prerequisite": "geography.weather-climate",
       "unlocks": "geography.climate-graph-months",
       "strength": "helpful",
-      "reason": "月平均气候资料与单日天气记录不同。"
+      "reason": "长期平均值有助于解释曲线代表什么。读出七月雨峰和八月温峰只需对准图例与月份。"
     },
     {
       "prerequisite": "geography.map-scale",
@@ -91672,7 +91672,7 @@
       "prerequisite": "geography.latitude-longitude-labels",
       "unlocks": "geography.earth-rotation-longitude-local-solar-noon",
       "strength": "required",
-      "reason": "能读出相邻地点的经度，才能据自转方向判断先后。"
+      "reason": "比较东经105度与115度的太阳正午先后，须先读懂东经数值增加所指的方向。"
     },
     {
       "prerequisite": "science.apparent-sky-motion-earth-rotation",
@@ -91690,25 +91690,25 @@
       "prerequisite": "geography.contour-slope",
       "unlocks": "geography.contour-closed-loop-summit-depression-datum",
       "strength": "helpful",
-      "reason": "同图疏密能帮助熟悉等高线；闭合曲线内外标高的升降方向足以判别山顶、洼地。"
+      "reason": "看线距能补充坡度信息。识别洼地只需核对闭合线向内的标高是否逐圈降低。"
     },
     {
       "prerequisite": "geography.relative-elevation-from-common-sea-level-datum",
       "unlocks": "geography.contour-closed-loop-summit-depression-datum",
       "strength": "helpful",
-      "reason": "用统一高度基准对照闭合线内部与外围的标高。"
+      "reason": "统一基准便于合看不同高程资料。同图已给依次为110、100、90米的标高，比较大小即可判断向内降低。"
     },
     {
       "prerequisite": "geography.map-scale",
       "unlocks": "geography.choose-map-layer-scale-for-task",
       "strength": "required",
-      "reason": "用比例尺理解同样纸面大小下覆盖范围和地图细节的取舍。"
+      "reason": "从同宽的城市图与校园图中选择能标饮水点的一幅，须理解同样图距所代表的实地范围越小，可呈现的细节通常越多。"
     },
     {
       "prerequisite": "geography.map-orientation-arrow",
       "unlocks": "geography.choose-map-layer-scale-for-task",
       "strength": "helpful",
-      "reason": "实际使用选定地图规划路线时，要核对它的方向设置。"
+      "reason": "抵达后按图寻找出口时会用到方向。选用交通图和场馆图，先看各段覆盖范围与无障碍设施标注即可。"
     },
     {
       "prerequisite": "geography.choose-map-layer-scale-for-task",
@@ -91797,8 +91797,8 @@
     {
       "prerequisite": "geography.tropical-altitude-temperature",
       "unlocks": "geography.climate-pattern-matched-latitude-coastal-interior",
-      "strength": "helpful",
-      "reason": "识别海拔差异也可影响气温，挑选对照站点时将这一条件纳入。"
+      "strength": "required",
+      "reason": "同纬两站海拔相差约千米，须认识海拔也会影响气温，才能说明为何要按高程配对以检验沿海冬季偏暖的成因。"
     },
     {
       "prerequisite": "geography.population-density-denominator",
@@ -91815,14 +91815,14 @@
     {
       "prerequisite": "geography.choose-map-layer-scale-for-task",
       "unlocks": "geography.settlement-urban-rural-land-use-multiple-indicators",
-      "strength": "required",
-      "reason": "为聚落调查选择能同时表示房屋、田地和服务设施的地图。"
+      "strength": "helpful",
+      "reason": "选图有助于准备聚落调查。已知街道两侧房屋、商铺和农田的分布，就能按用地差异安排分区取样。"
     },
     {
       "prerequisite": "geography.population-density-denominator",
       "unlocks": "geography.settlement-urban-rural-land-use-multiple-indicators",
       "strength": "helpful",
-      "reason": "居民数量与占地范围要分别核对，判断空间集聚程度。"
+      "reason": "人口密度可以补充聚居程度的证据，建筑、医院与车站集中分布已能提示城镇特点。"
     },
     {
       "prerequisite": "math.survey-define-population-observation-unit-and-target-window",
@@ -91906,7 +91906,7 @@
       "prerequisite": "geography.population-density-denominator",
       "unlocks": "geography.population-distribution-density-pattern-and-exceptions",
       "strength": "required",
-      "reason": "先用同一面积单位解释各地区地图色阶表达的密度。"
+      "reason": "县域深色只能表示该统计单元平均较密。理解人口按面积平均的含义，才能解释为何要换村级或格网资料。"
     },
     {
       "prerequisite": "geography.landform-form-relative-relief-elevation-evidence",
@@ -91918,13 +91918,13 @@
       "prerequisite": "geography.relative-elevation-from-common-sea-level-datum",
       "unlocks": "geography.contour-slope",
       "strength": "required",
-      "reason": "先读懂相邻等高线的高度差，才能比较坡面的陡缓。"
+      "reason": "相同线距未必代表相同坡度。比较陡缓须把相邻线的海拔差作为垂直高度变化，再对照水平距离。"
     },
     {
       "prerequisite": "geography.contour-closed-loop-summit-depression-datum",
       "unlocks": "geography.terrain-river-gradient",
       "strength": "helpful",
-      "reason": "先辨认闭合形态内部是升高还是降低，再沿可连通的河道确定水流方向。"
+      "reason": "闭合线有助于找到洼地，但确认河水通常往哪边流，应沿连通河道核对断面高程，周边未必有闭合线。"
     },
     {
       "prerequisite": "geography.contour-closed-loop-summit-depression-datum",
@@ -91936,7 +91936,7 @@
       "prerequisite": "geography.earth-rotation-longitude-local-solar-noon",
       "unlocks": "geography.earth-orbit-seasons",
       "strength": "helpful",
-      "reason": "先区分一天的地方时变化，再读一年内太阳高度与昼长的变化。"
+      "reason": "比较地方正午有助于分清一日与一年的变化。解释南北半球季节相反无需比较两地经度。"
     },
     {
       "prerequisite": "geography.plate-boundaries-earthquake-volcano-patterns-evidence",
@@ -91984,13 +91984,13 @@
       "prerequisite": "geography.latitude-longitude-labels",
       "unlocks": "geography.asia-extent-latitude-and-sides-of-continent",
       "strength": "helpful",
-      "reason": "读取赤道、回归线和极圈的所在纬度，判断洲域横跨范围。"
+      "reason": "经纬度可用于定位亚洲南北端。图上若已标出回归线和极圈，直接对照陆岛范围就能判断跨越哪些热量带。"
     },
     {
       "prerequisite": "geography.terrain-river-gradient",
       "unlocks": "geography.asia-highlands-river-flow-outflow-and-inland-basins",
       "strength": "required",
-      "reason": "从一段河道的高程判断出发，追踪大洲尺度的河网。"
+      "reason": "同一高原发源的河流可以流向不同海域，解释各自出口须逐段辨认沿河高程降低的方向。"
     },
     {
       "prerequisite": "geography.landform-form-relative-relief-elevation-evidence",
@@ -92008,7 +92008,7 @@
       "prerequisite": "geography.climate-pattern-matched-latitude-coastal-interior",
       "unlocks": "geography.asia-rainfall-ocean-distance-and-relief-transect",
       "strength": "helpful",
-      "reason": "挑选纬度或海拔相近的对照点，分析海陆位置带来的差异。"
+      "reason": "比较沿海和内陆气温时的配对办法也可用于雨量站选取。解释山前多雨还要沿湿风方向比较坡面。"
     },
     {
       "prerequisite": "science.connected-water-cycle-route",
@@ -92031,14 +92031,14 @@
     {
       "prerequisite": "geography.plate-boundaries-earthquake-volcano-patterns-evidence",
       "unlocks": "geography.japan-island-arc-land-use-and-hazard-overlap",
-      "strength": "required",
-      "reason": "从世界地震带分布进入日本周边板块实例。"
+      "strength": "helpful",
+      "reason": "板块边界可解释日本多震背景。已知两镇靠近同一断层时，比较风险可直接查震动、人口暴露和房屋状况。"
     },
     {
       "prerequisite": "geography.population-distribution-density-pattern-and-exceptions",
       "unlocks": "geography.japan-island-arc-land-use-and-hazard-overlap",
       "strength": "helpful",
-      "reason": "用人口地图验证低地与城区的聚集状况。"
+      "reason": "人口密度图能检验城区是否集中于低地。描述列岛位置或比较两镇建筑易损性均可另据相应资料完成。"
     },
     {
       "prerequisite": "geography.coastal-use-depth-distance-and-shelter",
@@ -92446,7 +92446,7 @@
       "prerequisite": "geography.japan-pacific-industrial-coast-import-export-links",
       "unlocks": "geography.western-europe-freight-grid-and-regional-specialization",
       "strength": "helpful",
-      "reason": "比较港区生产与内河或铁路连接型生产的共同点和差异。"
+      "reason": "日本港口转运可作产业协作的比较案例。核查欧洲工厂每周能否收到零件，要看运输班次与库存。"
     },
     {
       "prerequisite": "geography.southeast-asia-river-delta-rice-and-settlement",
@@ -92512,7 +92512,7 @@
       "prerequisite": "geography.earth-orbit-seasons",
       "unlocks": "geography.seasonal-shadow-and-daylight-comparable-observation",
       "strength": "required",
-      "reason": "把南北半球季节变化联系到一个地点可重复测量的现象。"
+      "reason": "判断北半球中纬度夏至和冬至哪天白昼更长，须知道该地昼长随季节怎样变。活动时段的树影还需另测。"
     },
     {
       "prerequisite": "science.solar-noon-season-same-rod",
@@ -92536,7 +92536,7 @@
       "prerequisite": "geography.tropical-altitude-temperature",
       "unlocks": "geography.world-temperature-field-latitude-and-mountain-exception",
       "strength": "required",
-      "reason": "用海拔对气温的影响解释世界气温图中的局部偏离。"
+      "reason": "同纬高地比邻近低地偏冷，必须把海拔对气温的影响与纬度作用分开，才能解释气温图上的局部例外。"
     },
     {
       "prerequisite": "geography.temperature-variation-daily-annual-ranges",
@@ -92554,7 +92554,7 @@
       "prerequisite": "geography.climate-type-rainfall-and-temperature-regimes",
       "unlocks": "geography.world-rainfall-field-equator-interior-and-rain-shadow",
       "strength": "helpful",
-      "reason": "把地方的干湿季节分布与全球年雨量格局关联。"
+      "reason": "看各月干湿组合有助理解年雨量的构成。比较迎背风坡的年雨量，可直接对照坡面、主导风向与同期数据。"
     },
     {
       "prerequisite": "geography.precipitation-total-seasonal-concentration-and-missing-months",
@@ -92644,19 +92644,19 @@
       "prerequisite": "geography.asia-highlands-river-flow-outflow-and-inland-basins",
       "unlocks": "geography.china-three-elevation-steps-profile-and-river-direction",
       "strength": "helpful",
-      "reason": "知道同一高地可以向多个方向汇水，保留非东流例外。"
+      "reason": "亚洲河流分向不同海域的例子能提醒留意局部流向。中国西高东低的大势由东西剖面本身支持。"
     },
     {
       "prerequisite": "geography.china-three-elevation-steps-profile-and-river-direction",
       "unlocks": "geography.china-mountain-plain-basin-and-local-land-suitability",
-      "strength": "required",
-      "reason": "从全国地势进入具体平原、盆地、山地的形态和利用。"
+      "strength": "helpful",
+      "reason": "全国地势阶梯提供区域背景。地块能否机耕或种植要查当地坡度、连片程度和积水状况。"
     },
     {
       "prerequisite": "geography.contour-slope",
       "unlocks": "geography.china-mountain-plain-basin-and-local-land-suitability",
       "strength": "helpful",
-      "reason": "用坡度差异解释相邻地块可达性与耕作条件。"
+      "reason": "需要从等高线推断坡度时可比较线距。题中已说明坡陡或平坦，还须结合土壤与排水判断用途。"
     },
     {
       "prerequisite": "geography.world-temperature-field-latitude-and-mountain-exception",
@@ -92674,19 +92674,19 @@
       "prerequisite": "geography.world-rainfall-field-equator-interior-and-rain-shadow",
       "unlocks": "geography.china-precipitation-southeast-northwest-and-wetness",
       "strength": "required",
-      "reason": "由全球气流与地形的证据进入中国区域的降水格局。"
+      "reason": "解释山前站比更靠海的低地多雨，须沿湿风来向辨认迎风坡的地形增雨作用，才能说明全国趋势中的例外。"
     },
     {
       "prerequisite": "geography.monsoon-seasonal-rain",
       "unlocks": "geography.china-precipitation-southeast-northwest-and-wetness",
       "strength": "helpful",
-      "reason": "追踪暖季海洋水汽输送和各地统计雨季。"
+      "reason": "夏季风可为海洋水汽输送提供线索。看多年平均年降水量的空间变化，无需先划定雨季月份。"
     },
     {
       "prerequisite": "geography.china-three-elevation-steps-profile-and-river-direction",
       "unlocks": "geography.yangtze-river-navigation-reaches-and-floodplain-tradeoffs",
-      "strength": "required",
-      "reason": "结合东西地势变化区分长江河段的落差条件。"
+      "strength": "helpful",
+      "reason": "全国地势阶梯能提示河段落差可能较大的位置。长江通航条件和洪水风险可分查水深、工程、水位与沿岸暴露情况。"
     },
     {
       "prerequisite": "geography.river-basin-divide",
@@ -92793,8 +92793,8 @@
     {
       "prerequisite": "geography.china-precipitation-southeast-northwest-and-wetness",
       "unlocks": "geography.china-farming-distribution-crop-season-and-local-conditions",
-      "strength": "required",
-      "reason": "先掌握国内水分地理差异，再具体比较农田水源。"
+      "strength": "helpful",
+      "reason": "东南至西北的年雨量梯度提供农业区背景。解释绿洲种粮及相邻农区播期差异，要看当地补灌和春季墒情。"
     },
     {
       "prerequisite": "geography.china-land-resource-types-and-spatial-constraints",
@@ -92847,8 +92847,8 @@
     {
       "prerequisite": "geography.international-cooperation-transport-roles-and-reliable-routes",
       "unlocks": "geography.china-transport-network-passenger-freight-cost-and-connection",
-      "strength": "required",
-      "reason": "将货流、换装与中断条件分析用于国内客货出行。"
+      "strength": "helpful",
+      "reason": "跨国运输中的班次和转运分析可用于国内选线。比较普通散货和限时运输时，直接核对成本、容量和期限即可。"
     },
     {
       "prerequisite": "geography.russia-resource-railways-and-distance-cost",
@@ -92859,8 +92859,8 @@
     {
       "prerequisite": "geography.china-transport-network-passenger-freight-cost-and-connection",
       "unlocks": "geography.china-high-speed-rail-door-to-door-accessibility",
-      "strength": "required",
-      "reason": "先获取完整的运输节点和路线，再分环节测算时间。"
+      "strength": "helpful",
+      "reason": "比较运输路线有助于想起两端的接驳。各段时间已给出时，可以直接加总，无须先选择客货运输方式。"
     },
     {
       "prerequisite": "math.elapsed-across-midnight-use-next-date",
@@ -92914,13 +92914,13 @@
       "prerequisite": "geography.latitude-longitude-labels",
       "unlocks": "geography.globe-reference-circles-and-hemisphere-boundaries",
       "strength": "required",
-      "reason": "先会用南北纬和东西经记录位置，再将坐标放入半球规定。"
+      "reason": "将西经10度、北纬25度标在模型上，须读懂经纬起算线和方向，才能再按西经20度等分界判断半球。"
     },
     {
       "prerequisite": "geography.asia-extent-latitude-and-sides-of-continent",
       "unlocks": "geography.globe-reference-circles-and-hemisphere-boundaries",
       "strength": "helpful",
-      "reason": "从真实洲界与纬度范围找可用的模型定位例子。"
+      "reason": "亚洲的跨度适合用来检验模型上的纬线位置，标赤道和判定给定坐标所属半球不依赖亚洲的海陆位置。"
     },
     {
       "prerequisite": "geography.landform-form-relative-relief-elevation-evidence",
@@ -92985,8 +92985,8 @@
     {
       "prerequisite": "geography.world-rainfall-field-equator-interior-and-rain-shadow",
       "unlocks": "geography.asia-rainfall-ocean-distance-and-relief-transect",
-      "strength": "helpful",
-      "reason": "从世界雨量与地形趋势过渡到亚洲沿岸、山区与内陆站点的对照。"
+      "strength": "required",
+      "reason": "两条亚洲剖面只有一条出现山前雨峰。要解释越岭后降水减少，须能结合湿风方向辨别迎风坡和背风坡的雨量差异。"
     },
     {
       "prerequisite": "geography.draw-climate-dual-axis-from-monthly-series",
@@ -93010,19 +93010,19 @@
       "prerequisite": "geography.china-precipitation-southeast-northwest-and-wetness",
       "unlocks": "geography.qinling-huaihe-multiple-indicators-and-transition",
       "strength": "helpful",
-      "reason": "合读降水和地表干湿资料，避免用一项指标划分所有地理特征。"
+      "reason": "全国雨量分布有助理解八百毫米线的走向。比较秦岭附近多幅零度线图，关键是核对统计期、站点与比例尺。"
     },
     {
       "prerequisite": "geography.qinling-huaihe-multiple-indicators-and-transition",
       "unlocks": "geography.china-four-regions-boundary-evidence-and-scale",
       "strength": "required",
-      "reason": "用一种分区方法理解多种地理指标各自的适用范围。"
+      "reason": "在四区划分中辨认北方与南方的过渡，须理解秦岭—淮河附近气温、降水等指标大致相合的意义。青藏和西北另看主导条件。"
     },
     {
       "prerequisite": "geography.china-three-elevation-steps-profile-and-river-direction",
       "unlocks": "geography.china-four-regions-boundary-evidence-and-scale",
       "strength": "helpful",
-      "reason": "以大尺度地势资料识别青藏高原与相邻地带。"
+      "reason": "全国地势阶梯可帮助定位青藏高原。区分低海拔干旱区和高原干旱谷地，可直接对照当地海拔、位置及水汽条件。"
     },
     {
       "prerequisite": "geography.earth-orbit-seasons",
@@ -93064,13 +93064,13 @@
       "prerequisite": "geography.china-farming-distribution-crop-season-and-local-conditions",
       "unlocks": "geography.northern-china-dryland-season-and-irrigation-balance",
       "strength": "required",
-      "reason": "从全国水热农业格局进入北方案例的生长期和雨季时序。"
+      "reason": "判断雨季到来前是否需要补灌，须把作物需水期与实际供水、土壤水分相对照，全年雨量不能代替这一比较。"
     },
     {
       "prerequisite": "geography.china-water-resources-total-seasonal-and-per-person-balance",
       "unlocks": "geography.northern-china-dryland-season-and-irrigation-balance",
       "strength": "helpful",
-      "reason": "将本地可供水与作物关键期的需水分开统计。"
+      "reason": "丰枯季供需分析可提醒检查当地取水时段，北方作物能否接续种植还可直接对照无霜期与生育期。"
     },
     {
       "prerequisite": "geography.northern-china-dryland-season-and-irrigation-balance",
@@ -93177,14 +93177,14 @@
     {
       "prerequisite": "geography.qinling-huaihe-multiple-indicators-and-transition",
       "unlocks": "geography.southern-china-water-heat-rice-and-topographic-farming",
-      "strength": "required",
-      "reason": "从南北对比分界出发，再看南方地区内部的水热和地形差异。"
+      "strength": "helpful",
+      "reason": "秦岭—淮河适合比较南北农田差异。题中两块地同在南方且雨量相近，水田适宜性取决于地块坡度和灌排条件。"
     },
     {
       "prerequisite": "geography.northern-china-dryland-season-and-irrigation-balance",
       "unlocks": "geography.southern-china-water-heat-rice-and-topographic-farming",
       "strength": "helpful",
-      "reason": "比较北方旱作补灌与南方低地水田的不同农业条件。"
+      "reason": "北方旱作补水可用于比较不同作物的需水时段。南方低地与丘陵的差异可据本地坡度、土层和月供水判断。"
     },
     {
       "prerequisite": "geography.southern-china-water-heat-rice-and-topographic-farming",
@@ -93357,14 +93357,14 @@
     {
       "prerequisite": "geography.china-four-regions-boundary-evidence-and-scale",
       "unlocks": "geography.northwest-aridity-transect-and-vegetation-sequence",
-      "strength": "required",
-      "reason": "先明确西北在全国自然分区中的位置，再研究区内梯度。"
+      "strength": "helpful",
+      "reason": "四大区域图提供西北的位置背景。样带已给定时，可直接叠读沿线降水、蒸发和植被资料来解释区内差异。"
     },
     {
       "prerequisite": "geography.world-rainfall-field-equator-interior-and-rain-shadow",
       "unlocks": "geography.northwest-aridity-transect-and-vegetation-sequence",
       "strength": "helpful",
-      "reason": "把离海距离和山脉对水汽的影响作为分开的图层来判断。"
+      "reason": "世界雨量图的雨影实例有助于选点。在样带局部检验两坡差异，可将海拔和观测时段配齐后实测雨量与植被。"
     },
     {
       "prerequisite": "geography.northwest-aridity-transect-and-vegetation-sequence",
@@ -93615,8 +93615,8 @@
     {
       "prerequisite": "geography.shortwave-longwave-and-surface-heating",
       "unlocks": "geography.thermal-circulation-same-height-pressure-and-sea-breeze",
-      "strength": "required",
-      "reason": "用净加热差理解空气升降，再判断闭合环流。"
+      "strength": "helpful",
+      "reason": "地表辐射收支有助于解释海陆温差。两题都已给出相对冷暖，可据此判断空气升降和近地风向。"
     },
     {
       "prerequisite": "physics.interpret-atmospheric-pressure-from-a-liquid-column-difference",
@@ -93693,8 +93693,8 @@
     {
       "prerequisite": "geography.terrain-river-gradient",
       "unlocks": "geography.fluvial-landform-identification-from-process-evidence",
-      "strength": "required",
-      "reason": "根据坡降和流向确定沿程可能的侵蚀和堆积位置。"
+      "strength": "helpful",
+      "reason": "沿河高程有助于还原输沙路径。题中已给山口向外的流路，可从坡缓、沟道放射和颗粒变细辨认冲积扇。"
     },
     {
       "prerequisite": "science.sediment-deposition-current-model",
@@ -93880,7 +93880,7 @@
       "prerequisite": "geography.thermal-circulation-same-height-pressure-and-sea-breeze",
       "unlocks": "geography.surface-and-upper-air-wind-from-isobars",
       "strength": "required",
-      "reason": "已经区分同高气压差和垂直压差，再考虑水平风的偏转。"
+      "reason": "判断水平气压梯度力，须在同一高度比较两侧气压，先确定由高压指向低压的方向，之后才能讨论风向偏转。"
     },
     {
       "prerequisite": "physics.design-a-force-resultant-test-with-the-same-reference-endpoint-and-vector-scale",
@@ -93898,7 +93898,7 @@
       "prerequisite": "geography.disaster-mitigation-hazard-exposure-and-redundancy",
       "unlocks": "geography.earthquake-magnitude-intensity-and-site-evidence",
       "strength": "helpful",
-      "reason": "对地表影响与损失分开解释，再评价应对措施。"
+      "reason": "区分暴露和易损性有助解释震动相近而房损不同。区分事件震级与各地烈度可直接对读目录和烈度图。"
     },
     {
       "prerequisite": "geography.thermal-circulation-same-height-pressure-and-sea-breeze",
@@ -94048,7 +94048,7 @@
       "prerequisite": "geography.urbanization-rate-decomposition-and-boundary",
       "unlocks": "geography.urbanization-trajectories-spatial-shifts-and-impacts",
       "strength": "required",
-      "reason": "先确认指标和边界，再比较过程、空间和影响。"
+      "reason": "比较城镇化水平与增速须认清常住人口比例的口径，区分中心人口下降与全区收缩还要统一统计边界。"
     },
     {
       "prerequisite": "geography.urban-heat-island",
@@ -94515,8 +94515,8 @@
     {
       "prerequisite": "geography.fluvial-landform-identification-from-process-evidence",
       "unlocks": "geography.river-profile-incision-lateral-erosion-and-floodplain",
-      "strength": "required",
-      "reason": "在已能辨认主要河流地貌后，追踪河道随时间演变。"
+      "strength": "helpful",
+      "reason": "山口与河口的沉积证据可作比较。弯道迁移可直接依据外岸后退、内侧沙洲增长及护岸前后流线变化判断。"
     },
     {
       "prerequisite": "science.sediment-deposition-current-model",
@@ -94647,8 +94647,8 @@
     {
       "prerequisite": "geography.water-cycle-boundary-branches-and-budget",
       "unlocks": "geography.river-groundwater-exchange-head-gradient-and-reversal",
-      "strength": "required",
-      "reason": "先区分流域内地下水和地表河流两个储库，再分析具体交换。"
+      "strength": "helpful",
+      "reason": "流域水账能说明河水与地下水交换可属内部转移。判断洪峰时补给是否反转，只需核对水力连通及同基准水位。"
     },
     {
       "prerequisite": "physics.predict-connected-liquid-levels-from-equal-pressure-reference",
@@ -94659,8 +94659,8 @@
     {
       "prerequisite": "geography.river-groundwater-exchange-head-gradient-and-reversal",
       "unlocks": "geography.river-recharge-rain-snow-glacier-and-baseflow-signals",
-      "strength": "required",
-      "reason": "了解枯水时地下水可能向河流供给，再分析流量序列。"
+      "strength": "helpful",
+      "reason": "水位差有助查验地下水是否参与补给。春季少雨时可先据升温、积雪和涨水时序提出融雪假设。"
     },
     {
       "prerequisite": "geography.sanjiangyuan-headwater-identification-and-downstream-links",
@@ -95908,7 +95908,7 @@
       "prerequisite": "geography.waves-tides-currents-and-harbour-time-windows",
       "unlocks": "geography.astronomical-tide-range-and-local-prediction",
       "strength": "helpful",
-      "reason": "用水位时间序列区分潮位周期与其他近岸水体运动。"
+      "reason": "波浪与潮汐的周期差异有助筛选原始记录。已给同站、同基准的高低潮位时，可直接求各周期潮差并对照月相。"
     },
     {
       "prerequisite": "geography.lunar-phase-sun-angle-and-observation-window",
@@ -96825,8 +96825,8 @@
     {
       "prerequisite": "geography.china-water-resources-total-overlap-uses-and-seasonal-access",
       "unlocks": "geography.china-surface-water-monitoring-groups-denominators-and-sites",
-      "strength": "required",
-      "reason": "先分清水资源量和可用水，再阅读独立的环境质量口径。"
+      "strength": "helpful",
+      "reason": "水量核算要去掉重复量，水质比例要分清监测对象。确定断面比例的分母不依赖水量计算。"
     },
     {
       "prerequisite": "math.meal-mass-and-nutrient-percentage-denominator",

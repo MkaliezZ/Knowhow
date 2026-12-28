@@ -1,0 +1,290 @@
+﻿起点,终点,原强度,题库强度,复核依据
+math.place-value,math.decimal-place-alignment,helpful,helpful,从 406 中的 4 表示四个百，类推 4.3 中的 3 表示三个十分之一。小数加减对齐同一数位，无需先拆写整个整数。
+math.multiplication-distribution,math.combine-like-terms-same-variables-and-exponents,helpful,helpful,分配律能解释为何同类项只合并系数。两道代表题先辨别各字母的指数是否相同，无需展开或提取公因式。
+math.factor-multiple,math.common-multiple,required,required,要找两个计时器下次同响的时间，必须判断经过的分钟数能否同时被 6 和 8 整除，再取最小正值。
+math.common-multiple,math.fraction-common-denominator,helpful,helpful,把四分之一与六分之一都改写成十二分之几最简便，选 24 作分母也能相加，不必先求最小公倍数。
+math.fraction-unit,math.reduce-fractions,required,helpful,把若干等份合成一份可解释约分前后水量相同。直接将 12 和 20 同除以公因数 4，也能核对 12/20 与 3/5 等值。
+math.fraction-unit,math.multiply-fraction-of,required,required,求剩下的五分之三米的三分之一，须把这段剩余长度当作整体，等分成三份后取一份。
+math.fraction-common-denominator,math.percent-original-price,helpful,helpful,降价 20 元占原价 80 元的四分之一，可改写成百分之二十五。直接用降价额除以原价也能求出降幅。
+math.percent-original-price,math.label-local-percent,helpful,required,须先认出标签上的 80% 以填充物 200 克为整体，才能算出棉重 160 克。仅知整件衣服的质量无法确定这个结果。
+math.perimeter-boundary,math.circumference,helpful,helpful,量纸框时沿外边走一圈的经验可用于量杯口，计算圆周长时无需处理拼接图形的公共边。
+math.rectangle-area-unit-squares-rows-columns,math.convert-area-units,required,required,要解释面积进率，须按每行格数和行数一起计数。边长 1 米的正方形用边长 1 分米的方格铺满，每行 10 格，共 10 行。
+math.convert-area-units,math.area-decomposition,helpful,helpful,拼合各块前应统一面积单位，草地与缺角的边长都以米给出时，可直接相减两块的平方米数。
+math.triangle-area-origin,math.area-decomposition,helpful,helpful,拆出三角形且要算具体面积时要找对应的底和高。判断能否直接相加，只需看两块内部有无重叠。
+math.radius-diameter,math.circumference,helpful,helpful,已知半径 5 厘米时可换成直径 10 厘米再比周长，也可分别用 2πr 与 πd 计算后比较。
+math.radius-diameter,math.circle-area-sector-rearrange,required,required,扇形拼图的高接近从圆心到圆周的距离。必须认出这段是半径，给出直径时先折半再代入面积式。
+math.circumference,math.circle-area-sector-rearrange,required,required,解释重排后长边为何接近 πr，要看两排弧各占半个圆周，并用圆周长 2πr 求出一半。
+math.cuboid-layered-volume,math.base-area-height,helpful,required,由体积 144 立方厘米和底面积 24 平方厘米反求高，必须逆用体积等于底面积乘高的关系，得到 6 厘米。
+math.integer-axis,math.signed-addition-net,helpful,helpful,在数轴上向左走 8 格再向右走 3 格可看出净下降 5 层。直接抵消相反方向的变化也能算出结果。
+math.integer-axis,math.linear-balance,helpful,helpful,数轴能帮助核对负数解的符号。解 4x−9＝19 时只需两边同加 9 再同除以 4，不用比较负数大小。
+math.signed-addition-net,math.bnu-seven-upper-separation,helpful,helpful,把往返位移按方向相加能求起终点的净变化。也可直接取两点坐标差的绝对值，再与分段路程比较。
+math.signed-addition-net,math.combine-like-terms-same-variables-and-exponents,helpful,helpful,同类项含异号系数时可用正负抵消求和。判断 x²y 和 xy² 能否合并，先看各字母的次数即可。
+math.exponent-base-parentheses,math.square-difference-factorization,helpful,helpful,看清平方作用的范围能避免符号错误。把 51×49 写成 50²−1²，只需认出两因数是同两数的和与差。
+math.principal-square-root,math.bnu-eight-upper-pair,helpful,required,数清 16 的实平方根须同时计入 4 与 −4。迁移题还要用两个不同平方根互为相反数，才可由差 18 求出 9。
+math.principal-square-root,math.quadratic-discriminant-count,required,required,要解释判别式为负时无实根、为零时两根重合，须知道实数平方非负，且零只有一个平方根。
+math.principal-square-root,math.radical-denominator-domain,required,required,实数范围内先要求被开方数非负。根式作分母时须剔除零，所以 1/√(x−3) 要求 x＞3。
+math.combine-like-terms-same-variables-and-exponents,math.recognize-a-quadratic-equation-after-collecting-terms,required,required,判断 (x＋2)²＝x²＋5 的次数，必须展开并合并两边的同类项，确认 x² 抵消后只剩一次项。
+math.factor-common-term,math.quadratic-zero-product,helpful,helpful,各项都有 x 时可先提取 x。题中已给出 (x−1)(x−4)＝0，可直接按零乘积求根，再检查长大于宽的条件。
+math.square-difference-factorization,math.rational-expression-domain,helpful,helpful,分母为 x²−49 时可用平方差找出 7 和 −7 两个禁值。分母只有 x−5 时直接令它为零即可。
+math.rational-expression-domain,math.fraction-equation-extraneous,required,required,去分母后得到的候选值仍须满足原式的限制。x＝2 使原分母 x−2 为零，必须剔除。
+math.rational-expression-domain,math.recognize-a-quadratic-equation-after-collecting-terms,helpful,helpful,若未知数出现在分母中，应先辨别原方程是否为整式方程。两道代表题只需整理整式、检查未知数个数和次数。
+math.linear-balance,math.system-elimination,required,required,两式相加消去 y 后得到 2x＝18，还要保持等式两边相等，把两边同除以 2 才能求出 x。
+math.linear-balance,math.slope-as-rate,helpful,helpful,已知斜率反求某个坐标时可用等式变形。两点坐标齐全时直接计算纵向变化量与横向非零变化量之比即可。
+math.system-elimination,math.quadratic-vertex,helpful,helpful,用几个点确定未知系数时可联立方程。已给出 −(t−3)²＋7 时，直接令平方项为零就能读出最高值。
+math.linear-inequality-sign,math.inequality-integer-endpoint,helpful,helpful,若未知数的系数为负，解出范围前要反向。已知整数 n＞4 时，只需看端点 4 能否取到。
+math.ordered-pair-coordinate,math.slope-as-rate,required,required,"由 (1,4) 与 (4,10) 求斜率，必须按顺序取横、纵坐标，才能用纵向变化量 6 除以横向变化量 3。"
+math.slope-as-rate,math.derivative-tangent-slope,required,required,理解瞬时变化率，要把两点间的平均变化率看作割线斜率，再考察两点靠近时斜率的极限。
+math.pythagoras-right,math.bnu-eight-upper-terms,helpful,required,读出弦为斜边、勾为一条直角边后，还须用三边平方关系计算，股长为 √(13²−5²)＝12。
+math.parallelogram-diagonals-bisect,math.bnu-eight-lower-halves,helpful,required,计算 AO 与 BO 的差要用交点分别平分两条对角线，26 与 18 各取一半得到 13 与 9，不能把四段都看作等长。
+math.parallelogram-diagonals-bisect,math.prove-and-use-equal-rectangle-diagonals-and-their-four-equal-half-lengths,required,required,由矩形对角线 AC 长 16 推得另一条 BD 也长 16，还必须用交点平分 BD，才能算出 OD 长 8。
+math.circle-inscribed-angle-arc,math.circle-tangent-radius-perpendicular,helpful,helpful,直径所对圆周角与切点处的直角可作对照。作切线只需过圆上的点 P 作半径 OP 的垂线。
+math.sets-union-intersection,math.function-as-unique-output,helpful,helpful,可用集合分别列出输入和输出。判断同一输入 1 对应 3 和 5 是否合规，只须检查输出的唯一性。
+math.exponential-change-factor,math.logarithm-exponent-equivalent,helpful,helpful,连续指数模型中的半小时倍率能帮助理解分数指数。把 10³＝1000 写成对数式只用到幂的含义。
+math.logarithm-exponent-equivalent,math.log-product-quotient-laws,required,required,推导对数积商规则须先把两个正真数表示为同底的幂，再用指数的加减解释积与商，底数须为正且不等于 1。
+math.vector-components-addition,math.dot-product-orthogonality,helpful,helpful,写位移分量的经验可避免横纵分量错位。判断两个非零向量垂直要算对应分量的乘积之和，无需先求合向量。
+math.geometric-sequence-ratio,math.sequence-arithmetic-difference,helpful,helpful,在展作品总数每天变为前一天的 1.5 倍，与数列每项增加 5 的规律不同。求公差只用项差和间隔数。
+math.derivative-tangent-slope,math.derivative-sign-monotonic-turn,required,required,须把导数正负解释为局部变化方向，才能由左增右减判定极大值。只知道某点导数为零还不够。
+english.short-vowel-decoding,english.silent-e-vowel-pattern,required,required,先听出 hop 中的短元音，再和 hope 比较，能辨别不发音的词尾 e 对元音的提示。
+english.short-vowel-decoding,english.digraph-sh-ch-th,helpful,helpful,辨听 pin 和 pen 培养了分段听音的习惯。配对 ship 与 fish 要辨认首尾相同的 sh，元音是否相同无关。
+english.short-vowel-decoding,english.indefinite-article-first-sound,helpful,helpful,辨听短元音有助于关注实际读音，选冠词须听紧随其后的词的首音。old map 由 old 决定，和 map 的中间元音无关。
+english.read-two-syllable-word-with-one-strong-beat,english.beijing-six-upper-mark-stress-for-a-correction,helpful,helpful,辨认 picture 和 again 的重音有助于标出双音节词的强弱。纠正听错的动物名称还须按语意重读 cat。
+english.regular-plural-word-endings,english.countable-food-quantity,helpful,helpful,规则复数有助于识别 apples 表示可逐个计数的物品。直接问水量用 how much，关键在计量对象。
+english.object-pronoun-after-verb,english.inferring-pronoun-reference,helpful,helpful,认出介词后的 them 是宾格有助于找指代对象，但宾格不限定人物，张贴的动作表明题中的 them 指海报。
+english.clock-calendar-preposition,english.polite-invitation-decline,helpful,helpful,Thursday 表明建议的日期。Would Thursday work for you? 还在征求意见，对方回复前不能记成已约定。
+english.comparison-adjective-than,english.superlative-comparison-group,helpful,helpful,两只包比轻重用比较级，三名队员中选最快者用最高级，先看比较范围有助于判断，最高级也能结合组内排序直接学。
+english.verb-be-agreement,english.there-be-existence,helpful,helpful,普通句的单复数一致可帮助区分 is 和 are。存现句可直接看后面的钟或椅子有几个，无须先掌握全部人称形式。
+english.verb-be-agreement,english.progressive-in-progress,required,required,描述两只鸟飞和 Kai 写字都必须让 be 与主语一致，分别用 are flying 和 is writing。
+english.verb-be-agreement,english.be-going-to-plans,required,required,补全 We are going to clean 必须按主语选 are，另要看 to 后接动作还是地点，才能判断是否在表达打算。
+english.present-habits,english.do-does-question-auxiliary,required,helpful,从 Leo rides 可迁移第三人称单数判断。Sam 用 does 后接 bring，选助动词只需认准主语和时态，无须先掌握习惯叙述。
+english.present-habits,english.progressive-in-progress,helpful,helpful,每周五弹琴和此刻写字的对照有助于区分习惯与进行中的动作，现场所见也能直接提示使用进行时。
+english.present-habits,english.timeline-past,helpful,helpful,对照日常骑车与昨天去图书馆，能看出时间范围变化，讲过去经历也能直接依靠 yesterday 和过去式。
+english.progressive-in-progress,english.past-progressive-background,required,helpful,此刻写字和停电时做饭都突出正在进行的动作。可直接借过去时点学习 was cooking，无须先掌握现在进行时的构成。
+english.obligation-prohibition-and-no-obligation-in-rules,english.fltrp-wusi-seven-lower-distinct-advice-force,helpful,helpful,区分必须签到和自愿带笔，有助于看出标题是硬性要求、配图说明只是建议，还需读清课堂指令。
+english.obligation-prohibition-and-no-obligation-in-rules,english.fltrp-eight-lower-distinct-must-reply,helpful,helpful,带笔可选和文件可不打印都表示免除义务，允许照做。也可从 needn’t 的含义直接回答 Must I。
+english.timeline-past,english.past-progressive-background,helpful,helpful,按时间词定位过去事件有助于找出停电这一时点，判断做饭是同时进行的背景还要看 was cooking。
+english.timeline-past,english.present-perfect-unfinished,helpful,helpful,一般过去时的时间线可用来对照 since 2021，后者在本句标出居住的起点，是否延续到现在还要看谓语。
+english.timeline-past,english.present-perfect-past-anchor,helpful,helpful,昨天参观图书馆和昨天修门都有明确的过去时点，丢钥匙一题则须联系现在打不开门这一结果理解完成时。
+english.timeline-past,english.past-perfect-comparison-time,helpful,helpful,用过去时串联事件有助于找到渡船故事中的参照点。还须根据 had left 判断离开发生在抵达之前。
+english.past-regular-vs-irregular,english.timeline-past,helpful,helpful,识别 went、bought 等过去式有助于用 found、brought 接续上周日的故事，时间线也可先由时间词建立。
+english.present-perfect-unfinished,english.present-perfect-past-anchor,helpful,helpful,从四年前延续到现在的学习经历能提示关注当下。丢钥匙强调当前结果，还要与 yesterday 限定的过去事件分开。
+english.passive-focus-and-agent,english.passive-time-and-modal-separate-test-plan-and-capability,required,required,区分日常检查、昨日更换和明日安装时，三句都要保留受事主语及 be 加过去分词的结构，再按时间改变助动词。
+english.reported-wh-word-order,english.object-clause-content-statement-or-open-yes-no,helpful,helpful,间接疑问的陈述语序可以迁移到 if you can bring。选 that 还是 if 仍取决于说话人在陈述观点还是询问可能性。
+english.inferring-pronoun-reference,english.yilin-seven-upper-distinct-campus-email,helpful,helpful,从海报和张贴动作推断 them 的方法可用于校园邮件。长椅和树都是复数，须再按坐下这一用途排除树。
+english.inferring-pronoun-reference,english.restrictive-relative-identification,helpful,helpful,追踪代词能帮助找出被修饰的名词，选出能开储物柜的钥匙还要看从句提供的筛选条件。
+english.inferring-pronoun-reference,english.paragraph-cohesive-reference,helpful,helpful,从挂海报的动作追溯 them 所指，有助于改写含糊的 This。若前句有两项改动，还须点明是哪项节省了时间。
+english.word-formation-suffix-and-context-fit,english.infer-derived-word-by-root-prefix-and-local-evidence,helpful,helpful,从 drummer 的词尾和击拍动作相互印证，可迁移到 rescheduled。新日期支持调整日程的解释，不能只凭前缀定词义。
+english.contextual-polite-request,english.could-subject-distinguish-request-from-permission,helpful,helpful,借尺和关门都由听者行动，能借此看出 Could you 的请求对象。两题均未直接检验 Could I 询问许可。
+english.restrictive-relative-identification,english.relative-clause-comma-scope,required,required,要辨别持票条件是限定访客范围还是补充说明全体访客，须先理解无逗号时从句如何筛选对象。
+science.control-variables,science.seed-germination-needs,required,required,比较干湿两组的萌发粒数，必须让种子批次、温度、通气及观察时长一致，才能单独考察水分的影响。
+science.read-temperature-scale,science.scale-resolution-can-observe-change,required,required,按整格分辨 0.3 ℃ 必须读懂每格代表的温度。每格 0.1 ℃ 时相差三格，还要检查量程能否覆盖前后读数。
+science.ruler-offset-endpoint-length,science.read-temperature-scale,helpful,helpful,直尺上用终点减起点的办法可迁移到温度计。求每格温度还要将标注的温差除以间隔数。
+science.ruler-offset-endpoint-length,science.scale-resolution-can-observe-change,helpful,helpful,从直尺两端读数求差可迁移到比较前后温度。选表还要把温差同分度值比较，并确认两次温度都在量程内。
+science.water-cycle-condensation,science.connected-water-cycle-route,helpful,helpful,水蒸气凝结有助于连接蒸发与成云的路径。题中已画出凝结和降雨，补出地下水支路要另看下渗和补给资料。
+science.water-cycle-condensation,science.water-cloud-rain-growth,required,required,判断云滴为何还没形成落地的雨，须先区分看不见的水蒸气和凝结成的小水滴，再考虑水滴能否长大并落到地面。
+science.condensation-on-cold-surface,science.water-cycle-condensation,helpful,helpful,冷热玻璃片的对照有助于解释冰杯外壁的水滴来自周围空气，呼气白雾则说明水滴也能悬浮在空气中。
+science.dissolve-vs-disappear,science.separation-salt-sand-two-step,required,required,保留滤液回收盐的前提是明白盐粒虽看不见，盐仍溶在水中。加水后沙和溶解的盐才可通过过滤分开。
+science.magnet-attraction-through-spacer,science.magnet-poles-test,helpful,helpful,隔纸吸引铁夹能提示磁作用无须接触。辨认未知磁极还要用已知磁极试验，只有吸引铁夹的记录无法判极。
+science.simple-circuit-closed,science.switch-bridge-open-gap,required,required,合上开关只接通两触点之间的缺口。要解释导线脱落时灯仍不亮，必须沿整个回路检查能否回到电池另一端。
+science.lever-types-and-balance,science.lever-support-effort-load-locate,helpful,helpful,杠杆三点的名称可帮助标出跷跷板和夹臂的部位，直接观察转动处和夹纸接触处也能定位，无须先比较力臂。
+science.shadow-blocking-path-start,science.shadow-size-vary-one-distance,required,required,先确定屏上暗区来自纸片挡光，才能在灯和屏固定时，把纸片移近小灯与屏上被挡光的范围变大联系起来。
+science.shadow-blocking-path-start,science.eclipse-sun-earth-moon-alignment,helpful,required,判断日食、月食必须沿光路找到遮挡物和影区。月球即使到了地球背向太阳的一侧，错开地影仍不会发生月食。
+science.day-night-earth-spin,science.orbit-rotation-cycle-distinct,helpful,helpful,让地球仪上的标记由暗转亮能演示自转。辨认公转还要看球体是否整体绕灯移动，单看昼夜交替无法确定。
+science.moon-reflected-light,science.moon-phase-viewing-geometry,required,required,要解释换个位置为何看到不同大小的月面亮区，须先分清太阳照亮月面和月面反射的光进入眼睛这两步。
+science.moon-phase-viewing-geometry,science.eclipse-sun-earth-moon-alignment,required,required,完整区分月相与月食须理解可见亮面会随观察位置变化。两道模型题只测遮挡位置，未直接检验通常月相的解释。
+science.water-cloud-rain-growth,science.connected-water-cycle-route,helpful,helpful,云滴长大落下有助于解释雨水如何到达山坡。题中已给降雨，补画径流和下渗可直接追踪水的去向。
+science.sediment-deposition-current-model,science.running-water-erosion-and-landforms,helpful,helpful,水流减慢时泥沙沉落的实验能解释部分河段容易堆积，还须结合当地坡度和流速，不能只凭上下游位置判断。
+physics.scalars-speed,physics.acceleration-direction,helpful,helpful,路程除以时间得到平均速率，可用来对比加速度的算法。判断向右减速时的加速度方向，还须对初末速度规定正方向。
+physics.sound-medium,physics.sound-reflection-delay,helpful,helpful,识别传声介质有助于选取声速。题中已给声速，求墙距的关键是将声音往返路程折半。
+physics.light-ray-occlusion,physics.light-reflection-angle,helpful,helpful,从灯到墙追踪直射光的画法可用于表示入射光线。换算反射角还要找准法线，不能把镜面当作量角起点。
+physics.light-reflection-angle,physics.mirror-virtual-image,required,helpful,按反射定律作图可解释虚像位置。由镜面对称关系也能直接求物像距离，白纸不能接像则因光线未在虚像处会聚。
+physics.refraction-air-water,physics.convex-lens-image,helpful,helpful,空气与水的界面能演示光路偏折。判断凸透镜能否把灯片成像在屏上，可直接比较物距与焦距。
+physics.refraction-air-water,physics.track-frequency-continuity-and-wavelength-changes-across-a-stationary-wave-boundary,helpful,helpful,光的折射能提示介质交界处要分别看两边的传播条件。水槽题只需根据固定频率和波峰间距判断波速变化。
+physics.phase-change-melting,physics.boiling-pressure,helpful,helpful,冰水共存可提示持续吸热时温度未必上升。比较高山和压力锅中的沸点，还须独立考察液面气压。
+physics.mass-per-volume,physics.pattern-liquid-depth,helpful,helpful,液面气压相同时，可按密度比较不同液体同一深度的压强。两题都用水，只需比较测点距液面的深度。
+physics.mass-per-volume,physics.buoyancy,required,helpful,密度能把排液体积换算为质量。两题都在同一种水中比较，凭排水量的变化或漂浮时的受力平衡即可判断。
+physics.scale-tare,physics.mass-per-volume,helpful,helpful,测液体密度时，去皮有助于取得净质量。金属块题直接给出质量，比较等质量实心球也无须处理容器读数。
+physics.net-force,physics.inertia,required,required,解释静止课桌和匀速滑行的冰球为何都能保持原状态，必须判断作用在各自物体上的力合起来是否为零。
+physics.net-force,physics.two-force-balance-object,helpful,helpful,共线反向力相加为零可用来检验平衡。吊灯题也可直接按二力平衡条件，先找出都作用在灯上的两个力。
+physics.net-force,physics.floating-load,required,required,浮板与物品一起静止漂浮，须把它们当作整体判断竖直合力为零，才能由总重 95 牛推出浮力为 95 牛。
+physics.net-force,physics.force-acceleration,required,required,代入牛顿第二定律的力必须是同一物体所受的合力。小车质量不变时，合力加倍才可推出加速度加倍。
+physics.friction-relative,physics.inertia,helpful,helpful,滑动摩擦能解释现实中冰球减速的原因。题设忽略阻力，松杆后直接判断合力为零即可。
+physics.pattern-liquid-depth,physics.buoyancy,helpful,helpful,静水中越深处压强越大，水平放置的浸没长方体下表面受到的向上压力更大。杯子题也能直接比较排水量。
+physics.buoyancy,physics.floating-load,required,required,船载重不变且仍漂浮时，浮力不变。要说明进入密度更大的水域后排液体积减小，须把浮力与排开液体的重力相联系。
+physics.displaced-volume,physics.buoyancy,required,required,把杯子压入水中更深且杯口仍在水面上，必须先判断排开的水量怎样变化，才能据排开水的重力解释浮力增大。
+physics.work-aligned-force,physics.power-work-rate,required,required,计算平均功率必须确定一段时间内做了多少功。同样的提升任务若做功相同，用时减半才有功率加倍。
+physics.work-aligned-force,physics.kinetic-potential-tradeoff,helpful,helpful,从力与位移的方向可判断摩擦力对下滑物体做负功，帮助解释坡底速度偏小。自由落体也可直接从高度和速度比较能量。
+physics.power-work-rate,physics.electric-energy-power-time,helpful,helpful,同样的功用时越短，平均功率越大。同理，两盏灯每次耗电相同，点亮时间较短的灯平均功率较大。
+physics.temperature-thermal-transfer,physics.specific-heat-comparison,helpful,helpful,热量自发地由高温物体传向低温物体，有助于理解热水袋放热。比较同质量液体吸收相同热量后的温升，还要看比热容。
+physics.circuit-series-current,physics.series-resistance-equivalent,helpful,required,推导串联等效电阻必须用到稳定电路中各段电流相同，才可在各段电压之和中提取同一个电流因子。
+physics.circuit-parallel-voltage,physics.ohm-test-fixed-resistor,helpful,helpful,并联支路共用两端节点可说明何时电压相等。单个电阻题已说明电压固定，可直接考察电阻增大对电流的影响。
+physics.circuit-parallel-voltage,physics.suke9-upper-parallel-current-ratio,helpful,required,两电阻支路的电流比等于电阻比的倒数，前提是两端电压相同且非零。由十欧支路求出的六伏也适用于二十欧支路。
+physics.ohm-test-fixed-resistor,physics.series-resistance-equivalent,required,required,用同一电流说明串联总阻值时，须用欧姆定律将各段电压写成电流乘电阻，才能由电压相加推出电阻相加。
+physics.ohm-test-fixed-resistor,physics.electric-energy-power-time,helpful,helpful,若已知电压和电阻，可先求电流再算电功率。本题直接给出千瓦数和使用时长，求耗电量无须推算电流。
+physics.electromagnet-current-effect,physics.induction-flux-change,helpful,helpful,电流使线圈产生磁场，可与磁铁插入闭合线圈时产生电流对照。判断共同平移能否感应，还要检查穿过线圈的磁通量。
+physics.induction-flux-change,physics.compare-induced-current-polarity-using-motion-and-field-reversal-in-a-generator-demo,required,required,比较检流计的偏转方向须先确保回路闭合且磁通量发生变化。其余条件相同时，单独反转运动或磁场方向会使偏转反向，两者同时反转则偏向不变。
+physics.acceleration-direction,physics.force-acceleration,required,required,用合力解释速度改变的快慢必须理解加速度。小车向右减速时加速度向左，所受合力也向左。
+physics.acceleration-direction,physics.uniform-acceleration-velocity-time,required,required,判断滑块首次停下须统一速度和加速度的正方向，才能把每秒的速度变化与初速度相加，求出速度降到零的时刻。
+physics.acceleration-direction,physics.circular-acceleration-direction,required,helpful,速度变化决定加速度的思路可以迁移，直线上的正负号却无法表示切线转向，判断向心方向还需比较速度矢量。
+physics.electric-field-test-charge,physics.electric-field-vector-superposition,required,required,合成中点场强前须确定各场的方向，按正试探电荷的受力判向，才能区分等量同号电荷的抵消和异号电荷的叠加。
+physics.mechanical-wave-speed-wavelength,physics.track-frequency-continuity-and-wavelength-changes-across-a-stationary-wave-boundary,required,required,静止界面两侧透射波与入射波频率相同，必须用波速等于波长乘频率，才能从波速减半推出波长减半。
+chemistry.reaction-evidence-differentiate,chemistry.distinguish-a-physical-property-measurement-from-a-chemical-property-test,helpful,helpful,判断性质是否涉及生成新物质时，可沿用检查气泡证据的思路。
+chemistry.reaction-evidence-differentiate,chemistry.separate-oxygen-supporting-oxidation-from-being-a-fuel,helpful,helpful,燃烧更明显只是一种现象，还需核对燃料质量等条件是否保持一致。
+chemistry.reaction-evidence-differentiate,chemistry.infer-a-partial-metal-activity-order-from-displacement-of-metal-ions,helpful,helpful,判断置换前要看析出物证据，置换事实已知时可按置换方向排序。
+chemistry.classify-pure-mixture,chemistry.element-compound-classification,required,required,先确认只有一种物质，才能按元素种类区分单质与化合物。
+chemistry.classify-pure-mixture,chemistry.compute-a-dry-air-component-volume-with-the-correct-mixture-denominator,helpful,helpful,空气的混合物组成有助于找出分母，干燥空气的体积分数不能计入水蒸气。
+chemistry.classify-pure-mixture,chemistry.separate-distillation,helpful,helpful,盐水含多种成分，但决定能否蒸馏回收水的是各成分的挥发性差异。
+chemistry.element-compound-classification,chemistry.explain-water-composition-from-product-identities-and-conditions-of-volume-inference,helpful,helpful,识别单质有助于从氢气和氧气推断水的组成，单看有气泡无法鉴定产物。
+chemistry.atomic-number-protons,chemistry.ion-charge-electrons,helpful,helpful,得失电子不改变元素身份，电荷要用质子数和电子数的差求出。
+chemistry.chemical-symbol-index,chemistry.calculate-relative-formula-mass-by-counting-atoms-and-keeping-coefficients-out,required,required,求一个分子的相对质量要读准式中下标，式前系数不能算进去。
+chemistry.chemical-symbol-index,chemistry.conservation-count,required,required,统计氢、氧原子数时，下标属于化学式，配平只能调整式前系数。
+chemistry.calculate-relative-formula-mass-by-counting-atoms-and-keeping-coefficients-out,chemistry.convert-balanced-equation-particle-ratios-into-mass-ratios-before-scaling,required,required,每份物质的相对质量要乘对应系数，才能从粒子数比得到质量比。
+chemistry.explain-water-composition-from-product-identities-and-conditions-of-volume-inference,chemistry.evaluate-water-composition-by-pairing-decomposition-and-formation-evidence,required,required,比较分解与形成两条证据前，要先分辨产物已经鉴定还是只看到了气泡。
+chemistry.conservation-count,chemistry.explain-water-composition-from-product-identities-and-conditions-of-volume-inference,helpful,helpful,由配平关系可预计产物的体积比，实际收集损失会改变读数。
+chemistry.conservation-count,chemistry.conservation-open-system,helpful,helpful,原子数守恒有助于解释总质量，秤上读数还取决于逸出的气体是否计入。
+chemistry.conservation-count,chemistry.convert-balanced-equation-particle-ratios-into-mass-ratios-before-scaling,helpful,helpful,题目已给配平方程式，可以直接取系数比，另行配平有助于复查。
+chemistry.conservation-count,chemistry.convert-reactant-masses-to-moles-before-using-stoichiometric-coefficients,helpful,helpful,由已配平的方程式可直接读出物质的量比，配平技能可用于复查。
+chemistry.conservation-count,chemistry.balance-electron-loss-and-gain-using-atom-counts-in-a-given-redox-equation,helpful,helpful,逐个核对原子数能避免漏乘个数，电子收支还要结合每个原子的价态变化。
+chemistry.convert-balanced-equation-particle-ratios-into-mass-ratios-before-scaling,chemistry.compute-active-reactant-in-a-solution-before-applying-a-balanced-mass-ratio,required,required,按实际消耗的质量和反应质量比求产量，不能把剩余量也算入消耗。
+chemistry.convert-balanced-equation-particle-ratios-into-mass-ratios-before-scaling,chemistry.infer-neutralization-and-excess-from-the-reaction-evidence-and-amounts,helpful,helpful,计量关系能解释为什么有剩余，题给恰好反应的用量时可直接比较。
+chemistry.combustion-evidence,chemistry.separate-oxygen-supporting-oxidation-from-being-a-fuel,helpful,helpful,知道氧气是燃烧条件有助于区分助燃物和燃料，比较强弱还要控制其他条件。
+chemistry.concentration-fraction,chemistry.compute-active-reactant-in-a-solution-before-applying-a-balanced-mass-ratio,required,required,先用质量分数从溶液中算出反应物的质量，不能把溶液总质量直接代入。
+chemistry.ph-relative-neutral,chemistry.distinguish-carbon-dioxide-identification-from-water-response-and-dilution,helpful,helpful,酸碱指示变化可支持溶液性质改变，单凭它无法判定气体身份。
+chemistry.infer-neutralization-and-excess-from-the-reaction-evidence-and-amounts,chemistry.predict-whether-ion-exchange-in-water-has-a-precipitate-gas-or-water-evidence,helpful,helpful,生成水是一种反应条件，另两类还要分别看沉淀和气体的证据。
+chemistry.predict-whether-ion-exchange-in-water-has-a-precipitate-gas-or-water-evidence,chemistry.derive-a-net-ionic-equation-by-cancelling-only-identical-spectator-ions,helpful,helpful,判断是否生成沉淀有助于定位变化的离子，书写净离子式还要保留固体。
+chemistry.convert-reactant-masses-to-moles-before-using-stoichiometric-coefficients,chemistry.find-a-limiting-reactant-by-comparing-available-moles-per-coefficient,required,required,把各反应物的物质的量分别除以对应系数才能比较可反应的份数。
+chemistry.derive-a-net-ionic-equation-by-cancelling-only-identical-spectator-ions,chemistry.distinguish-an-ion-that-reacts-from-a-spectator-with-comparison-records,required,required,用替换对照判断哪些离子真正反应，要排除反应前后未变的旁观离子。
+chemistry.assign-galvanic-anode-cathode-and-external-electron-direction-from-half-processes,chemistry.external-electron-direction,helpful,helpful,得失电子能定位两极，若已给电子方向，直接取反向就是约定电流方向。
+biology.cell-basic-plan-comparison,biology.membrane-selective-exchange,required,required,必须认出典型动植物细胞共有的细胞膜，才能说明是哪道边界调节物质进出，并纠正完全密封的模型。
+biology.cell-basic-plan-comparison,biology.cell-division-versus-growth,helpful,helpful,细胞轮廓有助于明确计数对象。已给出细胞数和平均体积的变化时，可直接分辨分裂与生长。
+biology.membrane-selective-exchange,biology.alveolar-diffusion,helpful,helpful,从细胞内外交换可类比边界两侧的物质变化。肺泡与血液间的气体方向取决于分压差，不能只用膜的选择性推断。
+biology.chloroplast-evidence-by-plant-tissue,biology.cell-basic-plan-comparison,helpful,required,修正“所有植物细胞都有叶绿体”的表格，须知道叶肉和表皮等部位的细胞可能不同，不能用一种样本概括全部。
+biology.chloroplast-evidence-by-plant-tissue,biology.plant-tissues-function-trace,helpful,helpful,叶肉含叶绿体可佐证制造有机物的任务。识别叶脉中的输导组织要看运输证据，不能只凭颜色。
+biology.cell-division-versus-growth,biology.cell-differentiation-function-evidence,required,required,要把形成保护层和运输结构认作分化，须区别稳定的结构与功能分工、单个细胞长大和细胞数增加。
+biology.cell-differentiation-function-evidence,biology.plant-tissues-function-trace,required,helpful,分化能解释同一植株为何出现不同分工。按现有图中分裂、运输或合成有机物的证据即可判别组织类型。
+biology.cell-differentiation-function-evidence,biology.cell-differentiation-selective-expression-evidence,required,required,解释分化与表达的联系须先辨认细胞在结构和功能上的稳定分工。一次未检出产物不能证明基因已经丢失。
+biology.plant-tissues-function-trace,biology.vascular-xylem-phloem,required,helpful,先认出输导组织可把导管和筛管归为一类。区分两者直接看水和糖各经何处运输，不依赖其他组织的分类。
+biology.classify-shared-traits,biology.invertebrate-absence-vertebral-column,helpful,helpful,海豚按重要特征分类的例子提示不能只看外形。区分鱼和螃蟹时，直接检查有无脊柱即可。
+biology.classify-shared-traits,biology.taxonomic-rank-nested-and-species,required,helpful,从共享特征可理解分类依据。给定同科不同属、同属不同种的记录后，按科、属、种的包含关系即可比较。
+biology.taxonomic-rank-nested-and-species,biology.biodiversity-levels-species-genes-ecosystems,required,helpful,分类表能帮助判断是否同种。题中已说明是同一种作物的不同品系，区分遗传多样性与物种多样性无需比较科属层级。
+biology.bacterial-nucleoid-and-cell-structure,biology.fungi-cell-types-and-hyphae,required,helpful,细菌无成形细胞核可作对照。辨认教材中的酵母与蘑菇，可直接看题给的有核细胞和菌丝等形态证据。
+biology.bacterial-nucleoid-and-cell-structure,biology.virus-noncellular-structure-comparison,required,required,比较细菌和病毒时须分清无成形细胞核与无完整细胞结构。细菌仍有细胞结构，图中小点的尺寸不足以判定类别。
+biology.fungi-cell-types-and-hyphae,biology.virus-noncellular-structure-comparison,helpful,helpful,酵母可作有核细胞的对照。判读病毒结构图要看有无完整细胞结构，不必先分清各类真菌的形态。
+biology.fungi-cell-types-and-hyphae,biology.ecology-decomposer-recycling,helpful,helpful,菌丝示意图能帮助联系落叶上的真菌。认定分解者须有分解残体的功能证据，仅有真菌形态还不够。
+biology.seed-coat-embryo-stored-food,biology.germination-embryo-sequence,required,required,追踪幼根和幼芽须先认清胚与种子的其他部分。最先出现的根来自胚根，子叶是否出土不能单独说明萌发成败。
+biology.seed-coat-embryo-stored-food,biology.ovary-ovule-embryo-fate,helpful,helpful,认识胚是种子的一部分有助于发现连线图把整体与部分调换。具体来源还要按花到果实的发育关系判断。
+biology.photosynthesis-inputs-products-energy,biology.co2-plants,helpful,required,解释白天净吸收二氧化碳仍有呼吸，须知道光合作用吸收二氧化碳，才能把吸收量与呼吸释放量相抵。
+biology.co2-plants,biology.vascular-xylem-phloem,helpful,helpful,知道绿叶能合成有机物有助于理解糖为何从叶运往果实。辨认筛管看运送的物质，无需先比较昼夜气体交换。
+biology.co2-plants,biology.plant-carbon-and-oxygen-systems,required,required,追踪碳和氧的净变化须区分光合作用与呼吸作用的相反通量。代表题侧重碳与有机物，该任务的 q3 用放氧 19、耗氧 7 核对净值。
+biology.plant-carbon-and-oxygen-systems,biology.ecosystem-energy-flow-versus-material-cycle,required,helpful,碳由空气进入有机物再返回是物质循环的一个例子。用水循环对照光能输入和热量散出时，无需计算植物的净气体交换。
+biology.flower-structure-reproduction-map,biology.pollination-distinguished-from-fertilization,required,required,区分传粉与受精须先认出花药、柱头和胚珠。柱头上的花粉能说明传粉，不能证明胚珠内已发生受精。
+biology.pollination-distinguished-from-fertilization,biology.ovary-ovule-embryo-fate,required,required,将受精卵与胚相连，须明确受精形成了新的细胞。仅有花粉到达柱头，尚不能推出胚已形成。
+biology.physical-digestion-versus-enzymatic-breakdown,biology.digestive-site-and-nutrient-journey,required,required,要解释淀粉在口腔开始分解、蛋白质在胃开始分解，须把酶改变分子与咀嚼改变颗粒大小区分开。
+biology.digestive-site-and-nutrient-journey,biology.digestive-absorption-villi,required,helpful,消化路径能说明为何关注小肠。比较等长模型时只需判断褶皱和绒毛如何增大接触面积，不必先掌握各类营养物的消化起点。
+biology.ventilation-pressure-volume-chain,biology.airflow-versus-gas-exchange-compartments,required,required,区分空气进出与跨壁交换，须认出呼吸肌带来的容积变化和压差驱动整股空气沿气道进入肺泡。
+biology.alveolar-diffusion,biology.airflow-versus-gas-exchange-compartments,required,required,气流正常而血氧增加不明显时，须另看氧从肺泡到血液的扩散，不能由气道通畅直接推定交换正常。
+biology.alveolar-diffusion,biology.heart-vessel-flow-direction,helpful,helpful,肺泡交换可解释肺静脉血含氧较高。判定静脉的依据是血流回心脏，含氧量只能作背景。
+biology.heart-vessel-flow-direction,biology.heart-chambers-valves-directed-flow,required,required,追踪静脉回心房、心室向动脉泵血，须以相对心脏的流向为准。两道代表题只定位心腔，该任务的 q1、q3 补查回流和瓣膜。
+biology.heart-chambers-valves-directed-flow,biology.pulmonary-systemic-loops-trace,required,required,将肺循环接到体循环，必须知道肺静脉回左心房后流向左心室，才能继续沿正确的心腔和血管追踪。
+biology.pulmonary-systemic-loops-trace,biology.hormone-blood-route-versus-nerve,helpful,helpful,两路循环能帮助追踪血液运送的信号。区分激素和神经调节，认清信号经血流还是沿神经通路传递即可。
+biology.glomerular-filtration-versus-reabsorption,biology.urine-data-comparing-fluid-spots,required,required,由蛋白质和葡萄糖的分布区别血浆、原尿与尿液，须知道滤过与重吸收的方向。单项异常不足以定位具体原因。
+biology.hormone-blood-route-versus-nerve,biology.endocrine-gland-hormone-target-map,required,required,要纠正“胰岛素只在胰岛周围作用”，须知道激素可随血流到达多处，并区分分泌组织与能作出响应的组织。
+biology.immune-specificity-response,biology.immune-barriers-and-innate-response,helpful,helpful,皮肤对多种对象形成屏障可引出先天防御。区分黏膜阻挡和进入后的清除，主要看发生位置与防御方式。
+biology.immune-specificity-response,biology.antigen-response-specificity-and-memory,required,required,比较再次接触时的反应，必须先辨认针对的抗原是否相同。接触次序相同不能代替对特异识别的判断。
+biology.sexual-asexual-offspring,biology.vegetative-origin-root-stem-leaf,required,helpful,区分有性与无性繁殖有助于说明新株来源。连续图已标出块茎芽眼或独立种子时，按图追踪起点即可。
+biology.sexual-asexual-offspring,biology.asexual-offspring-similarity-limits,required,required,解释同一植株不同枝段产生的新株为何常有相似性状，须明确遗传信息主要来自同一亲本。相似不排除环境造成的差异。
+biology.dominant-heterozygote,biology.dominance-is-not-prevalence-or-fitness,required,required,在完全显性模型中判断显性关系，须先看杂合子的表现。性状出现的频率、具有该性状的个体留下的后代数，都不能判定显性。
+biology.dominant-heterozygote,biology.adaptation-selection-variation,helpful,helpful,高茎豌豆的例子说明相同表现可能来自不同基因型。解释耐旱性状的跨代变化，只需题设支持差异可遗传和后代贡献不同。
+biology.adaptation-selection-variation,biology.dominance-is-not-prevalence-or-fitness,helpful,helpful,自然选择说明特定环境下的繁殖优势。判断某性状能否既隐性又有优势，只需区分杂合表现与后代数量两类证据。
+biology.adaptation-selection-variation,biology.selection-frequency-multi-generation-data,required,required,比例从 30% 升至 40% 只描述变化。解释自然选择须有原先可遗传的差异及后代贡献不同的证据，可补看该任务的 q2、q4。
+biology.selection-frequency-multi-generation-data,biology.selection-claims-reproduction-survival-distinction,required,helpful,多代比例可用来核对群体组成的变化。判断存活记录能否代表繁殖贡献，只需分清活到某阶段和实际留下后代。
+biology.food-chain,biology.food-web-multi-path-indirect-effects,required,required,从草指向甲和乙的两条箭头判断直接影响，须先读懂箭头从被取食者指向取食者。再往后一环只能提出可能的间接影响。
+biology.food-chain,biology.ecology-decomposer-recycling,helpful,helpful,从草、蚱蜢和青蛙的取食关系可继续追问残体的去向。解释落叶分解和物质回到环境，无需先画取食链。
+biology.ecosystem-role-by-actual-function,biology.ecosystem-energy-flow-versus-material-cycle,helpful,helpful,区分生产者和分解者便于沿图追踪不同路径。判断能量能否循环还要看持续输入和热量散出，不能单凭角色名称。
+biology.ecology-decomposer-recycling,biology.ecosystem-role-by-actual-function,required,required,区分三类生态功能时，必须知道分解者使残体中的物质返回环境。两道代表题偏重生产者，该任务的 q2 直接核对枯叶分解。
+biology.biodiversity-levels-species-genes-ecosystems,biology.genetic-diversity-stability-and-resource,required,required,要说明仅保留一种高产品系可能遗漏什么，须先分清同一物种内部的遗传差异与物种数量。
+biology.biodiversity-levels-species-genes-ecosystems,biology.conservation-in-situ-ex-situ-complement,required,helpful,多样性层次有助于说明保护对象。区分原湿地维护和异地保存时，直接核对保护地点及原生境状况即可。
+biology.cell-passive-diffusion-route-and-saturation-evidence,biology.cell-active-transport-gradient-energy-and-carriers,required,required,膜蛋白也可参与顺梯度的协助扩散。要排除这种解释，须核对溶质自身的梯度方向和能量来源，不能只看有无载体。
+biology.cell-enzyme-activation-barrier-energy-diagram,biology.cell-enzyme-substrate-specificity-and-indicator-confounds,helpful,helpful,能量图能说明催化改变反应快慢。题给配对表是否支持专一性，要看不同底物的结果和检测信号是否可信。
+biology.inheritance-homologous-chromosomes-versus-sister-chromatids,biology.inheritance-meiosis-first-second-division-identity,required,required,区别两轮减数分裂必须按来源认清同源染色体与姐妹染色单体，才能判断先分开的是哪一对结构。
+biology.cell-differentiation-selective-expression-evidence,biology.inheritance-expression-quantity-versus-protein-functional-change,required,required,比较 DNA、RNA 和蛋白质记录，须先分清基因存在与实际表达。该任务的 q2 对照相同 DNA 下的 RNA 差异，代表题进一步区分蛋白含量与单位活性。
+geography.latitude-longitude-labels,geography.globe-reference-circles-and-hemisphere-boundaries,required,required,将西经10度、北纬25度标在模型上，须读懂经纬起算线和方向，才能再按西经20度等分界判断半球。
+geography.latitude-longitude-labels,geography.earth-rotation-longitude-local-solar-noon,required,required,比较东经105度与115度的太阳正午先后，须先读懂东经数值增加所指的方向。
+geography.latitude-longitude-labels,geography.earth-orbit-seasons,helpful,helpful,由坐标确定南北半球适用于未标半球的观测点。题中已限定北半球，可直接依据日长和太阳高度判断季节。
+geography.latitude-longitude-labels,geography.asia-extent-latitude-and-sides-of-continent,helpful,helpful,经纬度可用于定位亚洲南北端。图上若已标出回归线和极圈，直接对照陆岛范围就能判断跨越哪些热量带。
+geography.map-orientation-arrow,geography.map-scale,helpful,helpful,指向标能说明两地相对方位，整张图旋转后线段长度不变，仍可按原比例尺换算。
+geography.map-orientation-arrow,geography.choose-map-layer-scale-for-task,helpful,helpful,抵达后按图寻找出口时会用到方向。选用交通图和场馆图，先看各段覆盖范围与无障碍设施标注即可。
+geography.map-scale,geography.choose-map-layer-scale-for-task,required,required,从同宽的城市图与校园图中选择能标饮水点的一幅，须理解同样图距所代表的实地范围越小，可呈现的细节通常越多。
+geography.map-scale,geography.contour-slope,helpful,helpful,跨图计算坡度要把图距换成实距。同图等高距相同时可直接比线距，跨图条件不同时也能先判断线距不可直接相比。
+geography.choose-map-layer-scale-for-task,geography.settlement-urban-rural-land-use-multiple-indicators,required,helpful,选图有助于准备聚落调查。已知街道两侧房屋、商铺和农田的分布，就能按用地差异安排分区取样。
+geography.contour-slope,geography.contour-closed-loop-summit-depression-datum,helpful,helpful,看线距能补充坡度信息。识别洼地只需核对闭合线向内的标高是否逐圈降低。
+geography.contour-slope,geography.terrain-river-gradient,helpful,helpful,等高线疏密可以提示坡陡坡缓，河道上各断面的高程次序已能指出通常的下游方向。
+geography.contour-slope,geography.china-mountain-plain-basin-and-local-land-suitability,helpful,helpful,需要从等高线推断坡度时可比较线距。题中已说明坡陡或平坦，还须结合土壤与排水判断用途。
+geography.relative-elevation-from-common-sea-level-datum,geography.contour-slope,required,required,相同线距未必代表相同坡度。比较陡缓须把相邻线的海拔差作为垂直高度变化，再对照水平距离。
+geography.relative-elevation-from-common-sea-level-datum,geography.contour-closed-loop-summit-depression-datum,helpful,helpful,统一基准便于合看不同高程资料。同图已给依次为110、100、90米的标高，比较大小即可判断向内降低。
+geography.contour-closed-loop-summit-depression-datum,geography.terrain-river-gradient,helpful,helpful,闭合线有助于找到洼地，但确认河水通常往哪边流，应沿连通河道核对断面高程，周边未必有闭合线。
+geography.earth-rotation-longitude-local-solar-noon,geography.earth-orbit-seasons,helpful,helpful,比较地方正午有助于分清一日与一年的变化。解释南北半球季节相反无需比较两地经度。
+geography.earth-orbit-seasons,geography.seasonal-shadow-and-daylight-comparable-observation,required,required,判断北半球中纬度夏至和冬至哪天白昼更长，须知道该地昼长随季节怎样变。活动时段的树影还需另测。
+geography.plate-boundaries-earthquake-volcano-patterns-evidence,geography.japan-island-arc-land-use-and-hazard-overlap,required,helpful,板块边界可解释日本多震背景。已知两镇靠近同一断层时，比较风险可直接查震动、人口暴露和房屋状况。
+geography.tropical-altitude-temperature,geography.climate-pattern-matched-latitude-coastal-interior,helpful,required,同纬两站海拔相差约千米，须认识海拔也会影响气温，才能说明为何要按高程配对以检验沿海冬季偏暖的成因。
+geography.tropical-altitude-temperature,geography.world-temperature-field-latitude-and-mountain-exception,required,required,同纬高地比邻近低地偏冷，必须把海拔对气温的影响与纬度作用分开，才能解释气温图上的局部例外。
+geography.climate-pattern-matched-latitude-coastal-interior,geography.asia-rainfall-ocean-distance-and-relief-transect,helpful,helpful,比较沿海和内陆气温时的配对办法也可用于雨量站选取。解释山前多雨还要沿湿风方向比较坡面。
+geography.world-rainfall-field-equator-interior-and-rain-shadow,geography.asia-rainfall-ocean-distance-and-relief-transect,helpful,required,两条亚洲剖面只有一条出现山前雨峰。要解释越岭后降水减少，须能结合湿风方向辨别迎风坡和背风坡的雨量差异。
+geography.world-rainfall-field-equator-interior-and-rain-shadow,geography.china-precipitation-southeast-northwest-and-wetness,required,required,解释山前站比更靠海的低地多雨，须沿湿风来向辨认迎风坡的地形增雨作用，才能说明全国趋势中的例外。
+geography.world-rainfall-field-equator-interior-and-rain-shadow,geography.northwest-aridity-transect-and-vegetation-sequence,helpful,helpful,世界雨量图的雨影实例有助于选点。在样带局部检验两坡差异，可将海拔和观测时段配齐后实测雨量与植被。
+geography.weather-climate,geography.climate-graph-months,helpful,helpful,长期平均值有助于解释曲线代表什么。读出七月雨峰和八月温峰只需对准图例与月份。
+geography.weather-climate,geography.monsoon-seasonal-rain,helpful,helpful,区分天气和气候能防止把一次降雨当成雨季。题中已给全年雨量集中的月份，可直接判断季节性供水问题。
+geography.climate-type-rainfall-and-temperature-regimes,geography.world-rainfall-field-equator-interior-and-rain-shadow,helpful,helpful,看各月干湿组合有助理解年雨量的构成。比较迎背风坡的年雨量，可直接对照坡面、主导风向与同期数据。
+geography.asia-extent-latitude-and-sides-of-continent,geography.globe-reference-circles-and-hemisphere-boundaries,helpful,helpful,亚洲的跨度适合用来检验模型上的纬线位置，标赤道和判定给定坐标所属半球不依赖亚洲的海陆位置。
+geography.asia-highlands-river-flow-outflow-and-inland-basins,geography.china-three-elevation-steps-profile-and-river-direction,helpful,helpful,亚洲河流分向不同海域的例子能提醒留意局部流向。中国西高东低的大势由东西剖面本身支持。
+geography.terrain-river-gradient,geography.asia-highlands-river-flow-outflow-and-inland-basins,required,required,同一高原发源的河流可以流向不同海域，解释各自出口须逐段辨认沿河高程降低的方向。
+geography.terrain-river-gradient,geography.fluvial-landform-identification-from-process-evidence,required,helpful,沿河高程有助于还原输沙路径。题中已给山口向外的流路，可从坡缓、沟道放射和颗粒变细辨认冲积扇。
+geography.population-density-denominator,geography.population-distribution-density-pattern-and-exceptions,required,required,县域深色只能表示该统计单元平均较密。理解人口按面积平均的含义，才能解释为何要换村级或格网资料。
+geography.population-density-denominator,geography.settlement-urban-rural-land-use-multiple-indicators,helpful,helpful,人口密度可以补充聚居程度的证据，建筑、医院与车站集中分布已能提示城镇特点。
+geography.population-distribution-density-pattern-and-exceptions,geography.japan-island-arc-land-use-and-hazard-overlap,helpful,helpful,人口密度图能检验城区是否集中于低地。描述列岛位置或比较两镇建筑易损性均可另据相应资料完成。
+geography.japan-pacific-industrial-coast-import-export-links,geography.western-europe-freight-grid-and-regional-specialization,helpful,helpful,日本港口转运可作产业协作的比较案例。核查欧洲工厂每周能否收到零件，要看运输班次与库存。
+geography.international-cooperation-transport-roles-and-reliable-routes,geography.china-transport-network-passenger-freight-cost-and-connection,required,helpful,跨国运输中的班次和转运分析可用于国内选线。比较普通散货和限时运输时，直接核对成本、容量和期限即可。
+geography.china-three-elevation-steps-profile-and-river-direction,geography.china-mountain-plain-basin-and-local-land-suitability,required,helpful,全国地势阶梯提供区域背景。地块能否机耕或种植要查当地坡度、连片程度和积水状况。
+geography.china-three-elevation-steps-profile-and-river-direction,geography.yangtze-river-navigation-reaches-and-floodplain-tradeoffs,required,helpful,全国地势阶梯能提示河段落差可能较大的位置。长江通航条件和洪水风险可分查水深、工程、水位与沿岸暴露情况。
+geography.china-three-elevation-steps-profile-and-river-direction,geography.china-four-regions-boundary-evidence-and-scale,helpful,helpful,全国地势阶梯可帮助定位青藏高原。区分低海拔干旱区和高原干旱谷地，可直接对照当地海拔、位置及水汽条件。
+geography.monsoon-seasonal-rain,geography.china-precipitation-southeast-northwest-and-wetness,helpful,helpful,夏季风可为海洋水汽输送提供线索。看多年平均年降水量的空间变化，无需先划定雨季月份。
+geography.china-precipitation-southeast-northwest-and-wetness,geography.qinling-huaihe-multiple-indicators-and-transition,helpful,helpful,全国雨量分布有助理解八百毫米线的走向。比较秦岭附近多幅零度线图，关键是核对统计期、站点与比例尺。
+geography.china-precipitation-southeast-northwest-and-wetness,geography.china-farming-distribution-crop-season-and-local-conditions,required,helpful,东南至西北的年雨量梯度提供农业区背景。解释绿洲种粮及相邻农区播期差异，要看当地补灌和春季墒情。
+geography.qinling-huaihe-multiple-indicators-and-transition,geography.china-four-regions-boundary-evidence-and-scale,required,required,在四区划分中辨认北方与南方的过渡，须理解秦岭—淮河附近气温、降水等指标大致相合的意义。青藏和西北另看主导条件。
+geography.qinling-huaihe-multiple-indicators-and-transition,geography.southern-china-water-heat-rice-and-topographic-farming,required,helpful,秦岭—淮河适合比较南北农田差异。题中两块地同在南方且雨量相近，水田适宜性取决于地块坡度和灌排条件。
+geography.china-four-regions-boundary-evidence-and-scale,geography.northwest-aridity-transect-and-vegetation-sequence,required,helpful,四大区域图提供西北的位置背景。样带已给定时，可直接叠读沿线降水、蒸发和植被资料来解释区内差异。
+geography.china-farming-distribution-crop-season-and-local-conditions,geography.northern-china-dryland-season-and-irrigation-balance,required,required,判断雨季到来前是否需要补灌，须把作物需水期与实际供水、土壤水分相对照，全年雨量不能代替这一比较。
+geography.northern-china-dryland-season-and-irrigation-balance,geography.southern-china-water-heat-rice-and-topographic-farming,helpful,helpful,北方旱作补水可用于比较不同作物的需水时段。南方低地与丘陵的差异可据本地坡度、土层和月供水判断。
+geography.china-water-resources-total-seasonal-and-per-person-balance,geography.northern-china-dryland-season-and-irrigation-balance,helpful,helpful,丰枯季供需分析可提醒检查当地取水时段，北方作物能否接续种植还可直接对照无霜期与生育期。
+geography.china-transport-network-passenger-freight-cost-and-connection,geography.china-high-speed-rail-door-to-door-accessibility,required,helpful,比较运输路线有助于想起两端的接驳。各段时间已给出时，可以直接加总，无须先选择客货运输方式。
+geography.shortwave-longwave-and-surface-heating,geography.thermal-circulation-same-height-pressure-and-sea-breeze,required,helpful,地表辐射收支有助于解释海陆温差。两题都已给出相对冷暖，可据此判断空气升降和近地风向。
+geography.thermal-circulation-same-height-pressure-and-sea-breeze,geography.surface-and-upper-air-wind-from-isobars,required,required,判断水平气压梯度力，须在同一高度比较两侧气压，先确定由高压指向低压的方向，之后才能讨论风向偏转。
+geography.water-cycle-boundary-branches-and-budget,geography.river-groundwater-exchange-head-gradient-and-reversal,required,helpful,流域水账能说明河水与地下水交换可属内部转移。判断洪峰时补给是否反转，只需核对水力连通及同基准水位。
+geography.river-groundwater-exchange-head-gradient-and-reversal,geography.river-recharge-rain-snow-glacier-and-baseflow-signals,required,helpful,水位差有助查验地下水是否参与补给。春季少雨时可先据升温、积雪和涨水时序提出融雪假设。
+geography.waves-tides-currents-and-harbour-time-windows,geography.astronomical-tide-range-and-local-prediction,helpful,helpful,波浪与潮汐的周期差异有助筛选原始记录。已给同站、同基准的高低潮位时，可直接求各周期潮差并对照月相。
+geography.fluvial-landform-identification-from-process-evidence,geography.river-profile-incision-lateral-erosion-and-floodplain,required,helpful,山口与河口的沉积证据可作比较。弯道迁移可直接依据外岸后退、内侧沙洲增长及护岸前后流线变化判断。
+geography.urbanization-rate-decomposition-and-boundary,geography.urbanization-trajectories-spatial-shifts-and-impacts,required,required,比较城镇化水平与增速须认清常住人口比例的口径，区分中心人口下降与全区收缩还要统一统计边界。
+geography.disaster-mitigation-hazard-exposure-and-redundancy,geography.earthquake-magnitude-intensity-and-site-evidence,helpful,helpful,区分暴露和易损性有助解释震动相近而房损不同。区分事件震级与各地烈度可直接对读目录和烈度图。
+it.choose-a-medium-that-preserves-the-observation,it.assemble-media-to-answer-a-specific-audience-question,helpful,helpful,照片保留场景，编排相册还要检查每幅画面和标题是否配对。
+it.check-a-surprising-message-with-a-known-source,it.select-an-information-source-for-place-and-date,helpful,helpful,回查原通知后，还要核对日期和校名，才能判断截图里的地点是否适用。
+it.check-a-surprising-message-with-a-known-source,it.check-a-live-caption-against-the-original-speech,helpful,helpful,把自动字幕还原到原声和画面核对，可发现同音错字。
+it.verify-a-copy-on-the-destination-device,it.recover-from-a-tested-independent-copy,helpful,helpful,试开副本能发现复制失败，误删后能否取回还取决于副本会不会同步删除。
+it.identify-recorded-data-in-a-familiar-system,it.structure-collected-observations-as-comparable-rows,helpful,helpful,记录高度要标厘米，合并不同星期的表还要把“周一”换成确切日期。
+it.identify-recorded-data-in-a-familiar-system,it.translate-between-symbols-and-a-shared-codebook,helpful,helpful,记录对象决定符号指代，点和线能否读回还取决于分隔规则。
+it.structure-collected-observations-as-comparable-rows,it.verify-prototype-message-identity-time-and-unit,helpful,helpful,沿用原始记录的字段检查两端数值，两个“36”可能来自不同仪器。
+it.structure-collected-observations-as-comparable-rows,it.separate-ai-data-algorithm-compute,helpful,helpful,检查表格中是否缺少某类样本，可帮助区分训练材料不足和硬件耗时。
+it.translate-between-symbols-and-a-shared-codebook,it.count-code-capacity-with-a-fixed-symbol-set,helpful,helpful,代码表规定各位能用哪些符号，编号容量还取决于位数和是否允许前导零。
+it.flowchart-read-decision-exits,it.trace-branch-and-loop-exit,helpful,required,判断循环在何时退出，须先分清条件成立与不成立各走哪个出口，才能解释“小于 5”为何漏掉 5。
+it.pause-before-sharing-a-private-detail,it.limit-profile-details-to-the-sharing-purpose,helpful,helpful,公开展示前再看照片边缘，家庭接送信息也可能暴露隐私。
+it.resolve-hostname-before-requesting-web-content,it.trace-a-web-request-to-the-named-resource,helpful,helpful,域名帮助定位服务，区分同站资源还要比较路径，无须实际查询地址。
+it.trace-sensor-gateway-display,it.verify-prototype-message-identity-time-and-unit,helpful,helpful,追踪探头到显示端的路径可定位信号来源，还要核对模块和量纲。
+it.verify-prototype-message-identity-time-and-unit,it.verify-the-time-of-an-api-reading,helpful,helpful,区分设备时间和接收时间可识别旧读数，重新请求成功也可能拿到旧值。
+it.compare-model-and-rule-on-held-out-cases,it.audit-unequal-errors-and-provide-review,helpful,helpful,用同一批检验样本便于比较模型，检查偏差还要用各组错例数除以各组总数。
+tech.screen-designs-by-hard-constraints-then-weigh-tradeoffs,tech.choose-a-fabrication-process-from-part-function,helpful,helpful,只有满足槽宽公差的方案才有可比性，之后再比较时间和重复加工成本。
+tech.match-material-and-joint-to-service-and-repair,tech.choose-a-fabrication-process-from-part-function,helpful,helpful,插接方式影响轮廓和槽宽的要求，打样还要核对公差和重复性。
+tech.match-material-and-joint-to-service-and-repair,tech.compare-equivalent-service-over-a-product-lifecycle,helpful,helpful,连接方式影响内袋能否单换，比较材料消耗时还要统一服务期限。
+tech.trace-load-through-a-structure-and-its-supports,tech.separate-tipping-from-material-or-joint-failure,helpful,helpful,载荷传到支撑处有助于定位失稳风险，抗倾覆还要比较重心投影和支撑范围。
+tech.read-a-process-by-prerequisites-and-resource-sharing,tech.separate-critical-dependencies-from-staff-scheduling,helpful,required,先明确组装要等哪些前置工作，才能确定最早开工时间，之后还要核查共享工作台。
+tech.read-a-process-by-prerequisites-and-resource-sharing,tech.optimize-a-workflow-using-actual-queue-and-rework-evidence,helpful,helpful,流程图帮助查找排队点，判断改进需同时比较等待时间和返工量。
+tech.separate-critical-dependencies-from-staff-scheduling,tech.read-actual-progress-against-dependencies-and-slack-in-a-gantt-chart,helpful,helpful,理解前后依赖有助于判断测试延误是否影响安装，横条重叠不能证明相互独立。
+tech.locate-the-feedback-sensor-and-disturbance-in-a-control-loop,tech.evaluate-a-controller-with-a-setpoint-and-repeatable-disturbance,helpful,helpful,识别测量点和干扰可帮助设计开盖试验，验收要比较相同扰动后的恢复表现。
+tech.compare-equivalent-service-over-a-product-lifecycle,tech.estimate-a-cost-break-even-over-a-shared-service-period,helpful,helpful,按相同服务量比较的原则也适用于材料盒，工具寿命有限时还要重算租用次数。

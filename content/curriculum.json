@@ -4602,67 +4602,67 @@
     {
       "prerequisite": "physics.displaced-volume",
       "unlocks": "physics.buoyancy",
-      "reason": "排开液体的体积用于确定被排开的液体质量和重力。",
+      "reason": "把杯子压入水中更深且杯口仍在水面上，必须先判断排开的水量怎样变化，才能据排开水的重力解释浮力增大。",
       "strength": "required"
     },
     {
       "prerequisite": "physics.mass-per-volume",
       "unlocks": "physics.buoyancy",
-      "reason": "同样的排液体积在不同液体中对应不同质量。",
-      "strength": "required"
+      "reason": "密度能把排液体积换算为质量。两题都在同一种水中比较，凭排水量的变化或漂浮时的受力平衡即可判断。",
+      "strength": "helpful"
     },
     {
       "prerequisite": "physics.net-force",
       "unlocks": "physics.inertia",
-      "reason": "判断运动状态是否改变之前，需要能判断合力是否为零。",
+      "reason": "解释静止课桌和匀速滑行的冰球为何都能保持原状态，必须判断作用在各自物体上的力合起来是否为零。",
       "strength": "required"
     },
     {
       "prerequisite": "physics.net-force",
       "unlocks": "physics.force-acceleration",
-      "reason": "第二定律应用于同一物体所受的合力。",
+      "reason": "代入牛顿第二定律的力必须是同一物体所受的合力。小车质量不变时，合力加倍才可推出加速度加倍。",
       "strength": "required"
     },
     {
       "prerequisite": "physics.acceleration-direction",
       "unlocks": "physics.force-acceleration",
-      "reason": "用速度变化理解第二定律里的加速度。",
+      "reason": "用合力解释速度改变的快慢必须理解加速度。小车向右减速时加速度向左，所受合力也向左。",
       "strength": "required"
     },
     {
       "prerequisite": "physics.scalars-speed",
       "unlocks": "physics.acceleration-direction",
-      "reason": "区分速率和速度方向有助于学习带符号的速度变化。",
+      "reason": "路程除以时间得到平均速率，可用来对比加速度的算法。判断向右减速时的加速度方向，还须对初末速度规定正方向。",
       "strength": "helpful"
     },
     {
       "prerequisite": "physics.buoyancy",
       "unlocks": "physics.floating-load",
-      "reason": "判断载重变化需要理解浮力与排液体积的关系。",
+      "reason": "船载重不变且仍漂浮时，浮力不变。要说明进入密度更大的水域后排液体积减小，须把浮力与排开液体的重力相联系。",
       "strength": "required"
     },
     {
       "prerequisite": "physics.net-force",
       "unlocks": "physics.floating-load",
-      "reason": "漂浮条件要用到竖直方向合力为零。",
+      "reason": "浮板与物品一起静止漂浮，须把它们当作整体判断竖直合力为零，才能由总重 95 牛推出浮力为 95 牛。",
       "strength": "required"
     },
     {
       "prerequisite": "math.fraction-unit",
       "unlocks": "math.reduce-fractions",
-      "reason": "理解分母和平均份数以后再解释等值分数。",
-      "strength": "required"
+      "reason": "把若干等份合成一份可解释约分前后水量相同。直接将 12 和 20 同除以公因数 4，也能核对 12/20 与 3/5 等值。",
+      "strength": "helpful"
     },
     {
       "prerequisite": "math.radius-diameter",
       "unlocks": "math.circumference",
       "strength": "helpful",
-      "reason": "直径是半径的两倍，能联系两种周长公式；已知半径时也可直接用2πr。"
+      "reason": "已知半径 5 厘米时可换成直径 10 厘米再比周长，也可分别用 2πr 与 πd 计算后比较。"
     },
     {
       "prerequisite": "math.integer-axis",
       "unlocks": "math.linear-balance",
-      "reason": "对等式做变形时可能遇到有符号数。",
+      "reason": "数轴能帮助核对负数解的符号。解 4x−9＝19 时只需两边同加 9 再同除以 4，不用比较负数大小。",
       "strength": "helpful"
     },
     {
@@ -4686,13 +4686,13 @@
     {
       "prerequisite": "english.present-habits",
       "unlocks": "english.timeline-past",
-      "reason": "已经学过的一般现在时可用于辨别过去时表达的范围。",
+      "reason": "对照日常骑车与昨天去图书馆，能看出时间范围变化，讲过去经历也能直接依靠 yesterday 和过去式。",
       "strength": "helpful"
     },
     {
       "prerequisite": "geography.map-scale",
       "unlocks": "geography.contour-slope",
-      "reason": "跨图比较实际距离可用比例尺；在同一比例尺、等高距下比较两侧线距，或判断缺少比例尺时不能跨图比较，均可直接完成。",
+      "reason": "跨图计算坡度要把图距换成实距。同图等高距相同时可直接比线距，跨图条件不同时也能先判断线距不可直接相比。",
       "strength": "helpful"
     },
     {
@@ -4705,25 +4705,25 @@
       "prerequisite": "physics.scale-tare",
       "unlocks": "physics.mass-per-volume",
       "strength": "helpful",
-      "reason": "测液体密度时，先扣除容器质量才能得到液体净质量。"
+      "reason": "测液体密度时，去皮有助于取得净质量。金属块题直接给出质量，比较等质量实心球也无须处理容器读数。"
     },
     {
       "prerequisite": "physics.pattern-liquid-depth",
       "unlocks": "physics.buoyancy",
       "strength": "helpful",
-      "reason": "上下表面压强不同，可以用来解释浮力的来源。"
+      "reason": "静水中越深处压强越大，水平放置的浸没长方体下表面受到的向上压力更大。杯子题也能直接比较排水量。"
     },
     {
       "prerequisite": "physics.friction-relative",
       "unlocks": "physics.inertia",
       "strength": "helpful",
-      "reason": "可以用摩擦解释现实中撤掉推力后的运动与理想情境有何不同。"
+      "reason": "滑动摩擦能解释现实中冰球减速的原因。题设忽略阻力，松杆后直接判断合力为零即可。"
     },
     {
       "prerequisite": "math.linear-balance",
       "unlocks": "math.slope-as-rate",
       "strength": "helpful",
-      "reason": "求线性关系中的未知量会用到等式变形。"
+      "reason": "已知斜率反求某个坐标时可用等式变形。两点坐标齐全时直接计算纵向变化量与横向非零变化量之比即可。"
     },
     {
       "prerequisite": "science.control-variables",

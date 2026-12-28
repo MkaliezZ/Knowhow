@@ -493,8 +493,8 @@ function standardPanel(clauses) {
   return panel;
 }
 
-// Printed locations only belong to the parallel source. Sessions always post
-// the catalog reference, which may differ from the current reading URL.
+// Sessions post the registered editions. Supplementary pages or video
+// timestamps belong to the linked material and do not start sessions.
 function sourcePair(topic, pair, open) {
   const box = element('details', undefined, 'source-pair');
   box.dataset.code = pair.id;
@@ -534,6 +534,16 @@ function sourcePair(topic, pair, open) {
   box.append(sides);
   if (shared) box.append(element('p', '两份材料题号相同，任选一组即可。', 'meta'));
   box.append(element('p', pair.discussion, 'comparison-prompt'));
+  if (pair.supplement) {
+    const { title, note, links } = pair.supplement;
+    const more = element('details', undefined, 'source-supplement');
+    more.append(element('summary', title));
+    const reading = element('div', undefined, 'source-reading');
+    reading.append(element('p', note));
+    for (const item of links) reading.append(link(item.label, item.url));
+    more.append(reading);
+    box.append(more);
+  }
   return box;
 }
 
