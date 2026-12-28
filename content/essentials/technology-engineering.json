@@ -1,0 +1,109 @@
+[
+  {
+    "title": "设计要求与约束",
+    "band": "高中",
+    "group": "方案设计",
+    "rule": "把使用者的需要改写成能测量、能验收的指标。先筛掉违反必要条件的方案，再比较合格方案的成本、重量或便利性。",
+    "trap": "硬性要求缺一项就不能通过。其他项目得分再高，也不能抵消这一项。",
+    "example": "储物盒要放进宽 32 厘米的柜格，左右各留 1 厘米。盒宽最多 30 厘米，所以宽 31 厘米的轻便款先被排除。",
+    "topics": [
+      "tech.screen-designs-by-hard-constraints-then-weigh-tradeoffs",
+      "tech.translate-a-user-need-into-a-measurable-engineering-characteristic"
+    ]
+  },
+  {
+    "title": "材料与连接",
+    "band": "高中",
+    "group": "方案设计",
+    "rule": "选材料要看零件承受的力和使用环境。选连接方式还要看装配精度和维修频率。常换的部件宜采用能反复拆装的连接。",
+    "trap": "单个零件足够坚固，连接处仍可能松动。试验要覆盖实际的连接方式。",
+    "example": "展架每月换一次标牌。螺钉固定方便拆换，永久粘接每次都要破坏接缝。还应检查反复拆装后孔位能否保持牢固。",
+    "topics": [
+      "tech.match-material-and-joint-to-service-and-repair",
+      "tech.choose-a-fabrication-process-from-part-function"
+    ]
+  },
+  {
+    "title": "结构强度与稳定性",
+    "band": "高中",
+    "group": "结构与传动",
+    "rule": "载荷经构件和连接传到支撑处。强度看构件和连接能否承受载荷，抗倾覆稳定性看整体能否保持原有姿态。",
+    "trap": "只给细杆换上更坚固的材料，可能仍挡不住整个架子绕底边翻倒。",
+    "example": "较高的展示模型受侧推后翻倒，杆件和接头却都完好。可沿推力方向加宽底座，在原高度施加相同推力复测。",
+    "topics": [
+      "tech.trace-load-through-a-structure-and-its-supports",
+      "tech.separate-tipping-from-material-or-joint-failure"
+    ]
+  },
+  {
+    "title": "工序与关键路径",
+    "band": "高中",
+    "group": "流程与系统",
+    "rule": "工序之间有先后依赖。资源充足时，从开始到完成耗时最长的依赖路径决定最短工期。能同时开工的任务还要检查有没有共用设备。",
+    "trap": "如果有两条同样长的关键路径，只缩短其中一条，整个项目仍可能按原时间完成。",
+    "example": "底座制作需 4 小时，外壳需 3 小时，两者完成后装配需 1 小时。能并行时至少要 5 小时，两道制作工序须轮用同一设备时至少要 8 小时。",
+    "topics": [
+      "tech.read-a-process-by-prerequisites-and-resource-sharing",
+      "tech.separate-critical-dependencies-from-staff-scheduling",
+      "tech.read-actual-progress-against-dependencies-and-slack-in-a-gantt-chart"
+    ]
+  },
+  {
+    "title": "流程瓶颈",
+    "band": "高中",
+    "group": "流程与系统",
+    "rule": "连续作业的各环节都要通过同一批产品时，单位时间处理量最小的环节限制整条流程的稳定产量。排队位置和返工记录有助于查找原因。",
+    "trap": "某台设备提速后，若下一环节处理不过来，增加的可能只是等待加工的半成品。",
+    "example": "切割、打磨、装盒每小时分别能完成 20、12、18 件。原料充足且无返工时，稳定产量最多为每小时 12 件，先查打磨环节。",
+    "topics": [
+      "tech.optimize-a-system-with-shared-bottlenecks-and-thresholds",
+      "tech.optimize-a-workflow-using-actual-queue-and-rework-evidence"
+    ]
+  },
+  {
+    "title": "反馈控制",
+    "band": "高中",
+    "group": "测量与控制",
+    "rule": "反馈控制把实际结果送回控制器，与目标比较，再根据差距调整动作。检验时可改变外界条件，观察结果能否回到目标范围。",
+    "trap": "装了传感器也可能只是记录。要看测量结果有没有参与下一步控制。",
+    "example": "鱼缸灯按时开关，水草处的亮度变化不会改变开关时间。若测量水草处的亮度，偏暗就调亮、偏亮就调暗，就形成了反馈。",
+    "topics": [
+      "tech.locate-the-feedback-sensor-and-disturbance-in-a-control-loop",
+      "tech.evaluate-a-controller-with-a-setpoint-and-repeatable-disturbance"
+    ]
+  },
+  {
+    "title": "传感器检验",
+    "band": "高中",
+    "group": "测量与控制",
+    "rule": "传感器把被测量转换成可读取的信号。用多个已知输入检查输出偏差，再对同一输入重复测量，看读数是否稳定。",
+    "trap": "多次读数彼此接近只能说明重复性好，整组读数仍可能偏离真实值。",
+    "example": "标准距离为 20 厘米时，传感器三次都显示 22 厘米。读数稳定却偏大 2 厘米，还要换几个距离检查偏差是否相同。",
+    "topics": [
+      "tech.verify-a-sensor-with-known-inputs-and-repeat-observations"
+    ]
+  },
+  {
+    "title": "齿轮传动",
+    "band": "高中",
+    "group": "结构与传动",
+    "rule": "两个直接啮合的外齿轮转向相反。相同时间内通过啮合处的齿数相同，所以转速与齿数成反比。",
+    "trap": "中间加一个只负责传动的外齿轮，会改变最后一轮的转向，首尾齿数决定的转速比保持不变。",
+    "example": "主动轮有 15 齿，顺时针转 4 圈，共带过 60 个齿。直接啮合的 30 齿从动轮就逆时针转 2 圈。",
+    "topics": [
+      "tech.predict-motion-from-linkage-function-and-gear-ratio"
+    ]
+  },
+  {
+    "title": "使用期总成本",
+    "band": "高中",
+    "group": "方案设计",
+    "rule": "比较方案时先统一服务内容和使用期限，再把购置、使用、维护和处置费用合计。每用一次都要付的成本会随使用次数增加。",
+    "trap": "购入价低的方案，用得越久未必越便宜。估算还要考虑部件能否撑到计划的使用次数。",
+    "example": "两款教具都能用 100 次。甲购价 80 元，每次耗材 2 元，乙购价 150 元，每次耗材 1 元。其他费用相同，用满 100 次，乙少花 30 元。",
+    "topics": [
+      "tech.compare-equivalent-service-over-a-product-lifecycle",
+      "tech.estimate-a-cost-break-even-over-a-shared-service-period"
+    ]
+  }
+]

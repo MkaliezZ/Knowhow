@@ -108473,8 +108473,8 @@
     {
       "prerequisite": "science.control-variables",
       "unlocks": "physics.infer-magnetic-field-strength-from-a-perpendicular-wire-probe-under-controlled-product",
-      "strength": "required",
-      "reason": "固定电流、有效长度及夹角后，才能把垂直受力变化归给磁场。"
+      "strength": "helpful",
+      "reason": "电流、长度都相同时可直接比受力，条件变化时可分别用 F/(IL) 计算。"
     },
     {
       "prerequisite": "physics.predict-a-current-carrying-conductors-force-direction-after-field-or-current-reversal",
@@ -108629,8 +108629,8 @@
     {
       "prerequisite": "math.vector-components-addition",
       "unlocks": "physics.sum-signed-momenta-before-taking-a-system-magnitude",
-      "strength": "required",
-      "reason": "矢量沿指定方向分量带符号求和，再合成方向与大小。"
+      "strength": "helpful",
+      "reason": "直线上的动量只需按正方向带符号相加，推广到不同方向时再按分量合成。"
     },
     {
       "prerequisite": "physics.relative-velocity-one-axis",

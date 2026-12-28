@@ -146,6 +146,12 @@ def load_peers(keys=None):
         if source == 'moe-physics-2025':
             _physics_before_r748(sections)
         elif source == 'moe-junior-geography-2025':
+            # R777 added four junior citations, including both questions on
+            # X7-0366. Undo the additions before ranking the frozen pairs.
+            by_section = {row['section']: row for row in sections}
+            for change in _read(ROOT / 'handoff/R777/alignments.json'):
+                if change['standard'] == source:
+                    by_section[change['section']]['questions'].remove(change['id'])
             # R744 linked to the whole book and labelled it accordingly.
             # Page links for these geography peers arrived in R759.
             for row in sections:

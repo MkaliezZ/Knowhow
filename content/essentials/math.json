@@ -1,0 +1,507 @@
+[
+  {
+    "title": "数位与进退位",
+    "band": "小学",
+    "group": "数与运算",
+    "rule": "十进制中，右边相邻数位的 10 个单位合成左边的 1 个单位。加减法把相同数位对齐，满十进一，不够减时向前一位借一当十。",
+    "trap": "借走 1 个十后，十位上的数也要减 1。",
+    "example": "52－28，把 52 换成 4 个十和 12 个一。12－8＝4，4 个十减 2 个十还剩 2 个十，结果是 24。",
+    "topics": [
+      "math.place-value",
+      "math.pep1b-carry-mark",
+      "math.pep1b-fix-borrow"
+    ]
+  },
+  {
+    "title": "乘除法与余数",
+    "band": "小学",
+    "group": "数与运算",
+    "rule": "求几个相同数的和可以用乘法。分整数个物品时，被除数＝除数×商＋余数。除数为正整数，余数从 0 到比除数小 1。",
+    "trap": "有余数时要看问题。能装满几盒和至少需要几盒，答案可能不同。",
+    "example": "26 个球，每盒装 6 个。26＝6×4＋2，能装满 4 盒。余下 2 个也要装，至少得用 5 盒。",
+    "topics": [
+      "math.pep2b-match-word",
+      "math.division-remainder"
+    ]
+  },
+  {
+    "title": "运算顺序与分配律",
+    "band": "小学",
+    "group": "数与运算",
+    "rule": "先算括号里，再算乘除、后算加减。同一级运算从左往右。乘法分配律 a×(b＋c)＝a×b＋a×c 也能倒过来用。",
+    "trap": "乘数要乘到括号里的每一项，括号里的减号也要保留。",
+    "example": "算 25×36，可以把 36 换成 40－4，得到 25×40－25×4＝1000－100＝900。",
+    "topics": [
+      "math.pep3b-bracket-first",
+      "math.multiplication-distribution",
+      "math.pep6b-regroup-product"
+    ]
+  },
+  {
+    "title": "因数和倍数",
+    "band": "小学",
+    "group": "数与运算",
+    "rule": "正整数 a 能被正整数 b 整除，b 就是 a 的因数，a 是 b 的倍数。几个周期从同一时刻开始，首次再次重合要找最小公倍数。",
+    "trap": "最小公倍数可能比两个数的乘积小。",
+    "example": "两盏灯同时闪了一次，之后分别每 4 秒和 6 秒闪一次。12 是 4 和 6 的最小公倍数，12 秒后两灯再次同闪。",
+    "topics": [
+      "math.factor-multiple",
+      "math.common-multiple"
+    ]
+  },
+  {
+    "title": "小数的位值与运算",
+    "band": "小学",
+    "group": "数与运算",
+    "rule": "小数点右边依次是十分位、百分位等。加减时对齐小数点。除以非零小数时，把被除数和除数同时扩大相同倍数，可把除数化为整数。",
+    "trap": "小数末尾添零不改变大小，小数点后最前面添零却可能改变大小。",
+    "example": "3.6÷0.12，两数都扩大到原来的 100 倍，变成 360÷12＝30。验算 0.12×30＝3.6。",
+    "topics": [
+      "math.decimal-place-alignment",
+      "math.pep4b-tail",
+      "math.pep5a-extend-zero"
+    ]
+  },
+  {
+    "title": "分数与通分",
+    "band": "小学",
+    "group": "数与运算",
+    "rule": "把整体平均分成几份，分母表示总份数，分子表示取了几份。约分、通分不改变分数大小。异分母分数加减要先统一每份的大小。",
+    "trap": "分母不同表示分数单位不同，不能把分子、分母分别相加。",
+    "example": "同一张纸，先涂 1/3，再涂另外的 1/4。通分后为 4/12＋3/12，共涂了 7/12。",
+    "topics": [
+      "math.fraction-unit",
+      "math.reduce-fractions",
+      "math.fraction-common-denominator"
+    ]
+  },
+  {
+    "title": "分数乘除法",
+    "band": "小学",
+    "group": "数与运算",
+    "rule": "求一个量的几分之几，用乘法。反过来，已知部分和它占整体的分数，用部分除以这个非零分数。除以非零分数等于乘它的倒数。",
+    "trap": "先确定哪一个量当作整体。剩下的几分之几和原有的几分之几含义不同。",
+    "example": "一桶水用了 3/5，正好用了 12 升。原有 12÷(3/5)＝20 升，还剩 20×(2/5)＝8 升。",
+    "topics": [
+      "math.multiply-fraction-of",
+      "math.divide-fractions-by-expressing-both-in-the-same-fractional-unit",
+      "math.pep6a-operation-map"
+    ]
+  },
+  {
+    "title": "百分数与增减幅度",
+    "band": "小学",
+    "group": "比与比例",
+    "rule": "百分数表示一个量是另一个量的百分之几。计算增减幅度时，用增加或减少的量除以原来的量，原来的量不能为零。",
+    "trap": "先涨再降时，两次计算的基数可能不同。",
+    "example": "100 元先涨 20% 变成 120 元，再降 20% 要减 24 元。现价 96 元，比原价低 4%。",
+    "topics": [
+      "math.percent-original-price",
+      "math.label-local-percent"
+    ]
+  },
+  {
+    "title": "按比分配与比例尺",
+    "band": "小学",
+    "group": "比与比例",
+    "rule": "按比把总量分开时，先把各项相加求总份数，再求每份的量。图上距离和实际距离统一单位后，两者的比就是比例尺。",
+    "trap": "比的前后顺序不能反。比例尺比较的是长度，量面积时不能直接沿用。",
+    "example": "图上 5 厘米的路线按 2∶3 分成两段。比例尺为 1∶10000，第一段长 2 厘米，实际长 200 米。",
+    "topics": [
+      "math.ratio-allocation",
+      "math.pep6b-unified-map"
+    ]
+  },
+  {
+    "title": "正比例与反比例",
+    "band": "小学",
+    "group": "比与比例",
+    "rule": "两种正数的对应值相除，比值始终相同，就成正比例。对应值相乘，乘积始终相同，就成反比例。",
+    "trap": "只看两个量一起增大，或一个增大另一个减小，还不能判定比例关系。",
+    "example": "路程固定为 60 千米。速度从每小时 20 千米增至 30 千米，用时从 3 小时减至 2 小时，速度与用时成反比例。",
+    "topics": [
+      "math.bnu-six-lower-direct-test",
+      "math.bnu-six-lower-inverse-test"
+    ]
+  },
+  {
+    "title": "周长与面积",
+    "band": "小学",
+    "group": "图形与测量",
+    "rule": "周长是围一圈的边界长度，面积是内部所占平面的大小。长方形周长＝(长＋宽)×2，面积＝长×宽。",
+    "trap": "长度单位换算一次，面积单位要按两个方向换算。1 平方米＝10000 平方厘米。",
+    "example": "长 6 米、宽 4 米的菜地，围一圈需要 20 米篱笆，铺满地面需要覆盖 24 平方米。",
+    "topics": [
+      "math.perimeter-boundary",
+      "math.rectangle-area-unit-squares-rows-columns",
+      "math.convert-area-units"
+    ]
+  },
+  {
+    "title": "多边形面积",
+    "band": "小学",
+    "group": "图形与测量",
+    "rule": "平行四边形面积＝底×高，三角形面积＝底×高÷2，梯形面积＝(上底＋下底)×高÷2。复杂图形可切成这些基本图形。",
+    "trap": "高要垂直于所选的底。用斜边长度代替高，通常会多算。",
+    "example": "梯形上底 3 厘米、下底 7 厘米、高 4 厘米。沿对角线分成两个三角形，面积分别为 6 和 14 平方厘米，合计 20 平方厘米。",
+    "topics": [
+      "math.triangle-area-origin",
+      "math.pep5a-missing-base",
+      "math.area-decomposition"
+    ]
+  },
+  {
+    "title": "圆的周长和面积",
+    "band": "小学",
+    "group": "图形与测量",
+    "rule": "半径为 r 的圆，直径 d＝2r，周长 C＝πd，面积 S＝πr²。半径扩大到原来的几倍，面积就扩大到这个倍数的平方倍。",
+    "trap": "算周长可以直接用直径，算面积时要先把直径换成半径。",
+    "example": "直径 10 厘米的圆片，半径是 5 厘米。周长为 10π 厘米，面积为 25π 平方厘米。",
+    "topics": [
+      "math.radius-diameter",
+      "math.circumference",
+      "math.circle-area-sector-rearrange"
+    ]
+  },
+  {
+    "title": "体积与容积",
+    "band": "小学",
+    "group": "图形与测量",
+    "rule": "长方体和圆柱的体积等于底面积乘高。圆锥的体积是等底等高圆柱体积的三分之一。容积按容器内部尺寸算。",
+    "trap": "1 立方厘米＝1 毫升，1 立方分米＝1 升。容器外部尺寸通常会高估容积。",
+    "example": "圆锥形杯内底面积 30 平方厘米，内高 9 厘米。装满能盛 30×9÷3＝90 立方厘米，也就是 90 毫升。",
+    "topics": [
+      "math.cuboid-layered-volume",
+      "math.base-area-height",
+      "math.cone-cup-batch"
+    ]
+  },
+  {
+    "title": "统计图与平均数",
+    "band": "小学",
+    "group": "统计与概率",
+    "rule": "条形图便于比多少，折线图便于看变化，扇形图显示各部分占整体的比例。平均数等于总和除以数据个数。",
+    "trap": "合并人数不同的小组时，不能直接平均两组的平均数。",
+    "example": "甲组 2 人平均读 3 本，乙组 3 人平均读 8 本。合起来 5 人共读 30 本，人均 6 本。",
+    "topics": [
+      "math.pep4b-double",
+      "math.daily-line-total",
+      "math.subgroup-size-mean"
+    ]
+  },
+  {
+    "title": "有理数与绝对值",
+    "band": "初中",
+    "group": "数与运算",
+    "rule": "数轴上右边的数更大。绝对值是一个数对应的点到原点的距离。异号两数相加时，绝对值相减，结果取绝对值较大者的符号，互为相反数时和为零。",
+    "trap": "两个负数相比，离原点更远的数反而更小。",
+    "example": "从 −5 向右走 8 个单位到 3。两点相距 |3－(−5)|＝8，终点离原点 3 个单位。",
+    "topics": [
+      "math.integer-axis",
+      "math.signed-addition-net",
+      "math.bnu-seven-upper-separation"
+    ]
+  },
+  {
+    "title": "乘方与平方根",
+    "band": "初中",
+    "group": "数与运算",
+    "rule": "平方等于 a 的数叫 a 的平方根。a＞0 时有两个平方根 ±√a，√a 只取非负的那个。对任意实数 x，都有 √(x²)＝|x|。",
+    "trap": "负数在实数范围内没有平方根。负号写在乘方的括号内外，结果可能不同。",
+    "example": "(−3)²＝9，−3²＝−9。方程 x²＝9 有两个解 3 和 −3，而 √9＝3。",
+    "topics": [
+      "math.exponent-base-parentheses",
+      "math.principal-square-root",
+      "math.bnu-eight-upper-pair"
+    ]
+  },
+  {
+    "title": "整式与因式分解",
+    "band": "初中",
+    "group": "代数与方程",
+    "rule": "合并同类项只加减系数。因式分解是把和差写成乘积，先看公因式，再看平方差 a²－b²＝(a＋b)(a－b) 等公式。",
+    "trap": "完全平方公式中 (a＋b)²＝a²＋2ab＋b²，不能漏掉中间项。",
+    "example": "2x²－18 先提取 2，得到 2(x²－9)，再用平方差分解为 2(x＋3)(x－3)。",
+    "topics": [
+      "math.combine-like-terms-same-variables-and-exponents",
+      "math.factor-common-term",
+      "math.square-difference-factorization"
+    ]
+  },
+  {
+    "title": "分式与增根",
+    "band": "初中",
+    "group": "代数与方程",
+    "rule": "分式的分母不能为零。约分只能约去分子和分母的公因式。解分式方程时，先记下不允许的取值，去分母后还要验根。",
+    "trap": "即使化简后的式子不再含分母，原来排除的值也不能补回来。",
+    "example": "解 (x＋1)/(x－1)＝2/(x－1)，先排除 x＝1。去分母得 x＋1＝2，算出的 1 是增根，所以原方程无解。",
+    "topics": [
+      "math.rational-expression-domain",
+      "math.bnu-eight-lower-product",
+      "math.fraction-equation-extraneous"
+    ]
+  },
+  {
+    "title": "一次方程与方程组",
+    "band": "初中",
+    "group": "代数与方程",
+    "rule": "等式两边同时加减同一个数，或同乘、同除一个非零数，解不变。方程组可用代入或加减消去一个未知数，再回代求另一个。",
+    "trap": "方程组的解要同时满足每一个方程。",
+    "example": "两支笔和一本本子共 11 元，一支笔和一本本子共 7 元。两式相减得每支笔 4 元，回代得每本 3 元。",
+    "topics": [
+      "math.linear-balance",
+      "math.system-elimination",
+      "math.bnu-eight-upper-common"
+    ]
+  },
+  {
+    "title": "一次不等式",
+    "band": "初中",
+    "group": "代数与方程",
+    "rule": "不等式两边同加或同减一个数，方向不变。同乘或同除一个正数，方向不变。同乘或同除一个负数，方向要反过来。",
+    "trap": "把解集换成整数答案时，要看端点是否允许取到。",
+    "example": "5－2x＞1，移项得 −2x＞−4，两边同除以 −2 得 x＜2。满足条件的最大整数是 1。",
+    "topics": [
+      "math.linear-inequality-sign",
+      "math.inequality-integer-endpoint"
+    ]
+  },
+  {
+    "title": "一元二次方程",
+    "band": "初中",
+    "group": "代数与方程",
+    "rule": "把方程整理为 ax²＋bx＋c＝0，a≠0。判别式 Δ＝b²－4ac。Δ 为正、零、负时，分别有两个不同实根、两个相等实根、没有实根。",
+    "trap": "用因式分解求根前要把一边化为零，直接除以含未知数的因式可能丢根。",
+    "example": "x²＝3x，移项得 x(x－3)＝0，所以 x＝0 或 x＝3。若直接两边除以 x，就漏掉了 0。",
+    "topics": [
+      "math.recognize-a-quadratic-equation-after-collecting-terms",
+      "math.quadratic-discriminant-count",
+      "math.quadratic-zero-product"
+    ]
+  },
+  {
+    "title": "坐标与一次函数",
+    "band": "初中",
+    "group": "函数与变化",
+    "rule": "平面上的点用 (x,y) 表示，先横后纵。一次函数 y＝kx＋b 中 k≠0。x 每增加 1，y 变化 k。图象在纵轴上截得的值为 b。",
+    "trap": "b＝0 时直线经过原点，这时 y 与 x 才成正比例。",
+    "example": "一条直线经过 (0,2) 和 (3,8)。横坐标增加 3，纵坐标增加 6，故 k＝2，关系式为 y＝2x＋2。",
+    "topics": [
+      "math.ordered-pair-coordinate",
+      "math.slope-as-rate",
+      "math.bnu-eight-upper-form"
+    ]
+  },
+  {
+    "title": "反比例函数",
+    "band": "初中",
+    "group": "函数与变化",
+    "rule": "反比例函数 y＝k/x 中 k≠0，x≠0，横纵坐标的乘积恒为 k。每一支上，k＞0 时随 x 增大而减小，k＜0 时相反。",
+    "trap": "两点分属两支时，不能直接套用同一支上的增减规律。",
+    "example": "y＝12/x，x 从 2 增到 4，y 从 6 减到 3。但 x 从 −2 变到 2 时，y 从 −6 变到 6。",
+    "topics": [
+      "math.inverse-proportion-invariant-product",
+      "math.pep9b-old-branch"
+    ]
+  },
+  {
+    "title": "二次函数与最值",
+    "band": "初中",
+    "group": "函数与变化",
+    "rule": "y＝a(x－h)²＋k，a≠0，顶点为 (h,k)，对称轴是 x＝h。定义域为全体实数时，a＞0 有最小值 k，a＜0 有最大值 k。",
+    "trap": "若题目限制自变量，先检查顶点是否落在允许的范围内。",
+    "example": "y＝(x－3)²＋2。当 0≤x≤2 时，x＝2 最接近 3，所以最小值为 3，取不到顶点的纵坐标 2。",
+    "topics": [
+      "math.quadratic-vertex",
+      "math.quadratic-level-width"
+    ]
+  },
+  {
+    "title": "平行线与三角形内角",
+    "band": "初中",
+    "group": "几何推理",
+    "rule": "两条平行线被第三条直线所截，同位角相等，内错角相等，同旁内角互补。过三角形顶点作对边的平行线，可把三个内角拼成平角。",
+    "trap": "先找出截线和角的位置，不能看到两条线就默认平行。",
+    "example": "三角形两个内角是 48° 和 72°，第三个角是 60°。延长第三个角的一边，得到的相邻外角为 120°。",
+    "topics": [
+      "math.bnu-eight-upper-alternate-test",
+      "math.triangle-angle-sum-prove-by-parallel-through-vertex",
+      "math.triangle-angle-multiples"
+    ]
+  },
+  {
+    "title": "三角形全等与相似",
+    "band": "初中",
+    "group": "几何推理",
+    "rule": "两角分别相等可判定两个三角形相似。相似比为 k 时，周长比为 k、面积比为 k²。对应三边分别相等可判定全等。",
+    "trap": "两角相等只确定形状，不能保证大小相同。写边比时要按相同顺序配对。",
+    "example": "两个相似三角形的对应边长为 3 和 6 厘米。小三角形面积为 5 平方厘米，大三角形面积为 5×2²＝20 平方厘米。",
+    "topics": [
+      "math.aa-exterior-angle",
+      "math.similar-scale-area",
+      "math.triangle-congruence-check-rigid-superposition-with-size"
+    ]
+  },
+  {
+    "title": "勾股定理",
+    "band": "初中",
+    "group": "几何推理",
+    "rule": "直角三角形中，两直角边的平方和等于斜边的平方。反过来，若三角形最长边的平方等于另外两边的平方和，它就是直角三角形。",
+    "trap": "斜边是直角的对边。求直角边时，要用斜边平方减去另一直角边平方。",
+    "example": "长方形对角线长 13 厘米，一边长 5 厘米，另一边长 √(13²－5²)＝12 厘米。",
+    "topics": [
+      "math.pythagoras-right",
+      "math.bnu-eight-upper-terms"
+    ]
+  },
+  {
+    "title": "锐角三角函数",
+    "band": "初中",
+    "group": "几何推理",
+    "rule": "直角三角形中，锐角 A 的正弦是对边与斜边之比，余弦是邻边与斜边之比，正切是对边与邻边之比。",
+    "trap": "换一个锐角，对边和邻边会互换。斜边始终对应直角。",
+    "example": "斜坡长 5 米，竖直升高 3 米，水平前进 4 米。坡面与水平面的夹角为 A，则 sin A＝3/5，tan A＝3/4。",
+    "topics": [
+      "math.sine-stair-repeat",
+      "math.tangent-unlabelled"
+    ]
+  },
+  {
+    "title": "平行四边形及其特例",
+    "band": "初中",
+    "group": "几何推理",
+    "rule": "四边形的对角线互相平分，可判定为平行四边形。在此基础上，两条对角线等长就是矩形，互相垂直就是菱形，两者都满足就是正方形。",
+    "trap": "只有对角线相等，缺少互相平分等条件，还不能判定矩形。",
+    "example": "两条对角线交于 O，一条被分成 3 和 3 厘米，另一条也分成 3 和 3 厘米。可确定是矩形，但没有证据表明一定是正方形。",
+    "topics": [
+      "math.parallelogram-diagonals-bisect",
+      "math.bnu-eight-lower-halves",
+      "math.prove-and-use-equal-rectangle-diagonals-and-their-four-equal-half-lengths"
+    ]
+  },
+  {
+    "title": "圆周角与切线",
+    "band": "初中",
+    "group": "几何推理",
+    "rule": "同弧所对的圆周角等于圆心角的一半，直径所对的圆周角是直角。圆的切线垂直于经过切点的半径。",
+    "trap": "判断圆周角是否相等要核对所对的弧。同一条弦两侧的圆周角可能不同。",
+    "example": "AB 是圆的直径，C 是圆上另一点。若 AC＝6、BC＝8，则 ∠ACB＝90°，由勾股定理得直径 AB＝10。",
+    "topics": [
+      "math.circle-inscribed-angle-arc",
+      "math.circle-tangent-radius-perpendicular"
+    ]
+  },
+  {
+    "title": "中位数与方差",
+    "band": "初中",
+    "group": "统计与概率",
+    "rule": "从小到大排列数据，奇数个取正中间的数，偶数个取中间两数的平均数，得到中位数。各数与平均数之差的平方再取平均，得到这组数据的方差。",
+    "trap": "平均数相同，数据的波动程度也可能不同。比较方差时应使用相同单位。",
+    "example": "2、4、6 和 3、4、5 的中位数和平均数都是 4，方差分别为 8/3 和 2/3，所以第二组更集中。",
+    "topics": [
+      "math.median-ordered",
+      "math.bnu-eight-upper-variance-units",
+      "math.compare-variation-around-the-mean-with-squared-error-around-a-target"
+    ]
+  },
+  {
+    "title": "概率与频率",
+    "band": "初中",
+    "group": "统计与概率",
+    "rule": "有限个基本结果等可能时，事件概率＝有利结果数÷全部结果数。在相同条件下大量独立重复试验，可以用事件发生的频率估计概率。",
+    "trap": "列出的几种结果不一定等可能。短期频率也不一定等于概率。",
+    "example": "独立抛两枚均匀硬币，正正、正反、反正、反反等可能。恰好一个正面占两种，概率为 2/4＝1/2。",
+    "topics": [
+      "math.relative-frequency",
+      "math.audit-equiprobability-from-the-randomization-mechanism",
+      "math.construct-a-branching-tree-with-stage-dependent-options"
+    ]
+  },
+  {
+    "title": "集合与函数的定义域",
+    "band": "高中",
+    "group": "函数与变化",
+    "rule": "定义域由所有允许输入的值组成，每个输入只能对应一个输出。有多个限制时取交集，即保留同时满足各条件的值。",
+    "trap": "实数范围内，偶次根号下可以是零，分母不能为零。",
+    "example": "求 f(x)=√(x−1)/(x−3) 的定义域。根号要求 x≥1，分母要求 x≠3，故取大于等于 1 且不等于 3 的实数。",
+    "topics": [
+      "math.sets-union-intersection",
+      "math.function-as-unique-output",
+      "math.radical-denominator-domain"
+    ]
+  },
+  {
+    "title": "指数与对数",
+    "band": "高中",
+    "group": "函数与变化",
+    "rule": "当 a>0 且 a≠1 时，若 aˣ=b，则 logₐb=x。对数求的是指数，真数 b 必须为正。两个正数乘积的对数等于它们同底对数之和。",
+    "trap": "加法不能这样拆，log₂(4+4) 与 log₂4+log₂4 不相等。",
+    "example": "数量每小时翻倍，几小时后变成原来的 8 倍？因 2³=8，所需时间为 log₂8=3 小时。",
+    "topics": [
+      "math.exponential-change-factor",
+      "math.logarithm-exponent-equivalent",
+      "math.log-product-quotient-laws"
+    ]
+  },
+  {
+    "title": "弧度与三角函数",
+    "band": "高中",
+    "group": "函数与变化",
+    "rule": "圆心角的弧度数等于对应弧长除以半径。角 θ 从 x 轴正向转起，终边与单位圆的交点是 (cos θ，sin θ)。转一整圈加 2π，坐标不变。",
+    "trap": "先读横坐标得余弦，纵坐标才是正弦。",
+    "example": "逆时针转四分之一圈，弧度数为 2π÷4=π/2。终点在 (0，1)，故余弦为 0，正弦为 1。",
+    "topics": [
+      "math.radian-arc-angle",
+      "math.unit-circle-trig-sign",
+      "math.sinusoidal-amplitude-period"
+    ]
+  },
+  {
+    "title": "向量与垂直",
+    "band": "高中",
+    "group": "几何推理",
+    "rule": "在平面直角坐标系中，向量相加时对应坐标相加。求数量积时对应坐标相乘再求和，两个非零向量垂直当且仅当数量积为零。",
+    "trap": "零向量与任何向量的数量积都为零，不能据此确定夹角。",
+    "example": "两次位移分别为 (2，1) 和 (1，−2)。合位移为 (3，−1)，数量积 2×1+1×(−2)=0，两段路互相垂直。",
+    "topics": [
+      "math.vector-components-addition",
+      "math.dot-product-orthogonality"
+    ]
+  },
+  {
+    "title": "等差与等比数列",
+    "band": "高中",
+    "group": "代数与方程",
+    "rule": "从首项到第 n 项走 n−1 步。每次加固定的 d，就有 aₙ=a₁+(n−1)d。每次乘固定的 q 且各项非零，就有 aₙ=a₁·qⁿ⁻¹。",
+    "trap": "首项已经算第 1 项，求第 4 项只做 3 次变化。",
+    "example": "首项同为 3。每次加 2，第 4 项为 3+3×2=9。每次乘 2，第 4 项为 3×2³=24。",
+    "topics": [
+      "math.sequence-arithmetic-difference",
+      "math.geometric-sequence-ratio"
+    ]
+  },
+  {
+    "title": "条件概率与独立性",
+    "band": "高中",
+    "group": "统计与概率",
+    "rule": "已知 B 发生且 P(B)>0，A 的条件概率为 P(A∩B)/P(B)。若它等于原来的 P(A)，则 A 与 B 独立。",
+    "trap": "计算条件概率时，分母只算符合已知条件的情况。",
+    "example": "10 人中 6 人读过甲书，4 人读过乙书，3 人都读过。随机选一人，已知读过甲，读过乙的概率为 3/6，异于 4/10，两事件不独立。",
+    "topics": [
+      "math.conditional-probability-denominator",
+      "math.prob-recover-a-marginal-from-independent-overlap"
+    ]
+  },
+  {
+    "title": "导数与单调性",
+    "band": "高中",
+    "group": "函数与变化",
+    "rule": "导数给出曲线在该点的切线斜率。在区间内处处可导时，若导数恒正则函数递增，若恒负则递减。导数从负变正处取得极小值。",
+    "trap": "导数等于零还需检查两侧变化，如 x³ 在零点两侧都递增。",
+    "example": "f(x)=x²−4x 的导数为 2x−4。x<2 时为负，x>2 时为正，故函数先减后增，在 x=2 时最小值为 −4。",
+    "topics": [
+      "math.derivative-tangent-slope",
+      "math.derivative-sign-monotonic-turn"
+    ]
+  }
+]

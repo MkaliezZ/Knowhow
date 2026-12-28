@@ -155,9 +155,15 @@ class ReviewEvidence(unittest.TestCase):
         self.assertEqual(seen, peers.keys())
         self.assertEqual(labels, {'同年级': 2102, '较早': 10, '语文': 15, '历史': 1})
         self.assertEqual(sum(len(self.calls[k]) for k, p in peers.items() if p['year'] is None), 131)
-        shared = Counter()
+        shared, current, changes = Counter(), Counter(), set()
         geography, = [s for s in read(ROOT / 'handoff/R759/standards.json')['pdfs']
                       if s['standard'] == 'moe-junior-geography-2025']
+        # All 98 junior question lists in R759 still match R744. Use this
+        # independent record to check the reconstruction against the live graph.
+        with (ROOT / 'handoff/R759/standards.csv').open(encoding='utf-8-sig', newline='') as f:
+            archived = {r['课标条目']: set(r['题目编号'].split('|')) for r in csv.DictReader(f)
+                        if r['课标编号'] == geography['standard']}
+        self.assertEqual(len(archived), 98)
         for subject, (name, source) in LIB['SUBJECTS'].items():
             by_key = defaultdict(list)
             for row in read(CONTENT / f'standards/{name}.json')[source]:
@@ -184,11 +190,20 @@ class ReviewEvidence(unittest.TestCase):
                         self.assertEqual(clause.get('reference') or domains[source], p['standardUrl'])
                 pair = set(p['ids'])
                 registered = any(pair <= set(c['questions']) for c in clauses)
-                self.assertIs(p['shared'], registered, k)
                 self.assertEqual(registered, any(pair <= set(c['questions']) for c in cited), k)
+                current[registered] += 1
+                if source == geography['standard']:
+                    prior = any(pair <= archived[c['section']] for c in clauses)
+                    self.assertEqual(prior, pair <= archived[p['section']], k)
+                    if prior != registered:
+                        changes.add((k, prior, registered))
+                    registered = prior
+                self.assertIs(p['shared'], registered, k)
                 self.assertEqual('仅按知识点对照课标' in p['use'], not registered)
                 shared[registered] += 1
         self.assertEqual(shared, {True: 1944, False: 184})
+        self.assertEqual(current, {True: 1945, False: 183})
+        self.assertEqual(changes, {('geography.rainforest-carbon-plot-sampling-and-area-weighting', False, True)})
         changed = {k for k, p in peers.items() if self.targets[k][2] != p['ids']}
         self.assertEqual((len(changed), sum(len(self.calls[k]) for k in changed)), (305, 1734))
 

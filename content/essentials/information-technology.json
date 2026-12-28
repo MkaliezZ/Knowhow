@@ -1,0 +1,180 @@
+[
+  {
+    "title": "选择记录方式",
+    "band": "小学",
+    "group": "信息获取与表达",
+    "rule": "照片能留住一个瞬间，录音能保存声音的变化，录像能记录动作的先后。先想清楚别人需要看到或听到什么，再决定怎样记录。",
+    "trap": "一张照片看不出动作的全过程，画面清楚也不代表收音清楚。",
+    "example": "要比较两种鸟叫声的长短，分别录音并标上鸟名就可以。若还要观察鸟叫时喙的动作，就要配上同步画面。",
+    "topics": [
+      "it.choose-a-medium-that-preserves-the-observation",
+      "it.assemble-media-to-answer-a-specific-audience-question"
+    ]
+  },
+  {
+    "title": "核实消息",
+    "band": "小学",
+    "group": "信息获取与表达",
+    "rule": "先找最初发布消息的人或机构，再核对发布日期、适用地点和对象。转述省掉的条件，常常会改变原意。",
+    "trap": "几条消息如果都转自同一张截图，只能算一个来源。",
+    "example": "同学说图书馆今天闭馆。查到原通知写着“东馆周二闭馆”，西馆仍照常开放，便知道还要核对馆址和日期。",
+    "topics": [
+      "it.check-a-surprising-message-with-a-known-source",
+      "it.select-an-information-source-for-place-and-date",
+      "it.check-a-live-caption-against-the-original-speech"
+    ]
+  },
+  {
+    "title": "文件备份",
+    "band": "小学",
+    "group": "信息获取与表达",
+    "rule": "备份要留下能独立恢复的副本。复制后从备份位置打开，核对内容和版本，再试试能否恢复到另一个位置。",
+    "trap": "只开同步功能有风险。原文件误删后，同步目录里的文件也可能跟着消失。",
+    "example": "作品昨晚存过副本，今天又添了两页。恢复后缺两页，说明副本能用，但要保住新内容还得再备份。",
+    "topics": [
+      "it.recover-from-a-tested-independent-copy",
+      "it.verify-a-copy-on-the-destination-device"
+    ]
+  },
+  {
+    "title": "数据与字段",
+    "band": "小学",
+    "group": "数据与编码",
+    "rule": "表里一行通常表示一次记录，一列表示一种属性，叫作字段。先说明记录的对象、时间和单位，才能把不同记录放在一起比较。",
+    "trap": "空白可能表示没测到。直接填成零，会把“未知”改成“确实为零”。",
+    "example": "两组都记录了降雨量 5，一组用毫米，另一组用厘米。统一成毫米，分别是 5 和 50，降雨量并不相同。",
+    "topics": [
+      "it.identify-recorded-data-in-a-familiar-system",
+      "it.structure-collected-observations-as-comparable-rows"
+    ]
+  },
+  {
+    "title": "编码",
+    "band": "小学",
+    "group": "数据与编码",
+    "rule": "用不同符号表示不同状态，这套约定叫编码。若每一位都能独立选择 0 或 1，每多一位，能表示的状态就翻一倍。",
+    "trap": "编码和含义之间的对应关系要事先说好。同一个符号在两套约定中可能指不同状态。",
+    "example": "五种颜色要用等长的 0、1 串表示。两位只能表示四种，三位能表示八种，所以至少要三位。",
+    "topics": [
+      "it.translate-between-symbols-and-a-shared-codebook",
+      "it.count-code-capacity-with-a-fixed-symbol-set"
+    ]
+  },
+  {
+    "title": "分支与循环",
+    "band": "小学",
+    "group": "算法与程序",
+    "rule": "分支根据条件选择下一步，循环让一组步骤反复执行。跟踪程序时，每轮都要用最新的值判断还要不要继续。",
+    "trap": "“小于”和“小于或等于”在刚好相等时会走向不同的分支。",
+    "example": "从 1 开始，只要数值小于 5 就加 2。先得到 3，再得到 5。此时条件不成立，程序停在 5。",
+    "topics": [
+      "it.flowchart-read-decision-exits",
+      "it.trace-branch-and-loop-exit"
+    ]
+  },
+  {
+    "title": "二分查找",
+    "band": "小学",
+    "group": "算法与程序",
+    "rule": "在从小到大排列的一列数中，先比中间的数。目标更小就只找左半段，目标更大就只找右半段，一直找到目标或没有数可查。",
+    "trap": "顺序不确定时，中间一个数的大小不能帮你排除整整半列。",
+    "example": "在 3、8、12、17、25 中找 8。先看 12，目标更小，只要继续查 3 和 8 两个数。",
+    "topics": [
+      "it.narrow-an-ordered-search-after-each-comparison"
+    ]
+  },
+  {
+    "title": "个人信息保护",
+    "band": "小学",
+    "group": "人工智能与信息责任",
+    "rule": "分享前先问清楚谁能看、需要哪些信息。只提供完成这件事所需的内容。遇到索要住址、联系方式的陌生请求，先停下，找可信成人核实。",
+    "trap": "单看一项信息可能认不出人。把校名、班级和姓名合起来，就可能找到本人。",
+    "example": "展示手工作品只需要作品照片。照片一角露出写有姓名和电话的标签，先遮住标签，再检查接收范围。",
+    "topics": [
+      "it.pause-before-sharing-a-private-detail",
+      "it.limit-profile-details-to-the-sharing-purpose"
+    ]
+  },
+  {
+    "title": "域名解析",
+    "band": "初中",
+    "group": "网络与系统",
+    "rule": "浏览器访问带有域名的网址时，通常先通过缓存或域名系统查到服务器地址，再向服务器请求网址中指定的资源。",
+    "trap": "能查到地址，只说明域名解析已有结果，不能保证指定的网页仍然存在。",
+    "example": "网站首页能打开，旧活动链接却提示找不到页面。两个网址的域名相同，应先核对活动页的路径和文件名。",
+    "topics": [
+      "it.resolve-hostname-before-requesting-web-content",
+      "it.trace-a-web-request-to-the-named-resource"
+    ]
+  },
+  {
+    "title": "分包传输",
+    "band": "初中",
+    "group": "网络与系统",
+    "rule": "较长的消息可以拆成许多小包。中间设备把包逐段转发，不同消息的包能交替使用同一条线路。接收端按约定还原内容。",
+    "trap": "到达顺序不一定和发送顺序一致。还原有顺序的内容时，要核对编号和完整性。",
+    "example": "一份资料分成三包，先收到第 2 包和第 3 包。即使第 3 包是最后一包，仍缺第 1 包，资料还不完整。",
+    "topics": [
+      "it.store-and-forward-packets-through-a-shared-link"
+    ]
+  },
+  {
+    "title": "物联网读数",
+    "band": "初中",
+    "group": "网络与系统",
+    "rule": "传感器测量环境，设备把数据传给平台，屏幕再显示结果。检查读数时，要把设备编号、观测时间和单位一路对照到屏幕。",
+    "trap": "屏幕刚刷新，显示的也可能是上次保存的旧读数。",
+    "example": "温室屏幕在 10 点刷新，数据标着 8 点 30 分。它只能说明早先的温度，判断现在是否升温还要取新记录。",
+    "topics": [
+      "it.trace-sensor-gateway-display",
+      "it.verify-prototype-message-identity-time-and-unit",
+      "it.verify-the-time-of-an-api-reading"
+    ]
+  },
+  {
+    "title": "模型的检验",
+    "band": "初中",
+    "group": "人工智能与信息责任",
+    "rule": "训练样例帮助模型学习规律。检验时使用没有参与训练和调参的新样例，并分别看各类样例的错误，才能判断模型在哪些情境下可靠。",
+    "trap": "总体正确率高，仍可能漏掉数量很少的一类。",
+    "example": "测试图中有 95 张晴天、5 张雨天。模型全猜晴天也能对 95 张，但 5 张雨天全错，不能靠它识别雨天。",
+    "topics": [
+      "it.separate-ai-data-algorithm-compute",
+      "it.compare-model-and-rule-on-held-out-cases",
+      "it.audit-unequal-errors-and-provide-review"
+    ]
+  },
+  {
+    "title": "主键与外键",
+    "band": "高中",
+    "group": "数据与编码",
+    "rule": "主键唯一标识一行，不能重复或为空。外键把表中的记录联系起来。启用外键约束后，非空的外键值必须能在被引用的表中找到。",
+    "trap": "同一个外键值可以出现多次，例如同一读者可以有多条借书记录。",
+    "example": "读者表有编号 17 和 18。借阅表新增一行填读者号 19，会因找不到该读者而失败。应先核对编号或补齐读者记录。",
+    "topics": [
+      "it.senior-check-created-relational-tables-by-enforced-key-constraints"
+    ]
+  },
+  {
+    "title": "栈与队列",
+    "band": "高中",
+    "group": "算法与程序",
+    "rule": "栈从同一端放入和取出，最后放入的最先取出。普通队列从队尾加入、队首取出，最早加入的最先取出。",
+    "trap": "如果允许紧急任务插队，处理顺序就可能不符合普通队列的规则。",
+    "example": "甲、乙、丙依次交打印任务，按队列先印甲。若依次做了这三次编辑，按栈撤销时先撤丙。",
+    "topics": [
+      "it.senior-trace-queue-and-stack-orders-in-one-workflow"
+    ]
+  },
+  {
+    "title": "贪心选择",
+    "band": "高中",
+    "group": "算法与程序",
+    "rule": "贪心算法每一步都选当前看来最有利的可行方案。要保证最终结果最优，还需说明这种选择不会使后面的最佳方案失去机会。",
+    "trap": "一个反例就足以推翻“按这条规则选总能得到最优结果”的说法。",
+    "example": "面值为 1、6、8 的代币各有很多枚，凑 12 时先拿 8，还要 4 枚 1，共 5 枚。选两枚 6 只需 2 枚。",
+    "topics": [
+      "it.senior-check-a-greedy-choice-against-an-optimum"
+    ]
+  }
+]

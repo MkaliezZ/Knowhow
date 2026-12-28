@@ -1,0 +1,241 @@
+[
+  {
+    "title": "公平比较",
+    "band": "小学",
+    "group": "探究与测量",
+    "rule": "想看一个条件的作用，就只改变这个条件，让其他可能影响结果的条件尽量相同。重复几次，检查结果是否稳定。",
+    "trap": "某次读数和其他几次相差很大时，先查原因、做复测，别只挑合意的数据。",
+    "example": "想比两种纸谁吸水多。把纸裁成同样大小，浸水和沥水时间相同，再比较各自增加的质量。",
+    "topics": [
+      "science.control-variables",
+      "science.repeated-trials-unusual-reading"
+    ]
+  },
+  {
+    "title": "读懂刻度",
+    "band": "小学",
+    "group": "探究与测量",
+    "rule": "相邻两个标数的差除以中间的小格数，就是每格的值。读温度要看液面到哪一格，量长度要用两个端点的读数相减。",
+    "trap": "看相邻标数间有几个空格。把两端都算上，六条刻线只有五格。",
+    "example": "尺子的零刻线磨掉了。橡皮左端对准 2 厘米，右端对准 6.5 厘米，长度就是 4.5 厘米。",
+    "topics": [
+      "science.read-temperature-scale",
+      "science.ruler-offset-endpoint-length",
+      "science.scale-resolution-can-observe-change"
+    ]
+  },
+  {
+    "title": "蒸发与凝结",
+    "band": "小学",
+    "group": "物质与变化",
+    "rule": "水在常温下也能从表面变成看不见的水蒸气，这叫蒸发。含水蒸气的空气遇冷到一定程度，会出现小水滴，这叫凝结。",
+    "trap": "壶口看得见的白雾是许多小水滴。",
+    "example": "两只干燥的密封瓶，一只装冰水，一只装常温水。只有冰水瓶外面挂满水珠，说明低温使空气中的水蒸气凝结了。",
+    "topics": [
+      "science.water-cycle-condensation",
+      "science.evaporation-air-and-sealed-control",
+      "science.condensation-on-cold-surface"
+    ]
+  },
+  {
+    "title": "溶解与分离",
+    "band": "小学",
+    "group": "物质与变化",
+    "rule": "盐溶进水里，仍留在盐水中，能随水一起通过普通滤纸。沙粒溶不进水，大的沙粒会留在滤纸上。",
+    "trap": "过滤后液体变清了，里面仍可能有溶解的物质。",
+    "example": "从盐和沙的混合物中找回盐，可以加足量水让盐溶解，滤出沙，再让滤液中的水慢慢蒸发，留下盐晶体。",
+    "topics": [
+      "science.dissolve-vs-disappear",
+      "science.separation-salt-sand-two-step",
+      "science.crystallization-and-salt-sources"
+    ]
+  },
+  {
+    "title": "磁铁的两极",
+    "band": "小学",
+    "group": "运动与能量",
+    "rule": "磁铁有南极和北极。两块磁铁的同名磁极靠近会相斥，异名磁极靠近会相吸。磁铁隔着薄纸也能吸引铁。",
+    "trap": "铁片靠近磁铁的两极都会被吸引，只看吸引现象难以判断它是否有磁性。",
+    "example": "已知磁铁的北极靠近另一根条形磁铁的一端时，后一根被推开。被推开的这一端也是北极。",
+    "topics": [
+      "science.magnet-poles-test",
+      "science.magnet-attraction-through-spacer"
+    ]
+  },
+  {
+    "title": "简单电路",
+    "band": "小学",
+    "group": "运动与能量",
+    "rule": "电池、导线和小灯泡都完好且相互匹配时，从电池一极经过灯丝再接回另一极，电路接通，灯泡就能亮。开关控制这条路的通断。",
+    "trap": "两根线都接在灯泡的同一个金属触点上，电流就无法按预想经过灯丝。",
+    "example": "从电池一端沿线画到灯泡，再画向另一端，中途遇到断开的开关就走不通。合上这个开关，灯泡亮起。",
+    "topics": [
+      "science.simple-circuit-closed",
+      "science.switch-bridge-open-gap"
+    ]
+  },
+  {
+    "title": "音调和响度",
+    "band": "小学",
+    "group": "运动与能量",
+    "rule": "物体振动会发声。振动越快，音调越高。同一物体振动幅度越大，在相同位置听到的声音通常越响。",
+    "trap": "音调高说的是声音尖，响度大说的是声音响，两者可以分别改变。",
+    "example": "把伸出桌边的钢尺缩短一半，压紧后轻拨。尺子振动得更快，声音会变尖，即使轻拨时声音很小。",
+    "topics": [
+      "science.sound-loudness-amplitude",
+      "science.pitch-design-vibrating-length",
+      "science.instrument-types-and-vibration-source"
+    ]
+  },
+  {
+    "title": "杠杆",
+    "band": "小学",
+    "group": "运动与能量",
+    "rule": "杠杆是能绕支点转动的硬杆。水平杆两边各挂一件重物，忽略杆重时，两边的“物重×挂点到支点的距离”相等，杆就能平衡。",
+    "trap": "支点是杆绕着转的位置。它可以偏向一端，未必在杆的正中间。",
+    "example": "轻杆中央是支点，两端各挂一只等重的袋子。左边改挂两只，就把左侧挂点移到原距离的一半，杆仍能平衡。",
+    "topics": [
+      "science.lever-support-effort-load-locate",
+      "science.lever-types-and-balance"
+    ]
+  },
+  {
+    "title": "影子的形成",
+    "band": "小学",
+    "group": "运动与能量",
+    "rule": "在均匀的空气中，光沿直线传播。不透明的物体挡住光，后面接收不到这部分光的地方就出现影子。",
+    "trap": "同一个物体也能投出大小不同的影子。",
+    "example": "小灯和白墙固定，把纸片沿灯和墙之间的直线移向小灯。纸片挡住的光束范围变大，墙上的影子也变大。",
+    "topics": [
+      "science.shadow-blocking-path-start",
+      "science.shadow-size-vary-one-distance"
+    ]
+  },
+  {
+    "title": "种子萌发",
+    "band": "小学",
+    "group": "生命与环境",
+    "rule": "种子里的胚能长成幼苗。许多有活力、已解除休眠的种子，在水分、空气和温度都适宜时，胚根先伸出来。",
+    "trap": "土壤可以提供水和支撑，很多种子在湿纸上也能发芽。",
+    "example": "两组种子放在同样温暖、通气的地方。湿纸上的种子发芽多，干纸上的发芽少，这个对照支持萌发需要水分。",
+    "topics": [
+      "science.seed-germination-needs",
+      "science.seed-structure-and-germination-parts"
+    ]
+  },
+  {
+    "title": "光合作用",
+    "band": "小学",
+    "group": "生命与环境",
+    "rule": "绿色植物能利用光能，把水和二氧化碳制成有机物，释放氧气。光能的一部分储存在有机物里。",
+    "trap": "根从土中吸收水和无机盐，植物生长需要的有机物主要由自身制造。",
+    "example": "一片叶先消耗掉原有淀粉，再遮住一半照光。若只有见光部分积累了淀粉，就支持光是叶片制造淀粉的条件。",
+    "topics": [
+      "science.photosynthesis-requirements-and-products"
+    ]
+  },
+  {
+    "title": "食物链与食物网",
+    "band": "小学",
+    "group": "生命与环境",
+    "rule": "食物链用箭头从被吃的生物指向吃它的生物，表示物质和能量传递的方向。多条食物链彼此交织，形成食物网。",
+    "trap": "一种食物减少后，能吃其他食物的动物可能改变食谱，数量未必马上下降。",
+    "example": "田鼠吃水稻的种子，猫头鹰捕食田鼠。写成水稻→田鼠→猫头鹰，箭头从食物指向取食者。",
+    "topics": [
+      "science.food-chain-direction-and-decomposers"
+    ]
+  },
+  {
+    "title": "昼夜交替",
+    "band": "小学",
+    "group": "地球与宇宙",
+    "rule": "地球自西向东自转。朝向太阳的一面是白昼，背向太阳的一面是黑夜。地面大多数地方随自转轮流进入亮面和暗面。",
+    "trap": "自转一周大约一天，绕太阳公转一周大约一年。",
+    "example": "固定台灯照地球仪，转动地球仪。标记点从暗处转进亮处，那里经历的就是日出。",
+    "topics": [
+      "science.day-night-earth-spin",
+      "science.orbit-rotation-cycle-distinct"
+    ]
+  },
+  {
+    "title": "月相",
+    "band": "小学",
+    "group": "地球与宇宙",
+    "rule": "月亮反射太阳光。月球绕地球运行时，我们能看见的月球受光部分所占的比例变化，于是出现新月、半月、满月等月相。",
+    "trap": "地球的影子落在月面上会发生月食。平时的月相变化由观察角度改变造成。",
+    "example": "上弦月和下弦月看起来都像半个圆，只是亮面朝向相反。两次都能从地球看到月球受光部分的一半。",
+    "topics": [
+      "science.moon-reflected-light",
+      "science.moon-phase-viewing-geometry",
+      "science.eclipse-sun-earth-moon-alignment"
+    ]
+  },
+  {
+    "title": "潮汐",
+    "band": "小学",
+    "group": "地球与宇宙",
+    "rule": "海水在月球和太阳引力等因素作用下有规律地涨落，这叫潮汐。在同一地点连续记录水位，才能看出反复的涨落。",
+    "trap": "几个整点中读数最高的那个时刻，未必恰好是高潮时刻。",
+    "example": "同一岸边的水尺连续读到 1.2、1.6、1.3 米，能判断这段时间先涨后落。要知道是否反复，还要继续记录。",
+    "topics": [
+      "science.ephemeral-tide-repeat-record"
+    ]
+  },
+  {
+    "title": "水循环",
+    "band": "小学",
+    "group": "地球与宇宙",
+    "rule": "水从海洋、河湖等处蒸发进入空气。水蒸气遇冷可形成云里的小水滴或冰晶。降水落到地面，可以流入河湖，也可以渗入地下。",
+    "trap": "水循环有许多路线，一滴雨水可以在流入大海前再次蒸发。",
+    "example": "一场雨后，山沟里水多了，土层也变湿了。前者可能来自地表径流，后者说明有水渗入了土里。",
+    "topics": [
+      "science.connected-water-cycle-route",
+      "science.water-cloud-rain-growth"
+    ]
+  },
+  {
+    "title": "流水与地形",
+    "band": "小学",
+    "group": "地球与宇宙",
+    "rule": "流水冲走泥沙叫侵蚀，带着泥沙移动叫搬运。水流变慢时，携带的颗粒会逐渐沉积，慢慢改变地形。",
+    "trap": "河流能冲走泥沙，也能堆积泥沙。水流减慢时，同种材料的粗颗粒一般先沉积。",
+    "example": "溪流流入宽阔的湖面后变慢。入湖口先堆起粗沙，细沙能被带到更远处，两处沙粒大小就有差别。",
+    "topics": [
+      "science.sediment-deposition-current-model",
+      "science.running-water-erosion-and-landforms"
+    ]
+  },
+  {
+    "title": "密度",
+    "band": "初中",
+    "group": "物质与变化",
+    "rule": "密度表示单位体积的物质有多大质量。用同一份样品的质量除以它的体积，计算前先统一单位。",
+    "trap": "容器和液体的总质量里包含容器的质量。",
+    "example": "空瓶质量 30 克，装入 50 毫升液体后共 70 克。液体质量为 40 克，密度为每毫升 0.8 克。",
+    "topics": [
+      "science.match-density-mass-and-displaced-volume"
+    ]
+  },
+  {
+    "title": "浮力",
+    "band": "初中",
+    "group": "运动与能量",
+    "rule": "浸在液体中的物体受到向上的浮力，大小等于它排开的液体所受的重力。排开同体积的液体时，液体密度越大，浮力越大。",
+    "trap": "物体在水中下沉时也受到浮力。",
+    "example": "金属块在空气中测得重 8 牛，完全浸在水中静止悬挂时，测力计示数为 5 牛。忽略空气浮力，水的浮力就是 3 牛。",
+    "topics": [
+      "science.test-buoyancy-by-displacement-and-scale"
+    ]
+  },
+  {
+    "title": "植物的呼吸作用",
+    "band": "初中",
+    "group": "生命与环境",
+    "rule": "植物的活细胞昼夜都需要能量。有氧呼吸消耗氧气，分解有机物，释放能量，并产生二氧化碳和水。",
+    "trap": "白天测到叶片向外释放氧气，只说明此时产生的氧气多于消耗的氧气。",
+    "example": "一株绿色植物进入黑暗后，光合作用停止，呼吸仍在继续。其他条件稳定时，密闭容器中氧气会逐渐减少。",
+    "topics": [
+      "science.junior-plant-respiration-dark"
+    ]
+  }
+]

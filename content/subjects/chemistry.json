@@ -84006,8 +84006,8 @@
     {
       "prerequisite": "physics.electric-energy-power-time",
       "unlocks": "chemistry.compare-electrolyzer-and-galvanic-operation-as-energy-input-and-recovery-with-a-common-boundary",
-      "strength": "required",
-      "reason": "把前后过程的实际电功率及时间换算成可比电能。"
+      "strength": "helpful",
+      "reason": "题目直接给出能量。若资料只给功率与时长，才用二者换算电能。"
     },
     {
       "prerequisite": "chemistry.combine-balanced-galvanic-half-reactions-by-equalizing-electron-counts",
@@ -84858,8 +84858,8 @@
     {
       "prerequisite": "science.control-variables",
       "unlocks": "chemistry.design-a-paper-test-panel-for-unknown-organic-functional-groups-with-positive-negative-and-interference-controls",
-      "reason": "用匹配的参比和空白控制原背景。",
-      "strength": "required"
+      "reason": "题目要求判断现有信号能否区分候选，设计单变量比较可用于进一步验证。",
+      "strength": "helpful"
     },
     {
       "prerequisite": "chemistry.identify-all-relevant-organic-functional-groups-without-double-counting-nested-motifs",

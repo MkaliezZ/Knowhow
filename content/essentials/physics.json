@@ -1,0 +1,297 @@
+[
+  {
+    "title": "平均速度",
+    "band": "初中",
+    "group": "运动与力",
+    "rule": "用全程路程除以全程时间，v＝s/t。时间要包括这段行程中的停留。",
+    "trap": "直接平均各段速度，等于把各段用时当成一样长。",
+    "example": "前 60 米走了 40 秒，休息 10 秒，再用 30 秒走完 60 米。全程平均速度是 120÷80＝1.5 米/秒。",
+    "topics": [
+      "physics.scalars-speed"
+    ]
+  },
+  {
+    "title": "声音的产生和传播",
+    "band": "初中",
+    "group": "声与光",
+    "rule": "物体振动发声，声音靠介质传播。频率越高，音调越高。听回声测距离，要把声音走过的往返路程折半。",
+    "trap": "更响未必音调更高。真空中没有传声的介质。",
+    "example": "一声短哨响后 0.4 秒听见对面墙的回声。声速取 340 米/秒，墙距约为 340×0.4÷2＝68 米。",
+    "topics": [
+      "physics.sound-vibration",
+      "physics.sound-medium",
+      "physics.sound-reflection-delay"
+    ]
+  },
+  {
+    "title": "光的反射与平面镜",
+    "band": "初中",
+    "group": "声与光",
+    "rule": "光在同种均匀介质里沿直线传播。反射角等于入射角，两个角都从法线量起。平面镜中的虚像与物体关于镜面对称。",
+    "trap": "镜后没有光线真的会聚，光屏接不到平面镜里的像。",
+    "example": "人距竖直平面镜 2 米，向镜子走近半米后，人和像各距镜面 1.5 米，相隔 3 米。",
+    "topics": [
+      "physics.light-ray-occlusion",
+      "physics.light-reflection-angle",
+      "physics.mirror-virtual-image"
+    ]
+  },
+  {
+    "title": "折射与凸透镜",
+    "band": "初中",
+    "group": "声与光",
+    "rule": "光从空气斜射入水时偏向法线。凸透镜使光会聚。物距大于焦距时成倒立实像，小于焦距时成正立放大虚像。",
+    "trap": "物体在焦点处时，透过的光不在有限距离会聚。",
+    "example": "焦距 10 厘米的凸透镜，物距 30 厘米大于两倍焦距，成倒立缩小实像。移到 6 厘米处就能当放大镜看。",
+    "topics": [
+      "physics.refraction-air-water",
+      "physics.convex-lens-image"
+    ]
+  },
+  {
+    "title": "物态变化与吸放热",
+    "band": "初中",
+    "group": "热与能量",
+    "rule": "熔化、汽化和升华要吸热，逆过程放热。蒸发能在液面发生，沸腾时液体内部和表面同时汽化。",
+    "trap": "吸热可以只改变物态。晶体在一定压强下熔化时温度不变。",
+    "example": "标准大气压下，0 ℃ 的冰水混合物从室内吸热。冰还没有熔完时，温度计仍可指着 0 ℃。",
+    "topics": [
+      "physics.phase-change-melting",
+      "physics.evaporation-cooling",
+      "physics.boiling-pressure"
+    ]
+  },
+  {
+    "title": "质量、密度与重力",
+    "band": "初中",
+    "group": "物质与压强",
+    "rule": "密度是单位体积的质量，ρ＝m/V。重力大小 G＝mg，同一物体换到重力较小的地方，质量不变，重力减小。",
+    "trap": "算密度要先扣掉容器的质量，体积也只取被测物本身。",
+    "example": "空杯 40 克，装入 50 立方厘米液体后总质量 80 克。液体密度为（80－40）÷50＝0.8 克/立方厘米。",
+    "topics": [
+      "physics.mass-per-volume",
+      "physics.scale-tare",
+      "physics.mass-vs-weight-location"
+    ]
+  },
+  {
+    "title": "惯性与力的平衡",
+    "band": "初中",
+    "group": "运动与力",
+    "rule": "合力为零时，物体保持静止或匀速直线运动。只受两个力而平衡时，两力作用在同一物体上，等大、反向、共线。",
+    "trap": "惯性是物体保持原来运动状态的性质，不能把惯性画成一个力。",
+    "example": "木箱受向右 12 牛的水平拉力，在水平地面上匀速直行。若水平只受拉力和摩擦力，摩擦力为 12 牛，向左。",
+    "topics": [
+      "physics.inertia",
+      "physics.two-force-balance-object",
+      "physics.net-force"
+    ]
+  },
+  {
+    "title": "滑动摩擦力",
+    "band": "初中",
+    "group": "运动与力",
+    "rule": "两个接触面发生相对滑动时，滑动摩擦力阻碍这种相对滑动。判断方向时，先看研究对象相对接触面往哪边滑。",
+    "trap": "摩擦力可以与物体相对地面的运动方向相同。",
+    "example": "传送带向右每秒走 3 米，箱子向右每秒走 1 米。箱子相对带面向左滑，带面对箱子的滑动摩擦力向右。",
+    "topics": [
+      "physics.friction-relative"
+    ]
+  },
+  {
+    "title": "固体和液体的压强",
+    "band": "初中",
+    "group": "物质与压强",
+    "rule": "平均压强 p＝F/S，F 取垂直于接触面的压力。密度均匀的静止液体在深度 h 处产生的压强为 ρgh。",
+    "trap": "深度从液面竖直向下量，不能沿容器斜壁量。",
+    "example": "两个敞口杯装同种水，一个上宽下窄，另一个上下等宽。杯底都在水面下 10 厘米，水产生的底部压强相等。",
+    "topics": [
+      "physics.pressure-contact",
+      "physics.pattern-liquid-depth"
+    ]
+  },
+  {
+    "title": "浮力与浮沉",
+    "band": "初中",
+    "group": "物质与压强",
+    "rule": "浮力等于排开液体的重力，F浮＝ρ液gV排。物体只受重力和浮力时，漂浮或悬浮都满足浮力等于重力。",
+    "trap": "部分浸入时，排液体积只算浸入的部分。",
+    "example": "木块漂在水上，排开 200 克水。木块质量也为 200 克。若加 50 克砝码后仍漂浮，就要再排开 50 克水。",
+    "topics": [
+      "physics.buoyancy",
+      "physics.displaced-volume",
+      "physics.floating-load"
+    ]
+  },
+  {
+    "title": "杠杆平衡",
+    "band": "初中",
+    "group": "运动与力",
+    "rule": "力臂是支点到力的作用线的垂直距离。使杠杆沿相反方向转动的两个力满足 F₁l₁＝F₂l₂ 时，杠杆平衡。",
+    "trap": "从支点到施力点的距离不一定等于力臂。",
+    "example": "轻杆一侧向下压 30 牛，力臂 10 厘米。另一侧力臂 15 厘米，向下压 20 牛就能平衡。",
+    "topics": [
+      "physics.lever-perpendicular-arm"
+    ]
+  },
+  {
+    "title": "功、功率与机械效率",
+    "band": "初中",
+    "group": "热与能量",
+    "rule": "恒力与位移同向时，功 W＝Fs。平均功率 P＝W/t 表示做功快慢，机械效率 η＝有用功÷总功。",
+    "trap": "做功快不等于有用功占比高。",
+    "example": "提升重物用时 4 秒，输入总功 200 焦，有用功 160 焦。平均输入功率为 50 瓦，机械效率为 80%。",
+    "topics": [
+      "physics.work-aligned-force",
+      "physics.power-work-rate",
+      "physics.reverse-a-mechanical-efficiency-target-into-an-input-work-limit"
+    ]
+  },
+  {
+    "title": "机械能的转化",
+    "band": "初中",
+    "group": "热与能量",
+    "rule": "动能和势能合称机械能。只有重力做功时，动能和重力势能相互转化，总和不变。",
+    "trap": "有摩擦时机械能可能减少，减少的能量可转化成内能。",
+    "example": "小球从静止开始沿光滑固定轨道下滑，重力势能减少 6 焦。支持力不做功，小球获得 6 焦动能。",
+    "topics": [
+      "physics.kinetic-potential-tradeoff"
+    ]
+  },
+  {
+    "title": "内能与比热容",
+    "band": "初中",
+    "group": "热与能量",
+    "rule": "热量自发地从高温处传向低温处。物态不变、比热容可视为常量时，升温吸热量 Q＝cmΔt。",
+    "trap": "温度高低不能单独决定物体内能多少，还要看物质种类、质量和物态。",
+    "example": "两杯同温的水各吸收相同热量。第一杯水的质量是第二杯的两倍，若第二杯升温 6 ℃，第一杯就升温 3 ℃。",
+    "topics": [
+      "physics.specific-heat-comparison",
+      "physics.temperature-thermal-transfer"
+    ]
+  },
+  {
+    "title": "串联与并联",
+    "band": "初中",
+    "group": "电与磁",
+    "rule": "串联电路各处电流相等，各段电压相加等于总电压。并联支路两端电压相等，各支路电流之和等于干路电流。",
+    "trap": "并联只保证支路电压相同，电流未必平分。",
+    "example": "两灯并联在 3 伏电源两端，支路电流分别为 0.1 安和 0.3 安。每盏灯两端电压均为 3 伏，干路电流为 0.4 安。",
+    "topics": [
+      "physics.circuit-series-current",
+      "physics.circuit-parallel-voltage",
+      "physics.judge-parallel-current-balance-within-stated-measurement-tolerance"
+    ]
+  },
+  {
+    "title": "欧姆定律与电阻",
+    "band": "初中",
+    "group": "电与磁",
+    "rule": "对阻值不变的导体，电流 I＝U/R。串联电阻直接相加，并联电阻的倒数等于各电阻倒数之和。",
+    "trap": "公式里的电流和电压必须对应同一段电路。",
+    "example": "两个 6 欧电阻并联在 3 伏电源上，每支电流 0.5 安，总电流 1 安，等效电阻 3 欧。",
+    "topics": [
+      "physics.ohm-test-fixed-resistor",
+      "physics.series-resistance-equivalent",
+      "physics.suke9-upper-parallel-current-ratio"
+    ]
+  },
+  {
+    "title": "电功率与电热",
+    "band": "初中",
+    "group": "电与磁",
+    "rule": "直流电路的电功率 P＝UI。功率恒定时消耗电能 W＝Pt。恒定电流通过定值电阻产生的热量 Q＝I²Rt。",
+    "trap": "电动机还向外做机械功，不能把消耗的电能全算成电热。",
+    "example": "同一电阻通电时间不变，电流由 1 安增至 2 安。电流变为两倍，产生的热量变为四倍。",
+    "topics": [
+      "physics.electric-energy-power-time",
+      "physics.suke9-lower-square"
+    ]
+  },
+  {
+    "title": "电流的磁效应与电磁感应",
+    "band": "初中",
+    "group": "电与磁",
+    "rule": "电流会在周围产生磁场。穿过闭合回路的磁通量（穿过回路的磁场总量）变化时会产生感应电流，发电机利用这一原理。",
+    "trap": "附近有磁铁还不够，磁通量不变时不会因此持续产生感应电流。",
+    "example": "把磁铁移近接有电流计的闭合线圈，指针偏转。停住后指针回零，再沿原路移远，偏转方向反过来。",
+    "topics": [
+      "physics.electromagnet-current-effect",
+      "physics.induction-flux-change",
+      "physics.compare-induced-current-polarity-using-motion-and-field-reversal-in-a-generator-demo"
+    ]
+  },
+  {
+    "title": "加速度与牛顿第二定律",
+    "band": "高中",
+    "group": "运动与力",
+    "rule": "平均加速度是速度变化量与用时之比。对质量不变的物体，合外力 F合＝ma，加速度方向与合外力相同。",
+    "trap": "减速时，加速度可与速度反向。力决定速度怎样变。",
+    "example": "取向右为正，2 千克小车向右运动，受向左 6 牛的恒定合力。加速度为 −3 米/秒²，最初 2 秒内速度变化为 −6 米/秒。",
+    "topics": [
+      "physics.acceleration-direction",
+      "physics.force-acceleration",
+      "physics.uniform-acceleration-velocity-time"
+    ]
+  },
+  {
+    "title": "圆周运动与引力",
+    "band": "高中",
+    "group": "运动与力",
+    "rule": "匀速圆周运动的加速度指向圆心，大小为 v²/r。卫星做圆周运动时，万有引力提供所需的向心力。",
+    "trap": "向心力是合力指向圆心的分量，不要再给卫星多画一个力。",
+    "example": "小球以 4 米/秒绕半径 2 米的圆匀速运动。速率不变，但速度方向在变，加速度大小为 4²÷2＝8 米/秒²。",
+    "topics": [
+      "physics.circular-acceleration-direction",
+      "physics.fixed-acceleration-radius",
+      "physics.sh2-moons"
+    ]
+  },
+  {
+    "title": "动量守恒",
+    "band": "高中",
+    "group": "运动与力",
+    "rule": "动量 p＝mv，方向与速度相同。系统所受合外力的冲量为零时，总动量不变。计算前先选系统和正方向。",
+    "trap": "碰后粘在一起也能守恒动量，但动能通常减少。",
+    "example": "光滑水平面上，2 千克小车以 3 米/秒撞上静止的 1 千克小车并粘住，共同速度为 2×3÷3＝2 米/秒，方向不变。",
+    "topics": [
+      "physics.momentum-system-boundary"
+    ]
+  },
+  {
+    "title": "电场强度与电场力",
+    "band": "高中",
+    "group": "电与磁",
+    "rule": "电场方向按正试探电荷的受力方向规定。电荷在电场中受力 F＝qE，多个电场叠加时按矢量求和。",
+    "trap": "负电荷的受力方向与电场方向相反。",
+    "example": "同一点有向右 8 牛/库和向左 3 牛/库的两个电场。合场强为向右 5 牛/库，负电荷在此受力向左。",
+    "topics": [
+      "physics.electric-field-test-charge",
+      "physics.electric-field-vector-superposition"
+    ]
+  },
+  {
+    "title": "波速、波长和频率",
+    "band": "高中",
+    "group": "声与光",
+    "rule": "波在一个周期内传播一个波长，v＝λf。波跨过静止的介质分界面时，频率不变，波长随波速改变。",
+    "trap": "波形向前传播，介质中的质点只在平衡位置附近振动。",
+    "example": "频率 4 赫的机械波从波速 8 米/秒的区域进入波速 6 米/秒的区域，波长由 2 米变为 1.5 米。",
+    "topics": [
+      "physics.mechanical-wave-speed-wavelength",
+      "physics.track-frequency-continuity-and-wavelength-changes-across-a-stationary-wave-boundary"
+    ]
+  },
+  {
+    "title": "光子与光电效应",
+    "band": "高中",
+    "group": "声与光",
+    "rule": "频率为 ν 的光子能量为 hν，h 为普朗克常量。普通单光子光电效应中，能量达到金属的逸出功才可放出电子，最大初动能等于光子能量减逸出功。",
+    "trap": "频率低于截止频率时，单靠增强光照不能使电子逸出。",
+    "example": "金属逸出功为 2 电子伏。用每个光子能量为 3 电子伏的光照射，光电子的最大初动能为 1 电子伏。",
+    "topics": [
+      "physics.photoelectric-threshold-frequency",
+      "physics.quantum-count-grid"
+    ]
+  }
+]

@@ -5987,8 +5987,8 @@
     {
       "prerequisite": "math.compare-two-variable-unit-yields-by-dividing-normalized-quantities",
       "unlocks": "english.farm-report-normalize-area-and-read-environmental-conditions",
-      "strength": "required",
-      "reason": "先能将不同基准规模换成单位量，才能准确说明英文农田记录的面积口径。"
+      "strength": "helpful",
+      "reason": "比较两块田的单产只需分别求单位面积产量，求出两者的相对倍数属于拓展。"
     },
     {
       "prerequisite": "english.gerund-subject-treat-action-as-a-topic-and-check-agreement",
@@ -9407,8 +9407,8 @@
     {
       "prerequisite": "math.compare-unit-rate-choice-by-division",
       "unlocks": "english.farm-report-normalize-area-and-read-environmental-conditions",
-      "strength": "helpful",
-      "reason": "用水量除以收获量得到每千克用水量，再给农业比较图编写含 agriculture 的英语图注。"
+      "strength": "required",
+      "reason": "用总产量除以相应面积得到每公顷产量，才能从英语农田记录中判断哪块田的单产更高。"
     },
     {
       "prerequisite": "geography.continent-ocean-distribution-relative-positions",

@@ -1,0 +1,308 @@
+[
+  {
+    "title": "经纬网与方向",
+    "band": "初中",
+    "group": "地图与地球",
+    "rule": "纬度表示一个地点在赤道以北或以南多少度，经度表示它在本初子午线以东或以西多少度。沿经线走是南北方向，沿纬线走是东西方向。",
+    "trap": "地图可以旋转，不能默认纸面上方总是北。先找指向标或经纬网。",
+    "example": "甲地在北纬 30°、东经 110°，乙地在北纬 35°、东经 110°。两地同经度，乙地纬度更靠北，位于甲地正北方。",
+    "topics": [
+      "geography.latitude-longitude-labels",
+      "geography.map-orientation-arrow",
+      "geography.globe-reference-circles-and-hemisphere-boundaries"
+    ]
+  },
+  {
+    "title": "比例尺",
+    "band": "初中",
+    "group": "地图与地球",
+    "rule": "比例尺是图上距离与相应实地距离的比，计算前先统一单位。图幅相同时，比例尺越大，通常能表示的范围越小，细节越多。",
+    "trap": "分子同为 1 时，分母越大，比例尺越小。",
+    "example": "比例尺为 1∶50 000 的地图上，两站相距 4 厘米。实地直线距离是 200 000 厘米，即 2 千米。沿公路走的路程可能更长。",
+    "topics": [
+      "geography.map-scale",
+      "geography.choose-map-layer-scale-for-task"
+    ]
+  },
+  {
+    "title": "等高线与坡度",
+    "band": "初中",
+    "group": "地图与地球",
+    "rule": "等高线连接海拔相同的地点。同一幅等高线图上，等高距相同，线越密表示相同水平距离内高差越大，坡越陡。",
+    "trap": "海拔高不一定坡陡。比较不同图幅时，还要核对比例尺与等高距。",
+    "example": "从 200 米等高线走到 300 米等高线，甲路的水平距离为 500 米，乙路为 1 千米。两路高差相同，甲路平均坡度更大。",
+    "topics": [
+      "geography.contour-slope",
+      "geography.relative-elevation-from-common-sea-level-datum",
+      "geography.contour-closed-loop-summit-depression-datum"
+    ]
+  },
+  {
+    "title": "昼夜与四季",
+    "band": "初中",
+    "group": "地图与地球",
+    "rule": "地球自西向东自转，使多数地方每天交替向阳和背阳。地轴倾斜且公转时指向近似不变，使同一地点的正午太阳高度和昼长随季节改变。",
+    "trap": "南北半球季节相反，不能用地球离太阳的远近解释四季。",
+    "example": "六月的北京比十二月白昼长，正午同一根竖杆的影子更短，说明太阳升得更高。这两点都使地面得到的太阳辐射增多。",
+    "topics": [
+      "geography.earth-rotation-longitude-local-solar-noon",
+      "geography.earth-orbit-seasons",
+      "geography.seasonal-shadow-and-daylight-comparable-observation"
+    ]
+  },
+  {
+    "title": "海陆分布与板块运动",
+    "band": "初中",
+    "group": "世界自然环境",
+    "rule": "地球表面约七成是海洋。岩石圈分成多个运动着的板块，板块交界处常发生碰撞、张裂或错动，地震和火山活动较集中。",
+    "trap": "海岸线是海陆分界，未必是板块边界。一个板块可以同时包含陆地和海底。",
+    "example": "同样临海，日本附近的地震比巴西东岸密集。把两地叠加到板块图上，日本更靠近板块交界带。",
+    "topics": [
+      "geography.global-land-water-area-from-equal-area-samples",
+      "geography.plate-boundaries-earthquake-volcano-patterns-evidence",
+      "geography.japan-island-arc-land-use-and-hazard-overlap"
+    ]
+  },
+  {
+    "title": "气温的分布",
+    "band": "初中",
+    "group": "世界自然环境",
+    "rule": "气温一般从低纬向高纬降低。纬度相近时，高处通常较冷。海水升温和降温较慢，沿海气温的年变化通常比同纬度内陆小。",
+    "trap": "比较海陆影响要尽量选海拔相近的地点，以免把高山降温算成海洋影响。",
+    "example": "同纬度两站中，甲在海边平地，乙在内陆高原。乙夏季较凉，先查两地高差，再判断海陆位置的影响。",
+    "topics": [
+      "geography.tropical-altitude-temperature",
+      "geography.climate-pattern-matched-latitude-coastal-interior",
+      "geography.world-temperature-field-latitude-and-mountain-exception"
+    ]
+  },
+  {
+    "title": "降水与地形",
+    "band": "初中",
+    "group": "世界自然环境",
+    "rule": "湿润空气被山地抬升时，随高度增加而冷却，水汽容易凝结形成降水。越过山脊后空气下沉增温，背风坡往往较干。",
+    "trap": "迎风坡多雨需要有充足的水汽。只知道坡向，还不能判断雨量。",
+    "example": "一座南北走向的山脉西侧临海，盛行湿润西风。西坡先迎接海上来风，更易形成地形雨，东坡可能出现雨影区。",
+    "topics": [
+      "geography.world-rainfall-field-equator-interior-and-rain-shadow",
+      "geography.asia-rainfall-ocean-distance-and-relief-transect"
+    ]
+  },
+  {
+    "title": "天气与气候",
+    "band": "初中",
+    "group": "世界自然环境",
+    "rule": "天气描述某地短时间内的大气状况，气候反映多年常见的天气特征及变化规律。读气候图时，先找冷暖季，再看雨季与它们是否重合。",
+    "trap": "月平均气温不能相加当作年平均气温。各月降水量相加才是全年降水量。",
+    "example": "某地多年平均七月 27 ℃、少雨，一月 9 ℃、多雨。它夏季炎热干燥、冬季温和多雨，符合地中海气候的特征。",
+    "topics": [
+      "geography.weather-climate",
+      "geography.climate-graph-months",
+      "geography.climate-type-rainfall-and-temperature-regimes"
+    ]
+  },
+  {
+    "title": "区域位置与河流",
+    "band": "初中",
+    "group": "世界区域与人口",
+    "rule": "描述区域先看纬度、相邻海陆，再看内部高低起伏。河水沿地势降低的方向汇流，山脉和高地常构成不同水系的分水岭。",
+    "trap": "河流不一定向南流。读图时用海拔和河口位置判断上下游。",
+    "example": "亚洲中部地势高，四周较低，许多大河向不同方向流出。鄂毕河向北入北冰洋，长江向东入太平洋。",
+    "topics": [
+      "geography.asia-extent-latitude-and-sides-of-continent",
+      "geography.asia-highlands-river-flow-outflow-and-inland-basins",
+      "geography.terrain-river-gradient"
+    ]
+  },
+  {
+    "title": "人口密度与聚落",
+    "band": "初中",
+    "group": "世界区域与人口",
+    "rule": "人口密度等于人口数除以面积。地势平坦、水源便利、交通发达或就业机会多的地方，往往更容易形成密集聚落。",
+    "trap": "区域平均密度不能直接说明每个地点都住着同样多的人。",
+    "example": "甲岛 20 万人、面积 1 000 平方千米，乙岛 12 万人、面积 300 平方千米。乙岛每平方千米 400 人，是甲岛的两倍。",
+    "topics": [
+      "geography.population-density-denominator",
+      "geography.population-distribution-density-pattern-and-exceptions",
+      "geography.settlement-urban-rural-land-use-multiple-indicators"
+    ]
+  },
+  {
+    "title": "区域分工与联系",
+    "band": "初中",
+    "group": "世界区域与人口",
+    "rule": "各地的资源、技术、劳动力和市场条件不同，生产环节常分布在多个地区。交通和通信把原料产地、加工地与消费地连接起来。",
+    "trap": "生产某种产品的地区，未必也是原料最丰富的地区。",
+    "example": "日本一些钢铁厂临海布局，远洋货轮可把进口铁矿石运到厂区附近，制成品也便于外运。港口能同时服务两段运输。",
+    "topics": [
+      "geography.japan-pacific-industrial-coast-import-export-links",
+      "geography.western-europe-freight-grid-and-regional-specialization",
+      "geography.international-cooperation-transport-roles-and-reliable-routes"
+    ]
+  },
+  {
+    "title": "地势三级阶梯",
+    "band": "初中",
+    "group": "中国地理",
+    "rule": "我国地势总体西高东低，大致呈三级阶梯。青藏高原为主的第一级最高，向东过渡到高原、盆地较多的第二级，再到平原、丘陵较多的第三级。",
+    "trap": "阶梯概括大范围的高低变化，局部地形仍有起伏。",
+    "example": "从青藏高原经四川盆地到长江中下游平原，剖面总体降低。河流经过阶梯交界处时落差常较大，水能较丰富。",
+    "topics": [
+      "geography.china-three-elevation-steps-profile-and-river-direction",
+      "geography.china-mountain-plain-basin-and-local-land-suitability"
+    ]
+  },
+  {
+    "title": "季风与降水",
+    "band": "初中",
+    "group": "中国地理",
+    "rule": "夏季风从太平洋和印度洋等海域输送水汽，使我国东部许多地区雨热同期。受距海远近和地形阻挡影响，年降水量大体从东南沿海向西北内陆递减。",
+    "trap": "夏季风强弱和雨带位置会变化，同一地区每年的雨季并不完全相同。",
+    "example": "沿东南沿海到西北内陆的路线，森林逐渐过渡到草原和荒漠。沿途水汽来源减弱，降水减少，是重要原因。",
+    "topics": [
+      "geography.monsoon-seasonal-rain",
+      "geography.china-precipitation-southeast-northwest-and-wetness",
+      "geography.northwest-aridity-transect-and-vegetation-sequence"
+    ]
+  },
+  {
+    "title": "长江与黄河",
+    "band": "初中",
+    "group": "中国地理",
+    "rule": "长江中下游水量较大、地势较平缓，利于航运。黄河中游流经黄土高原，泥沙大量入河，下游进入平原后流速减慢，泥沙容易沉积。",
+    "trap": "泥沙大量进入河道的河段与泥沙大量沉积的河段可能相距很远。",
+    "example": "黄河下游治理河床淤积，为什么还要关注中游坡地？中游保持水土能减少入河泥沙，减轻下游的淤积压力。",
+    "topics": [
+      "geography.yangtze-river-navigation-reaches-and-floodplain-tradeoffs",
+      "geography.yellow-river-sediment-source-transfer-and-lower-course",
+      "geography.loess-slope-gully-restoration-by-runoff-evidence"
+    ]
+  },
+  {
+    "title": "四大地理区域",
+    "band": "初中",
+    "group": "中国地理",
+    "rule": "我国四大地理区域的划分综合考虑地形、气候等差异。东部南北方以秦岭—淮河一线为重要分界，西北地区突出干旱，青藏地区突出高寒。",
+    "trap": "区域界线两侧的自然环境往往逐渐过渡，不能只凭一种作物确定区域。",
+    "example": "西北绿洲与青藏高原河谷都能种庄稼。绿洲主要借助灌溉弥补缺水，河谷则因海拔相对低，热量条件较好。",
+    "topics": [
+      "geography.qinling-huaihe-multiple-indicators-and-transition",
+      "geography.china-four-regions-boundary-evidence-and-scale",
+      "geography.tibetan-river-valley-farming-and-local-climate"
+    ]
+  },
+  {
+    "title": "农业因地制宜",
+    "band": "初中",
+    "group": "中国地理",
+    "rule": "作物生长受热量、水分和土壤等条件限制。平原便于耕作，坡地要考虑水土流失。我国东部农区大致呈现南方水田多、北方旱地多的格局。",
+    "trap": "雨水充足也不等于处处适合开水田，还要看坡度、土壤和排灌条件。",
+    "example": "南方同一村里，河谷平地种水稻，附近坡地种茶。两处气候相近，平地便于蓄水，坡地排水较快。",
+    "topics": [
+      "geography.china-farming-distribution-crop-season-and-local-conditions",
+      "geography.northern-china-dryland-season-and-irrigation-balance",
+      "geography.southern-china-water-heat-rice-and-topographic-farming"
+    ]
+  },
+  {
+    "title": "水资源供需",
+    "band": "初中",
+    "group": "中国地理",
+    "rule": "衡量缺水要对照同一地点和时段的可用水量与用水需求。水库能调节水量的季节变化，跨流域调水能缓解地区差异，节水可减少需求。",
+    "trap": "全年总量够用，枯水期仍可能短缺。调水还要考虑水源区的生态需要。",
+    "example": "某灌区春季需水 90 万立方米，当季可供 70 万立方米。缺口为 20 万立方米，夏季多出的水要先储存才能供来年春用。",
+    "topics": [
+      "geography.renewable-stock-vs-flow",
+      "geography.china-water-resources-total-seasonal-and-per-person-balance",
+      "geography.tarim-mountain-water-oases-and-downstream-balance"
+    ]
+  },
+  {
+    "title": "交通与产业布局",
+    "band": "初中",
+    "group": "中国地理",
+    "rule": "交通线路连接产地与市场。选择运输方式要兼顾货量、运距、时效、费用和换装条件。产业集聚还取决于企业之间能否共享配套服务。",
+    "trap": "地图上的直线距离短，实际运输未必快。换装和等候也占时间。",
+    "example": "沿江两厂之间长期运送大批矿石，两端都有可用码头且交期宽松，水运值得优先比较。急需的小件配件可另选更快的路线。",
+    "topics": [
+      "geography.china-industry-clusters-and-linked-production-sites",
+      "geography.china-transport-network-passenger-freight-cost-and-connection",
+      "geography.china-high-speed-rail-door-to-door-accessibility"
+    ]
+  },
+  {
+    "title": "热力环流",
+    "band": "高中",
+    "group": "自然地理过程",
+    "rule": "地面受热不均引起空气上升或下沉，在同一高度形成气压差，空气发生水平运动。近地面和高空的气流相互衔接，构成热力环流。",
+    "trap": "比较气压要选同一高度。海陆风的实际风向还会受大范围天气系统影响。",
+    "example": "晴天白天陆地比海面升温快，陆地上空气上升，近地面形成相对低压。在背景风较弱时，近地面风从海洋吹向陆地。",
+    "topics": [
+      "geography.shortwave-longwave-and-surface-heating",
+      "geography.thermal-circulation-same-height-pressure-and-sea-breeze",
+      "geography.surface-and-upper-air-wind-from-isobars"
+    ]
+  },
+  {
+    "title": "水循环与水量平衡",
+    "band": "高中",
+    "group": "自然地理过程",
+    "rule": "水通过蒸发、蒸腾、水汽输送、降水、下渗和径流等环节迁移。一定时段内，区域储水量的变化等于总输入量减去总输出量。",
+    "trap": "储水量与储水量的变化不同。只有收支差，无法推算期末总储量。",
+    "example": "某流域一年降水 900 毫米，蒸散 550 毫米，流出径流折合 300 毫米。忽略其他交换，年末储水量比年初增加 50 毫米。",
+    "topics": [
+      "geography.water-cycle-boundary-branches-and-budget",
+      "geography.river-groundwater-exchange-head-gradient-and-reversal",
+      "geography.river-recharge-rain-snow-glacier-and-baseflow-signals"
+    ]
+  },
+  {
+    "title": "潮汐",
+    "band": "高中",
+    "group": "自然地理过程",
+    "rule": "潮汐是海水在月球和太阳引潮力作用下发生的周期性涨落。朔、望附近两者作用叠加，通常潮差较大。上弦、下弦附近通常潮差较小。",
+    "trap": "大潮指潮差较大。海湾形状、水深等会影响当地潮差和大潮出现的时间。",
+    "example": "同一站同一基准下，甲次高潮 5.0 米、低潮 2.0 米，乙次高潮 4.6 米、低潮 1.0 米。乙次潮差 3.6 米，反而比甲次大 0.6 米。",
+    "topics": [
+      "geography.waves-tides-currents-and-harbour-time-windows",
+      "geography.astronomical-tide-range-and-local-prediction"
+    ]
+  },
+  {
+    "title": "河流侵蚀与堆积",
+    "band": "高中",
+    "group": "自然地理过程",
+    "rule": "河流一边侵蚀河床和河岸，一边搬运泥沙。流速减小、搬运能力下降时，部分泥沙沉积。平原弯曲河段常见凹岸侵蚀、凸岸堆积。",
+    "trap": "河面弯曲不能单独证明哪一岸正在侵蚀，还应查看流速和岸线变化。",
+    "example": "同一水位下比较两期河道图，弯道外侧岸线后退，内侧沙洲扩大。前者支持凹岸受到侵蚀，后者支持凸岸发生堆积。",
+    "topics": [
+      "geography.fluvial-landform-identification-from-process-evidence",
+      "geography.river-profile-incision-lateral-erosion-and-floodplain"
+    ]
+  },
+  {
+    "title": "城镇化",
+    "band": "高中",
+    "group": "人地关系",
+    "rule": "城镇化表现为人口向城镇集中、城镇空间和生活方式发生变化。常用常住人口中城镇人口所占的比例衡量城镇化水平。",
+    "trap": "城镇人口增加，城镇化率未必上升，分母也可能增加。",
+    "example": "同一统计范围内，城镇人口从 30 万增至 36 万，总人口从 50 万增至 60 万。两期城镇化率都是 60%。",
+    "topics": [
+      "geography.urbanization-rate-decomposition-and-boundary",
+      "geography.urbanization-trajectories-spatial-shifts-and-impacts"
+    ]
+  },
+  {
+    "title": "自然灾害风险",
+    "band": "高中",
+    "group": "人地关系",
+    "rule": "灾害风险受致灾事件的强度和频率、暴露的人口与资产、承受损害的难易程度等共同影响。减灾既可降低暴露，也可提高应对能力。",
+    "trap": "一次灾害损失较大，不能单独证明当地自然现象更强或更频繁。",
+    "example": "两地洪水深度接近，甲地低洼区房屋多，乙地主要是空地。甲地潜在财产损失较大，首先应检查两地暴露在洪水中的资产差异。",
+    "topics": [
+      "geography.disaster-mitigation-hazard-exposure-and-redundancy",
+      "geography.flood-mapping-multi-date-observation-and-error-checks",
+      "geography.earthquake-magnitude-intensity-and-site-evidence"
+    ]
+  }
+]

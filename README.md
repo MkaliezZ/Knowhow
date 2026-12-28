@@ -6,6 +6,8 @@
 >
 > 网页选练　[含离线录音](https://github.com/MkaliezZ/Knowhow/releases/download/R744/Knowhow-R744-handoff-offline.zip) · [在线录音](https://github.com/MkaliezZ/Knowhow/releases/download/R744/Knowhow-R744-handoff.zip)　｜　分年级题包　[含离线录音](https://github.com/MkaliezZ/Knowhow/releases/download/R744/Knowhow-R744-grades-1-9-offline.zip) · [在线录音](https://github.com/MkaliezZ/Knowhow/releases/download/R744/Knowhow-R744-grades-1-9.zip)　｜　[SHA-256 校验值](https://github.com/MkaliezZ/Knowhow/releases/download/R744/SHA256SUMS.txt)
 
+> **R810 精简版**　[下载九科知识提要](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R810/Knowhow-R810.zip) · [统计与核验](handoff/R810/README.md)
+
 Knowhow 把中小学知识点、教材页码和诊断题连成一张图。教师可以按年级和册次选题，用基础题检查理解，再用迁移题观察学生能否把方法用到新情境。
 
 ## 本地运行
@@ -19,7 +21,16 @@ cargo run --release --locked -- serve knowhow.sqlite 8799
 
 打开 [本地学习页](http://127.0.0.1:8799/)。诊断记录保存在本机的 `knowhow.sqlite`。详见[运行与接口参考](docs/usage.md)。
 
-## 当前进度 · R809（开发版）
+## 当前进度 · R810（开发版）
+
+**R810 九科知识提要**　[下载九科知识提要](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R810/Knowhow-R810.zip) · [使用说明](handoff/R810/README.md) · [练习入口](handoff/R810/practice.csv) · [跨科复核](handoff/R810/cross-review.csv)
+
+解压打开 `index.html`。先看一句规律，点开看例子和易错点。搜索“平均速度”，试着解释中途停留的 10 秒该算在哪里。切换到英语，比较一般过去时和现在完成时。
+
+本版精选 **215 条提要**，覆盖数学、英语、科学、物理、化学、生物、地理、信息科技和技术与工程。本地应用点“全部资料”可查教材、题目和完整图谱。[数英逐年级核对](handoff/R810/grades.csv)和[全库关联检查](handoff/R810/relations.csv)单独列出。
+
+<details>
+<summary>原题库统计及 R809 以前的更新记录（按学习条目计数）</summary>
 
 九科图谱收录 **27,434 个知识点**、**157,048 道诊断题**和 **57,670 条关联**，涵盖语文、数学、英语、物理、化学、生物、历史、地理和道德与法治。高中思想政治另有 154 个知识点、582 道诊断题。
 
@@ -691,7 +702,14 @@ R686 为高中生物学 20 条、地理 15 条和地理图册 25 条记录新增
 
 九科平台目录（版本 493379552）中，**1,050 条记录均至少有一组原页练习**。这项统计按目录记录计数，整册逐页核对和课堂验收仍在进行。[R686 九科教材出处表](handoff/R686/README.md)当时列出六下英语 20 处和高中生物 1 处。生物 V133 已在 [R761](handoff/R761/README.md)按印刷第 82 页配题。[21 处优先清单](handoff/R754/priority.csv)包含同一批英语 20 处和六年级数学网页拓展 1 处。
 
+</details>
+
 ## 开发与交接
+
+- [R810 九科提要与关联复核](handoff/R810/README.md) · [概念源文件](content/essentials/) · [数英复核](handoff/R810/grades.csv)
+
+<details>
+<summary>过往交接包与下载</summary>
 
 - [R809 交接说明](handoff/R809/README.md) · [地理选修与科学学生版](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R809/Knowhow-R809-student.zip) · [含教师解析](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R809/Knowhow-R809-handoff.zip) · [七册书影](handoff/R809/scans.csv)
 - [R808 交接说明](handoff/R808/README.md) · [四科学生版](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R808/Knowhow-R808-student.zip) · [含教师解析](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R808/Knowhow-R808-handoff.zip) · [原件清单](handoff/R808/books.csv)
@@ -779,6 +797,9 @@ R686 为高中生物学 20 条、地理 15 条和地理图册 25 条记录新增
 - [交接说明](handoff/R726/README.md) · [下载教学包](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R726/Knowhow-R726-handoff.zip) · [下载总索引](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R726/Knowhow-R726-index.zip) · [核验脚本](handoff/R726/verify.py) · [数学选练](handoff/R726/math.md) · [英语选练](handoff/R726/english.md) · [课堂题](handoff/R726/lessons.json) · [数学分学段教学建议](content/practice/math-stage-notes.json) · [跨版选练题目与出处](content/practice/grade-six-edition-practice.json) · [R713 数英关联练习](handoff/R713/lessons.json)
 - [一至九年级数学与英语选练索引 ZIP](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R723/Knowhow-R723-grade-routes.zip) · [高中数学与英语选练索引 ZIP](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R723/Knowhow-R723-senior-routes.zip) · [生成脚本](tests/grade_nine_routes.py)
 - [R688 数学与英语课标题证核对](handoff/R688/README.md) · [R687 一至九年级同年级教材选练](handoff/R687/README.md) · [R686 高中生物学与地理](handoff/R686/README.md) · [R685 高中物理与化学](handoff/R685/README.md) · [R684 原图预核](handoff/R684/README.md) · [下载预核 ZIP](handoff/R684/Knowhow-R684-handoff.zip) · [逐册清单](handoff/R684/review.json)
+
+</details>
+
 - [知识点与题目](content/subjects/) · [教材索引](content/textbooks/) · [课标与覆盖记录](content/standards/STATUS.md) · [历次更新](https://github.com/MkaliezZ/Knowhow/blob/212265dec123b6372db0630a0e755917a7ce8a50/README.md)
 - 提交内容时请注明来源、适用年级和题号，并运行 `cargo test --release --locked`。
 

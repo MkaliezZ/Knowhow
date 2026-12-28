@@ -6,18 +6,21 @@
   <title>Jenny 学习库</title>
   <link rel="stylesheet" href="/style.css">
   <script src="/app.js" defer></script>
+  <script src="/essentials.js" defer></script>
 </head>
 <body>
   <header class="masthead">
     <div class="brand"><span>Jenny</span> 学习库</div>
     <nav aria-label="学习库导航">
-      <button data-view="library" aria-current="page">知识图谱</button>
+      <button data-view="essentials">知识提要</button>
+      <button data-view="library" aria-current="page">全部资料</button>
       <button data-view="practice">诊断练习</button>
       <button data-view="history">学习档案</button>
     </nav>
   </header>
   <main>
     <p id="notice" role="status" hidden></p>
+    <section id="essentials" hidden aria-label="知识提要"></section>
     <section id="library">
       <div class="heading">
         <h1>找一个想学的知识点</h1>

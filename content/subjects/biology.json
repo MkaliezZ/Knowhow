@@ -86648,8 +86648,8 @@
     {
       "prerequisite": "science.control-variables",
       "unlocks": "biology.biomolecule-indicator-detection-with-controls",
-      "strength": "required",
-      "reason": "显色证据要求样品间的检验条件可比。"
+      "strength": "helpful",
+      "reason": "题目给出对照记录，辨认记录能支持的结论与自行设计单变量比较是两项任务。"
     },
     {
       "prerequisite": "biology.cell-carbon-skeleton-composition-and-structure",
@@ -88310,8 +88310,8 @@
     {
       "prerequisite": "math.system-mix-by-conserving-component-and-total-mass",
       "unlocks": "biology.regulation-salt-water-separate-inventory-and-concentration",
-      "strength": "required",
-      "reason": "按物质的独立收支定义浓度分母。"
+      "strength": "helpful",
+      "reason": "直接用盐量除以液体体积即可比较浓度，遇到多份溶液混合再用守恒方程。"
     },
     {
       "prerequisite": "biology.taxonomic-rank-nested-and-species",
@@ -88514,8 +88514,8 @@
     {
       "prerequisite": "math.two-time-series-common-axes-comparison",
       "unlocks": "biology.ecology-consumer-resource-lag-and-alternative-drivers",
-      "strength": "required",
-      "reason": "先统一不同时间序列的比较轴。"
+      "strength": "helpful",
+      "reason": "从给出的月份就能计算峰值时差。把曲线画到同一时间轴上更方便观察。"
     },
     {
       "prerequisite": "biology.ecology-quadrat-random-placement-boundary-and-strata",

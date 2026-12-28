@@ -6,6 +6,8 @@
 >
 > Workbook · [Offline audio](https://github.com/MkaliezZ/Knowhow/releases/download/R744/Knowhow-R744-handoff-offline.zip) · [Online audio](https://github.com/MkaliezZ/Knowhow/releases/download/R744/Knowhow-R744-handoff.zip)　|　Grade worksheets · [Offline audio](https://github.com/MkaliezZ/Knowhow/releases/download/R744/Knowhow-R744-grades-1-9-offline.zip) · [Online audio](https://github.com/MkaliezZ/Knowhow/releases/download/R744/Knowhow-R744-grades-1-9.zip)　|　[SHA-256 checksums](https://github.com/MkaliezZ/Knowhow/releases/download/R744/SHA256SUMS.txt)
 
+> **R810 concise edition** · [Download the nine-subject guide](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R810/Knowhow-R810.zip) · [Scope and checks](handoff/R810/README.md)
+
 Knowhow links K–12 topics to textbook references and diagnostic questions. Teachers can choose a grade and volume, check basic understanding, then use transfer questions to see how learners apply an idea in a new setting.
 
 ## Run locally
@@ -19,7 +21,16 @@ cargo run --release --locked -- serve knowhow.sqlite 8799
 
 Open the [local learning interface](http://127.0.0.1:8799/). Sessions are stored locally in `knowhow.sqlite`. See the [API and setup guide in Chinese](docs/usage.md).
 
-## Current status · R809 (development)
+## Current status · R810 (development)
+
+**R810 Core concepts** · [Download the nine-subject guide](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R810/Knowhow-R810.zip) · [Guide](handoff/R810/README.md) · [Practice links](handoff/R810/practice.csv) · [Cross-subject review](handoff/R810/cross-review.csv)
+
+Unzip and open `index.html`. Each entry starts with a rule. Expand it for an example and a common misconception. Search for `平均速度` and decide whether a ten-second stop counts toward travel time. In English, compare the simple past with the present perfect.
+
+The Chinese-language guide covers **215 selected concepts** in mathematics, English, science, physics, chemistry, biology, geography, information technology and engineering. Choose “全部资料” in the local app for textbooks, questions and the full graph. See the [grade checks for math and English](handoff/R810/grades.csv) and [graph audit](handoff/R810/relations.csv).
+
+<details>
+<summary>Question bank totals and updates through R809 (topics count catalog entries)</summary>
 
 The core graph contains **27,434 topics**, **157,048 diagnostic questions** and **57,670 links** across Chinese, mathematics, English, physics, chemistry, biology, history, geography and civics. The senior politics supplement adds 154 topics and 582 diagnostic questions.
 
@@ -691,7 +702,14 @@ R686 added **60 topics and 120 questions** for 20 senior biology textbooks, 15 g
 
 **All 1,050 core catalog records** in snapshot 493379552 have at least one page-linked exercise pair. Full-book reviews and classroom validation are still in progress. The [R686 review](handoff/R686/README.md) listed 20 English entries and one biology entry. [R761](handoff/R761/README.md) later added exercises for biology V133 on printed page 82. The [21-item priority list](handoff/R754/priority.csv) covers the same 20 English entries and a Grade 6 math web lesson.
 
+</details>
+
 ## Development and handoff
+
+- [R810 guide and link review](handoff/R810/README.md) · [Concept data](content/essentials/) · [Math and English checks](handoff/R810/grades.csv)
+
+<details>
+<summary>Previous handoffs and downloads</summary>
 
 - [R809 handoff](handoff/R809/README.md) · [Student edition](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R809/Knowhow-R809-student.zip) · [Full pack with teacher notes](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R809/Knowhow-R809-handoff.zip) · [Scan register](handoff/R809/scans.csv)
 - [R808 handoff](handoff/R808/README.md) · [Student edition for the four subjects](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R808/Knowhow-R808-student.zip) · [Full pack with teacher notes](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R808/Knowhow-R808-handoff.zip) · [Source files](handoff/R808/books.csv)
@@ -779,6 +797,9 @@ R686 added **60 topics and 120 questions** for 20 senior biology textbooks, 15 g
 - [Handoff notes](handoff/R726/README.md) · [Offline workbook](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R726/Knowhow-R726-handoff.zip) · [Textbook index](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R726/Knowhow-R726-index.zip) · [Verification script](handoff/R726/verify.py) · [Math selections](handoff/R726/math.md) · [English selections](handoff/R726/english.md) · [Classroom tasks](handoff/R726/lessons.json) · [Math teaching notes](content/practice/math-stage-notes.json) · [Exercises and sources](content/practice/grade-six-edition-practice.json) · [R713 math and English activities](handoff/R713/lessons.json)
 - [Grades 1–9 math and English practice index ZIP](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R723/Knowhow-R723-grade-routes.zip) · [Senior math and English practice index ZIP](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R723/Knowhow-R723-senior-routes.zip) · [Export script](tests/grade_nine_routes.py)
 - [R688 math and English standards review](handoff/R688/README.md) · [R687 Grades 1–9 textbook practice](handoff/R687/README.md) · [R686 senior biology and geography](handoff/R686/README.md) · [R685 senior physics and chemistry](handoff/R685/README.md) · [R684 page review](handoff/R684/README.md) · [Download review ZIP](handoff/R684/Knowhow-R684-handoff.zip) · [Book list](handoff/R684/review.json)
+
+</details>
+
 - [Topics and questions](content/subjects/) · [Textbooks](content/textbooks/) · [Standards and coverage](content/standards/STATUS.md) · [Update history](https://github.com/MkaliezZ/Knowhow/blob/212265dec123b6372db0630a0e755917a7ce8a50/README.en.md)
 - Include sources, intended grades and question IDs with contributions. Run `cargo test --release --locked`.
 
