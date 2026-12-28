@@ -1230,12 +1230,19 @@ async fn detail(State(app): State<App>, Path(id): Path<String>) -> Api {
         "物理" => "physics_pages",
         "化学" => "chemistry_pages",
         "地理" => "geography_pages",
+        "生物" => "biology_pages",
         "科学" => "primary_pages",
         _ => return Ok(Json(data)),
     };
     let pages = crate::book_pages::readings(topic);
     if !pages.is_empty() {
         data[field] = json!(pages);
+    }
+    if matches!(topic.subject.as_str(), "物理" | "科学") {
+        let passages = crate::book_pages::passages(topic);
+        if !passages.is_empty() {
+            data["reading_pages"] = json!(passages);
+        }
     }
     Ok(Json(data))
 }

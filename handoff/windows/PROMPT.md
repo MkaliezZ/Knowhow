@@ -1,6 +1,8 @@
 # 复制给 Windows Codex
 
-> 当前主分支先读 [R797 七科原件与书页对读](../R797/README.md)。运行 `python -B handoff/R797/verify.py`、`python -B handoff/R797/build.py` 和 `python -B -m unittest discover -s tests -p "test_r797_*.py"`。原登记和另册分别核查，V020 保留用书年级范围，V065 原站栏不出题。
+> 当前主分支先读 [R798 生物原页与物理、科学补读](../R798/README.md)。运行 `python -B handoff/R798/verify.py`、`python -B handoff/R798/build.py` 和 `python -B -m unittest discover -s tests -p "test_r798_*.py"`。按交接说明复查四题登记、三张无页码导问、教材图片差异、只读入口和重启后的作答。
+
+> 七科对读请读 [R797 七科原件与书页对读](../R797/README.md)。运行 `python -B handoff/R797/verify.py`、`python -B handoff/R797/build.py` 和 `python -B -m unittest discover -s tests -p "test_r797_*.py"`。原登记和另册分别核查，V020 保留用书年级范围，V065 原站栏不出题。
 
 > 地理按页选练请读 [R796 六至八年级地理原页选练](../R796/README.md)。运行 `python -B handoff/R796/verify.py`、`python -B handoff/R796/build.py`、`node tests/check_r796_ui.js` 和 `python -B tests/check_r796_sessions.py target/release/jenny-knowledge.exe`。按用书年级检查 1,654 处配题登记、两张附图及重启续答。高中网页仍按原文定位。
 

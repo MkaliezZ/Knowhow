@@ -1,0 +1,194 @@
+{
+  "water": {
+    "id": "V044",
+    "reference": "https://slj.yantai.gov.cn/col/col1295/art/2026/art_4164464194e844c2a20e06e8e2d01a73.html#content",
+    "counts_as_original_page": false,
+    "printed": null,
+    "pdf": null,
+    "source": {
+      "file": "water/yantai.html",
+      "url": "https://slj.yantai.gov.cn/col/col1295/art/2026/art_4164464194e844c2a20e06e8e2d01a73.html",
+      "sha256": "8fb6a1bd1341a674555a2d9bcf64151dae9fd9831b3384c0fc1a879eb3afd47d",
+      "title": "2025年《中国水资源公报》发布",
+      "date": "2026-06-30 16:35",
+      "printed": null,
+      "pdf": null,
+      "locator": "水利信息 #content。文末标明来源为“中国水利”，ContentSource 和 Author 元字段留空。“打印本页”调用浏览器打印。",
+      "from_text": "近日，水利部发布了",
+      "end": "（按可比价计算）。",
+      "chars": 757,
+      "body_sha256": "edf6584697d80066bd323faf6dbcb41c43b12f4963716b847cadc20960681489"
+    },
+    "original": {
+      "file": "water/agency.html",
+      "url": "https://www.chinawater.com.cn/yw/202606/t20260630_1072656.html",
+      "sha256": "c31637c77251a7c89db603260450b7e77b10d5ca0f42b950312c367b91d0cf0e",
+      "title": "2025年《中国水资源公报》发布",
+      "date": "2026-06-30",
+      "printed": null,
+      "pdf": null,
+      "locator": "中国水利网站要闻，署名中国水利网站，邓婉颖列为责任编辑。",
+      "from_text": "近日，水利部发布了",
+      "end": "（按可比价计算）。",
+      "chars": 757,
+      "body_sha256": "edf6584697d80066bd323faf6dbcb41c43b12f4963716b847cadc20960681489"
+    },
+    "comparison": {
+      "file": "water/bjnews.html",
+      "url": "https://m.bjnews.com.cn/detail/1782872037129241.html",
+      "sha256": "f04358b43cd700b7cafeeee31c3f670b831e2b6dcba8c32aae7ca360acf07fea",
+      "title": "地表水源占供水总量8成以上，2025年《中国水资源公报》发布",
+      "date": "2026-07-01 10:18",
+      "printed": null,
+      "pdf": null,
+      "locator": "新京报政厅，记者陈璐、编辑张树婧。另拟标题，改写导语并略去一处工业用水分项。",
+      "from_text": "新京报讯（记者陈璐）7月1日",
+      "end": "（按可比价计算）。",
+      "chars": 753,
+      "body_sha256": "4e93d971ec3a9a18e3af6a97c938e0037bc7a9659d4fdd67a44804fe16257470"
+    },
+    "method": "UTF-8 解码、去 HTML 标签、还原 HTML 实体、去空白，再按起止短语含两端截取。烟台与中国水利网站同文比对不计电头、责任编辑和来源行。新京报对照段保留新闻电头。",
+    "same_body": true,
+    "previous": "handoff/R770/bulletins.json",
+    "difference": "中国水利网站本次 HTML 文件摘要与 R770 不同，可见正文摘要相同。烟台市水利局文末明确标注来源为中国水利。新京报正文中未列 453.8 亿立方米冷却用水分项，不能将相同数据视作同版。",
+    "shared_tail": {
+      "chars": 361,
+      "sha256": "3067c6483f24696f13b7bfde97a7e6c1af38a7359f193eab95c2cc995b1dc0d0",
+      "start": "与2024年相比，用水总量增加",
+      "end": "（按可比价计算）。"
+    },
+    "limit": "未核实正式报纸版面或同稿纸本页码。年度公报的页码只属于公报。"
+  },
+  "environment": {
+    "registered": [
+      {
+        "id": "V048",
+        "topic": "geography.china-surface-water-monitoring-groups-denominators-and-sites",
+        "url": "https://www.mee.gov.cn/ywdt/xwfb/202601/t20260128_1142768.shtml",
+        "file": "mee/w.html",
+        "sha256": "42865f30a33153befd04f13e83527d5045310a56458ac00968534b67684b2d77",
+        "printed": null,
+        "pdf": null,
+        "print_html_line": 316,
+        "images": 8,
+        "counts_as_original_page": false,
+        "reason": "原稿打印调用浏览器，不含固定版附件。图表以八幅 JPEG 嵌入，水质栏目和一周要闻第9项都直达原网页。"
+      },
+      {
+        "id": "V049",
+        "topic": "geography.china-heavy-air-pollution-metrics-regional-and-temporal-comparison",
+        "url": "https://www.mee.gov.cn/ywdt/xwfb/202601/t20260128_1142804.shtml",
+        "file": "mee/a.html",
+        "sha256": "ebb1234a62bbaa5dcb8a3b47b99839c13f41d8965bab5793abf21f2241237bb2",
+        "printed": null,
+        "pdf": null,
+        "print_html_line": 316,
+        "images": 2,
+        "counts_as_original_page": false,
+        "reason": "原稿打印调用浏览器，不含固定版附件。两张 PNG 为发布会照片。第二节另链当日空气专题稿与地表水通报，均为网页。发布会答问实录另刊。"
+      }
+    ],
+    "comparisons": [
+      {
+        "url": "https://www.mee.gov.cn/ywdt/hjywnews/202602/t20260201_1143377.shtml",
+        "file": "mee/week.html",
+        "sha256": "2312c19440177f4e658cfd2bca1ea4c1dd2933dad0d8fa74631902d8f9be1f0f",
+        "relevant": [
+          "https://www.mee.gov.cn/ywdt/xwfb/202601/t20260128_1142768.shtml",
+          "https://www.mee.gov.cn/ywdt/xwfb/202601/t20260128_1142783.shtml",
+          "https://www.mee.gov.cn/ywdt/xwfb/202601/t20260128_1142799.shtml",
+          "https://www.mee.gov.cn/ywdt/xwfb/202601/t20260128_1142804.shtml",
+          "https://www.mee.gov.cn/ywdt/xwfb/202601/t20260130_1143357.shtml"
+        ],
+        "locator": "生态环境部一周要闻，2026 年 2 月 1 日。第5项分别指向通报和答问实录，HTML 第341和343行。第8和9项分列空气专题稿和地表水通报，HTML 第350和352行。",
+        "printed": null,
+        "pdf": null,
+        "counts_as_original_page": false
+      },
+      {
+        "url": "https://www.mee.gov.cn/hjzl/shj/qgdbszlzk/",
+        "file": "mee/water_index.html",
+        "sha256": "4a55ca837902965df59d26924c382a3454111e387400518556d7681843c7d44d",
+        "relevant": [
+          "https://www.mee.gov.cn/ywdt/xwfb/202601/t20260128_1142768.shtml"
+        ],
+        "locator": "生态环境部全国地表水质量状况栏目，2026年1月28日条直接指向 V048，同页未列分页附件。",
+        "printed": null,
+        "pdf": null,
+        "counts_as_original_page": false
+      },
+      {
+        "url": "https://www.mee.gov.cn/ywdt/xwfb/202601/t20260128_1142783.shtml",
+        "file": "mee/air.html",
+        "sha256": "ffa809141f5cd76710caf0f0b14abfce8dc337e98d9593ae07b5b191a4446fbb",
+        "relevant": [],
+        "locator": "V049 第2节另链的空气专题稿，与 V049 的会议通报题名和篇幅不同。",
+        "printed": null,
+        "pdf": null,
+        "counts_as_original_page": false
+      },
+      {
+        "url": "https://www.mee.gov.cn/ywdt/xwfb/202601/t20260130_1143357.shtml",
+        "file": "mee/conference.html",
+        "sha256": "41975110073da173f2d14846f121eb5e4ba17ffe4948ade5ee5cb97143b89803",
+        "relevant": [],
+        "locator": "1月30日答问实录，同周要闻第5项另列。不能替代1月28日通报。",
+        "printed": null,
+        "pdf": null,
+        "counts_as_original_page": false
+      },
+      {
+        "url": "https://paper.people.com.cn/rmrbhwb/pc/attachement/202602/03/9afa2583-3bda-4b9e-b309-c3526b7ed5b3.pdf",
+        "file": "mee/other.pdf",
+        "sha256": "20e0c77ae7f8b9feac40d65a3f7b3acf83cea150afa18bd3ee6f99f2b1523d9d",
+        "locator": "仅排除。2026年2月3日《人民日报海外版》08版记者刘发为另稿。缺原稿季度208湖库及京津冀重污染天数下降0.7个百分点，不能作为任一原文的页码。",
+        "printed": 8,
+        "pdf": 1,
+        "counts_as_original_page": false
+      }
+    ]
+  },
+  "museum": {
+    "id": "V146",
+    "sources": [
+      {
+        "file": "v146/wlt.html",
+        "url": "https://wlt.hlj.gov.cn/wlt/c114165/202412/c00_31793121.shtml",
+        "date": "2024-12-16",
+        "title": "重启！侵华日军第七三一部队本部大楼面向公众开放",
+        "credit": "黑龙江省文化和旅游厅。来源及撰稿人均标龙视新闻联播。",
+        "sha256": "5f232bec4360bc687b7bb7de238a7ea76412741eecae573863c9a55ff42affcf",
+        "printed": null,
+        "pdf": null,
+        "announced": false
+      },
+      {
+        "file": "v146/bjd.html",
+        "url": "https://xinwen.bjd.com.cn/content/s675abec4e4b000299bad4b93.html",
+        "date": "2024-12-12",
+        "title": "重启！侵华日军第七三一部队本部大楼将面向公众开放",
+        "credit": "北京日报客户端转央视新闻客户端，作者任秋宇、张耿生。",
+        "sha256": "e56290eeab0c2b3962dc6838317e881d603d2e2b3337c08fb05e2a63283b0d74",
+        "printed": null,
+        "pdf": null,
+        "announced": true
+      },
+      {
+        "file": "v146/nea.html",
+        "url": "https://m.thepaper.cn/newsDetail_forward_29638799",
+        "date": "2024-12-13",
+        "title": "重启！侵华日军第七三一部队本部大楼面向公众开放",
+        "credit": "澎湃号·政务，美丽讷河。",
+        "sha256": "742b7d6f110c723c4e6999c4bac030773f923114d56aafe68669be70b365a9aa",
+        "printed": null,
+        "pdf": null,
+        "announced": true
+      }
+    ],
+    "locator": "第1项名单墙恢复展出。取首个以“本次还原”起、以“以纪念没有查找到的受害者。”止的段落，移除 HTML 标签、解码 HTML 实体、去空白，保留数字和标点，按 UTF-8 计算摘要。",
+    "characters": 328,
+    "paragraph_sha256": "4ccc97fac6406b47a4e802797a7d84cd638045e78fcf40ac90095d658c4281f4",
+    "counts_as_original_page": false,
+    "boundary": "三文仅确认这一段相同。12日、13日稿的导语写“将于”，省厅转载写“于”，不能认定为同版全文。三处刊载均未标印刷版页，不增加独立档案数。"
+  }
+}

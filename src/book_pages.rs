@@ -92,6 +92,10 @@ pub(crate) fn lookup(topic: &Topic, entry: &Edition) -> Option<&'static Page> {
         serde_json::from_str(include_str!("../content/textbooks/geography-pages.json"))
             .expect("读取初中地理原页索引失败")
     });
+    static BIOLOGY: LazyLock<Index> = LazyLock::new(|| {
+        serde_json::from_str(include_str!("../content/textbooks/biology-pages.json"))
+            .expect("读取初中生物学原页索引失败")
+    });
     let reference = entry.reference.as_deref()?;
     let grade = entry.grade.unwrap_or(topic.grade);
     match (topic.subject.as_str(), grade) {
@@ -103,6 +107,7 @@ pub(crate) fn lookup(topic: &Topic, entry: &Edition) -> Option<&'static Page> {
         ("化学", 8 | 9) => CHEMISTRY.get(reference),
         // Includes the shared curriculum and grade 6 of the five-four system.
         ("地理", 6..=8) => GEOGRAPHY.get(reference),
+        ("生物", 6..=8) => BIOLOGY.get(reference),
         ("科学", 1..=9) if SHARED.get(&topic.id)?.contains(reference) => {
             CORE.science.get(reference)
         }
@@ -116,5 +121,40 @@ pub(crate) fn readings(topic: &Topic) -> BTreeMap<usize, &'static Page> {
         .iter()
         .enumerate()
         .filter_map(|(index, entry)| Some((index, lookup(topic, entry)?)))
+        .collect()
+}
+
+// A publisher's landing page can represent several chapters. These links are
+// for reading only. They must never grant an edition a practice session.
+#[derive(Deserialize, Serialize)]
+pub(crate) struct Passage {
+    #[serde(skip_serializing)]
+    previous: Edition,
+    scope: String,
+    #[serde(flatten)]
+    page: Page,
+    supplements: Vec<Page>,
+}
+
+pub(crate) fn passages(topic: &Topic) -> BTreeMap<usize, &'static Passage> {
+    static BOOKS: LazyLock<BTreeMap<String, BTreeMap<usize, Passage>>> = LazyLock::new(|| {
+        serde_json::from_str(include_str!("../content/textbooks/reading-pages.json"))
+            .expect("读取物理和科学只读书页失败")
+    });
+    let Some(book) = BOOKS.get(&topic.id) else {
+        return BTreeMap::new();
+    };
+    book.iter()
+        .filter_map(|(&i, row)| {
+            let entry = topic.editions.get(i)?;
+            let original = &row.previous;
+            (entry.diagnostic_questions.is_empty()
+                && entry.reference == original.reference
+                && entry.location == original.location
+                && entry.name == original.name
+                && entry.volume == original.volume
+                && entry.grade == original.grade)
+                .then_some((i, row))
+        })
         .collect()
 }

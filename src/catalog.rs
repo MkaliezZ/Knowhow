@@ -2814,6 +2814,13 @@ mod tests {
 
     #[test]
     fn primary_science_lessons_keep_their_reviewed_pairs_under_the_original_lesson_filter() {
+        const WATER_USE: (&str, &str, u16) = (
+            "science.protect-soil-and-water-use-with-evidence",
+            "四年级上册",
+            63,
+        );
+        const CHECK_VALVE: (&str, &str, u16) =
+            ("science.check-valve-water-one-way", "六年级上册", 34);
         let graph = shared_catalog();
         // These topics originally had only an unpaired entry in another unit
         // or at book level. Keep that entry and verify the actual printed lesson
@@ -2838,6 +2845,14 @@ mod tests {
             (
                 ("science.plant-life-sequence-dated-record", "二年级上册", 7),
                 ("第2课 谁的植物长得好", None, None),
+            ),
+            (
+                CHECK_VALVE,
+                (
+                    "第8课 水力发电",
+                    Some("第五单元 建造“植物工厂”"),
+                    Some("第19课 建造微型“植物工厂”"),
+                ),
             ),
         ]);
         // These topics gained their first placement in the volume. A separate
@@ -2895,6 +2910,7 @@ mod tests {
                 ("science.seed-germination-needs", "四年级上册", 5),
                 "第1课 植物的种子",
             ),
+            (WATER_USE, "第12课 地球上的水资源"),
         ]);
         for (grade, volume, resource, lessons, offset) in [
             (
@@ -3024,10 +3040,14 @@ mod tests {
                         page > 0 && location.starts_with(&folio),
                         "{volume} {lesson} 原页定位不一致: {location}, {source_page}"
                     );
+                    let key = (topic.id.as_str(), volume, page);
                     let has_page_activity = activity
                         .split_once(" · ")
                         .is_some_and(|(label, _)| label.replace(' ', "") == folio);
-                    let scoped_placement = review_label.is_some() || has_page_activity;
+                    // V166 ends at the page label without an activity subtitle.
+                    let scoped_placement = review_label.is_some()
+                        || has_page_activity
+                        || (key == WATER_USE && activity == folio);
                     assert!(
                         entry
                             .reader
@@ -3048,7 +3068,15 @@ mod tests {
                             );
                         }
                     }
-                    let key = (topic.id.as_str(), volume, page);
+                    let supplement = match key {
+                        WATER_USE => Some("r760-p63"),
+                        CHECK_VALVE => Some("r761-p34"),
+                        _ => None,
+                    };
+                    if let Some(code) = supplement {
+                        assert_eq!(basic, &format!("{}.{code}-basic", topic.id));
+                        assert_eq!(transfer, &format!("{}.{code}-transfer", topic.id));
+                    }
                     let original = new_lessons.remove(&key);
                     let first = first_placements.remove(&key);
                     if let Some(expected) = first.or(original.map(|(lesson, _, _)| lesson)) {
@@ -3238,6 +3266,20 @@ mod tests {
             scans.push(row.clone());
         }
         assert_eq!(scans.len(), 205);
+        // R789 matched the original scans to individual PDF leaves. The offset
+        // can change within one volume when a scanned page is missing.
+        let files = [
+            "67A2E542F0955BDD42B6A3A0E740AC59",
+            "484F0A35C528D409EE8F33BEDF5B15EF",
+            "E798FC6AFE1FF98C6AF4E1E6E3328B92",
+            "1DFBB943AF3E6D6E04AEEBD69CCCFCA2",
+            "75656AEE979AF522B835BA1C18A0B0A8",
+            "6D32BFC8D7BCB4586ECEB060190270D9",
+            "F0398AA8A5038A70DE75EAE50EE1C07E",
+        ];
+        let mut retained = 0;
+        let mut matched = 0;
+        let mut pairs = 0;
         let cosmos = [
             (2, "第一章第一节 天体和星空"),
             (15, "第一章第二节 探索宇宙"),
@@ -3343,11 +3385,11 @@ mod tests {
             (66, "第五章第一节 设计旅游活动"),
             (76, "第五章第二节 参与旅游环境保护"),
         ];
-        for (edition, volume, prefix, sections, last_page, min_topics) in [
+        for (edition, volume, book, sections, last_page, min_topics) in [
             (
                 "人教版（2003课标实验教材·历史版本）",
                 "选修5 自然灾害与防治",
-                "https://www.dljs.net/uploads/allimg/rjxx5/",
+                5usize,
                 &hazards[..],
                 83,
                 18,
@@ -3355,7 +3397,7 @@ mod tests {
             (
                 "人教版（2003课标实验教材·历史版本）",
                 "选修7 地理信息技术应用",
-                "https://www.dljs.net/uploads/allimg/rjxx7/",
+                7usize,
                 &gis[..],
                 92,
                 17,
@@ -3363,7 +3405,7 @@ mod tests {
             (
                 "人教版（历史实验教材）",
                 "普通高中课程标准实验教科书 地理 选修6 环境保护",
-                "https://www.dljs.net/uploads/allimg/rjxx6/",
+                6usize,
                 &environment[..],
                 96,
                 19,
@@ -3371,7 +3413,7 @@ mod tests {
             (
                 "人教版（普通高中课程标准实验教科书）",
                 "选修4 城乡规划（历史版）",
-                "https://www.dljs.net/uploads/allimg/rjxx4/",
+                4usize,
                 &planning[..],
                 81,
                 25,
@@ -3379,7 +3421,7 @@ mod tests {
             (
                 "人教版普通高中课程标准实验教科书（2005年版）",
                 "选修1 宇宙与地球",
-                "https://www.dljs.net/uploads/allimg/rjxx1/",
+                1usize,
                 &cosmos[..],
                 84,
                 30,
@@ -3387,7 +3429,7 @@ mod tests {
             (
                 "人教版普通高中课程标准实验教科书（2005年版）",
                 "选修2 海洋地理",
-                "https://www.dljs.net/uploads/allimg/rjxx2/",
+                2usize,
                 &marine[..],
                 85,
                 41,
@@ -3395,12 +3437,13 @@ mod tests {
             (
                 "人教版（普通高中课程标准实验教科书）",
                 "选修3 旅游地理（历史版）",
-                "https://www.dljs.net/uploads/allimg/rjxx3/",
+                3usize,
                 &tourism[..],
                 80,
                 43,
             ),
         ] {
+            let prefix = format!("https://www.dljs.net/uploads/allimg/rjxx{book}/");
             let mut covered = std::collections::BTreeSet::new();
             let mut topics = 0;
             for topic in graph.topics.values().filter(|t| t.subject == "地理") {
@@ -3412,19 +3455,68 @@ mod tests {
                     .filter(|e| e.name == edition && e.volume == volume)
                 {
                     registered = true;
+                    let reference = entry.reference.as_deref().unwrap();
+                    let original = reference.starts_with(&prefix);
+                    let page: u8 = if original {
+                        let image = reference
+                            .strip_prefix(&prefix)
+                            .unwrap()
+                            .strip_suffix(".jpg")
+                            .unwrap()
+                            .parse()
+                            .unwrap();
+                        assert!(matches!((book, image), (3, 76) | (5, 63)));
+                        retained += 1;
+                        image
+                    } else {
+                        let page: u8 = entry
+                            .location
+                            .strip_prefix("印刷第")
+                            .unwrap()
+                            .split_once("页（PDF第")
+                            .unwrap()
+                            .0
+                            .parse()
+                            .unwrap();
+                        let leaf = match (book, page) {
+                            (1, _) | (5, 73 | 77) | (6, 85) => page,
+                            (2, _) | (3, 80) => page + 1,
+                            (3, 68..=74) | (6, ..=79) => page + 2,
+                            (5, ..=60) => page + 3,
+                            (3, ..=62) | (4 | 7, _) => page + 4,
+                            (5, 83) | (6, 91) => page - 1,
+                            (6, 96) => page - 2,
+                            _ => panic!("未核对的地理页码 {volume} 第{page}页"),
+                        };
+                        let file = files[book - 1];
+                        assert_eq!(
+                            reference,
+                            format!(
+                                "https://geo.imnu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1955392731&wbfileid={file}#page={leaf}"
+                            )
+                        );
+                        assert!(
+                            entry
+                                .location
+                                .starts_with(&format!("印刷第{page}页（PDF第{leaf}页）"))
+                        );
+                        matched += 1;
+                        page
+                    };
+                    let image_url = if book == 7 {
+                        format!("{prefix}{page:02}.jpg")
+                    } else {
+                        format!("{prefix}{page}.jpg")
+                    };
+                    let scan = scans
+                        .iter()
+                        .find(|s| s["reference"].as_str() == Some(image_url.as_str()))
+                        .unwrap();
+                    assert_eq!(scan["image"].as_u64(), Some(u64::from(page)));
+                    assert_eq!(scan["reader"].as_str(), entry.reader.as_deref());
                     if entry.diagnostic_questions.is_empty() {
                         continue;
                     }
-                    let page: u8 = entry
-                        .reference
-                        .as_deref()
-                        .unwrap()
-                        .strip_prefix(prefix)
-                        .unwrap()
-                        .strip_suffix(".jpg")
-                        .unwrap()
-                        .parse()
-                        .unwrap();
                     assert!((sections[0].0..=last_page).contains(&page));
                     let (_, section) = sections
                         .iter()
@@ -3433,24 +3525,20 @@ mod tests {
                         .unwrap();
                     assert_eq!(entry.unit.as_deref(), Some(*section));
                     assert_eq!(entry.grade, Some(12));
-                    // Only an independently read footer can supply the print label.
-                    let scan = scans
-                        .iter()
-                        .find(|s| s["reference"].as_str() == entry.reference.as_deref())
-                        .unwrap();
-                    assert_eq!(scan["image"].as_u64(), Some(u64::from(page)));
-                    assert_eq!(scan["reader"].as_str(), entry.reader.as_deref());
-                    let tag = if let Some(folio) = scan["printed"].as_u64() {
-                        assert!(scan["footer"].as_str().is_some_and(|s| !s.is_empty()));
-                        format!("印刷第{folio}页（入口书影页脚） · ")
-                    } else {
-                        String::new()
-                    };
-                    assert!(
-                        entry
-                            .location
-                            .starts_with(&format!("{tag}电子书影第{page}页（按文件编号定位"))
-                    );
+                    if original {
+                        // Only an independently read footer can supply the print label.
+                        let tag = if let Some(folio) = scan["printed"].as_u64() {
+                            assert!(scan["footer"].as_str().is_some_and(|s| !s.is_empty()));
+                            format!("印刷第{folio}页（入口书影页脚） · ")
+                        } else {
+                            String::new()
+                        };
+                        assert!(
+                            entry
+                                .location
+                                .starts_with(&format!("{tag}电子书影第{page}页（按文件编号定位"))
+                        );
+                    }
                     assert!(
                         entry
                             .chapter
@@ -3462,6 +3550,11 @@ mod tests {
                     let [basic, transfer] = entry.diagnostic_questions.as_slice() else {
                         panic!("原页题组应有基础和迁移两题 {}", topic.id);
                     };
+                    if original {
+                        assert_eq!(basic, &format!("{}.q1", topic.id));
+                        assert_eq!(transfer, &format!("{}.q3", topic.id));
+                    }
+                    pairs += 1;
                     for (id, kind) in [(basic, false), (transfer, true)] {
                         let question = &graph.questions[id];
                         assert_eq!(question.topic, topic.id);
@@ -3479,6 +3572,7 @@ mod tests {
             assert!(topics >= min_topics, "{volume}");
             assert_eq!(covered.len(), sections.len(), "{volume}");
         }
+        assert_eq!((matched, retained, pairs), (330, 5, 204));
     }
 
     #[test]
@@ -4111,16 +4205,16 @@ mod tests {
     #[test]
     fn russian_textbooks_keep_curriculum_evidence_for_shared_topics() {
         let graph = shared_catalog();
-        crate::languages::check(&graph).unwrap();
-        crate::languages::check_russian_grade8_upper(&graph).unwrap();
-        crate::standards::check(&graph).unwrap();
-        crate::languages::check_russian_senior_required1(&graph).unwrap();
-        crate::languages::check_russian_senior_required2(&graph).unwrap();
-        crate::languages::check_russian_senior_required3(&graph).unwrap();
-        crate::languages::check_russian_senior_selective1(&graph).unwrap();
-        crate::languages::check_russian_senior_selective2(&graph).unwrap();
-        crate::languages::check_russian_senior_selective3(&graph).unwrap();
-        crate::languages::check_russian_senior_selective4(&graph).unwrap();
+        crate::languages::check(graph).unwrap();
+        crate::languages::check_russian_grade8_upper(graph).unwrap();
+        crate::standards::check(graph).unwrap();
+        crate::languages::check_russian_senior_required1(graph).unwrap();
+        crate::languages::check_russian_senior_required2(graph).unwrap();
+        crate::languages::check_russian_senior_required3(graph).unwrap();
+        crate::languages::check_russian_senior_selective1(graph).unwrap();
+        crate::languages::check_russian_senior_selective2(graph).unwrap();
+        crate::languages::check_russian_senior_selective3(graph).unwrap();
+        crate::languages::check_russian_senior_selective4(graph).unwrap();
     }
 
     #[test]
@@ -4707,6 +4801,7 @@ mod tests {
                     "电影艺术的诞生@2、光与影的跃动@9、镜头里有大世界@16、影视景别的运用@24、影视中的蒙太奇@29、影视声音的应用@36、影视剧本编创@42、导演以画说戏@50、角色造型设计@57、表演艺术魅力@64、数字摄影摄像@70、影视场景创设@77、数字动画编创@83、定格动画制作@89、微电影的剪辑@96、数字声音制作@104、后期特效技术@112、影视包装发布@122",
                 ),
             ],
+            &[("V222", 44), ("V223", 45)],
         );
     }
 
@@ -4734,6 +4829,7 @@ mod tests {
                     "艺术中的科学密码@2|艺术中的科学幻想@8|艺术中的科技之光@14|艺术活动的心理科学@20|橡皮泥几何@28|分形的魅力@34|逻辑怪圈@40|美丽化学@46|艺术家与科学家@56|科学丰富艺术创意@62|艺术活动促进科学创造@68|艺术、科学与生命@74|新的艺术创作方式@80|新的艺术表演方式@85|虚拟技术与艺术@91|人工智能与艺术@97",
                 ),
             ],
+            &[("V208", 89)],
         );
     }
 
@@ -4765,6 +4861,14 @@ mod tests {
                     "电影艺术的起源@2|影视创新的足迹@7|如何制造戏剧冲突@14|如何塑造人物形象@19|如何设计故事情节@24|如何拓展创意思维@29|影视艺术的筑梦者@36|镜头语言的大千世界@41|如何进行影视美术设计@46|场面调度的运筹帷幄@51|蒙太奇的神奇魅力@56|声音的丰富律动@61|时间线上的神奇剪刀@68|光影特效的魔术师@73|影视作品的创意“宣发”@78|影评写作的理智与情感@83",
                 ),
             ],
+            &[
+                ("V209", 19),
+                ("V210", 9),
+                ("V211", 86),
+                ("V212", 71),
+                ("V213", 32),
+                ("V214", 82),
+            ],
         );
     }
 
@@ -4773,8 +4877,13 @@ mod tests {
         offset: usize,
         delimiter: char,
         volumes: &[(&str, &str)],
+        expected_reviews: &[(&str, usize)],
     ) {
         let graph = shared_catalog();
+        let reviews: Vec<serde_json::Value> =
+            serde_json::from_str(include_str!("../handoff/R769/pages.json")).unwrap();
+        assert_eq!(reviews.len(), 9);
+        let mut seen = BTreeSet::new();
         for &(volume, contents) in volumes {
             let expected: BTreeSet<_> = contents
                 .split(delimiter)
@@ -4805,15 +4914,43 @@ mod tests {
                         topic.id
                     );
                 }
-                for place in topic
+                for (index, place) in topic
                     .editions
                     .iter()
-                    .filter(|p| p.name == edition && p.volume == volume)
+                    .enumerate()
+                    .filter(|(_, p)| p.name == edition && p.volume == volume)
                 {
                     let chapter = place.chapter.as_deref().unwrap();
                     if let Some((lesson, activity)) = chapter.split_once(" · ") {
-                        // Dance activities include the unit and a numbered lesson before the page.
-                        let (lesson, activity) = if pep_dance && lesson.contains("单元 ") {
+                        // R769 keeps the earlier lesson and adds a numbered high-school review.
+                        let review = reviews
+                            .iter()
+                            .find(|r| r["topic"] == topic.id.as_str() && r["index"] == index);
+                        let (lesson, activity) = if let Some(row) = review {
+                            let entry = serde_json::to_value(place).unwrap();
+                            for key in [
+                                "name",
+                                "volume",
+                                "unit",
+                                "chapter",
+                                "location",
+                                "reference",
+                                "reader",
+                            ] {
+                                assert_eq!(entry[key], row[key], "{chapter} {key}");
+                            }
+                            assert_eq!(entry["diagnostic_questions"], row["questions"]);
+                            assert_eq!(row["topic_grade"], topic.grade);
+                            assert!(topic.grade < 10 && place.grade.is_none());
+                            let first = if volume.starts_with("选择性必修") {
+                                11
+                            } else {
+                                10
+                            };
+                            assert_eq!(place.grade_range, Some([first, 12]));
+                            assert_eq!(place.band.as_deref(), Some("高中"));
+                            (lesson.split_once(' ').unwrap().1, activity)
+                        } else if pep_dance && lesson.contains("单元 ") {
                             let (numbered, rest) = activity.split_once(" · ").unwrap();
                             let unit = format!("{lesson} · {numbered} · 原页选练");
                             assert_eq!(place.unit.as_deref(), Some(unit.as_str()));
@@ -4841,7 +4978,28 @@ mod tests {
                         assert!(expected.iter().any(|(name, _)| *name == lesson));
                         let (label, title) = activity.split_once(" · ").unwrap();
                         // A printed-page supplement keeps the original lesson selector.
-                        let label = if let Some(printed) = label.strip_prefix("印刷") {
+                        let label = if let Some(row) = review {
+                            // V213 uses a clay sculpture for a topic first indexed under architecture.
+                            let original = if row["id"] == "V213" {
+                                "三维立体的建筑模型"
+                            } else {
+                                lesson
+                            };
+                            let book = place.reference.as_deref().unwrap().split('#').next();
+                            assert!(
+                                topic.editions[..index].iter().any(|old| {
+                                    old.name == place.name
+                                        && old.volume == place.volume
+                                        && old.chapter.as_deref() == Some(original)
+                                        && old.grade_range == Some([10, 12])
+                                        && old.diagnostic_questions.is_empty()
+                                        && old.reference.as_deref().unwrap().split('#').next()
+                                            == book
+                                }),
+                                "{volume} {chapter} 缺少原课入口 {original}"
+                            );
+                            label.strip_prefix("印刷").unwrap()
+                        } else if let Some(printed) = label.strip_prefix("印刷") {
                             assert!(
                                 topic.editions.iter().any(|original| {
                                     original.name == place.name
@@ -4864,14 +5022,21 @@ mod tests {
                             .unwrap();
                         let source = place.reference.as_deref().unwrap();
                         let file_page = page + offset;
-                        if pep_dance {
+                        if let Some(row) = review {
+                            assert_eq!(row["printed"], page);
+                            assert_eq!(row["leaf"], file_page);
+                            assert!(seen.insert((row["id"].as_str().unwrap(), page)));
+                        }
+                        if pep_dance || review.is_some() {
                             let (page_lesson, _) = expected
                                 .iter()
                                 .filter(|(_, start)| *start <= page)
                                 .max_by_key(|(_, start)| *start)
                                 .unwrap();
                             assert_eq!(*page_lesson, lesson, "{chapter}");
-                            dance_pages.insert(page);
+                            if pep_dance {
+                                dance_pages.insert(page);
+                            }
                         }
                         let location = place.location.replace(' ', "");
                         let location = location.strip_prefix("学生用书").unwrap_or(&location);
@@ -4889,6 +5054,9 @@ mod tests {
                             let question = &graph.questions[id];
                             assert_eq!(question.topic, topic.id);
                             assert!(!question.preview && question.transfer == role);
+                            if review.is_some() {
+                                assert!(question.textbook_only);
+                            }
                         }
                         continue;
                     }
@@ -4948,6 +5116,7 @@ mod tests {
                 assert!(grade >= 10, "{volume} {chapter} 最高题组年级为 {grade}");
             }
         }
+        assert_eq!(seen, expected_reviews.iter().copied().collect());
     }
 
     #[test]
@@ -5290,7 +5459,7 @@ mod tests {
                 {
                     continue;
                 }
-                // R517 and R754 link existing pairs to verified pages without replacing their original entries.
+                // A page-linked pair must retain its original supplementary entry.
                 if e.has_page_reference() {
                     let [basic, transfer] = e.diagnostic_questions.as_slice() else {
                         panic!("invalid supplementary reference for {}", topic.id);
@@ -5307,6 +5476,7 @@ mod tests {
                         "27" => 19,
                         "28" => 9,
                         "32" => 3,
+                        "36" => 14,
                         _ => panic!("unexpected page for {basic}"),
                     };
                     assert!(references.insert(number));
@@ -5320,10 +5490,27 @@ mod tests {
                         transfer,
                         &format!("{}.supplement-386-{number}-transfer", topic.id)
                     );
+                    // R759 links the public glossary pair to a separate printed guide.
+                    let (name, volume) = if number == "36" {
+                        assert_eq!(e.name, "英国人类受精与胚胎管理局等（术语表）");
+                        assert_eq!(e.volume, "Commissioning guidance for fertility treatment");
+                        assert_eq!(
+                            e.reference.as_deref(),
+                            Some(
+                                "https://www.hfea.gov.uk/media/2920/commissioning-guidance-may-2019-final-version.pdf#page=14"
+                            )
+                        );
+                        (
+                            "英国人类受精与胚胎管理局公众词典",
+                            "公开配套资料（课堂应用）",
+                        )
+                    } else {
+                        (e.name.as_str(), e.volume.as_str())
+                    };
                     assert!(topic.editions.iter().any(|other| {
                         !other.has_page_reference()
-                            && other.name == e.name
-                            && other.volume == e.volume
+                            && other.name == name
+                            && other.volume == volume
                             && other.diagnostic_questions == e.diagnostic_questions
                     }));
                     continue;
@@ -5376,7 +5563,7 @@ mod tests {
         );
         assert_eq!(
             references,
-            BTreeSet::from(["19", "22", "25", "26", "27", "28", "32"])
+            BTreeSet::from(["19", "22", "25", "26", "27", "28", "32", "36"])
         );
         assert_eq!(questions.len(), 72);
         assert_eq!(unit_aliases, 1);

@@ -167,7 +167,7 @@ pub(crate) fn practice_entries(
         let eligible = match topic.subject.as_str() {
             "数学" | "英语" => true,
             "信息科技" => kind == PracticeKind::Page,
-            "物理" | "化学" | "地理" => kind == PracticeKind::Page && checked,
+            "物理" | "化学" | "地理" | "生物" => kind == PracticeKind::Page && checked,
             "科学" => {
                 kind == PracticeKind::Page
                     && (checked
@@ -179,7 +179,7 @@ pub(crate) fn practice_entries(
         // Two checked platform readers locate a page with a query parameter.
         // Do not treat unverified web queries as printed textbook references.
         let fixed = page.has_page_reference() || (topic.subject == "科学" && checked);
-        (matches!(topic.subject.as_str(), "物理" | "化学" | "地理")
+        (matches!(topic.subject.as_str(), "物理" | "化学" | "地理" | "生物")
             || (1..=limit).contains(&topic.grade))
             && eligible
             && grades(topic, page)[0] <= limit
@@ -977,12 +977,12 @@ mod tests {
                 } else {
                     assert!(matches!(
                         topic.subject.as_str(),
-                        "数学" | "英语" | "信息科技" | "物理" | "化学" | "地理"
+                        "数学" | "英语" | "信息科技" | "物理" | "化学" | "地理" | "生物"
                     ));
                 }
                 let limit = practice_grade_limit(topic);
                 assert!(
-                    matches!(topic.subject.as_str(), "物理" | "化学" | "地理")
+                    matches!(topic.subject.as_str(), "物理" | "化学" | "地理" | "生物")
                         || topic.grade <= limit
                 );
                 if !page.has_page_reference() {
@@ -1031,6 +1031,9 @@ mod tests {
         assert_eq!(counts[&("地理", 6)], 92);
         assert_eq!(counts[&("地理", 7)], 814);
         assert_eq!(counts[&("地理", 8)], 748);
+        assert_eq!(counts[&("生物", 6)], 84);
+        assert_eq!(counts[&("生物", 7)], 1047);
+        assert_eq!(counts[&("生物", 8)], 675);
         assert_eq!(
             (1..=12)
                 .map(|g| counts[&("信息科技", g)])

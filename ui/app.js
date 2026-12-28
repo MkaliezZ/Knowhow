@@ -182,7 +182,18 @@ function itReading(parent, entry, page) {
   parent.append(page.note ? '　' : ' · ', link);
 }
 
-// Physics, chemistry, geography and core science share the same page metadata.
+// Secondary textbooks and core science share the same page metadata.
+function passageLinks(parent, passage) {
+  const append = (label, page) => {
+    const link = element('a', `${label} · 印刷第 ${page.printed} 页（PDF 第 ${page.pdf} 页）`);
+    link.href = page.url;
+    link.referrerPolicy = 'no-referrer';
+    parent.append(' · ', link, '　', page.note);
+  };
+  append(passage.scope === 'context' ? '情境阅读' : '同版正文', passage);
+  for (const page of passage.supplements) append('补读', page);
+}
+
 function physicsReading(parent, entry, page, inPicker = false) {
   if (!page) return;
   if (page.note) parent.append(element('span', page.note, 'it-note'));
@@ -191,7 +202,9 @@ function physicsReading(parent, entry, page, inPicker = false) {
     : (page.pdf ? '正文印刷' : '书影');
   const map = page.note?.match(/^(附图 [12]) 未印页码/);
   const folio = map ? map[1] + ' · 册内序号 ' + page.printed : label + '第 ' + page.printed + ' 页';
-  const number = element('strong', folio + (page.pdf ? ' · 整册 PDF 第 ' + page.pdf + ' 页' : ''));
+  const number = element('strong', page.printed === 0
+    ? '目录后导问 · PDF第' + page.pdf + '页'
+    : folio + (page.pdf ? ' · 整册 PDF 第 ' + page.pdf + ' 页' : ''));
   const addLink = (url, content) => {
     const link = element('a');
     link.href = url;
@@ -219,7 +232,7 @@ function physicsReading(parent, entry, page, inPicker = false) {
 function pagePicker(topic, indices, kind, pick, sciencePages, curriculum = false, bookPages) {
   const fixed = kind === 'page';
   const it = topic.subject === '信息科技';
-  const secondary = ['物理', '化学', '地理'].includes(topic.subject);
+  const secondary = ['物理', '化学', '地理', '生物'].includes(topic.subject);
   const scope = pick === null ? filterValues() : {};
   let preselected;
   const groups = new Map();
@@ -350,6 +363,7 @@ async function select(id, updateHash = true, pick = null) {
   const bookPages = topic.subject === '物理' ? result.physics_pages
     : topic.subject === '化学' ? result.chemistry_pages
     : topic.subject === '地理' ? result.geography_pages
+    : topic.subject === '生物' ? result.biology_pages
     : topic.subject === '科学' ? result.primary_pages
     : topic.subject === '信息科技' ? result.it_pages : undefined;
   const textbooks = [], standards = [];
@@ -395,6 +409,8 @@ async function select(id, updateHash = true, pick = null) {
       if (pdf && link !== pdf) location.append(' · ', pdf);
       if (itPage) itReading(location, edition, itPage);
       if (reading) physicsReading(location, edition, reading);
+      const passage = result.reading_pages?.[index];
+      if (passage) passageLinks(location, passage);
       if (edition.reader) {
         const copy = button('复制原页地址', async () => {
           try {

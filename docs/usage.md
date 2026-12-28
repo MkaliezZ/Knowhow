@@ -2,6 +2,14 @@
 
 [返回首页](../README.md)
 
+## R798 六至八年级生物按页选练
+
+解压[生物练习包](../handoff/R798/Knowhow-R798-handoff.zip)，打开 `index.html`，搜索 `B0589`，在整册 PDF 第 17 页比较三株玉米。搜索 `B0682`，补看书影未显示的气管横切面和管壁局部图。教师可在 `teacher.html` 查看解析、对应条款和资料差异。学生分发及用书年级见[交接说明](../handoff/R798/README.md)。拓展卷 `outside.html` 可单独发给学生，配套教师卷 `teacher/outside.html` 附有答案与原件提示。
+
+`GET /api/topics/{id}` 的 `biology_pages` 以从零起算的教材登记索引为键，含 `printed`、`pdf`、`url` 及可选的 `scan`、`note`。三张目录后导问的 `printed` 为 0，显示时只列文件页和图号。无整册时 `pdf`、`url` 为空，使用原登记书影。按页发起练习时使用 `practice_pages` 提供的索引和原始 `reference`。四题登记每次从本页各抽一道基础题和迁移题。
+
+[物理和科学旧登记](../handoff/R798/legacy.md)的 `reading_pages` 单列只读正文，按知识点及原登记索引区分同址不同课。每项保留书中页、文件页、链接、说明和 `supplements` 补读页。`scope` 的 `direct` 表示同版正文，`context` 表示讨论情境。只读入口不参与出题。
+
 ## R797 七科原件与书页对读
 
 解压[对读练习包](../handoff/R797/Knowhow-R797-handoff.zip)，打开 `index.html`，在查找框输入 `V206`。核对鲗鱼涌站 13 个整点水位和另册中的观测说明，再区分小时值和极值。按“打印本组”可印出当前练习。切换题组会保留作答，刷新后清除。

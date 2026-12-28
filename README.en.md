@@ -19,9 +19,19 @@ cargo run --release --locked -- serve knowhow.sqlite 8799
 
 Open the [local learning interface](http://127.0.0.1:8799/). Sessions are stored locally in `knowhow.sqlite`. See the [API and setup guide in Chinese](docs/usage.md).
 
-## Current status · R797 (development)
+## Current status · R798 (development)
 
 The core graph contains **27,434 topics**, **157,048 diagnostic questions** and **57,670 links** across Chinese, mathematics, English, physics, chemistry, biology, history, geography and civics. The senior politics supplement adds 154 topics and 582 diagnostic questions.
+
+**R798 Biology by textbook page, Grades 6–8** · [Download the offline workbook](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R798/Knowhow-R798-handoff.zip) · [Guide](handoff/R798/README.md) · [Practice sets](handoff/R798/review.csv) · [Page checks](handoff/R798/folios.csv) · [Curriculum alignment](handoff/R798/standards.csv)
+
+**Do food and digestive juices follow the same route?** Unzip the workbook, open `index.html` and search for `B0668`. On page 82 of the second Grade 7 PEP volume, the platform image shows organ names, descriptions of their functions and guide lines. The central diagram is missing. Open [PDF page 87](https://jks-ai.bdfz.net/pdf/75de4cf4-9cd3-4e70-8844-cb40ad7c318e#page=87) to trace the two routes. Teachers can open `teacher.html` for explanations.
+
+We checked **1,649 distinct pages** in [38 biology textbooks](handoff/R798/books.csv) covering **1,250 biology topics**. Notes flag differences between the scans and full books on 76 pages. The [1,806 practice entries](handoff/R798/readings.csv) yield **1,672 sets with 3,333 distinct existing questions** in the offline workbook. Grade 6 follows the five-four school system.
+
+We also checked [31 supplementary biology references](handoff/R798/outside.csv). Open `outside.html` to print 14 pairs of exercises or `teacher/outside.html` for the answer key. Start with X12 and [compare two wildlife lists](handoff/R798/outside.md) to see why the same bird has two different entry numbers.
+
+The learning interface also links to [13 previously unpaginated physics and science readings](handoff/R798/legacy.md). Twelve physics entries open the relevant passage in the same edition. Page 60 of the science book provides a context for discussing fair comparisons. Search for `V135` in the workbook to compare two biology textbooks. The Fujian Forestry Department FAQ retains its own web reference. These readings are counted separately. The [original pagination checklist](handoff/R792/remaining.csv) still has 111 open entries, including 55 in science and technology. [Four source comparisons](handoff/R798/press.md) show where reporting on the same event differs from the registered text.
 
 **R797 Original sources and companion pages across seven subjects** · [Download the offline workbook](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R797/Knowhow-R797-handoff.zip) · [Guide](handoff/R797/README.md) · [Practice sets](handoff/R797/review.csv) · [Sources and pages](handoff/R797/readings.csv) · [Curriculum alignment](handoff/R797/standards.csv)
 
@@ -607,6 +617,7 @@ R686 added **60 topics and 120 questions** for 20 senior biology textbooks, 15 g
 
 ## Development and handoff
 
+- [R798 handoff](handoff/R798/README.md) · [Offline biology workbook](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R798/Knowhow-R798-handoff.zip) · [Page checks](handoff/R798/folios.csv) · [Physics and science readings](handoff/R798/legacy.md)
 - [R797 handoff](handoff/R797/README.md) · [Offline workbook for seven subjects](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R797/Knowhow-R797-handoff.zip) · [Source checks](handoff/R797/proof.json) · [Curriculum alignment](handoff/R797/standards.csv)
 - [R796 handoff](handoff/R796/README.md) · [Geography workbook for Grades 6–8](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R796/Knowhow-R796-handoff.zip) · [Books](handoff/R796/books.csv) · [Page checks](handoff/R796/folios.csv)
 - [R795 handoff](handoff/R795/README.md) · [Chemistry, physics and science workbook](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R795/Knowhow-R795-handoff.zip) · [Books](handoff/R795/books.csv) · [Page checks](handoff/R795/folios.csv)

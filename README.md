@@ -19,9 +19,19 @@ cargo run --release --locked -- serve knowhow.sqlite 8799
 
 打开 [本地学习页](http://127.0.0.1:8799/)。诊断记录保存在本机的 `knowhow.sqlite`。详见[运行与接口参考](docs/usage.md)。
 
-## 当前进度 · R797（开发版）
+## 当前进度 · R798（开发版）
 
 九科图谱收录 **27,434 个知识点**、**157,048 道诊断题**和 **57,670 条关联**，涵盖语文、数学、英语、物理、化学、生物、历史、地理和道德与法治。高中思想政治另有 154 个知识点、582 道诊断题。
+
+**R798 六至八年级生物原页选练**　[下载离线练习包](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R798/Knowhow-R798-handoff.zip) · [使用说明](handoff/R798/README.md) · [题组](handoff/R798/review.csv) · [原页核查](handoff/R798/folios.csv) · [课标对应](handoff/R798/standards.csv)
+
+**食物和消化液经过的路线有什么不同？** 解压后打开 `index.html`，搜索 `B0668`。人教版七下第 82 页的平台书影保留了器官名称、功能说明和引线，中间的示意图缺失。打开[整册 PDF 第 87 页](https://jks-ai.bdfz.net/pdf/75de4cf4-9cd3-4e70-8844-cb40ad7c318e#page=87)补看消化系统图，分别画出两条路线。教师打开 `teacher.html` 查看解析。
+
+已核对[38 册生物教材](handoff/R798/books.csv)的 **1,649 个不同书页**，覆盖 **1,250 个生物知识点**，76 页附书影与整册差异说明。[1,806 处配题登记](handoff/R798/readings.csv)可按页选练，离线包合并重复题号后有 **1,672 组、3,333 道已有题目**。六年级按五四学制选书。
+
+另核对[31 处生物拓展资料登记](handoff/R798/outside.csv)。打开 `outside.html` 打印 14 组拓展练习，教师卷在 `teacher/outside.html`。可从 X12 的[戴胜名录对读](handoff/R798/outside.md)开始，看看同一种鸟为什么有两个序号。
+
+学习页另补[物理和科学的 13 处只读定位](handoff/R798/legacy.md)。12 处物理可直达同版正文，科学《测试与改进》第 60 页用于讨论公平比较。搜索 `V135` 可查两册生物教材，福建省林业局原问答仍保留网页定位。以上补读单独统计，[原版页码待核表](handoff/R792/remaining.csv)仍有 111 处，其中理科 55 处。[四处原稿对读](handoff/R798/press.md)列出了同文转载和另稿的区别。
 
 **R797 七科原件与书页对读**　[下载离线练习包](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R797/Knowhow-R797-handoff.zip) · [使用说明](handoff/R797/README.md) · [题组](handoff/R797/review.csv) · [原件与另册](handoff/R797/readings.csv) · [课标对应](handoff/R797/standards.csv)
 
@@ -607,6 +617,7 @@ R686 为高中生物学 20 条、地理 15 条和地理图册 25 条记录新增
 
 ## 开发与交接
 
+- [R798 交接说明](handoff/R798/README.md) · [生物离线练习包](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R798/Knowhow-R798-handoff.zip) · [原页核查](handoff/R798/folios.csv) · [物理和科学补读](handoff/R798/legacy.md)
 - [R797 交接说明](handoff/R797/README.md) · [七科离线对读包](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R797/Knowhow-R797-handoff.zip) · [来源核查](handoff/R797/proof.json) · [课标对应](handoff/R797/standards.csv)
 - [R796 交接说明](handoff/R796/README.md) · [六至八年级地理离线练习包](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R796/Knowhow-R796-handoff.zip) · [教材清单](handoff/R796/books.csv) · [原页核查](handoff/R796/folios.csv)
 - [R795 交接说明](handoff/R795/README.md) · [化学、物理与科学离线练习包](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R795/Knowhow-R795-handoff.zip) · [教材清单](handoff/R795/books.csv) · [原页核查](handoff/R795/folios.csv)

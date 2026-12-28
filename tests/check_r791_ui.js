@@ -89,7 +89,7 @@ async function check() {
   assert.deepEqual(links(await show([unmatched], table)), [first.reader, unmatched.reference]);
   assert.deepEqual(links(note()), [unmatched.reference]);
   // These subjects merge aliases in their own pickers. None can inherit a science PDF.
-  for (const subject of ['物理', '化学', '地理']) {
+  for (const subject of ['物理', '化学', '地理', '生物']) {
     assert.deepEqual(links(await show(pair, table, subject)), [first.reader, first.reference]);
     assert.deepEqual(links(note()), [first.reference]);
     assert.equal(options().length, 1);
