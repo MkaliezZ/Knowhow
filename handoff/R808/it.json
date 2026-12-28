@@ -1,0 +1,893 @@
+{
+  "checked": "2026-12-28",
+  "scope": "高中信息科技补充 PDF，排除 R804 已核的国家平台整册和其他学科的数学读本。纸页分列，非分页网页不继承配套资料的页码。",
+  "documents": [
+    {
+      "key": "ai",
+      "name": "清华大学出版社高中补充读本",
+      "volume": "人工智能通识（高中版）",
+      "file": "it/ai.pdf",
+      "url": "https://www.tup.tsinghua.edu.cn/upload/books/yz/111561-01.pdf",
+      "bytes": 14052746,
+      "sha256": "9d130d0aadca194393a7ab02e7dd3835a6e267ce41ab9d52bb414009f31c37c2",
+      "matches": "R712/it-sources.json",
+      "length": 68,
+      "number_position": "左下",
+      "pages": [
+        {
+          "pdf": 54,
+          "printed": 54,
+          "locator": "第 1.8 节，先说预训练语料，再用图 1-48 的写作要求举例。",
+          "marker": "会飞的房子"
+        },
+        {
+          "pdf": 60,
+          "printed": 60,
+          "locator": "第 1.9 节，核查生成内容、署名责任和贡献声明。",
+          "marker": "人类作者"
+        }
+      ]
+    },
+    {
+      "key": "numerical",
+      "name": "清华大学出版社（高三信息技术拓展阅读）",
+      "volume": "数值分析（第5版）· 第1章样章",
+      "file": "it/numerical.pdf",
+      "url": "https://www.tup.tsinghua.edu.cn/upload/books/yz/025731-06.pdf",
+      "bytes": 860553,
+      "sha256": "84ce43c2e9473a9290218c2a98332be084b8069ec7ab0cb243294e619c410482",
+      "matches": "R757/alternates.json",
+      "length": 20,
+      "number_position": "右上",
+      "pages": [
+        {
+          "pdf": 13,
+          "printed": 13,
+          "locator": "扫描页。右上印 13，第 1.4.1 节式（4.1）从最高次项系数开始依次乘加。",
+          "marker": null
+        }
+      ]
+    },
+    {
+      "key": "ap325",
+      "name": "吴邦一高中程序设计选修参考讲义（台北市立景美女中公开）",
+      "volume": "AP325 从APCS实作题检测三级到五级（v1.3，2021年）",
+      "file": "it/ap325.pdf",
+      "url": "https://jmj.cmgsh.tp.edu.tw/files/AP325_v1.3.pdf",
+      "bytes": 5706880,
+      "sha256": "d4f76bd94477ac58cc5faab1554b6571f0650e95d1a0b712b61f064dba1e0f85",
+      "matches": "R712/it-sources.json",
+      "length": 325,
+      "number_position": "下方居中",
+      "pages": [
+        {
+          "pdf": 120,
+          "printed": 109,
+          "locator": "P-4-1，页末改用面额 1、4、5 凑 8，下一页接着比较。",
+          "marker": "假設代幣"
+        },
+        {
+          "pdf": 121,
+          "printed": 110,
+          "locator": "比较两种换法的枚数，再讨论何时可以用交换论证。",
+          "marker": "兩個4元代幣"
+        },
+        {
+          "pdf": 128,
+          "printed": 117,
+          "locator": "P-4-4，示例之后用交换首项说明最早结束的活动仍能组成最优安排。",
+          "marker": "右端點最小"
+        },
+        {
+          "pdf": 158,
+          "printed": 147,
+          "locator": "P-5-2，比较全左、全右和跨中点的连续区间。",
+          "marker": "最大連續子陣列"
+        },
+        {
+          "pdf": 159,
+          "printed": 148,
+          "locator": "续上页，跨界时取左半段的最大后缀和与右半段的最大前缀和相加。",
+          "marker": "lmax+rmax"
+        },
+        {
+          "pdf": 191,
+          "printed": 180,
+          "locator": "页底 P-6-9，给定重量上限，每件商品只能整件取舍。",
+          "marker": "P-6-9"
+        },
+        {
+          "pdf": 192,
+          "printed": 181,
+          "locator": "按前几件物品和重量上限定义状态，区分只按件数考虑的不足。",
+          "marker": "第二個條件"
+        },
+        {
+          "pdf": 193,
+          "printed": 182,
+          "locator": "容量不足时排除这一件，否则比较选入和不选的上一阶段结果。",
+          "marker": "w[i]>j"
+        }
+      ]
+    },
+    {
+      "key": "handbook",
+      "name": "Antti Laaksonen 信息学奥赛拓展读本",
+      "volume": "Competitive Programmer’s Handbook（作者公开版，2018年7月，面向IOI与ICPC选手）",
+      "file": "it/handbook.pdf",
+      "url": "https://cses.fi/book/book.pdf",
+      "bytes": 1099959,
+      "sha256": "3a04509c7cc2bde6717907d52821c7dd159f92c3a73199f5f6664bf0218a947e",
+      "matches": "R712/it-sources.json",
+      "length": 296,
+      "number_position": "下方居中",
+      "pages": [
+        {
+          "pdf": 59,
+          "printed": 49,
+          "locator": "枚举排列，递归返回后撤销刚选择的元素。",
+          "marker": "Generating permutations"
+        },
+        {
+          "pdf": 60,
+          "printed": 50,
+          "locator": "从候选解逐步扩展，说明皇后问题的行列和斜线限制。",
+          "marker": "Backtracking"
+        },
+        {
+          "pdf": 61,
+          "printed": 51,
+          "locator": "皇后搜索的占位标记、撤销和提前终止无解分支的依据。",
+          "marker": "diag2"
+        },
+        {
+          "pdf": 83,
+          "printed": 73,
+          "locator": "先列出可达总量的二维表，再给出从右向左更新的一维实现。",
+          "marker": "right to left"
+        }
+      ]
+    },
+    {
+      "key": "dynamic",
+      "name": "普林斯顿大学课程讲义（高三信息技术拓展阅读）",
+      "volume": "Dynamic Programming · CS423",
+      "file": "it/dynamic.pdf",
+      "url": "https://www.cs.princeton.edu/~wayne/cs423/lectures/dynamic-programming.pdf",
+      "bytes": 124210,
+      "sha256": "df9564e430250e0f877df4896dec40145335eae1da80182ffa25b037fd96652f",
+      "matches": "R757/alternates.json",
+      "length": 36,
+      "number_position": "幻灯片右下",
+      "pages": [
+        {
+          "pdf": 20,
+          "printed": 20,
+          "locator": "背包问题的分段递推，分别列空集、超重和可选的情形。",
+          "marker": "Knapsack Problem: Structure"
+        }
+      ]
+    },
+    {
+      "key": "recursion",
+      "name": "斯坦福大学课程讲义（高三信息技术拓展阅读）",
+      "volume": "CS106B · Exhaustive recursion and backtracking（讲义19）",
+      "file": "it/recursion.pdf",
+      "url": "https://see.stanford.edu/materials/icspacs106b/H19-RecBacktrackExamples.pdf",
+      "bytes": 178839,
+      "sha256": "7cc58032f28969c854ecb64ca726440cc582b2a7baf19485ab144959d7a67e49",
+      "matches": "R757/alternates.json",
+      "length": 12,
+      "number_position": "上方居中",
+      "pages": [
+        {
+          "pdf": 6,
+          "printed": 6,
+          "locator": "皇后问题的 Solve，成功时提前返回，失败时撤销落子。",
+          "marker": "Function: Solve"
+        }
+      ]
+    },
+    {
+      "key": "algorithm",
+      "name": "沪科教版普通高中课程标准实验教科书（应吉康主编）",
+      "volume": "信息技术 选修1 算法与程序设计",
+      "file": "it/algorithm.pdf",
+      "url": "https://www.sste.com/kj/resource/XINXIJISHUXUANXIU1.pdf",
+      "bytes": 9516313,
+      "sha256": "17580a42456c10310186ccec37e9cd490d7beb7189a9805b6f64525729dd4239",
+      "matches": "R790/it.json",
+      "length": 120,
+      "number_position": "左上",
+      "pages": [
+        {
+          "pdf": 28,
+          "printed": 20,
+          "locator": "第二节，用逐项求和与首尾配对比较算法，再谈速度和存储需求。应吉康主编旧册。",
+          "marker": "首尾对称"
+        }
+      ]
+    },
+    {
+      "key": "inventor",
+      "name": "清华大学出版社创客教育读本",
+      "volume": "App Inventor 安卓手机应用开发简易入门",
+      "file": "it/inventor.pdf",
+      "url": "https://www.tup.tsinghua.edu.cn/upload/books/yz/067049-01.pdf",
+      "bytes": 5525548,
+      "sha256": "24b2749256499b6fc92821b5eef53826430347c534ae4e01151281b484e781ad",
+      "matches": "R694/it-support.json",
+      "length": 10,
+      "number_position": "左侧中部",
+      "pages": [
+        {
+          "pdf": 8,
+          "printed": 8,
+          "locator": "第 1.3.4 节图 1-3-5，在真机连接和模拟器间选择测试方式。",
+          "marker": "连接调试"
+        }
+      ]
+    },
+    {
+      "key": "connection",
+      "name": "Mobile CSP 高中计算机科学教师配套讲义",
+      "volume": "Unit 1 Troubleshooting Connection Problems",
+      "file": "it/connection.pdf",
+      "url": "https://docs.google.com/document/d/1oR6GE5Kr3m9IxvsZp-xrWbUkJVgqtEE0p8qVZ9zKX4o/export?format=pdf",
+      "bytes": 103055,
+      "sha256": "0dd1b6d8c90aafdef0466b7c51f6f2aabe28561bccede8a0d7b591fff75949fe",
+      "matches": "R782/mobile.json",
+      "length": 1,
+      "number_position": "未印页码",
+      "pages": [
+        {
+          "pdf": 1,
+          "printed": null,
+          "locator": "末段倒数第二项，声音限制针对当时举例的在线环境。",
+          "marker": "sound does not work"
+        }
+      ]
+    },
+    {
+      "key": "collegeboard",
+      "name": "College Board 2015 年 AP 计算机科学原理课程指南（教师用）",
+      "volume": "AP Computer Science Principles · Course Planning and Pacing Guide",
+      "file": "it/collegeboard.pdf",
+      "url": "https://apcentral.collegeboard.org/media/pdf/ap-comp-sci-principles-cppg-uche.pdf",
+      "bytes": 553262,
+      "sha256": "6a3d97bba54fa8b00105288ec89cf508f5c6fb0f68083b41270bb740b9b4b5c7",
+      "matches": "R787/pages.json",
+      "length": 51,
+      "number_position": "右下",
+      "pages": [
+        {
+          "pdf": 13,
+          "printed": 10,
+          "locator": "2015 年版第 1 单元的 App Inventor Setup，测试连接和应用显示。",
+          "marker": "USB cable"
+        }
+      ]
+    },
+    {
+      "key": "tinydb",
+      "name": "Runestone Academy 高中计算机科学补充读本",
+      "volume": "Mobile Computer Science Principles（Mobile CSP）",
+      "file": "it/tinydb.pdf",
+      "url": "https://docs.google.com/document/d/1I01RYFHYLnNQZX9UN8Gc8dC2nAzAcXx9TLIkeEO8_Ug/export?format=pdf",
+      "bytes": 615277,
+      "sha256": "98789525f6f915a2b4d336b0e140fb37c63dff3c74b5393cd3dc710d7c788ecd",
+      "matches": "R775/mobile.json",
+      "length": 8,
+      "number_position": "右下",
+      "pages": [
+        {
+          "pdf": 6,
+          "printed": 6,
+          "locator": "Unit 3，启动时分开读回地点和坐标，处理找不到原标签的情况。",
+          "marker": "destinationsLatLong"
+        },
+        {
+          "pdf": 7,
+          "printed": 7,
+          "locator": "扩展练习 1，删除两张表中同一序号的记录再分别存回。",
+          "marker": "Delete Locations"
+        }
+      ]
+    },
+    {
+      "key": "solutions",
+      "name": "Lyra Logan 教材配套练习解答册（境外补充）",
+      "volume": "Learn to Program with App Inventor · “On Your Own” Solutions",
+      "file": "it/solutions.pdf",
+      "url": "https://www.programwithappinventor.org/_files/ugd/9823ab_6bf1078848c54ccfb9b8903d3c2ed144.pdf",
+      "bytes": 1726369,
+      "sha256": "b8213a90407b6aa8afb6bb8779d82cbecebd13759d50d9d656d7337d55c64a78",
+      "matches": "R694/it-support.json",
+      "length": 19,
+      "number_position": "右下",
+      "pages": [
+        {
+          "pdf": 10,
+          "printed": 9,
+          "locator": "第 5 章练习 1，按地点的序号取同序地址。原书配套解答，未在此演示删除。",
+          "marker": "SelectionIndex"
+        },
+        {
+          "pdf": 18,
+          "printed": 17,
+          "locator": "第 8 章练习 1、2，分别涉及选取颜色、请求语音识别和接收结果。",
+          "marker": "AfterGettingText"
+        }
+      ]
+    },
+    {
+      "key": "data-map",
+      "name": "Runestone Academy 高中计算机科学补充读本",
+      "volume": "Mobile Computer Science Principles（Mobile CSP）",
+      "file": "it/data-map.pdf",
+      "url": "https://docs.google.com/document/d/1B7XFoyVv8Dk6Ek-xlYzNkZCfCfc4RQ4yFQq6pmpv9Ps/export?format=pdf",
+      "bytes": 669367,
+      "sha256": "9247c71d0f8473afbe879f6ab089f687fd01e39ca3c0c9614ee7b80497472e10",
+      "matches": "R775/mobile.json",
+      "length": 10,
+      "number_position": "未印页码",
+      "pages": [
+        {
+          "pdf": 9,
+          "printed": null,
+          "locator": "Unit 7，按地图选择发起天气查询，取返回数据中的天气描述。",
+          "marker": "Web1.GotText"
+        }
+      ]
+    },
+    {
+      "key": "clicker",
+      "name": "Runestone Academy 高中计算机科学补充读本",
+      "volume": "Mobile Computer Science Principles（Mobile CSP）",
+      "file": "it/clicker.pdf",
+      "url": "https://docs.google.com/document/d/1ovmfYBEnTdLSD5JnVVEvmMrtJcONSaYdwLHgn6Rv-08/export?format=pdf",
+      "bytes": 1352102,
+      "sha256": "0385b2bde7cc372e65481dd4b72a7c27ef79285b84ac1b336c3a4dcaac35ec34",
+      "matches": "R775/mobile.json",
+      "length": 12,
+      "number_position": "未印页码",
+      "pages": [
+        {
+          "pdf": 7,
+          "printed": null,
+          "locator": "Unit 7，区分主动查询返回与数据变化通知，二者均交给公共过程处理。",
+          "marker": "CloudDB.DataChanged"
+        }
+      ]
+    }
+  ],
+  "entries": [
+    {
+      "document": "ai",
+      "topic": "it.senior-keep-a-verifiable-decision-trail-in-ai-coauthoring",
+      "index": 0,
+      "chapter": "1.9 人工智能伦理：近期风险",
+      "topic_grade": 10,
+      "grades": [
+        10
+      ],
+      "reference": "https://www.tup.tsinghua.edu.cn/upload/books/yz/111561-01.pdf#page=60",
+      "printed": 60,
+      "pdf": 60,
+      "source_pages": [
+        60
+      ],
+      "questions": []
+    },
+    {
+      "document": "ai",
+      "topic": "it.senior-keep-a-verifiable-decision-trail-in-ai-coauthoring",
+      "index": 1,
+      "chapter": "1.9 人工智能伦理：近期风险 · 第60页 · 为人机协作稿保留核验依据",
+      "topic_grade": 10,
+      "grades": [
+        10
+      ],
+      "reference": "https://www.tup.tsinghua.edu.cn/upload/books/yz/111561-01.pdf#page=60",
+      "printed": 60,
+      "pdf": 60,
+      "source_pages": [
+        60
+      ],
+      "questions": [
+        "it.senior-keep-a-verifiable-decision-trail-in-ai-coauthoring.r690.basic",
+        "it.senior-keep-a-verifiable-decision-trail-in-ai-coauthoring.r690.transfer"
+      ]
+    },
+    {
+      "document": "ai",
+      "topic": "it.senior-choose-evidence-model-adaptation-or-decoding-for-a-generation-failure",
+      "index": 0,
+      "chapter": "1.8 人工智能发展史（2）",
+      "topic_grade": 11,
+      "grades": [
+        11
+      ],
+      "reference": "https://www.tup.tsinghua.edu.cn/upload/books/yz/111561-01.pdf#page=54",
+      "printed": 54,
+      "pdf": 54,
+      "source_pages": [
+        54
+      ],
+      "questions": []
+    },
+    {
+      "document": "ai",
+      "topic": "it.senior-choose-evidence-model-adaptation-or-decoding-for-a-generation-failure",
+      "index": 3,
+      "chapter": "1.8 人工智能发展史（2） · 印刷第54页 · 分辨预训练和本次生成要求",
+      "topic_grade": 11,
+      "grades": [
+        11
+      ],
+      "reference": "https://www.tup.tsinghua.edu.cn/upload/books/yz/111561-01.pdf#page=54",
+      "printed": 54,
+      "pdf": 54,
+      "source_pages": [
+        54
+      ],
+      "questions": [
+        "it.senior-choose-evidence-model-adaptation-or-decoding-for-a-generation-failure.r712-b19-f54-basic",
+        "it.senior-choose-evidence-model-adaptation-or-decoding-for-a-generation-failure.r712-b19-f54-transfer"
+      ]
+    },
+    {
+      "document": "numerical",
+      "topic": "it.senior-evaluate-a-polynomial-by-horner-steps",
+      "index": 3,
+      "chapter": "秦九韶算法 · 印刷第13页 · 逐轮核对乘加结果",
+      "topic_grade": 12,
+      "grades": [
+        12
+      ],
+      "reference": "https://www.tup.tsinghua.edu.cn/upload/books/yz/025731-06.pdf#page=13",
+      "printed": 13,
+      "pdf": 13,
+      "source_pages": [
+        13
+      ],
+      "questions": [
+        "it.senior-evaluate-a-polynomial-by-horner-steps.r757-p13-basic",
+        "it.senior-evaluate-a-polynomial-by-horner-steps.r757-p13-transfer"
+      ]
+    },
+    {
+      "document": "ap325",
+      "topic": "it.senior-check-a-greedy-choice-against-an-optimum",
+      "index": 1,
+      "chapter": "P-4-1 代币与 P-4-4 活动选择",
+      "topic_grade": 12,
+      "grades": [
+        11
+      ],
+      "reference": "https://jmj.cmgsh.tp.edu.tw/files/AP325_v1.3.pdf#page=120",
+      "printed": 109,
+      "pdf": 120,
+      "source_pages": [
+        120,
+        121,
+        128
+      ],
+      "questions": []
+    },
+    {
+      "document": "ap325",
+      "topic": "it.senior-check-a-greedy-choice-against-an-optimum",
+      "index": 2,
+      "chapter": "P-4-1 代币 · 第110页 · 用更少的代币检验逐次选最大面额",
+      "topic_grade": 12,
+      "grades": [
+        11
+      ],
+      "reference": "https://jmj.cmgsh.tp.edu.tw/files/AP325_v1.3.pdf#page=121",
+      "printed": 110,
+      "pdf": 121,
+      "source_pages": [
+        121
+      ],
+      "questions": [
+        "it.senior-check-a-greedy-choice-against-an-optimum.r690.basic",
+        "it.senior-check-a-greedy-choice-against-an-optimum.r690.transfer"
+      ]
+    },
+    {
+      "document": "ap325",
+      "topic": "it.senior-combine-divide-and-conquer-subproblems",
+      "index": 2,
+      "chapter": "P-5-2 最大连续子数组（分治）",
+      "topic_grade": 12,
+      "grades": [
+        11
+      ],
+      "reference": "https://jmj.cmgsh.tp.edu.tw/files/AP325_v1.3.pdf#page=158",
+      "printed": 147,
+      "pdf": 158,
+      "source_pages": [
+        158,
+        159
+      ],
+      "questions": []
+    },
+    {
+      "document": "ap325",
+      "topic": "it.senior-combine-divide-and-conquer-subproblems",
+      "index": 5,
+      "chapter": "P-5-2 最大连续子数组（分治） · 印刷第147页 · 合并左右两段的连续和",
+      "topic_grade": 12,
+      "grades": [
+        11
+      ],
+      "reference": "https://jmj.cmgsh.tp.edu.tw/files/AP325_v1.3.pdf#page=158",
+      "printed": 147,
+      "pdf": 158,
+      "source_pages": [
+        158
+      ],
+      "questions": [
+        "it.senior-combine-divide-and-conquer-subproblems.r712-b9-f158-basic",
+        "it.senior-combine-divide-and-conquer-subproblems.r712-b9-f158-transfer"
+      ]
+    },
+    {
+      "document": "ap325",
+      "topic": "it.senior-form-dp-states-and-reuse-subresults",
+      "index": 1,
+      "chapter": "P-6-9 大卖场免费大搬家",
+      "topic_grade": 12,
+      "grades": [
+        11
+      ],
+      "reference": "https://jmj.cmgsh.tp.edu.tw/files/AP325_v1.3.pdf#page=193",
+      "printed": 182,
+      "pdf": 193,
+      "source_pages": [
+        191,
+        192,
+        193
+      ],
+      "questions": []
+    },
+    {
+      "document": "ap325",
+      "topic": "it.senior-form-dp-states-and-reuse-subresults",
+      "index": 3,
+      "chapter": "P-6-9 大卖场免费大搬家 · 第182页 · 根据选或不选复用前一行",
+      "topic_grade": 12,
+      "grades": [
+        11
+      ],
+      "reference": "https://jmj.cmgsh.tp.edu.tw/files/AP325_v1.3.pdf#page=193",
+      "printed": 182,
+      "pdf": 193,
+      "source_pages": [
+        193
+      ],
+      "questions": [
+        "it.senior-form-dp-states-and-reuse-subresults.r690.basic",
+        "it.senior-form-dp-states-and-reuse-subresults.r690.transfer"
+      ]
+    },
+    {
+      "document": "handbook",
+      "topic": "it.senior-form-dp-states-and-reuse-subresults",
+      "index": 2,
+      "chapter": "Knapsack problems",
+      "topic_grade": 12,
+      "grades": [
+        12
+      ],
+      "reference": "https://cses.fi/book/book.pdf#page=83",
+      "printed": 73,
+      "pdf": 83,
+      "source_pages": [
+        83
+      ],
+      "questions": []
+    },
+    {
+      "document": "handbook",
+      "topic": "it.senior-form-dp-states-and-reuse-subresults",
+      "index": 4,
+      "chapter": "Knapsack problems · 印刷第73页 · 核对每件只选一次的更新顺序",
+      "topic_grade": 12,
+      "grades": [
+        12
+      ],
+      "reference": "https://cses.fi/book/book.pdf#page=83",
+      "printed": 73,
+      "pdf": 83,
+      "source_pages": [
+        83
+      ],
+      "questions": [
+        "it.senior-form-dp-states-and-reuse-subresults.r712-b0-f83-basic",
+        "it.senior-form-dp-states-and-reuse-subresults.r712-b0-f83-transfer"
+      ]
+    },
+    {
+      "document": "handbook",
+      "topic": "it.senior-restore-backtracking-state-after-a-branch",
+      "index": 1,
+      "chapter": "Generating permutations / Backtracking",
+      "topic_grade": 12,
+      "grades": [
+        12
+      ],
+      "reference": "https://cses.fi/book/book.pdf#page=61",
+      "printed": 51,
+      "pdf": 61,
+      "source_pages": [
+        59,
+        60,
+        61
+      ],
+      "questions": []
+    },
+    {
+      "document": "handbook",
+      "topic": "it.senior-restore-backtracking-state-after-a-branch",
+      "index": 2,
+      "chapter": "Backtracking · 第51页 · 退回上一层时只撤销本层标记",
+      "topic_grade": 12,
+      "grades": [
+        12
+      ],
+      "reference": "https://cses.fi/book/book.pdf#page=61",
+      "printed": 51,
+      "pdf": 61,
+      "source_pages": [
+        61
+      ],
+      "questions": [
+        "it.senior-restore-backtracking-state-after-a-branch.r690.basic",
+        "it.senior-restore-backtracking-state-after-a-branch.r690.transfer"
+      ]
+    },
+    {
+      "document": "dynamic",
+      "topic": "it.senior-form-dp-states-and-reuse-subresults",
+      "index": 5,
+      "chapter": "背包问题 · 印刷第20页 · 容量不足与分支比较",
+      "topic_grade": 12,
+      "grades": [
+        12
+      ],
+      "reference": "https://www.cs.princeton.edu/~wayne/cs423/lectures/dynamic-programming.pdf#page=20",
+      "printed": 20,
+      "pdf": 20,
+      "source_pages": [
+        20
+      ],
+      "questions": [
+        "it.senior-form-dp-states-and-reuse-subresults.r757-p20-basic",
+        "it.senior-form-dp-states-and-reuse-subresults.r757-p20-transfer"
+      ]
+    },
+    {
+      "document": "recursion",
+      "topic": "it.senior-restore-backtracking-state-after-a-branch",
+      "index": 3,
+      "chapter": "逐列放置皇后 · 印刷第6页 · 失败回退与成功返回",
+      "topic_grade": 12,
+      "grades": [
+        12
+      ],
+      "reference": "https://see.stanford.edu/materials/icspacs106b/H19-RecBacktrackExamples.pdf#page=6",
+      "printed": 6,
+      "pdf": 6,
+      "source_pages": [
+        6
+      ],
+      "questions": [
+        "it.senior-restore-backtracking-state-after-a-branch.r757-p6-basic",
+        "it.senior-restore-backtracking-state-after-a-branch.r757-p6-transfer"
+      ]
+    },
+    {
+      "document": "algorithm",
+      "topic": "it.senior-bound-time-and-auxiliary-space",
+      "index": 4,
+      "chapter": "第二节 算法和算法描述 · 求和的运算与存储",
+      "topic_grade": 12,
+      "grades": [
+        10,
+        11
+      ],
+      "reference": "https://www.sste.com/kj/resource/XINXIJISHUXUANXIU1.pdf#page=28",
+      "printed": 20,
+      "pdf": 28,
+      "source_pages": [
+        28
+      ],
+      "questions": [
+        "it.senior-bound-time-and-auxiliary-space.r790-v020-basic",
+        "it.senior-bound-time-and-auxiliary-space.r790-v020-transfer"
+      ]
+    },
+    {
+      "document": "inventor",
+      "topic": "it.senior-verify-a-mobile-prototype-with-an-emulator-test-path",
+      "index": 1,
+      "chapter": "第三节 · 1.3.4 连接调试 · 图 1-3-4、图 1-3-5 · 第8页 · 从已知状态重放操作",
+      "topic_grade": 12,
+      "grades": [
+        12
+      ],
+      "reference": "https://www.tup.tsinghua.edu.cn/upload/books/yz/067049-01.pdf#page=8",
+      "printed": 8,
+      "pdf": 8,
+      "source_pages": [
+        8
+      ],
+      "questions": [
+        "it.senior-verify-a-mobile-prototype-with-an-emulator-test-path.r694.basic",
+        "it.senior-verify-a-mobile-prototype-with-an-emulator-test-path.r694.transfer"
+      ]
+    },
+    {
+      "document": "connection",
+      "topic": "it.senior-verify-a-mobile-prototype-with-an-emulator-test-path",
+      "index": 2,
+      "chapter": "1.4 App Inventor Setup · 连接排障与测试记录",
+      "topic_grade": 12,
+      "grades": [
+        12
+      ],
+      "reference": "https://docs.google.com/document/d/1oR6GE5Kr3m9IxvsZp-xrWbUkJVgqtEE0p8qVZ9zKX4o/export?format=pdf#page=1",
+      "printed": null,
+      "pdf": 1,
+      "source_pages": [
+        1
+      ],
+      "questions": [
+        "it.senior-verify-a-mobile-prototype-with-an-emulator-test-path.r782-v016-basic",
+        "it.senior-verify-a-mobile-prototype-with-an-emulator-test-path.r782-v016-transfer"
+      ]
+    },
+    {
+      "document": "collegeboard",
+      "topic": "it.senior-verify-a-mobile-prototype-with-an-emulator-test-path",
+      "index": 3,
+      "chapter": "Unit 1 · App Inventor Setup · 测试应用的显示与验收",
+      "topic_grade": 12,
+      "grades": [
+        12
+      ],
+      "reference": "https://apcentral.collegeboard.org/media/pdf/ap-comp-sci-principles-cppg-uche.pdf#page=13",
+      "printed": 10,
+      "pdf": 13,
+      "source_pages": [
+        13
+      ],
+      "questions": [
+        "it.senior-verify-a-mobile-prototype-with-an-emulator-test-path.r787-v016-basic",
+        "it.senior-verify-a-mobile-prototype-with-an-emulator-test-path.r787-v016-transfer"
+      ]
+    },
+    {
+      "document": "tinydb",
+      "topic": "it.senior-round-trip-mobile-records-through-a-local-storage-api",
+      "index": 4,
+      "chapter": "3.9. Map Tour With TinyDB · 学生讲义",
+      "topic_grade": 12,
+      "grades": [
+        12
+      ],
+      "reference": "https://docs.google.com/document/d/1I01RYFHYLnNQZX9UN8Gc8dC2nAzAcXx9TLIkeEO8_Ug/export?format=pdf#page=6",
+      "printed": 6,
+      "pdf": 6,
+      "source_pages": [
+        6
+      ],
+      "questions": [
+        "it.senior-round-trip-mobile-records-through-a-local-storage-api.r775-v015-basic",
+        "it.senior-round-trip-mobile-records-through-a-local-storage-api.r775-v015-transfer"
+      ]
+    },
+    {
+      "document": "tinydb",
+      "topic": "it.senior-edit-and-restore-paired-collections-in-mobile-storage",
+      "index": 2,
+      "chapter": "3.9. Map Tour With TinyDB · 学生讲义",
+      "topic_grade": 12,
+      "grades": [
+        12
+      ],
+      "reference": "https://docs.google.com/document/d/1I01RYFHYLnNQZX9UN8Gc8dC2nAzAcXx9TLIkeEO8_Ug/export?format=pdf#page=7",
+      "printed": 7,
+      "pdf": 7,
+      "source_pages": [
+        7
+      ],
+      "questions": [
+        "it.senior-edit-and-restore-paired-collections-in-mobile-storage.r775-v012-basic",
+        "it.senior-edit-and-restore-paired-collections-in-mobile-storage.r775-v012-transfer"
+      ]
+    },
+    {
+      "document": "solutions",
+      "topic": "it.senior-edit-and-restore-paired-collections-in-mobile-storage",
+      "index": 1,
+      "chapter": "On Your Own · Possible Solutions · Exercise 1 · 第9页 · 让地点与地址保持同序",
+      "topic_grade": 12,
+      "grades": [
+        12
+      ],
+      "reference": "https://www.programwithappinventor.org/_files/ugd/9823ab_6bf1078848c54ccfb9b8903d3c2ed144.pdf#page=10",
+      "printed": 9,
+      "pdf": 10,
+      "source_pages": [
+        10
+      ],
+      "questions": [
+        "it.senior-edit-and-restore-paired-collections-in-mobile-storage.r694.basic",
+        "it.senior-edit-and-restore-paired-collections-in-mobile-storage.r694.transfer"
+      ]
+    },
+    {
+      "document": "solutions",
+      "topic": "it.senior-match-asynchronous-mobile-read-results-to-the-current-selection",
+      "index": 1,
+      "chapter": "On Your Own · Possible Solutions · Exercises 1–2 · 第17页 · 区分发起操作和结果返回",
+      "topic_grade": 12,
+      "grades": [
+        12
+      ],
+      "reference": "https://www.programwithappinventor.org/_files/ugd/9823ab_6bf1078848c54ccfb9b8903d3c2ed144.pdf#page=18",
+      "printed": 17,
+      "pdf": 18,
+      "source_pages": [
+        18
+      ],
+      "questions": [
+        "it.senior-match-asynchronous-mobile-read-results-to-the-current-selection.r694.basic",
+        "it.senior-match-asynchronous-mobile-read-results-to-the-current-selection.r694.transfer"
+      ]
+    },
+    {
+      "document": "data-map",
+      "topic": "it.senior-read-the-requested-field-from-a-mobile-service-response",
+      "index": 4,
+      "chapter": "7.5. Data Map App · 学生讲义",
+      "topic_grade": 12,
+      "grades": [
+        12
+      ],
+      "reference": "https://docs.google.com/document/d/1B7XFoyVv8Dk6Ek-xlYzNkZCfCfc4RQ4yFQq6pmpv9Ps/export?format=pdf#page=9",
+      "printed": null,
+      "pdf": 9,
+      "source_pages": [
+        9
+      ],
+      "questions": [
+        "it.senior-read-the-requested-field-from-a-mobile-service-response.r775-v014-basic",
+        "it.senior-read-the-requested-field-from-a-mobile-service-response.r775-v014-transfer"
+      ]
+    },
+    {
+      "document": "clicker",
+      "topic": "it.senior-match-asynchronous-mobile-read-results-to-the-current-selection",
+      "index": 2,
+      "chapter": "7.6. Clicker App with CloudDB (optional) · 学生讲义",
+      "topic_grade": 12,
+      "grades": [
+        12
+      ],
+      "reference": "https://docs.google.com/document/d/1ovmfYBEnTdLSD5JnVVEvmMrtJcONSaYdwLHgn6Rv-08/export?format=pdf#page=7",
+      "printed": null,
+      "pdf": 7,
+      "source_pages": [
+        7
+      ],
+      "questions": [
+        "it.senior-match-asynchronous-mobile-read-results-to-the-current-selection.r775-v013-basic",
+        "it.senior-match-asynchronous-mobile-read-results-to-the-current-selection.r775-v013-transfer"
+      ]
+    }
+  ]
+}

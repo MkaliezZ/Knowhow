@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>科学、化学、生物与信息科技 · @@view@@版 · Knowhow</title>
+<link rel="stylesheet" href="reader.css">
+<header>
+<div class="wrap"><small>KNOWHOW　 /　R808　 /　@@view@@版</small>
+<h1>按页阅读与练习</h1>
+<p>科学 · 化学 · 生物 · 信息科技　|　练习可离线使用，打开原件需要联网。</p></div>
+</header>
+<main class="wrap">
+<div id="filters">
+<label>学科<select id="subject"></select></label>
+<label>年级<select id="grade"></select></label>
+<label>教材与读本<select id="book"></select></label>
+<label>书中页序<input id="page" type="number" min="1" step="1" placeholder="如 108"></label>
+<label>检索知识点、课标、题号或 PDF 页<input id="search" type="search" placeholder="如 水钟 PDF115"></label>
+<label>按任务筛选<select id="activity">
+<option value="">全部任务</option>
+<option value="practice">可练习</option>
+<option value="read">只读</option>
+</select></label>
+<label class="flag"><input id="multi" type="checkbox"> 只看多页</label>
+<button id="reset">重置</button>
+</div>
+<p id="status" role="status"></p>
+<div id="layout" class="layout">
+<aside>
+<label>选择登记<select id="pick" size="9"></select></label>
+<div class="pager"><button id="prev">上一批</button><span id="range"></span><button id="next">下一批</button></div>
+<p>书中页序可查到同一登记的后续页。若原件停在封面，请按链接标出的 PDF 页翻阅。</p>
+<p>按登记年级筛选。缺少年级时，科学按册次、信息科技按知识点主年级列出。</p>
+</aside>
+<article>
+<div id="reference"></div>
+<div id="controls"><button id="print">打印本组</button><button id="clear">清空作答</button>
+<small>切换条目会清空作答，练习记录只在当前页显示。</small></div>
+<section id="quiz"></section>
+</article>
+</div>
+</main>
+<script src="data.js"></script>
+<!--keys-->
+<script src="reader.js"></script>
+</html>

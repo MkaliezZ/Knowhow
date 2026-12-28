@@ -1,6 +1,8 @@
 # 复制给 Windows Codex
 
-> 先看 [R807 三科原页选练](../R807/README.md)。运行 `python -B handoff/R807/audit.py`、`python -B handoff/R807/build.py` 和 `python -B -m unittest discover -s tests -p "test_r807*.py"`。区分书影和整册文件的页码显示，保留五四学制用书范围。
+> 先看 [R808 四科原页选练](../R808/README.md)。运行 `python -B handoff/R808/science.py`、`python -B handoff/R808/build.py` 和 `python -B -m unittest discover -s tests -p "test_r808*.py"`。用 D1630 检查续页，D1742 检查未印码的章首页，D1939 检查高三引用初中教材。
+
+> 另看 [R807 三科原页选练](../R807/README.md)。运行 `python -B handoff/R807/audit.py`、`python -B handoff/R807/build.py` 和 `python -B -m unittest discover -s tests -p "test_r807*.py"`。区分书影和整册文件的页码显示，保留五四学制用书范围。
 
 > 信息科技另读 [R806 信息科技九册指南](../R806/README.md)。运行 `python -B handoff/R806/audit.py`、`python -B handoff/R806/build.py` 和 `python -B -m unittest discover -s tests -p "test_r806*.py"`。保留六年级目录两张实印第 6 页的书影。课件张数单列。
 

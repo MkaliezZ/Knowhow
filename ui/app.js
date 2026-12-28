@@ -200,6 +200,8 @@ const seniorBooks = new Set(['物理', '化学', '地理', '生物', '技术与�
 // Keep the registered wording for the API. Some original captions called an
 // unnumbered unit opener a printed page, even when only the scan shows a digit.
 function pageLocation(topic, entry, page) {
+  if (topic.subject === '科学' && page?.note?.includes('未印页码'))
+    return entry.location.replace(/^印刷第/, '书中页序第');
   if (!socialBooks.has(topic.subject) || !page?.note?.includes('未印页码')) return entry.location;
   return entry.location.replace(/^印刷第\s*(\d+)\s*页/, '单元首页序 $1');
 }
@@ -299,7 +301,33 @@ function seniorExercises(parent, topic, reading, indices, pages) {
   });
 }
 
-function pagePicker(topic, indices, kind, pick, sciencePages, curriculum = false, bookPages) {
+// A lesson may list only selected pages. Preserve the one used for starting
+// practice independently of the links for reading the rest of the lesson.
+function bookSpan(parent, entry, span, inPicker = false) {
+  if (!span) return;
+  const row = element('span', undefined, 'book-span');
+  row.append(span.book_grade ? '　原书 ' + span.book_grade + ' 年级 · ' : '　');
+  if (span.pages.length > 1) row.append('本条涉及的书页　');
+  span.pages.forEach(([printed, pdf], i) => {
+    if (i) row.append(' · ');
+    const url = span.base + '#page=' + pdf;
+    const label = (printed == null ? '未印页码' : '书中第 ' + printed + ' 页') + '（PDF ' + pdf + '）';
+    if (url === entry.reference || (!inPicker && url === entry.reader)) {
+      row.append(element('strong', label));
+    } else {
+      const link = element('a', label);
+      link.href = url;
+      link.target = '_blank';
+      link.rel = 'noopener noreferrer';
+      link.referrerPolicy = 'no-referrer';
+      row.append(link);
+    }
+  });
+  if (span.note) row.append('　' + span.note);
+  parent.append(row);
+}
+
+function pagePicker(topic, indices, kind, pick, sciencePages, curriculum = false, bookPages, spans) {
   const fixed = kind === 'page';
   const it = topic.subject === '信息科技';
   const secondary = seniorBooks.has(topic.subject);
@@ -340,7 +368,7 @@ function pagePicker(topic, indices, kind, pick, sciencePages, curriculum = false
   place.append(page);
   const note = element('p', undefined, 'meta');
   note.setAttribute('aria-live', 'polite');
-  const caption = (entry, index) => pageLocation(topic, entry, bookPages?.[index]);
+  const caption = (entry, index) => pageLocation(topic, entry, bookPages?.[index] ?? spans?.[index]);
   const start = button(curriculum ? '按课标练习' : fixed ? '按此页练习' : '按此栏练习', () => {
     const { entry, grade, index } = groups.get(book.value)[Number(page.value)];
     showStart({ [kind]: {
@@ -374,6 +402,7 @@ function pagePicker(topic, indices, kind, pick, sciencePages, curriculum = false
     if (pdf) note.append(' · ', pdf);
     if (it) itReading(note, entry, bookPages?.[index]);
     if (reading) physicsReading(note, entry, reading, true, warning);
+    bookSpan(note, entry, spans?.[index], true);
     if (reading && socialBooks.has(topic.subject)) note.append('　书影缺图时请看整册 PDF。');
     if (socialBooks.has(topic.subject)) {
       if (topic.grade !== grade) note.append(' · 知识点主年级为 ' + topic.grade + ' 年级。');
@@ -533,7 +562,7 @@ async function select(id, updateHash = true, pick = null) {
     ['page', textbooks], ['page', standards, true], ['section', result.practice_sections],
   ]) {
     if (!indices?.length) continue;
-    const picker = pagePicker(topic, indices, kind, pick, result.science_pages, curriculum, bookPages);
+    const picker = pagePicker(topic, indices, kind, pick, result.science_pages, curriculum, bookPages, result.book_spans);
     if (picker) {
       detail.append(picker);
       matched = true;
@@ -545,7 +574,8 @@ async function select(id, updateHash = true, pick = null) {
   }
   for (const [index, edition] of topic.editions.entries()) {
     const itPage = topic.subject === '信息科技' && result.it_pages?.[index];
-    const label = [edition.name, edition.band, edition.volume, pageLocation(topic, edition, bookPages?.[index])].filter(Boolean).join(' · ');
+    const page = bookPages?.[index] ?? result.book_spans?.[index];
+    const label = [edition.name, edition.band, edition.volume, pageLocation(topic, edition, page)].filter(Boolean).join(' · ');
     const location = element('p', edition.reference ? undefined : label, 'source');
     if (edition.reference) {
       const reading = topic.subject !== '信息科技' && bookPages?.[index];
@@ -568,6 +598,7 @@ async function select(id, updateHash = true, pick = null) {
       if (pdf && link !== pdf) location.append(' · ', pdf);
       if (itPage) itReading(location, edition, itPage);
       if (reading) physicsReading(location, edition, reading, false, warning);
+      bookSpan(location, edition, result.book_spans?.[index]);
       if (reading && seniorBooks.has(topic.subject)) seniorExercises(location, topic, edition, textbooks, bookPages);
       const passage = result.reading_pages?.[index];
       if (passage) passageLinks(location, passage);

@@ -1216,6 +1216,10 @@ async fn detail(State(app): State<App>, Path(id): Path<String>) -> Api {
             data["standard_pages"] = json!(clauses);
         }
     }
+    let spans = crate::book_pages::spans::readings(topic);
+    if !spans.is_empty() {
+        data["book_spans"] = json!(spans);
+    }
     let pairs = crate::book_pages::source_pairs(topic);
     if !pairs.is_empty() {
         data["source_pairs"] = json!(pairs);

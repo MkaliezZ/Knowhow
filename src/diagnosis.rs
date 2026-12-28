@@ -180,36 +180,41 @@ pub(crate) fn practice_entries(
     kind: PracticeKind,
 ) -> impl Iterator<Item = (usize, &Edition)> {
     let limit = practice_grade_limit(topic);
-    topic.editions.iter().enumerate().filter(move |(_, page)| {
-        let reference = page.reference.as_deref().unwrap_or_default();
-        let checked = crate::book_pages::lookup(topic, page).is_some();
-        let eligible = match topic.subject.as_str() {
-            "数学" | "英语" => true,
-            "信息科技" => kind == PracticeKind::Page,
-            "物理" | "化学" | "地理" | "生物" | "技术与工程" | "历史" | "思想政治"
-            | "道德与法治" => kind == PracticeKind::Page && checked,
-            "科学" => {
-                kind == PracticeKind::Page
-                    && (checked
-                        || page.name == "Knowhow 义教科学课标补充"
-                        || crate::science_pages::lookup(reference).is_some())
-            }
-            _ => false,
-        };
-        // Two checked platform readers locate a page with a query parameter.
-        // Do not treat unverified web queries as printed textbook references.
-        let fixed = page.has_page_reference() || (topic.subject == "科学" && checked);
-        (matches!(
-            topic.subject.as_str(),
-            "物理" | "化学" | "地理" | "生物" | "技术与工程" | "历史" | "思想政治"
-        ) || (1..=limit).contains(&topic.grade))
-            && eligible
-            && grades(topic, page)[0] <= limit
-            && page.unit.is_some()
-            && page.chapter.is_some()
-            && !page.diagnostic_questions.is_empty()
-            && fixed == (kind == PracticeKind::Page)
-    })
+    topic
+        .editions
+        .iter()
+        .enumerate()
+        .filter(move |(index, page)| {
+            let reference = page.reference.as_deref().unwrap_or_default();
+            let checked = crate::book_pages::lookup(topic, page).is_some()
+                || crate::book_pages::spans::lookup(topic, *index).is_some();
+            let eligible = match topic.subject.as_str() {
+                "数学" | "英语" => true,
+                "信息科技" => kind == PracticeKind::Page,
+                "物理" | "化学" | "地理" | "生物" | "技术与工程" | "历史" | "思想政治"
+                | "道德与法治" => kind == PracticeKind::Page && checked,
+                "科学" => {
+                    kind == PracticeKind::Page
+                        && (checked
+                            || page.name == "Knowhow 义教科学课标补充"
+                            || crate::science_pages::lookup(reference).is_some())
+                }
+                _ => false,
+            };
+            // Two checked platform readers locate a page with a query parameter.
+            // Do not treat unverified web queries as printed textbook references.
+            let fixed = page.has_page_reference() || (topic.subject == "科学" && checked);
+            (matches!(
+                topic.subject.as_str(),
+                "物理" | "化学" | "地理" | "生物" | "技术与工程" | "历史" | "思想政治"
+            ) || (1..=limit).contains(&topic.grade))
+                && eligible
+                && grades(topic, page)[0] <= limit
+                && page.unit.is_some()
+                && page.chapter.is_some()
+                && !page.diagnostic_questions.is_empty()
+                && fixed == (kind == PracticeKind::Page)
+        })
 }
 
 fn book_grade(topic: &Topic, entries: &[&Edition]) -> Option<u8> {
@@ -1022,7 +1027,7 @@ mod tests {
         let mut counts = BTreeMap::new();
         let mut science_standards = 0;
         for topic in graph.topics.values() {
-            for (_, page) in practice_entries(topic, PracticeKind::Page) {
+            for (index, page) in practice_entries(topic, PracticeKind::Page) {
                 if topic.subject == "科学" {
                     let reference = page.reference.as_deref().unwrap();
                     if page.name == "Knowhow 义教科学课标补充" {
@@ -1033,6 +1038,7 @@ mod tests {
                         assert!(
                             crate::science_pages::lookup(reference).is_some()
                                 || crate::book_pages::lookup(topic, page).is_some()
+                                || crate::book_pages::spans::lookup(topic, index).is_some()
                         );
                     }
                 } else {
@@ -1113,7 +1119,7 @@ mod tests {
         assert_eq!(counts[&("化学", 9)], 1204);
         assert_eq!(counts[&("化学", 10)], 315);
         assert_eq!(counts[&("化学", 11)], 775);
-        assert_eq!(counts[&("化学", 12)], 347);
+        assert_eq!(counts[&("化学", 12)], 404);
         assert_eq!(counts[&("技术与工程", 10)], 44);
         assert_eq!(counts[&("技术与工程", 11)], 72);
         assert_eq!(counts[&("物理", 8)], 1191);
@@ -1132,17 +1138,17 @@ mod tests {
         assert_eq!(counts[&("生物", 8)], 675);
         assert_eq!(counts[&("生物", 10)], 321);
         assert_eq!(counts[&("生物", 11)], 579);
-        assert_eq!(counts[&("生物", 12)], 18);
+        assert_eq!(counts[&("生物", 12)], 24);
         assert_eq!(
             (1..=12)
                 .map(|g| counts[&("信息科技", g)])
                 .collect::<Vec<_>>(),
             [22, 16, 74, 68, 69, 91, 84, 76, 136, 54, 168, 15]
         );
-        // 580 checked textbook placements, 31 curriculum entries and 11 shared placements.
+        // 580 scans, 1,258 direct book entries, 31 standards and 11 shared placements.
         assert_eq!(
             (1..=9).map(|g| counts[&("科学", g)]).collect::<Vec<_>>(),
-            [5, 25, 30, 35, 57, 52, 127, 201, 90]
+            [168, 191, 357, 258, 221, 224, 146, 216, 99]
         );
         eprintln!("Grade-expanded practice records {:?}", counts);
     }

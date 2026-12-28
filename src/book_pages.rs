@@ -1,5 +1,6 @@
 //! A textbook reference may point to a contents page shared by several topics.
 //! Resolve those entries by registration, keeping the original image as a check.
+pub(crate) mod spans;
 pub(crate) mod volumes;
 
 use crate::catalog::{Content, Edition, Topic};

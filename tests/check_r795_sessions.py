@@ -7,6 +7,7 @@ import tempfile
 from unittest.mock import patch
 
 from check_r689_sessions import serve
+from verified_spans import span_choices
 from check_r692_sessions import ROOT, read
 from check_r727_sessions import selection
 from check_r728_sessions import submit
@@ -80,7 +81,7 @@ def records():
     return topics, placements, bank, pages
 
 
-def reject_shared_aliases(api, base):
+def verify_shared_aliases(api, base):
     """A subject-bank topic may cite a shared page without inheriting its review."""
     core = read(BOOKS / 'core-pages.json')['science']
     aliases = paired = 0
@@ -90,15 +91,20 @@ def reject_shared_aliases(api, base):
             continue
         key = topic['id']
         detail = api('topics/' + key)
+        direct = span_choices(topic, detail)
         if 'primary_pages' in detail:
             raise ValueError(f'{key}: shared science notes leaked into another topic')
         for i, e in entries:
             aliases += 1
-            if i in detail['practice_pages'] or i in detail['practice_sections']:
+            if (i in detail['practice_pages']) != (i in direct) or i in detail['practice_sections']:
                 raise ValueError(f'{key}/{i}: unverified shared-page selector')
             if e.get('diagnostic_questions'):
                 paired += 1
                 choice = selection(key, e.get('grade', topic['grade']), e)
+                # A separately verified PDF task is now eligible. It must still
+                # reject reordered IDs, and no task inherits the shared notes.
+                if i in direct:
+                    choice = dict(choice, diagnostic_questions=choice['diagnostic_questions'][::-1])
                 reject(api, base, f'{key}/{i}', page=choice)
     if (aliases, paired) != (9, 5):
         raise ValueError(f'Unexpected shared science references {aliases}, {paired}')
@@ -109,7 +115,7 @@ def verify_topic(api, base, t, indices, expected):
     detail = api('topics/' + key)
     senior = senior_book_readings(t)
     expected = {**expected, **senior}
-    active = set(indices) | {int(i) for i in senior if t['editions'][int(i)].get('diagnostic_questions')}
+    active = set(indices) | span_choices(t, detail) | {int(i) for i in senior if t['editions'][int(i)].get('diagnostic_questions')}
     if (detail.get(FIELDS[subject], {}) != expected
             or any(k in detail for k in (*FIELDS.values(), 'it_pages', 'science_pages')
                    if k != FIELDS[subject])
@@ -149,7 +155,7 @@ def run(executable):
         with serve(executable) as api:
             owner = api('learners', nickname='R795 按教材原页选练')['id']
             base = f'learners/{owner}/diagnoses'
-            reject_shared_aliases(api, base)
+            verify_shared_aliases(api, base)
             for key, topic in topics.items():
                 verify_topic(api, base, topic, placements[key], pages[key])
                 for i, grade in placements[key].items():

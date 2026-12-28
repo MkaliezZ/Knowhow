@@ -6,6 +6,7 @@ import tempfile
 from unittest.mock import patch
 
 from check_r689_sessions import serve
+from verified_spans import span_choices
 from check_r692_sessions import ROOT, read
 from check_r727_sessions import selection
 from check_r728_sessions import submit
@@ -18,7 +19,7 @@ from r761_placements import before_r792
 def verify_topic(api, topic, pages):
     key = topic['id']
     detail = api('topics/' + key)
-    mapped, selectors, registered = {}, [], []
+    mapped, selectors, registered = {}, [], list(span_choices(topic, detail))
     previous = before_r792(topic)
     for index, entry in enumerate(topic['editions']):
         ref = entry.get('reference')

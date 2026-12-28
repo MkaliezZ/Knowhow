@@ -19,9 +19,15 @@ cargo run --release --locked -- serve knowhow.sqlite 8799
 
 Open the [local learning interface](http://127.0.0.1:8799/). Sessions are stored locally in `knowhow.sqlite`. See the [API and setup guide in Chinese](docs/usage.md).
 
-## Current status · R807 (development)
+## Current status · R808 (development)
 
 The core graph contains **27,434 topics**, **157,048 diagnostic questions** and **57,670 links** across Chinese, mathematics, English, physics, chemistry, biology, history, geography and civics. The senior politics supplement adds 154 topics and 582 diagnostic questions.
+
+**R808 Page practice for science, chemistry, biology and information technology** · [Student download](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R808/Knowhow-R808-student.zip) · [Full practice pack](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R808/Knowhow-R808-handoff.zip) · [Guide](handoff/R808/README.md) · [Page register](handoff/R808/pages.csv) · [Questions and standards](handoff/R808/standards.csv)
+
+Unzip the pack and open `index.html` at **D1630**. Start with the Grade 6 water clock design on [page 107](https://jks-ai.bdfz.net/pdf/89bce7a4-35e0-48a0-a29a-f9b97f14354d#page=114), then read how to mark and test the scale on [page 108](https://jks-ai.bdfz.net/pdf/89bce7a4-35e0-48a0-a29a-f9b97f14354d#page=115). If a bottle widens toward the top, how will the spacing between marks change as you add equal volumes of water? Exercises work offline. Source links need a connection. Teachers can open `teacher.html` in the full pack for explanations.
+
+The four subjects cover **1,576 distinct pages in 97 files** after removing duplicate copies. Of 1,966 entries, 1,341 include practice and 625 are for reading only. They cover 703 topics and 1,613 existing questions. All 677 multi-page entries link to each cited page. Unnumbered chapter openers and handouts are labeled. Additional notes cover [Mobile CSP](handoff/R808/it.md), [three web sources](handoff/R808/locator.md), and [a deep-sea coral survey](handoff/R808/geo.md). [Sources awaiting verification](handoff/R792/remaining.csv) remain separate. English and mathematics are unchanged.
 
 **R807 Page practice for History, Morality and the Rule of Law, and Ideology and Politics** · [Student download](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R807/Knowhow-R807-student.zip) · [Full practice pack](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R807/Knowhow-R807-handoff.zip) · [Guide](handoff/R807/README.md) · [Page register](handoff/R807/pages.csv) · [Questions and standards](handoff/R807/standards.csv)
 
@@ -679,6 +685,7 @@ R686 added **60 topics and 120 questions** for 20 senior biology textbooks, 15 g
 
 ## Development and handoff
 
+- [R808 handoff](handoff/R808/README.md) · [Student edition for the four subjects](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R808/Knowhow-R808-student.zip) · [Full pack with teacher notes](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R808/Knowhow-R808-handoff.zip) · [Source files](handoff/R808/books.csv)
 - [R807 handoff](handoff/R807/README.md) · [Student edition for the three subjects](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R807/Knowhow-R807-student.zip) · [Full pack with teacher notes](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R807/Knowhow-R807-handoff.zip) · [48-volume register](handoff/R807/books.csv)
 - [R806 handoff](handoff/R806/README.md) · [Student edition](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R806/Knowhow-R806-student.zip) · [IT workbook](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R806/Knowhow-R806-handoff.zip) · [Practice index](handoff/R806/practice.csv) · [Questions and standards](handoff/R806/standards.csv)
 - [R805 handoff](handoff/R805/README.md) · [Five-subject workbook](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R805/Knowhow-R805-handoff.zip) · [Volume checks](handoff/R805/books.csv) · [IT teaching guides](handoff/R805/guides.md) · [Geography image sources](handoff/R805/intl.md)

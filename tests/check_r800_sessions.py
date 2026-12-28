@@ -11,6 +11,7 @@ from unittest.mock import patch
 from urllib.parse import urlsplit
 
 from check_r689_sessions import serve
+from verified_spans import span_choices
 from check_r692_sessions import ROOT, read
 from check_r727_sessions import selection
 from check_r728_sessions import submit
@@ -164,6 +165,7 @@ def verify_topic(api, base, t, indices, books):
     field = SUBJECTS[subject] + '_pages'
     detail = api('topics/' + key)
     expected, active = {}, []
+    direct = span_choices(t, detail)
     valid = [selection(key, g, t['editions'][i]) for i, g in indices.items()]
     aliases = 0
     for i, e in enumerate(t['editions']):
@@ -173,12 +175,15 @@ def verify_topic(api, base, t, indices, books):
             expected[str(i)] = page
             if e.get('diagnostic_questions'):
                 active.append(i)
+        elif i in direct:
+            active.append(i)
         if grade < 10 or i in indices:
             continue
         code = f'{key}/{i}'
         choice = selection(key, grade, dict(e, reference=e.get('reference') or '',
                                             diagnostic_questions=e.get('diagnostic_questions', [])))
-        reject(api, base, code, page=choice)
+        requested = choice if i not in direct else dict(choice, diagnostic_questions=choice['diagnostic_questions'][::-1])
+        reject(api, base, code, page=requested)
         reject(api, base, code, section=choice)
         if page:
             # Some citations are identical to a paired entry except for its question list.

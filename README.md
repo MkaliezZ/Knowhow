@@ -19,9 +19,15 @@ cargo run --release --locked -- serve knowhow.sqlite 8799
 
 打开 [本地学习页](http://127.0.0.1:8799/)。诊断记录保存在本机的 `knowhow.sqlite`。详见[运行与接口参考](docs/usage.md)。
 
-## 当前进度 · R807（开发版）
+## 当前进度 · R808（开发版）
 
 九科图谱收录 **27,434 个知识点**、**157,048 道诊断题**和 **57,670 条关联**，涵盖语文、数学、英语、物理、化学、生物、历史、地理和道德与法治。高中思想政治另有 154 个知识点、582 道诊断题。
+
+**R808 科学、化学、生物和信息科技原页选练**　[学生版下载](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R808/Knowhow-R808-student.zip) · [完整练习包](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R808/Knowhow-R808-handoff.zip) · [使用说明](handoff/R808/README.md) · [逐页表](handoff/R808/pages.csv) · [题目与课标](handoff/R808/standards.csv)
+
+解压打开 `index.html`，从 **D1630** 做个水钟。翻到六年级科学[书中第 107 页](https://jks-ai.bdfz.net/pdf/89bce7a4-35e0-48a0-a29a-f9b97f14354d#page=114)看设计方案，再看[第 108 页](https://jks-ai.bdfz.net/pdf/89bce7a4-35e0-48a0-a29a-f9b97f14354d#page=115)怎样标刻度和测试。试着解释，往上宽下窄的瓶子里每次加同样多的水，刻度间距会怎样变。练习可离线使用，查原件需要联网。教师打开完整包的 `teacher.html` 查看解析。
+
+四科按文件内容去重共 **97 份原件、1,576 个文件页**。1,966 处登记中 1,341 处可练、625 处只读，覆盖 703 个知识点和 1,613 道已有题。677 处涉及多页，可直接打开后续页。未印页码的章首页和讲义另作标注。另核对[信息科技在线教材](handoff/R808/it.md)、[三处原站段落](handoff/R808/locator.md)和[深海珊瑚调查报道](handoff/R808/geo.md)，[待核原件](handoff/R792/remaining.csv)单列，英语和数学不变。
 
 **R807 历史、道德与法治和思想政治原页选练**　[学生版下载](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R807/Knowhow-R807-student.zip) · [完整练习包](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R807/Knowhow-R807-handoff.zip) · [使用说明](handoff/R807/README.md) · [逐页表](handoff/R807/pages.csv) · [题目与课标](handoff/R807/standards.csv)
 
@@ -679,6 +685,7 @@ R686 为高中生物学 20 条、地理 15 条和地理图册 25 条记录新增
 
 ## 开发与交接
 
+- [R808 交接说明](handoff/R808/README.md) · [四科学生版](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R808/Knowhow-R808-student.zip) · [含教师解析](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R808/Knowhow-R808-handoff.zip) · [原件清单](handoff/R808/books.csv)
 - [R807 交接说明](handoff/R807/README.md) · [历史、道德与法治和思想政治学生版](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R807/Knowhow-R807-student.zip) · [含教师解析](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R807/Knowhow-R807-handoff.zip) · [48 册清单](handoff/R807/books.csv)
 - [R806 交接说明](handoff/R806/README.md) · [信息科技学生版](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R806/Knowhow-R806-student.zip) · [九册查课练习包](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R806/Knowhow-R806-handoff.zip) · [按登记查题](handoff/R806/practice.csv) · [题号与课标](handoff/R806/standards.csv)
 - [R805 交接说明](handoff/R805/README.md) · [五科对读练习包](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R805/Knowhow-R805-handoff.zip) · [整册核查](handoff/R805/books.csv) · [信息科技指南](handoff/R805/guides.md) · [地理图件溯源](handoff/R805/intl.md)

@@ -10,6 +10,7 @@ from unittest.mock import patch
 from urllib.parse import urlsplit
 
 from check_r689_sessions import serve
+from verified_spans import span_choices
 from check_r692_sessions import ROOT, read
 from check_r727_sessions import selection
 from check_r728_sessions import submit
@@ -101,7 +102,7 @@ def verify_topic(api, base, topic, indices, pages):
     key = topic['id']
     detail = api('topics/' + key)
     expected = senior_book_readings(topic)
-    active = set(indices) | {int(i) for i in expected if topic['editions'][int(i)].get('diagnostic_questions')}
+    active = set(indices) | span_choices(topic, detail) | {int(i) for i in expected if topic['editions'][int(i)].get('diagnostic_questions')}
     valid = [selection(key, grade, topic['editions'][i]) for i, grade in indices.items()]
     aliases = 0
     for i, e in enumerate(topic['editions']):
