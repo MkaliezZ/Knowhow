@@ -112,6 +112,16 @@ pub fn router(graph: Catalog, path: &path::Path) -> Result<Router> {
             get(|| async { Html(include_str!("../handoff/R830/review-r830.html")) }),
         )
         .route(
+            "/science-index.html",
+            get(|| async {
+                Html(concat!(
+                    include_str!("../ui/science-index.html"),
+                    include_str!("../handoff/R831/standards.json"),
+                    ");</script></html>\n"
+                ))
+            }),
+        )
+        .route(
             "/concepts.js",
             get(|| async {
                 (
@@ -122,7 +132,11 @@ pub fn router(graph: Catalog, path: &path::Path) -> Result<Router> {
                         include_str!("../ui/review.js"),
                         "\n",
                         include_str!("../ui/recheck.js"),
-                        "\nmountReviewedConcepts(",
+                        "\n",
+                        include_str!("../ui/sciences.js"),
+                        "\nmountScienceConcepts(",
+                        include_str!("../handoff/R831/cards.json"),
+                        ", ",
                         include_str!("../content/concepts.json"),
                         ", true, ",
                         include_str!("../content/practice/concept-supplement.json"),

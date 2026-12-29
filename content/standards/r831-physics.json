@@ -1,0 +1,392 @@
+[
+  {
+    "title": "物态与形状、体积",
+    "rule": "通常，固体有固定的形状和体积，液体体积基本固定、形状随容器改变，气体会充满可用空间。",
+    "topic": "physics.classify-a-snapshot-by-separate-shape-and-volume-observations",
+    "source": "moe-physics-2025",
+    "index": 0,
+    "edition": 0,
+    "pair": [
+      "physics.classify-a-snapshot-by-separate-shape-and-volume-observations.bnu-guo-eight-upper-r297-p7-basic",
+      "physics.classify-a-snapshot-by-separate-shape-and-volume-observations.bnu-guo-eight-upper-r297-p7-transfer"
+    ],
+    "guidance": "只知道样品没有固定形状时，再查换容器后体积怎样变化。",
+    "related": "熔化与凝固",
+    "why": "冰熔化为水后能随杯子改变形状，可用这一特征辨认物态变化。"
+  },
+  {
+    "title": "液体温度计测温",
+    "rule": "用实验室液体温度计测水温，让玻璃泡全部浸入水中，避开杯壁和杯底。示数稳定后，玻璃泡仍留在水中，视线与液柱上表面相平。",
+    "topic": "physics.sk8u-bulb-placement",
+    "source": "moe-physics-2025",
+    "index": 61,
+    "edition": 0,
+    "pair": [
+      "physics.sk8u-bulb-placement.jiangsu-eight-upper-r352-p94-basic",
+      "physics.sk8u-bulb-placement.jiangsu-eight-upper-r352-p94-transfer"
+    ],
+    "guidance": "先对照教材图 4-4 找玻璃泡的位置，再判断何时可以读数。",
+    "related": "读数与刻度",
+    "why": "选好温度计后先看量程和分度值，再根据液柱顶端所对的刻度读数。"
+  },
+  {
+    "title": "托盘天平的调平与称量",
+    "rule": "天平放平，空盘时把游码移到零刻度线，再调平衡螺母。称量时左物右码，增减砝码并移动游码使横梁平衡。",
+    "topic": "physics.distinguish-zero-adjustment-from-weighing-on-a-beam-balance",
+    "source": "moe-physics-2025",
+    "index": 59,
+    "edition": 0,
+    "pair": [
+      "physics.distinguish-zero-adjustment-from-weighing-on-a-beam-balance.bnu-guo-eight-lower-r308-p4-basic",
+      "physics.distinguish-zero-adjustment-from-weighing-on-a-beam-balance.bnu-guo-eight-lower-r308-p4-transfer"
+    ],
+    "guidance": "若放上样品后又拧了平衡螺母，先取下样品和砝码，重新调平再称量。",
+    "related": "测量误差与重复记录",
+    "why": "空盘失衡会使多次称量都偏离真值，取平均值无法消除这种偏差。"
+  },
+  {
+    "title": "连通器与液面高度",
+    "rule": "连通器中装同种液体，液体静止且各液面上方气压相同，忽略毛细现象时，各液面等高，与容器粗细无关。",
+    "topic": "physics.predict-connected-liquid-levels-from-equal-pressure-reference",
+    "source": "moe-physics-2025",
+    "index": 22,
+    "edition": 2,
+    "pair": [
+      "physics.predict-connected-liquid-levels-from-equal-pressure-reference.q1",
+      "physics.predict-connected-liquid-levels-from-equal-pressure-reference.q3"
+    ],
+    "guidance": "遇到一端封闭的管子，先判断两端气压能否视为相等。",
+    "related": "液体压强",
+    "why": "比较相连液体中同一水平面上的压强，可以解释两端液面为何等高。"
+  },
+  {
+    "title": "流速与静压",
+    "rule": "不可压缩的流体稳定流动且能量损失可忽略时，沿同一条流线比较等高两处，流速大处静压小。",
+    "topic": "physics.reason-about-flow-speed-and-pressure-under-comparable-conditions",
+    "source": "moe-physics-2025",
+    "index": 22,
+    "edition": 2,
+    "pair": [
+      "physics.reason-about-flow-speed-and-pressure-under-comparable-conditions.q1",
+      "physics.reason-about-flow-speed-and-pressure-under-comparable-conditions.q3"
+    ],
+    "guidance": "看侧壁测压管的液面前，先核对两个测点是否等高。",
+    "related": "气压与液面",
+    "why": "水道侧壁的开口测压管用液面高度反映管内静压与大气压的差别。"
+  },
+  {
+    "title": "白光的色散",
+    "rule": "白光含有多种色光。不同色光通过三棱镜时偏折程度不同，在屏上分开形成彩色光带。",
+    "topic": "physics.explain-why-a-prism-separates-white-light-and-distinguish-dispersion-from-filtering",
+    "source": "moe-physics-2025",
+    "index": 29,
+    "edition": 5,
+    "pair": [
+      "physics.explain-why-a-prism-separates-white-light-and-distinguish-dispersion-from-filtering.bnu-guo-eight-upper-r302-p114-basic",
+      "physics.explain-why-a-prism-separates-white-light-and-distinguish-dispersion-from-filtering.bnu-guo-eight-upper-r302-p114-transfer"
+    ],
+    "guidance": "对比棱镜与有色滤光片，分清色光被分开和部分色光被选择性透过。",
+    "related": "光的折射",
+    "why": "同一束白光中的各种色光在棱镜表面折射时方向有差别，出射后逐渐分开。"
+  },
+  {
+    "title": "色光的混合",
+    "rule": "红、绿、蓝三种色光按适当比例叠加能得到白光。按教材模型，红绿叠加呈黄，绿蓝呈青，红蓝呈品红。",
+    "topic": "physics.predict-the-color-in-overlapping-regions-of-red-green-and-blue-light-on-a-white-screen",
+    "source": "moe-physics-2025",
+    "index": 29,
+    "edition": 3,
+    "pair": [
+      "physics.predict-the-color-in-overlapping-regions-of-red-green-and-blue-light-on-a-white-screen.bnu-guo-eight-upper-r302-p115-basic",
+      "physics.predict-the-color-in-overlapping-regions-of-red-green-and-blue-light-on-a-white-screen.bnu-guo-eight-upper-r302-p115-transfer"
+    ],
+    "guidance": "逐区找出照到白屏上的色光，颜料混合要另行判断。",
+    "related": "光的反射",
+    "why": "白屏把照到同一区域的多种色光漫反射到眼中，人眼就能看到混合色。"
+  },
+  {
+    "title": "原子结构与摩擦起电",
+    "rule": "中性原子中，原子核的正电荷与核外电子的负电荷总量相抵。常见摩擦起电可用电子转移解释，得到电子的一方带负电。",
+    "topic": "physics.distinguish-an-atomic-model-from-a-charge-transfer-sketch",
+    "source": "moe-physics-2025",
+    "index": 9,
+    "edition": 2,
+    "pair": [
+      "physics.distinguish-an-atomic-model-from-a-charge-transfer-sketch.q1",
+      "physics.distinguish-an-atomic-model-from-a-charge-transfer-sketch.q2"
+    ],
+    "guidance": "从摩擦前两物体都中性出发，把电子转移的箭头画向后来带负电的一方。",
+    "related": "电荷与静电",
+    "why": "用电子的得失判断两物体所带电荷的种类，再判断它们怎样相互作用。"
+  },
+  {
+    "title": "扩散与分子热运动",
+    "rule": "分子不停地做无规则运动，即使没有整体流动，不同物质也能相互扩散。其他条件相同时，温度越高，扩散通常越快。",
+    "topic": "physics.distinguish-diffusion-from-bulk-flow-with-a-tracer-control",
+    "source": "moe-physics-2025",
+    "index": 13,
+    "edition": 4,
+    "pair": [
+      "physics.distinguish-diffusion-from-bulk-flow-with-a-tracer-control.q1",
+      "physics.distinguish-diffusion-from-bulk-flow-with-a-tracer-control.q3"
+    ],
+    "guidance": "比较两块凝胶中的扩散快慢时，用相同距离和相同显色标准确定计时终点。",
+    "related": "热传递与内能",
+    "why": "凝胶吸热升温后分子热运动加剧，可通过颜色扩散的快慢观察这种变化。"
+  },
+  {
+    "title": "电动机的转动原理",
+    "rule": "通电导体在磁场中受力时，只反转电流或只反转磁场，力的方向就反转。线圈两边所受的力即使等大反向，作用线错开也能使线圈转动。",
+    "topic": "physics.predict-a-current-carrying-conductors-force-direction-after-field-or-current-reversal",
+    "source": "moe-physics-2025",
+    "index": 33,
+    "edition": 4,
+    "pair": [
+      "physics.predict-a-current-carrying-conductors-force-direction-after-field-or-current-reversal.q1",
+      "physics.predict-a-current-carrying-conductors-force-direction-after-field-or-current-reversal.q3"
+    ],
+    "guidance": "先判断一段导体的受力方向，再看线圈两边的力能否共同促使它转动。",
+    "related": "电流的磁效应",
+    "why": "通电线圈能产生磁场，把它放进外磁场后可观察两边受力引起的转动。"
+  },
+  {
+    "title": "四冲程内燃机",
+    "rule": "四冲程内燃机依次经历吸气、压缩、做功、排气。做功冲程中，高温高压气体膨胀，推动活塞对外做功。",
+    "topic": "physics.recognize-four-stroke-engine-phases-from-valves-and-piston-motion",
+    "source": "moe-physics-2025",
+    "index": 45,
+    "edition": 2,
+    "pair": [
+      "physics.recognize-four-stroke-engine-phases-from-valves-and-piston-motion.q1",
+      "physics.recognize-four-stroke-engine-phases-from-valves-and-piston-motion.q3"
+    ],
+    "guidance": "活塞同样向上运动时，看两阀都关闭还是排气阀打开，区分压缩和排气。",
+    "related": "热值与燃料放热",
+    "why": "燃料燃烧释放的能量只有一部分通过做功冲程转化为机械能。"
+  },
+  {
+    "title": "焦耳定律与电热比较",
+    "rule": "电流恒定时，电阻 R 在时间 t 内的发热量 Q＝I²Rt。对纯电阻，相同时间内，电流相同则电热与电阻成正比，电压相同则由 Q＝U²t/R 得出电热与电阻成反比。",
+    "topic": "physics.separate-fixed-current-and-fixed-voltage-heating-comparisons",
+    "source": "moe-physics-2025",
+    "index": 51,
+    "edition": 0,
+    "pair": [
+      "physics.separate-fixed-current-and-fixed-voltage-heating-comparisons.pep-nine-r310-p123-basic",
+      "physics.separate-fixed-current-and-fixed-voltage-heating-comparisons.pep-nine-r310-p123-transfer"
+    ],
+    "guidance": "电阻加倍后，分别按等电流和等电压计算发热量的变化。",
+    "related": "串联与并联",
+    "why": "串联电阻通过相同电流，并联电阻两端电压相等，先看接法就能选出比较电热的公式。"
+  },
+  {
+    "title": "安全用电与绝缘保护",
+    "rule": "正常使用时，完好的绝缘层能隔开人体和带电部件。发现电线破损、外壳变形或有焦味时，应停止使用，远离设备并告知成年人，请专业人员处理。",
+    "topic": "physics.recognize-insulation-damage-and-stop-use-before-testing-a-household-device",
+    "source": "moe-physics-2025",
+    "index": 52,
+    "edition": 2,
+    "pair": [
+      "physics.recognize-insulation-damage-and-stop-use-before-testing-a-household-device.q1",
+      "physics.recognize-insulation-damage-and-stop-use-before-testing-a-household-device.q3"
+    ],
+    "guidance": "低压模型只能说明绝缘的作用，不能据此判定受损电器可以继续使用。",
+    "related": "简单电路",
+    "why": "在电路图中找出电源和导线，再说明绝缘层破损时人体接触带电部分的危险。"
+  },
+  {
+    "title": "一次能源与可再生性",
+    "rule": "自然界直接提供的是一次能源，电能通常是由其他能源转化来的二次能源。判断能源能否再生，要看它能否在人类利用的时间尺度内得到自然补充。",
+    "topic": "physics.classify-primary-energy-and-carriers-by-origin-and-replenishment",
+    "source": "moe-physics-2025",
+    "index": 56,
+    "edition": 6,
+    "pair": [
+      "physics.classify-primary-energy-and-carriers-by-origin-and-replenishment.q1",
+      "physics.classify-primary-energy-and-carriers-by-origin-and-replenishment.q3"
+    ],
+    "guidance": "先追溯电能来自哪里，再用风力发电说明可再生能源的输出也会波动。",
+    "related": "能量转化与守恒",
+    "why": "沿着发电、储电和供电过程追踪能量转化，才能找到用电设备最初依赖的能源。"
+  },
+  {
+    "title": "核裂变与核聚变",
+    "rule": "较重的原子核分裂成较轻的核，称为裂变。较轻的原子核结合成较重的核，称为聚变。两者都涉及原子核的变化。",
+    "topic": "physics.compare-fission-and-fusion-as-nuclear-transformations-and-track-civil-power-output",
+    "source": "moe-physics-2025",
+    "index": 57,
+    "edition": 5,
+    "pair": [
+      "physics.compare-fission-and-fusion-as-nuclear-transformations-and-track-civil-power-output.q1",
+      "physics.compare-fission-and-fusion-as-nuclear-transformations-and-track-civil-power-output.q3"
+    ],
+    "guidance": "比较变化前后的原子核，区分核反应与燃烧等化学反应。",
+    "related": "热值与燃料放热",
+    "why": "煤燃烧时原子重新组合，原子核保持不变，这一点能把燃烧放热与核能释放区分开。"
+  },
+  {
+    "title": "伏安法测电阻",
+    "rule": "电压表并联在待测电阻两端，电流表与它串联。用同一工作状态下的电压和非零电流计算 R＝U/I。",
+    "topic": "physics.measure-resistance-from-paired-meter-readings-and-check-repeatability",
+    "source": "moe-physics-2025",
+    "index": 67,
+    "edition": 2,
+    "pair": [
+      "physics.measure-resistance-from-paired-meter-readings-and-check-repeatability.q1",
+      "physics.measure-resistance-from-paired-meter-readings-and-check-repeatability.q3"
+    ],
+    "guidance": "重复测量定值电阻时，遇到异常值先查接线和原始记录，再决定是否重测。",
+    "related": "电流表与电压表",
+    "why": "先核对两表的接法、量程和单位，才能用配对的示数求出电阻。"
+  },
+  {
+    "title": "匀变速直线运动的速度与位移",
+    "rule": "沿选定的正方向，匀变速直线运动满足 v²−v₀²＝2aΔx。位移和加速度要带符号，单凭 v² 只能确定速率。",
+    "topic": "physics.choose-a-time-free-kinematic-relation-and-resolve-velocity-sign-with-context",
+    "source": "moe-senior-physics-2025",
+    "index": 2,
+    "edition": 2,
+    "pair": [
+      "physics.choose-a-time-free-kinematic-relation-and-resolve-velocity-sign-with-context.q2",
+      "physics.choose-a-time-free-kinematic-relation-and-resolve-velocity-sign-with-context.q3"
+    ],
+    "guidance": "先求减速到第一次静止的位移，再检查哪些信息可以确定末速度方向。",
+    "related": "加速度与速度变化",
+    "why": "由速度随时间的变化求出恒定加速度，再用速度与位移的关系处理未知时间的问题。"
+  },
+  {
+    "title": "自由落体的相对运动",
+    "rule": "两物体在同一地点附近同时处于自由落体阶段时，若重力加速度相同，它们的相对速度保持不变。若共同下落开始时两者速度相同，间距就保持不变。",
+    "topic": "physics.predict-relative-separation-after-both-objects-enter-the-same-free-fall-model",
+    "source": "moe-senior-physics-2025",
+    "index": 3,
+    "edition": 1,
+    "pair": [
+      "physics.predict-relative-separation-after-both-objects-enter-the-same-free-fall-model.q1",
+      "physics.predict-relative-separation-after-both-objects-enter-the-same-free-fall-model.q3"
+    ],
+    "guidance": "先找两物体共同下落的起点，比较这一刻各自的速度。",
+    "related": "参照物与相对运动",
+    "why": "选其中一个物体作参照物，用两者速度之差判断间距怎样变化。"
+  },
+  {
+    "title": "完全失重与视重",
+    "rule": "秤的示数反映物体对秤的压力。物体与秤一起自由下落时，压力为零，物体完全失重，仍受重力作用。",
+    "topic": "physics.explain-near-zero-apparent-weight-by-common-free-fall-rather-than-absent-gravity",
+    "source": "moe-senior-physics-2025",
+    "index": 6,
+    "edition": 1,
+    "pair": [
+      "physics.explain-near-zero-apparent-weight-by-common-free-fall-rather-than-absent-gravity.q1",
+      "physics.explain-near-zero-apparent-weight-by-common-free-fall-rather-than-absent-gravity.q3"
+    ],
+    "guidance": "从共同下落的秤与物体出发，解释在轨飞船内的秤为何也接近零示数。",
+    "related": "牛顿第二定律",
+    "why": "竖直向下取正，物体满足 mg−N＝ma，当 a＝g 时支持力 N 为零。"
+  },
+  {
+    "title": "弹性与非弹性碰撞",
+    "rule": "碰撞过程中系统所受外力的总冲量可忽略时，总动量守恒。若总动能也守恒，碰撞为弹性碰撞，若总动能减少，则为非弹性碰撞。",
+    "topic": "physics.classify-a-collision-by-relative-state-momentum-and-kinetic-energy",
+    "source": "moe-senior-physics-2025",
+    "index": 43,
+    "edition": 2,
+    "pair": [
+      "physics.classify-a-collision-by-relative-state-momentum-and-kinetic-energy.q1",
+      "physics.classify-a-collision-by-relative-state-momentum-and-kinetic-energy.q3"
+    ],
+    "guidance": "碰后物体即使分开，也要比较碰前和碰后的总动能。",
+    "related": "动量与冲量",
+    "why": "先用外力冲量判断系统总动量是否守恒，再单独检查总动能。"
+  },
+  {
+    "title": "受迫振动与共振",
+    "rule": "线性系统受正弦力驱动时，稳态振动频率等于驱动频率。弱阻尼下，驱动频率接近固有频率时，振幅出现峰值。",
+    "topic": "physics.separate-free-frequency-from-steady-driven-frequency-and-resonance-amplitude",
+    "source": "moe-senior-physics-2025",
+    "index": 47,
+    "edition": 2,
+    "pair": [
+      "physics.separate-free-frequency-from-steady-driven-frequency-and-resonance-amplitude.q1",
+      "physics.separate-free-frequency-from-steady-driven-frequency-and-resonance-amplitude.q3"
+    ],
+    "guidance": "每次改变驱动频率后都等振动稳定，再比较振幅寻找共振峰。",
+    "related": "振动的周期与振幅",
+    "why": "用自由振动的周期估计固有频率，再用不同驱动频率下的稳态振幅检验共振条件。"
+  },
+  {
+    "title": "带电粒子在磁场中的圆周运动",
+    "rule": "非相对论条件下，带电粒子垂直射入匀强磁场，仅受洛伦兹力时做匀速圆周运动，半径 r＝mv/(|q|B)，周期 T＝2πm/(|q|B)。",
+    "topic": "physics.derive-radius-and-period-for-perpendicular-orbits-in-a-uniform-magnetic-field",
+    "source": "moe-senior-physics-2025",
+    "index": 57,
+    "edition": 2,
+    "pair": [
+      "physics.derive-radius-and-period-for-perpendicular-orbits-in-a-uniform-magnetic-field.q1",
+      "physics.derive-radius-and-period-for-perpendicular-orbits-in-a-uniform-magnetic-field.q3"
+    ],
+    "guidance": "分别改变入射速率和磁感应强度，比较轨道半径与周期是否一起改变。",
+    "related": "磁场对电流和电荷的力",
+    "why": "速度垂直于磁场时，磁场力大小为 |q|vB，令它等于向心力 mv²/r，就能求出半径。"
+  },
+  {
+    "title": "法拉第电磁感应定律",
+    "rule": "N 匝线圈各匝磁通量相同时，平均感应电动势的大小为 N|ΔΦ|/Δt，其中 ΔΦ 是一匝磁通量的变化量。",
+    "topic": "physics.estimate-induced-emf-from-a-flux-versus-time-slope-and-account-for-turn-count",
+    "source": "moe-senior-physics-2025",
+    "index": 59,
+    "edition": 2,
+    "pair": [
+      "physics.estimate-induced-emf-from-a-flux-versus-time-slope-and-account-for-turn-count.q1",
+      "physics.estimate-induced-emf-from-a-flux-versus-time-slope-and-account-for-turn-count.q3"
+    ],
+    "guidance": "比较磁通量图像上两段的斜率大小，再检查题给的磁通量是否已计入匝数。",
+    "related": "电磁感应",
+    "why": "磁通量变化可产生感应电动势，比较这种变化的快慢能进一步判断电动势大小。"
+  },
+  {
+    "title": "交变电流的有效值",
+    "rule": "让交变电流和直流电流分别通过同一电阻，时间都取交变电流的一个周期。若产生的热量相等，直流电流的大小就是交变电流的有效值。正弦电流的有效值等于峰值除以 √2。",
+    "topic": "physics.compare-ac-effective-values-by-equal-heating-and-limit-the-sine-peak-formula",
+    "source": "moe-senior-physics-2025",
+    "index": 61,
+    "edition": 1,
+    "pair": [
+      "physics.compare-ac-effective-values-by-equal-heating-and-limit-the-sine-peak-formula.q1",
+      "physics.compare-ac-effective-values-by-equal-heating-and-limit-the-sine-peak-formula.q3"
+    ],
+    "guidance": "峰值相同时，分别比较方波和正弦电流在一个周期内的平均发热功率。",
+    "related": "变压器与输电",
+    "why": "交流输电中计算线路电阻的平均发热功率，用电流有效值代入 P＝I²R。"
+  },
+  {
+    "title": "液体的表面张力",
+    "rule": "表面张力使液体表面趋于收缩。忽略重力和其他外界影响时，自由液滴趋近球形，因为体积一定时球的表面积最小。",
+    "topic": "physics.surface-area-sphere",
+    "source": "moe-senior-physics-2025",
+    "index": 75,
+    "edition": 0,
+    "pair": [
+      "physics.surface-area-sphere.pep-selective-three-r337-p36-basic",
+      "physics.surface-area-sphere.pep-selective-three-r337-p36-transfer"
+    ],
+    "guidance": "比较液滴合并前后各自的总表面积，先确认总体积保持不变。",
+    "related": "公平比较",
+    "why": "固定液体种类和总体积，再比较分散液滴与合并液滴的总表面积，才能看出形状和分散程度的影响。"
+  },
+  {
+    "title": "结合能与质量亏损",
+    "rule": "原子核的结合能等于核子数乘以平均结合能，也等于质量亏损乘以 c²。同一组核子重新组合后，若总结合能增大，静质量总和减小，系统释放能量。",
+    "topic": "physics.interpret-a-binding-energy-per-nucleon-curve-for-qualitative-nuclear-energy-release",
+    "source": "moe-senior-physics-2025",
+    "index": 83,
+    "edition": 2,
+    "pair": [
+      "physics.interpret-a-binding-energy-per-nucleon-curve-for-qualitative-nuclear-energy-release.q1",
+      "physics.interpret-a-binding-energy-per-nucleon-curve-for-qualitative-nuclear-energy-release.q3"
+    ],
+    "guidance": "有多种产物时，逐种算出结合能，再按各自的原子核个数累加。",
+    "related": "半衰期与衰变",
+    "why": "用半衰期描述大量原子核的衰变快慢，用衰变前后系统的静质量差判断释放的能量。"
+  }
+]

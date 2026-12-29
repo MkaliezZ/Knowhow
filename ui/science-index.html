@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>理化生课标索引 · Knowhow</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;color:#172e39;background:#f4f7f7;font:16px/1.65 system-ui,sans-serif}
+main{max-width:64rem;margin:auto;padding:clamp(1rem,4vw,2.5rem)}
+header{border-top:4px solid #116859;padding-top:1rem}
+h1{font-size:clamp(1.6rem,4vw,2.1rem);line-height:1.3;margin:.5rem 0}
+p{margin:.5rem 0}
+a,small,button{color:#116859}
+small,summary{font-weight:650}
+nav,form,footer{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center}
+form{margin:1.3rem 0 0}
+input,select,button{font:inherit;background:white;border:1px solid #98b9b8;border-radius:.5rem;padding:.45rem .7rem;min-width:0}
+input{flex:1 1 15rem}
+button,summary{cursor:pointer}
+button:hover{background:#e3f2ee}
+button:disabled{color:#687876;opacity:.65;cursor:default}
+#status,.note,li{font-size:.92rem;color:#415968}
+#status{margin:1rem 0}
+article{border-radius:.8rem;border:1px solid #cddeda;background:white;margin-bottom:1rem;padding:clamp(.9rem,3vw,1.45rem);overflow-wrap:anywhere}
+summary{padding:.45rem 0;line-height:1.5}
+details{margin-top:.7rem;border-top:1px solid #dfebea}
+h2{font-size:1.12rem;line-height:1.5;margin:.5rem 0}
+aside{background:#f1f7f6;border-radius:.55rem;padding:.6rem 1rem;margin:.7rem 0}
+img{max-width:100%}
+ol,ul{padding-left:1.6rem;margin:.6rem 0}
+li{margin:.3rem 0}
+footer{justify-content:center}
+@media(max-width:36rem){input{flex-basis:100%}select{flex:auto}button,select{padding:.45rem .5rem}}
+</style>
+<main>
+<header>
+<small>KNOWHOW　/　R831</small>
+<h1>理化生课标索引</h1>
+<p>按学段查学习要求，展开一组原题，再核对课标、教材或配套资料。</p>
+<p class="note">每条展示一组同条登记的题。搜索也会匹配关联任务的名称和编号，示例只对应标明的任务。主年级取自原库，资料年级另列。</p>
+</header>
+<form role="search">
+<input type="search" aria-label="搜索条款或任务" placeholder="知识点、条款号、任务名或题号">
+<select aria-label="学科"><option value="">全部学科</option><option>物理</option><option>化学</option><option>生物</option></select>
+<select aria-label="学段"><option value="">全部学段</option><option>初中</option><option>高中</option></select>
+<button type="reset">清除</button>
+</form>
+<p id="status" role="status"></p>
+<section aria-label="课标条款"></section>
+<footer><button id="previous">上一页</button><span id="page"></span><button id="next">下一页</button></footer>
+</main>
+<script>
+function showStandards({entries,tasks}) {
+  const form = document.querySelector('form');
+  const [search, subject, band] = form.elements;
+  const status = document.getElementById('status');
+  const list = document.querySelector('section');
+  const prev = document.getElementById('previous');
+  const next = document.getElementById('next');
+  const norm = s => s.normalize('NFKC').toLowerCase().replace(/\s/g,'');
+  const texts = entries.map(e => norm([e.ref,e.section,e.outcome,e.book[0],e.pair.map(q=>q.id),
+    ...e.tasks.flatMap(t=>[t,tasks[t][1]])].join(' ')));
+  const pageSize = 10;
+  let start=0, filtered=[], query='';
+  function node(tag, text, cls) {
+    const el = document.createElement(tag);
+    el.textContent = text || '';
+    if (cls) el.className = cls;
+    return el;
+  }
+  function link(title,url) {
+    const a = node('a',title);
+    a.href = url;
+    a.target = '_blank';
+    a.rel = 'noopener noreferrer';
+    return a;
+  }
+  function details(label) {
+    const el = node('details');
+    el.append(node('summary',label));
+    return el;
+  }
+  function exercise(q, label) {
+    const box = node('aside');
+    box.append(node('strong',label),node('p',q.prompt));
+    if(q.image) {
+      const image = node('img');
+      image.alt = q.caption;
+      image.src = q.image;
+      box.append(image);
+    }
+    if(q.options) {
+      const options = node('ol');
+      options.type = 'A';
+      for(const opt of q.options) options.append(node('li',opt));
+      box.append(options);
+    }
+    const answer = details('核对答案');
+    answer.append(node('strong',q.answer),node('p',q.feedback),node('p',q.id,'note'));
+    box.append(answer);
+    return box;
+  }
+  function entry(e) {
+    const card = node('article');
+    card.dataset.ref = e.ref;
+    const top = node('nav');
+    top.append(node('small',e.subject+' · '+e.band));
+    e.pages.forEach((n,i)=>top.append(link('课标第 '+n+' 页',e.urls[i])));
+    card.append(top,node('h2',e.section),node('p',e.outcome));
+    const [grade,title] = tasks[e.task];
+    const work = details('示例 · '+grade+' 年级 · '+title);
+    const [name,url,location,scope] = e.book;
+    work.append(node('p',scope,'note'),link(name,url),node('p',location,'note'),
+      exercise(e.pair[0],'基础题'),exercise(e.pair[1],'迁移题'));
+    const other = details('关联任务 · '+e.tasks.length);
+    const ul = node('ul');
+    for(const id of e.tasks) {
+      const [n,t] = tasks[id];
+      const li = node('li',n+' 年级 · '+t);
+      if(query && norm(t+' '+id).includes(query)) li.prepend(node('mark','命中 '));
+      li.append(node('div',id,'note'));
+      ul.append(li);
+    }
+    other.append(ul);
+    card.append(work,other);
+    return card;
+  }
+  function render() {
+    status.textContent = filtered.length ? '共 '+filtered.length+' 条登记 · '+new Set(filtered.flatMap(e=>e.tasks)).size+' 项关联任务' : '未找到匹配项，请减少关键词或清除筛选。';
+    list.replaceChildren(...filtered.slice(start,start+pageSize).map(entry));
+    prev.disabled = !start;
+    next.disabled = start+pageSize >= filtered.length;
+    document.getElementById('page').textContent = filtered.length ? (start/pageSize+1)+' / '+Math.ceil(filtered.length/pageSize) : '—';
+  }
+  function update() {
+    query=norm(search.value);
+    filtered=entries.filter((e,i)=>(!subject.value||e.subject===subject.value) &&
+      (!band.value||e.band===band.value) && texts[i].includes(query));
+    start=0;
+    render();
+  }
+  function move(delta) {
+    start+=delta*pageSize;
+    render();
+    status.scrollIntoView({block:'start'});
+  }
+  form.oninput=update;
+  form.onsubmit=event=>{event.preventDefault();update();};
+  form.onreset=event=>{
+    event.preventDefault();
+    search.value=subject.value=band.value='';
+    update();
+  };
+  prev.onclick=()=>move(-1);
+  next.onclick=()=>move(1);
+  search.value=new URLSearchParams(location.search).get('q')||'';
+  update();
+}
+showStandards(

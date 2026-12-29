@@ -8,7 +8,7 @@
 
 > **一至九年级英数订正包 · R828**　[网页选练](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R828/Knowhow-R828-handoff.zip) · [分年级题包](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R828/Knowhow-R828-grades-1-9.zip) · [R744 五道题勘误，含六年级英语 Q04732](handoff/R828/README.md#r744-题包勘误)　｜　录音需联网
 
-> **全库精简版 · R830**　[下载 23 科知识点、例题与自测，含英数离线录音](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R830/Knowhow-R830.zip) · [使用与核验](handoff/R830/README.md) · [校验值](handoff/R830/SHA256SUMS.txt)
+> **全库精简版 · R831**　[下载 23 科知识点、例题与自测，含英数离线录音](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R831/Knowhow-R831.zip) · [使用与核验](handoff/R831/README.md) · [校验值](handoff/R831/SHA256SUMS.txt)
 
 > **九科精简版 · R818**　[下载九科知识提要](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R812/Knowhow-R812.zip) · [使用与核验](handoff/R818/README.md)
 
@@ -25,7 +25,13 @@ cargo run --release --locked -- serve knowhow.sqlite 8799
 
 打开 [本地学习页](http://127.0.0.1:8799/)。诊断记录保存在本机的 `knowhow.sqlite`。详见[运行与接口参考](docs/usage.md)。
 
-## 当前进度 · R830（开发版）
+## 当前进度 · R831（开发版）
+
+**R831 理化生知识点与课标索引**　[新增知识卡](handoff/R831/cards.csv) · [分科统计](handoff/R831/subjects.csv) · [教材原页](handoff/R831/books.csv) · [课标索引](handoff/R831/standards.csv) · [五项复核](handoff/R831/recheck.csv)
+
+**新增 78 张知识卡，其中初中 42 张、高中 36 张。** 物理、化学、生物各增 26 张，现分别有 97、88、79 张。每张配一组基础题和迁移题，可查同版教材与同一条课标。共选用 156 道原题，新增 78 条同科关联。可搜索“焦耳定律”“酸碱指示剂”或“生态金字塔”试练。
+
+解压后打开 `index.html`，点“理化生课标索引”。可检索三科现有的 983 条课标登记及 6,216 项关联任务，按学科和学段筛选。索引示例中，941 组的原资料登记列有两道题，另 42 组的资料只供任务对照。上轮 5 项仍缺原年级或原版本的直接依据。缺原件的 9 项、英语和数学未改动。
 
 **R830 复核剩余 5 项课标依据**　[逐项结论](handoff/R830/review.csv) · [10 道原题与答案](handoff/R830/questions.csv) · [旧版目标对照](handoff/R830/historical.csv) · [补充原页](handoff/R830/sources.csv) · [暂缓清单](handoff/R830/pending.csv)
 
@@ -830,6 +836,7 @@ R686 为高中生物学 20 条、地理 15 条和地理图册 25 条记录新增
 
 ## 开发与交接
 
+- [R831 理化生知识点与课标索引](handoff/R831/README.md) · [教材原页](handoff/R831/books.csv) · [课标原件](handoff/R831/originals.csv) · [五项复核](handoff/R831/recheck.csv)
 - [R830 五项复核与课堂练习](handoff/R830/README.md) · [逐题依据](handoff/R830/questions.csv) · [旧版目标对照](handoff/R830/historical.csv)
 - [R829 六项课标复核](handoff/R829/README.md) · [逐题依据](handoff/R829/questions.csv) · [补充原页](handoff/R829/sources.csv)
 - [R828 一至九年级英语与数学](handoff/R828/README.md) · [分年级统计](handoff/R828/grades.csv) · [归类调整](handoff/R828/moves.csv)

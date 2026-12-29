@@ -8,7 +8,7 @@
 
 > **Grades 1–9 English and math corrections · R828** · [Workbook](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R828/Knowhow-R828-handoff.zip) · [Grade worksheets](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R828/Knowhow-R828-grades-1-9.zip) · [Five R744 corrections including Grade 6 English Q04732](handoff/R828/README.md#r744-题包勘误) · Audio requires internet access
 
-> **All 23 subjects · R830** · [Core concepts, exercises and offline English audio](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R830/Knowhow-R830.zip) · [Scope and checks](handoff/R830/README.md) · [Checksums](handoff/R830/SHA256SUMS.txt)
+> **All 23 subjects · R831** · [Core concepts, exercises and offline English audio](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R831/Knowhow-R831.zip) · [Scope and checks](handoff/R831/README.md) · [Checksums](handoff/R831/SHA256SUMS.txt)
 
 > **Concise edition · R818** · [Download the nine-subject guide](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R812/Knowhow-R812.zip) · [Scope and checks](handoff/R818/README.md)
 
@@ -25,7 +25,13 @@ cargo run --release --locked -- serve knowhow.sqlite 8799
 
 Open the [local learning interface](http://127.0.0.1:8799/). Sessions are stored locally in `knowhow.sqlite`. See the [API and setup guide in Chinese](docs/usage.md).
 
-## Current status · R830 (development)
+## Current status · R831 (development)
+
+**R831 Physics, chemistry and biology** · [New cards](handoff/R831/cards.csv) · [Subject totals](handoff/R831/subjects.csv) · [Textbook pages](handoff/R831/books.csv) · [Curriculum index](handoff/R831/standards.csv) · [Five entries reviewed](handoff/R831/recheck.csv)
+
+**78 new concept cards cover 42 lower secondary and 36 upper secondary topics.** Each subject gained 26 cards, bringing physics to 97, chemistry to 88 and biology to 79. Each card pairs a basic question with a transfer question cited together in one textbook edition and one curriculum entry. The cards reuse 156 original questions and add 78 within-subject links. Try searching for “焦耳定律”, “酸碱指示剂” or “生态金字塔”.
+
+Unzip the download, open `index.html` and select “理化生课标索引” to search 983 curriculum entries and 6,216 linked tasks by subject and school stage. The supporting material cites both example questions for 941 entries. For the other 42, it provides task context only. Five earlier entries still lack direct support for the original grade or edition. The nine entries awaiting source documents and all English and math materials are unchanged.
 
 **R830 Review of the five remaining entries** · [Decisions](handoff/R830/review.csv) · [10 questions and answers](handoff/R830/questions.csv) · [Earlier edition](handoff/R830/historical.csv) · [Source pages](handoff/R830/sources.csv) · [Deferred entries](handoff/R830/pending.csv)
 
@@ -830,6 +836,7 @@ R686 added **60 topics and 120 questions** for 20 senior biology textbooks, 15 g
 
 ## Development and handoff
 
+- [R831 Three science subjects and curriculum index](handoff/R831/README.md) · [Textbook pages](handoff/R831/books.csv) · [Curriculum sources](handoff/R831/originals.csv) · [Five entries reviewed](handoff/R831/recheck.csv)
 - [R830 Five curriculum checks and classroom exercises](handoff/R830/README.md) · [Question evidence](handoff/R830/questions.csv) · [Earlier edition](handoff/R830/historical.csv)
 - [R829 Review of six curriculum mappings](handoff/R829/README.md) · [Question evidence](handoff/R829/questions.csv) · [Additional sources](handoff/R829/sources.csv)
 - [R828 English and math for Grades 1–9](handoff/R828/README.md) · [Grade totals](handoff/R828/grades.csv) · [Classification changes](handoff/R828/moves.csv)
