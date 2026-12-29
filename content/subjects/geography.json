@@ -98343,8 +98343,8 @@
     {
       "prerequisite": "geography.fold-structures-rock-age-and-inverted-relief",
       "unlocks": "geography.geologic-map-strike-dip-contacts-and-structure-evidence",
-      "strength": "required",
-      "reason": "从多层岩龄和弯曲关系认识结构，再核对地质图讲述空间证据。"
+      "strength": "helpful",
+      "reason": "图例能直接说明岩层的倾向和倾角。若要进一步判断是否褶皱，可比较两翼的产状和核部岩层的年代。"
     },
     {
       "prerequisite": "geography.fault-displacement-and-tectonic-geomorphic-evidence",
@@ -98356,7 +98356,7 @@
       "prerequisite": "geography.geologic-map-strike-dip-contacts-and-structure-evidence",
       "unlocks": "geography.co-register-terrain-geology-and-imagery-for-landscape-check",
       "strength": "required",
-      "reason": "会读地质图例后，再对读图面的高程和覆盖信息。"
+      "reason": "要判断岩性界线与陡坡是否重合，须先按图例认出界线，再把它与地形图和影像中的同一位置对齐。"
     },
     {
       "prerequisite": "geography.image-interpretation-tone-shape-texture-and-spatial-context",
@@ -98403,8 +98403,8 @@
     {
       "prerequisite": "geography.geologic-map-strike-dip-contacts-and-structure-evidence",
       "unlocks": "geography.field-outcrop-bedding-measurement-orientation-and-replicates",
-      "strength": "required",
-      "reason": "先理解地图符号表达的产状，再测可安全接触的课堂模型。"
+      "strength": "helpful",
+      "reason": "在模型上找出水平交线，就能沿垂直于它的下坡方向测倾角。再用图上的产状符号核对测量方向。"
     },
     {
       "prerequisite": "geography.field-pilot-calibration-roles-and-synchronized-log",

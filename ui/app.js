@@ -358,7 +358,7 @@ function bookSpan(parent, entry, span, inPicker = false) {
   parent.append(row);
 }
 
-function pagePicker(topic, indices, kind, pick, sciencePages, curriculum = false, bookPages, spans, electives) {
+function pagePicker(topic, indices, kind, pick, sciencePages, curriculum = false, bookPages, spans, electives, lessons) {
   const fixed = kind === 'page';
   const it = topic.subject === '信息科技';
   const secondary = seniorBooks.has(topic.subject);
@@ -410,12 +410,14 @@ function pagePicker(topic, indices, kind, pick, sciencePages, curriculum = false
   const prompts = () => {
     start.disabled = !page.value;
     note.replaceChildren();
+    box.querySelector('.source-supplement')?.remove();
     if (!page.value) {
       note.textContent = fixed ? '同名栏目可能跨页。请按页码和学习任务选一组。'
         : '这些题组没有可直达的固定教材页。请按栏目和任务选一组。';
       return;
     }
     const { entry, grade, index } = groups.get(book.value)[Number(page.value)];
+    if (lessons?.[index]) note.after(sourceReading(lessons[index]));
     if (!fixed) note.append('按栏目选题，未绑定固定教材页。');
     note.append(caption(entry, index));
     if (!entry.reference) return;
@@ -462,6 +464,8 @@ function pagePicker(topic, indices, kind, pick, sciencePages, curriculum = false
     prompts();
   };
   for (const key of groups.keys()) book.append(element('option', key));
+  box.append(element('h3', curriculum ? '按科学课标练习' : fixed ? '按教材页练习' : '按栏目练习'),
+    title, place, note, start);
   book.addEventListener('change', populate);
   page.addEventListener('change', prompts);
   if (preselected) book.value = preselected.label;
@@ -470,8 +474,6 @@ function pagePicker(topic, indices, kind, pick, sciencePages, curriculum = false
     page.value = String(preselected.index);
     prompts();
   }
-  box.append(element('h3', curriculum ? '按科学课标练习' : fixed ? '按教材页练习' : '按栏目练习'),
-    title, place, note, start);
   return box;
 }
 
@@ -515,7 +517,7 @@ function sourceReading({ id, title, note, links }, code) {
   }
   box.append(element('summary', id ? '原件查证 · ' + id + ' · ' + title : title));
   const reading = element('div', undefined, 'source-reading');
-  reading.append(element('p', note));
+  if (note) reading.append(element('p', note));
   for (const item of links) reading.append(sourceLink(item.label, item.url));
   box.append(reading);
   return box;
@@ -613,7 +615,8 @@ async function select(id, updateHash = true, pick = null) {
     ['page', textbooks], ['page', standards, true], ['section', result.practice_sections],
   ]) {
     if (!indices?.length) continue;
-    const picker = pagePicker(topic, indices, kind, pick, result.science_pages, curriculum, bookPages, result.book_spans, result.elective_scans);
+    const picker = pagePicker(topic, indices, kind, pick, result.science_pages, curriculum,
+      bookPages, result.book_spans, result.elective_scans, result.lesson_readings);
     if (picker) {
       detail.append(picker);
       matched = true;
@@ -674,6 +677,8 @@ async function select(id, updateHash = true, pick = null) {
       }
     }
     detail.append(location);
+    const lesson = result.lesson_readings?.[index];
+    if (lesson) detail.append(sourceReading(lesson));
   }
   if (samples.length) {
     const example = document.createElement('details');

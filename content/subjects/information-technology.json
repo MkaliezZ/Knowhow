@@ -18258,7 +18258,7 @@
       "prerequisite": "it.check-a-live-caption-against-the-original-speech",
       "unlocks": "it.refine-a-generation-request-and-check-the-result",
       "strength": "helpful",
-      "reason": "已有核对自动字幕与原音的经验，可以迁移到检查生成文本与原通知是否一致。"
+      "reason": "用讲解原稿查出字幕中的同音错字后，也可以逐项对照原通知，检查生成文本中的时间和地点。"
     },
     {
       "prerequisite": "science.weather-time-location-record",
@@ -18419,7 +18419,7 @@
     {
       "prerequisite": "it.benchmark-two-search-methods-fairly",
       "unlocks": "it.narrow-an-ordered-search-after-each-comparison",
-      "reason": "比较查找方法时把预排序的条件说清，才可判断这次折半排除是否有依据。",
+      "reason": "比较两种查找方法时要说明名单是否有序。能否根据中间项排除一侧，也取决于这个条件。",
       "strength": "helpful"
     },
     {
@@ -18504,7 +18504,7 @@
       "prerequisite": "it.check-a-live-caption-against-the-original-speech",
       "unlocks": "it.verify-negation-and-conditions-in-machine-translation",
       "strength": "helpful",
-      "reason": "先会回到原音查字幕中的差异，再用原句复核翻译是否保留否定或例外。"
+      "reason": "核对字幕时可重听原声、查阅讲稿。检查译文时也可以回到原句，查找漏掉的否定词或例外条件。"
     },
     {
       "prerequisite": "it.recommendation-output-reflects-input-limits",
@@ -19716,7 +19716,7 @@
       "prerequisite": "it.separate-login-secrets-across-accounts",
       "unlocks": "it.distinguish-independent-login-factors",
       "strength": "helpful",
-      "reason": "分清账号和应由本人保管的口令，才能判断第二次核验是否真的多了一项依据。"
+      "reason": "各账号使用不同口令可以减少相互影响。判断同一次登录的两项核验是否独立，还要看所用的凭据是否属于不同类型。"
     },
     {
       "prerequisite": "civics.ask-a-clear-question-with-relevant-facts-in-a-consultation",

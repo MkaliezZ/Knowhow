@@ -239,6 +239,33 @@ struct Supplement {
     links: Vec<Extra>,
 }
 
+// A lesson may have several scans even when practice starts on just one.
+// Keep the whole registration as a guard, including the original question IDs.
+#[derive(Deserialize, Serialize)]
+pub(crate) struct LessonReading {
+    #[serde(skip_serializing)]
+    previous: Edition,
+    #[serde(flatten)]
+    reading: Supplement,
+}
+
+type Lessons = BTreeMap<String, BTreeMap<usize, LessonReading>>;
+static LESSONS: LazyLock<Lessons> = LazyLock::new(|| {
+    serde_json::from_str(include_str!("../content/textbooks/lesson-notes.json"))
+        .expect("读取同课原页索引失败")
+});
+
+pub(crate) fn lesson_readings(topic: &Topic) -> BTreeMap<usize, &'static LessonReading> {
+    LESSONS
+        .get(&topic.id)
+        .into_iter()
+        .flatten()
+        .filter_map(|(&index, row)| {
+            (topic.editions.get(index) == Some(&row.previous)).then_some((index, row))
+        })
+        .collect()
+}
+
 // A note describes one existing registration. Its provenance stays internal
 // and cannot be used as an additional practice or page reference.
 #[derive(Deserialize, Serialize)]
@@ -300,6 +327,22 @@ pub(crate) fn source_pairs(topic: &Topic) -> &[SourcePair] {
 
 pub(crate) fn check_pairs(graph: &crate::catalog::Catalog) -> anyhow::Result<()> {
     let mut codes = BTreeSet::new();
+    for (id, group) in LESSONS.iter() {
+        let topic = graph
+            .topics
+            .get(id)
+            .ok_or_else(|| anyhow::anyhow!("同课原页缺知识点 {id}"))?;
+        anyhow::ensure!(
+            !group.is_empty() && lesson_readings(topic).len() == group.len(),
+            "同课原页与教材登记不符 {id}"
+        );
+        for row in group.values() {
+            anyhow::ensure!(
+                row.previous.reference.is_some() && row.reading.valid_links(),
+                "同课原页缺少说明或 HTTPS 出处 {id}"
+            );
+        }
+    }
     for id in PAIRS.keys() {
         let topic = graph
             .topics
@@ -351,17 +394,8 @@ pub(crate) fn check_pairs(graph: &crate::catalog::Catalog) -> anyhow::Result<()>
         let reading = &row.reading;
         anyhow::ensure!(
             row.previous.reference.is_some()
-                && !reading.title.trim().is_empty()
                 && !reading.note.trim().is_empty()
-                && !reading.links.is_empty()
-                && reading.links.iter().all(|link| {
-                    !link.label.trim().is_empty()
-                        && link.url.starts_with("https://")
-                        && link
-                            .url
-                            .parse::<axum::http::Uri>()
-                            .is_ok_and(|uri| uri.host().is_some_and(|host| !host.is_empty()))
-                }),
+                && reading.valid_links(),
             "原件查证缺少说明或 HTTPS 出处 {}",
             row.id
         );
@@ -369,10 +403,50 @@ pub(crate) fn check_pairs(graph: &crate::catalog::Catalog) -> anyhow::Result<()>
     Ok(())
 }
 
+impl Supplement {
+    fn valid_links(&self) -> bool {
+        !self.title.trim().is_empty()
+            && !self.links.is_empty()
+            && self.links.iter().all(|link| {
+                !link.label.trim().is_empty()
+                    && link.url.starts_with("https://")
+                    && link
+                        .url
+                        .parse::<axum::http::Uri>()
+                        .is_ok_and(|uri| uri.host().is_some_and(|host| !host.is_empty()))
+            })
+    }
+}
+
 #[cfg(test)]
 mod tests {
     use super::*;
     use crate::catalog::{Catalog, Filter};
+
+    #[test]
+    fn lesson_pages_follow_only_the_registered_book_and_questions() {
+        let graph = Catalog::embedded().unwrap();
+        let mut counts = (0, 0);
+        for id in LESSONS.keys() {
+            let topic = &graph.topics[id];
+            let readings = lesson_readings(topic);
+            assert_eq!(readings.len(), LESSONS[id].len());
+            for (i, page) in readings {
+                counts.0 += 1;
+                counts.1 += usize::from(!page.previous.diagnostic_questions.is_empty());
+                let public = serde_json::to_value(page).unwrap();
+                assert!(public.get("previous").is_none());
+                assert!(page.reading.links.len() >= 2);
+                let mut stale = topic.clone();
+                stale.editions[i].diagnostic_questions.push("other".into());
+                assert!(!lesson_readings(&stale).contains_key(&i));
+                stale.editions[i] = topic.editions[i].clone();
+                stale.editions[i].volume.clear();
+                assert!(!lesson_readings(&stale).contains_key(&i));
+            }
+        }
+        assert_eq!(counts, (301, 6));
+    }
 
     #[test]
     fn reference_notes_require_the_exact_registration() {

@@ -21,7 +21,13 @@ cargo run --release --locked -- serve knowhow.sqlite 8799
 
 打开 [本地学习页](http://127.0.0.1:8799/)。诊断记录保存在本机的 `knowhow.sqlite`。详见[运行与接口参考](docs/usage.md)。
 
-## 当前进度 · R818（开发版）
+## 当前进度 · R819（开发版）
+
+**R819 地理与信息科技原页**　[阅读示例](handoff/R819/README.md) · [42 条关联](handoff/R819/relations.csv) · [地理逐题复核](handoff/R819/geography.csv)
+
+本地学习页新增 **301 处**分段阅读，295 处只读，6 处保留原题组。搜“原型验收”，可以从感应灯的设计要求读到元件选择。搜“用地质图例”，可以对照第 8 章讲解分册的图例和岩层剖面。
+
+复核 8 个知识点的 29 条同科、13 条跨科关联，将两条地理先修改为辅助。用模型测倾角时，可以先找出水平线，再沿垂直于它的下坡方向测量。[原 21 项](handoff/R819/README.md)未新增整项印刷页。
 
 **R818 九科代表题复核**　[核验说明](handoff/R818/README.md) · [新增 272 组](handoff/R818/review.csv) · [此前 214 组](handoff/R816/review.csv) · [教材原页](handoff/R811/pages.csv)
 
@@ -756,6 +762,7 @@ R686 为高中生物学 20 条、地理 15 条和地理图册 25 条记录新增
 
 ## 开发与交接
 
+- [R819 地理与信息科技原页](handoff/R819/README.md) · [关联复核表](handoff/R819/relations.csv)
 - [R818 九科代表题复核](handoff/R818/README.md) · [逐题复核表](handoff/R818/review.csv)
 - [R817 教材页与先修关系复核](handoff/R817/README.md) · [关联复核表](handoff/R817/relations.csv)
 - [R816 代表题与关联复核](handoff/R816/README.md) · [逐题复核表](handoff/R816/review.csv) · [课标原件](handoff/R816/standards.json)

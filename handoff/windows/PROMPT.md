@@ -1,6 +1,8 @@
 # 复制给 Windows Codex
 
-> R818 请先读[九科代表题复核](../R818/README.md)。运行 `python -B handoff/R812/guide.py` 和 `python -B handoff/R818/sources.py`。复查 486 组题和 V020、V037 的补读链接。
+> R819 请先读[地理与信息科技原页](../R819/README.md)。运行 `python -B handoff/R819/lessons.py` 和 `python -B tests/check_r819_lessons.py target/release/jenny-knowledge.exe`。核对 301 处教材登记和 42 条关联。
+
+> R818 参阅[九科代表题复核](../R818/README.md)。运行 `python -B handoff/R812/guide.py` 和 `python -B handoff/R818/sources.py`。复查 486 组题和 V020、V037 的补读链接。
 
 > R817 参阅[教材页与先修关系复核](../R817/README.md)。运行 `python -B handoff/R817/verify.py` 和 `python -B tests/check_r817_links.py target/release/jenny-knowledge.exe`，核对校园选图的辅助知识和物理补读页。
 

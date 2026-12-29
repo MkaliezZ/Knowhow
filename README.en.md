@@ -21,7 +21,13 @@ cargo run --release --locked -- serve knowhow.sqlite 8799
 
 Open the [local learning interface](http://127.0.0.1:8799/). Sessions are stored locally in `knowhow.sqlite`. See the [API and setup guide in Chinese](docs/usage.md).
 
-## Current status · R818 (development)
+## Current status · R819 (development)
+
+**R819 Geography and computing sources** · [Examples](handoff/R819/README.md) · [42 reviewed links](handoff/R819/relations.csv) · [Geography questions](handoff/R819/geography.csv)
+
+The local app now links **301 existing entries** to individual pages. Of these, 295 are read-only and six retain their original practice pairs. Search for `原型验收` to follow the sensor lamp from requirements to component selection, or `用地质图例` to read the diagrams in the Chapter 8 overview.
+
+We reviewed 29 within-subject and 13 cross-subject links around eight topics. Two geography prerequisites are now optional. For example, students can measure dip on a model by finding a horizontal line and measuring downhill at right angles to it. No new complete print references were confirmed for the [original 21 items](handoff/R819/README.md).
 
 **R818 Review of practice pairs across nine subjects** · [Guide](handoff/R818/README.md) · [272 newly reviewed pairs](handoff/R818/review.csv) · [214 earlier pairs](handoff/R816/review.csv) · [Textbook pages](handoff/R811/pages.csv)
 
@@ -756,6 +762,7 @@ R686 added **60 topics and 120 questions** for 20 senior biology textbooks, 15 g
 
 ## Development and handoff
 
+- [R819 Geography and computing sources](handoff/R819/README.md) · [Link review](handoff/R819/relations.csv)
 - [R818 Nine-subject practice review](handoff/R818/README.md) · [Question-level review](handoff/R818/review.csv)
 - [R817 Textbook pages and prerequisites](handoff/R817/README.md) · [Link decisions](handoff/R817/relations.csv)
 - [R816 Exercise and link review](handoff/R816/README.md) · [Question-level review](handoff/R816/review.csv) · [Original standards](handoff/R816/standards.json)

@@ -1281,6 +1281,10 @@ async fn detail(State(app): State<App>, Path(id): Path<String>) -> Api {
     if let Some(note) = crate::book_pages::reference_note(topic) {
         data["reference_note"] = json!(note);
     }
+    let lessons = crate::book_pages::lesson_readings(topic);
+    if !lessons.is_empty() {
+        data["lesson_readings"] = json!(lessons);
+    }
     if topic.subject == "科学" {
         // A platform image number alone is not a reliable PDF page identifier.
         let pages: BTreeMap<_, _> = topic
