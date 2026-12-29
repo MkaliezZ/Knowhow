@@ -111,8 +111,9 @@ def exercises(names, records, questions, shown):
 def references(records, shown, topics, labels):
     """Point to one registered clause. Local self-checks never inherit question IDs."""
     sources = {}
-    ids, clauses, evidence = {}, [], {}
-    for tid in sorted(shown):
+    ids, clauses, evidence, notes = {}, [], {}, {}
+    # Append the R824 clauses so existing numeric references remain valid.
+    for tid in sorted(shown, key=lambda t: (records[t][10].startswith('r824/'), t)):
         row = records[tid]
         if row[1] not in SUBJECTS or not row[7]:
             continue
@@ -153,9 +154,14 @@ def references(records, shown, topics, labels):
                 ids[ref] = len(clauses)
                 clauses.append([ref, c.get('section', ''), c['outcome']])
             chosen = ids[ref]
+            if ref.startswith('r824/'):
+                notes[tid] = [c['reasons'][tid], c['printed_pages'], c['pdf_pages'], ref.split('/')[1]]
         t = topics[tid]
         evidence[tid] = [kind, chosen, labels[t['source']], t['section']]
-    return clauses, evidence
+    registry = sources['r824']
+    check(notes.keys().isdisjoint(registry['_pending']), 'Conflicting decisions')
+    return dict(clauses=clauses, evidence=dict(sorted(evidence.items())), notes=notes,
+                originals=registry['_sources'], pending=registry['_pending'])
 
 
 def build(write):
@@ -194,9 +200,10 @@ def build(write):
         extra[key] = [key, t['grade'], t['band'], t['title'], q, None, '' if q else t['goal']]
     shown.update(extra)
     practice = exercises(SOURCES, records, questions, shown)
-    clauses, evidence = references(records, shown, topics, labels)
+    refs = references(records, shown, topics, labels)
+    clauses, evidence = refs['clauses'], refs['evidence']
     supplement = dict(cards=cards, links=links, linked=extra, practice=practice,
-                      evidence=evidence, clauses=clauses)
+                      **refs)
     delta = prior['encode'](supplement)
     args = prior['encode'](base) + ',false,' + delta
     page = prior['render'](args).replace('R822 · 离线版'.encode(), 'R823 · 离线版'.encode())

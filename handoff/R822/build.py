@@ -188,8 +188,11 @@ def classify(topics, questions, by_task, reviewed):
         prompt = terms(' '.join(questions[q]['prompt'] + ' ' + questions[q]['feedback']
                                 for q in item[:2] if q))
         # Rank concrete worked examples; a text overlap does not create a knowledge link.
+        # R824 documents the already selected examples. Do not feed those decisions
+        # back into selection and displace the examples that were actually reviewed.
+        prior_pair = item[2] == '同条直引两题' and not item[3].startswith('r824/')
         scores[key] = (4 * bool(key in anchors) + 3 * len(words & detail) + 2 * len(words & prompt)
-                       + min(4, len(terms(rule) & prompt)) + (item[2] == '同条直引两题'))
+                       + min(4, len(terms(rule) & prompt)) + prior_pair)
     return members, rules, where, evidence, scores, roles
 
 

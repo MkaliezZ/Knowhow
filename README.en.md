@@ -6,7 +6,7 @@
 >
 > Workbook · [Offline audio](https://github.com/MkaliezZ/Knowhow/releases/download/R744/Knowhow-R744-handoff-offline.zip) · [Online audio](https://github.com/MkaliezZ/Knowhow/releases/download/R744/Knowhow-R744-handoff.zip)　|　Grade worksheets · [Offline audio](https://github.com/MkaliezZ/Knowhow/releases/download/R744/Knowhow-R744-grades-1-9-offline.zip) · [Online audio](https://github.com/MkaliezZ/Knowhow/releases/download/R744/Knowhow-R744-grades-1-9.zip)　|　[SHA-256 checksums](https://github.com/MkaliezZ/Knowhow/releases/download/R744/SHA256SUMS.txt) · [Grade 9 math correction for Q21216](handoff/R744/README.md#q21216)
 
-> **All 23 subjects · R823** · [Download core concepts, examples and self-checks](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R823/Knowhow-R823.zip) · [Scope and checks](handoff/R823/README.md)
+> **All 23 subjects · R824** · [Download core concepts, examples and self-checks](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R824/Knowhow-R824.zip) · [Scope and checks](handoff/R824/README.md)
 
 > **Concise edition · R818** · [Download the nine-subject guide](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R812/Knowhow-R812.zip) · [Scope and checks](handoff/R818/README.md)
 
@@ -23,13 +23,19 @@ cargo run --release --locked -- serve knowhow.sqlite 8799
 
 Open the [local learning interface](http://127.0.0.1:8799/). Sessions are stored locally in `knowhow.sqlite`. See the [API and setup guide in Chinese](docs/usage.md).
 
-## Current status · R823 (development)
+## Current status · R824 (development)
 
-**R823 Practice in the sciences and other subjects** · [By subject](handoff/R823/subjects.csv) · [Self-checks and solutions](handoff/R823/practice.csv) · [Link evidence](handoff/R823/links.csv) · [Classification corrections](handoff/R823/corrections.csv)
+**R824 Curriculum standards for the original exercises** · [By subject](handoff/R824/subjects.csv) · [New mappings](handoff/R824/matches.csv) · [Deferred entries](handoff/R824/pending.csv) · [Source PDFs](handoff/R824/sources.csv)
+
+We reviewed all 666 entries left open in R823 and mapped **620 entries and 1,022 original questions** to the standards. The evidence covers both questions in 439 entries, only the basic question in 90, only the transfer question in 54 and only the underlying task in 37. Of 2,605 entries, **2,559** now have a direct reference in the project’s tables.
+
+Open “原任务来源与课标” to see the rationale, printed page and PDF link. Of the 46 deferred entries, 9 lack the matching edition of the standards and 37 lack sufficient evidence for the grade, task or question. English and mathematics are unchanged. The 190 independent self-checks retain their separate status.
+
+**R823 Practice in the sciences and other subjects** · [R823 offline edition](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R823/Knowhow-R823.zip) · [By subject](handoff/R823/subjects.csv) · [Self-checks and solutions](handoff/R823/practice.csv) · [Link evidence](handoff/R823/links.csv) · [Classification corrections](handoff/R823/corrections.csv)
 
 Seven science and technology subjects gained **59 self-checks and 112 links**. Select science and search for “植物器官与生长” to identify the fruit of a peach tree in Grade 2. Follow the link to biology to compare a leaf, its epidermis and the whole plant. We corrected 15 classifications in biology and geography.
 
-Across the 21 subjects reviewed, including the sciences, we added **190 standalone self-checks and 191 recommended links**. The catalog retains 860 concepts and now offers 444 links, 326 within subjects and 118 across subjects. All 2,605 example entries show the original task source. For 666 of them, the standards tables have no direct reference to the task or its selected questions. Preschool has 18 separate observations. Mathematics and English content and links remain unchanged. Items missing original sources remain pending.
+Across the 21 subjects reviewed, including the sciences, we added **190 standalone self-checks and 191 recommended links**. The catalog retains 860 concepts and now offers 444 links, 326 within subjects and 118 across subjects. All 2,605 example entries show the original task source. At the time of the R823 review, 666 entries lacked a direct reference to the task or either selected question. Preschool has 18 separate observations. Mathematics and English content and links remain unchanged. Items missing original sources remain pending.
 
 The [R822 offline edition](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R822/Knowhow-R822.zip) keeps its original scope and includes the Russian stress correction and the fix for returning from linked examples.
 
@@ -790,6 +796,7 @@ R686 added **60 topics and 120 questions** for 20 senior biology textbooks, 15 g
 
 ## Development and handoff
 
+- [R824 Curriculum standards review](handoff/R824/README.md) · [620 mappings](handoff/R824/matches.csv) · [46 deferred entries](handoff/R824/pending.csv)
 - [R823 Practice across subjects](handoff/R823/README.md) · [190 self-checks](handoff/R823/practice.csv) · [444 links](handoff/R823/links.csv)
 - [R822 Core concepts across the catalog](handoff/R822/README.md) · [By subject](handoff/R822/subjects.csv) · [253 recommended links](handoff/R822/links.csv)
 - [R821 Question-level review and source history](handoff/R821/README.md) · [248 reviewed links](handoff/R821/relations.csv)

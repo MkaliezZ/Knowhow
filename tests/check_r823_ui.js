@@ -125,6 +125,18 @@ async function verify(hosted) {
         if (ref !== null) {
           const [source, section, outcome] = extra.clauses[ref];
           lines.push(section, '条目概述 · ' + outcome, source);
+          if (extra.notes[id]) {
+            const [why, printed, pages, key] = extra.notes[id];
+            const {label, url} = extra.originals[key];
+            lines.push('对应理由 · ' + why);
+            const link = registration.querySelector('a');
+            assert.equal(link.href, url + '#page=' + pages.split('–')[0], id);
+            assert.equal(link.textContent, label + ' · 印刷第 ' + printed + ' 页 · PDF 第 ' + pages + ' 页', id);
+            assert.equal(link.rel, 'noopener noreferrer', id);
+          }
+        } else {
+          lines.push('暂缓原因 · ' + extra.pending[id].reason);
+          assert.equal(registration.querySelector('a'), null, id);
         }
         if (exercise) lines.push('本页自测另编，以上登记仅供查阅原任务。');
         assert.deepEqual(texts(registration, 'p'), lines, id);
