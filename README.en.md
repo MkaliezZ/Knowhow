@@ -8,7 +8,7 @@
 
 > **Grades 1–9 English and math corrections · R828** · [Workbook](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R828/Knowhow-R828-handoff.zip) · [Grade worksheets](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R828/Knowhow-R828-grades-1-9.zip) · [Five R744 corrections including Grade 6 English Q04732](handoff/R828/README.md#r744-题包勘误) · Audio requires internet access
 
-> **All 23 subjects · R829** · [Core concepts, exercises and offline English audio](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R829/Knowhow-R829.zip) · [Scope and checks](handoff/R829/README.md) · [Checksums](handoff/R829/SHA256SUMS.txt)
+> **All 23 subjects · R830** · [Core concepts, exercises and offline English audio](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R830/Knowhow-R830.zip) · [Scope and checks](handoff/R830/README.md) · [Checksums](handoff/R830/SHA256SUMS.txt)
 
 > **Concise edition · R818** · [Download the nine-subject guide](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R812/Knowhow-R812.zip) · [Scope and checks](handoff/R818/README.md)
 
@@ -25,7 +25,13 @@ cargo run --release --locked -- serve knowhow.sqlite 8799
 
 Open the [local learning interface](http://127.0.0.1:8799/). Sessions are stored locally in `knowhow.sqlite`. See the [API and setup guide in Chinese](docs/usage.md).
 
-## Current status · R829 (development)
+## Current status · R830 (development)
+
+**R830 Review of the five remaining entries** · [Decisions](handoff/R830/review.csv) · [10 questions and answers](handoff/R830/questions.csv) · [Earlier edition](handoff/R830/historical.csv) · [Source pages](handoff/R830/sources.csv) · [Deferred entries](handoff/R830/pending.csv)
+
+**One objective is supported for an earlier Russian textbook. No new direct mappings apply to the original grades and editions.** The Grade 7 volume approved in 2012 uses an alphabet maze that draws on the 2011 requirements for reciting and reading the alphabet. The [edition comparison](handoff/R830/俄语版本对照.md) explains why this evidence does not extend to the newer Grade 7 book or either original question.
+
+Unzip the download, open `index.html` and select “五项复核与练习” to review gear rotations, Russian alphabet order and three primary Spanish activities. Five separate exercises specify the appropriate level and include two Spanish illustrations. Of the [original 666 entries](handoff/R829/subjects.csv), 652 have mappings covering 1,046 questions. Five still lack direct support and nine await original documents. English and math are unchanged.
 
 **R829 Review of six outstanding entries** · [Decisions](handoff/R829/review.csv) · [12 questions and answers](handoff/R829/questions.csv) · [Additional sources](handoff/R829/sources.csv) · [Subject totals](handoff/R829/subjects.csv) · [Deferred entries](handoff/R829/pending.csv)
 
@@ -824,6 +830,7 @@ R686 added **60 topics and 120 questions** for 20 senior biology textbooks, 15 g
 
 ## Development and handoff
 
+- [R830 Five curriculum checks and classroom exercises](handoff/R830/README.md) · [Question evidence](handoff/R830/questions.csv) · [Earlier edition](handoff/R830/historical.csv)
 - [R829 Review of six curriculum mappings](handoff/R829/README.md) · [Question evidence](handoff/R829/questions.csv) · [Additional sources](handoff/R829/sources.csv)
 - [R828 English and math for Grades 1–9](handoff/R828/README.md) · [Grade totals](handoff/R828/grades.csv) · [Classification changes](handoff/R828/moves.csv)
 - [R827 Evidence by edition and grade](handoff/R827/README.md) · [Nine decisions](handoff/R827/review.csv) · [Additional sources](handoff/R827/sources.csv)

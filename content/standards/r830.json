@@ -1,0 +1,323 @@
+{
+  "_sources": {
+    "ru-2011": {
+      "label": "教育部《义务教育俄语课程标准（2011年版）》",
+      "url": "https://www.moe.gov.cn/srcsite/A26/s8001/201112/W020220418401380521630.pdf",
+      "sha256": "a0ccaf4b2f7ff4738964ce4989d7a6ff2757226f4aaaf5364ededfb85734b17f"
+    },
+    "ru-2012": {
+      "label": "人教版《俄语》七年级全一册（2012年审定）",
+      "url": "https://jks-ai.bdfz.net/pdf/990ca851-850b-4c0c-9c2b-f40c514f16ce",
+      "sha256": "263c89b7dda3bafa32981b62d844ded7df3307620b4d850a13a7af57c4e01468"
+    },
+    "books-2014": {
+      "label": "教育部2014年教学用书目录",
+      "url": "https://www.moe.gov.cn/ewebeditor/uploadfile/2014/05/30/20140530172619947.pdf",
+      "sha256": "10524cd8cdfaaf62d4f834b93404c451268a2a7de5798b38874ee996aed740cb"
+    },
+    "ru-junior": {
+      "label": "教育部《义务教育俄语课程标准（2022年版）》",
+      "url": "https://www.moe.gov.cn/srcsite/A26/s8001/202204/W020220420582353002089.pdf",
+      "sha256": "42c9c10a4374ca9b88009a666b86c622b828050da5ebaa636e72ca026b54e1cd"
+    },
+    "stm-science": {
+      "label": "教育部《义务教育科学课程标准日常修订版（2022年版2025年修订）》",
+      "url": "https://whty-ypt-public-source-1256736654-cdn.huijiaoyun.com/999999/uploads/ue/2025/12/19/694506ead1b32/1766131434_8588_36483.pdf",
+      "sha256": "32af97512980543a41e5c06a27892ee928d59c26a39232a233b27e217a7593b3"
+    },
+    "labs": {
+      "label": "《中小学实验教学基本目录（2023年版）》",
+      "url": "https://myet.sc.edu.cn/files/637576423280474073/news/638581031973510781_d.pdf",
+      "sha256": "b485b634090e83632c88fcfdf926365d1580ad4418af3ed4e59624b3e1e157a5"
+    },
+    "tech-2020": {
+      "label": "《普通高中通用技术课程标准（2017年版2020年修订）》",
+      "url": "https://www.pep.com.cn/xw/zt/rjwy/gzkb2020/202205/P020220517520410285510.pdf",
+      "sha256": "d19bc4a5b2176ab429ecaea1b3a68865f1e7e69094770e8a94144c02058d992f"
+    },
+    "tech-2025": {
+      "label": "《普通高中技术与工程课程标准（2017年版2025年修订）》",
+      "url": "https://whty-ypt-public-source-1256736654-cdn.huijiaoyun.com/999999/uploads/ue/2025/12/19/6945042e6c1af/1766130734_4427_86771.pdf",
+      "sha256": "d0f386dfcadf30f57a33367a8b0fb5f4610c9da4270f8ed4d13a7bbfb4c58fee"
+    },
+    "curriculum": {
+      "label": "教育部《义务教育课程方案（2022年版）》",
+      "url": "https://www.moe.gov.cn/srcsite/A26/s8001/202204/W020220420582343217634.pdf",
+      "sha256": "976efdf360bf6a28156f5b232aec48566104726ae2617c379cf4cdb4b60aef73"
+    },
+    "es-2017": {
+      "label": "教育部《普通高中西班牙语课程标准（2017年版）》",
+      "url": "https://zyk.bjhd.gov.cn/jbdt/auto4489_51785/zdly/bzxzf_59592/201811/P020181128389126728994.pdf",
+      "sha256": "2e190386a473f32bce96641bbaf44136e76cfee9c9d3186ea16c4e3c1ded2baf"
+    },
+    "es-2020": {
+      "label": "教育部《普通高中西班牙语课程标准（2017年版2020年修订）》",
+      "url": "https://www.pep.com.cn/xw/zt/rjwy/gzkb2020/202205/P020220517520908798310.pdf",
+      "sha256": "d5cf6bc0c47906867d3f9b3f8d9fa10096baf95816e118e018b7c863d52597bd"
+    }
+  },
+  "_checks": {
+    "components": [
+      "stm-science",
+      91,
+      94,
+      "五至六年级 12.1 ② 关注工程的系统组成。"
+    ],
+    "requirements": [
+      "stm-science",
+      93,
+      96,
+      "学业要求包括说出工程中的主要系统。"
+    ],
+    "bicycle": [
+      "stm-science",
+      157,
+      160,
+      "案例中的自行车比赛引出拉力与运动快慢的探究，没有按齿数推算圈数。"
+    ],
+    "simple": [
+      "labs",
+      12,
+      15,
+      "小学科学第58至61项观察杠杆、轮轴、斜面和滑轮。"
+    ],
+    "robot": [
+      "labs",
+      89,
+      92,
+      "计算简单齿轮传动比位于普通高中通用技术第44项。"
+    ],
+    "ratio20": [
+      "tech-2020",
+      34,
+      42,
+      "高中机器人设计与制作内容要求（3）包括简单齿轮传动比计算。"
+    ],
+    "ratio25": [
+      "tech-2025",
+      27,
+      30,
+      "高中机器人技术与工程内容要求（3）仍列出计算简单齿轮传动比。"
+    ],
+    "letters22": [
+      "ru-junior",
+      21,
+      28,
+      "表7列出认读、书写33个字母，未列按序补字或选择路径。"
+    ],
+    "reading11": [
+      "ru-2011",
+      10,
+      15,
+      "表2一级的说、读、写分别涉及背诵、认读和默写字母表。"
+    ],
+    "stages11": [
+      "ru-2011",
+      5,
+      10,
+      "一级是课程级别。七年级来自所核教材的册次。"
+    ],
+    "edition": [
+      "books-2014",
+      10,
+      10,
+      "人教版七至九年级俄语各为全一册。"
+    ],
+    "letters12": [
+      "ru-2012",
+      "卷首",
+      3,
+      "卷首字母表可逐个确认相邻字母。"
+    ],
+    "maze": [
+      "ru-2012",
+      71,
+      86,
+      "第7课第19题要求按字母表顺序走出森林。"
+    ],
+    "song": [
+      "ru-2012",
+      72,
+      87,
+      "第21题学唱字母歌，第23题比较词在词典中的先后。"
+    ],
+    "afterword": [
+      "ru-2012",
+      "后记",
+      267,
+      "后记指明本册按2011年版课标编写，2012年审定。"
+    ],
+    "school": [
+      "curriculum",
+      7,
+      14,
+      "课程设置区分小学、初中外语安排，没有给出小学西班牙语分项要求。"
+    ],
+    "scale17": [
+      "es-2017",
+      64,
+      74,
+      "初版的级别表未给小学预备级分列这些要求。"
+    ],
+    "scale20": [
+      "es-2020",
+      64,
+      73,
+      "修订版同样没有为小学预备级列出这些分项要求。"
+    ],
+    "talk": [
+      "es-2020",
+      19,
+      28,
+      "中学1级说的第3、4项涉及问候和简单的个人信息交流。"
+    ],
+    "person": [
+      "es-2020",
+      23,
+      32,
+      "1级语法第8项涉及现在时变位。可据此分析人称选项。"
+    ],
+    "picture": [
+      "es-2020",
+      20,
+      29,
+      "中学1级读的第3项要求借助图片认读单词和短句。"
+    ],
+    "sign": [
+      "es-2020",
+      20,
+      29,
+      "中学1级读的第5项要求借助图片读懂公共场所的标识和指示。"
+    ],
+    "example": [
+      "es-2020",
+      68,
+      77,
+      "1级教学案例含单词辨义步骤，原题只覆盖部分操作。"
+    ]
+  },
+  "review": {
+    "ru.pep7a-review-follow-order-of-the-russian-alphabet": {
+      "slug": "alphabet",
+      "reason": "七上第68页可核对字母迷宫。2022年版要求认读、书写字母，未明确要求按序补字或选路线。2012年审定的七年级全一册另有旧版依据。",
+      "judgements": [
+        "Е 和 Ж 之间是 Ё。选出缺字能检验局部顺序，不能证明会背诵或默写字母表。",
+        "按表从 Щ 经过 Ъ、Ы、Ь 到 Э。选出路径没有检验逐个认读或实际使用词典。"
+      ],
+      "checks": [
+        "reading11",
+        "maze",
+        "song",
+        "afterword",
+        "letters12",
+        "edition",
+        "stages11",
+        "letters22"
+      ],
+      "activity": {
+        "level": "俄语 · 仅限2012年审定的七年级全一册",
+        "prompt": "合上书，从头背诵俄语字母表。再展开答案，指读每个字母，找出刚才漏读或颠倒的地方。",
+        "answer": "А Б В Г Д Е Ё Ж З И Й К Л М Н О П Р С Т У Ф Х Ц Ч Ш Щ Ъ Ы Ь Э Ю Я。共33个字母，留意 Е 后的 Ё 和 Щ 后的 Ъ。"
+      },
+      "historical": "r830/ru-2011/0"
+    },
+    "science.gear-drive-speed-count-mesh": {
+      "slug": "gear",
+      "reason": "六上第44页让学生观察链传动并记录圈数。按齿数计算传动比见于高中机器人课程，不能据此登记为六年级科学要求。",
+      "judgements": [
+        "链条不跳齿时，大链轮转一圈带过36个齿，小链轮转36 ÷ 12 = 3圈。教材活动观察实物，原题需要定量推算。",
+        "直接啮合时两轮通过的齿数相同，乙转15 × 6 ÷ 45 = 2圈。高中齿轮计算要求不能移到小学。"
+      ],
+      "checks": [
+        "components",
+        "requirements",
+        "bicycle",
+        "simple",
+        "robot",
+        "ratio20",
+        "ratio25"
+      ],
+      "activity": {
+        "level": "科学 · 五至六年级 · 系统组成",
+        "prompt": "自行车的链条和大小链轮属于传动系统还是制动系统？链条完全脱落后，向前踩脚踏板还能带动后轮吗？请说明原因。",
+        "answer": "属于传动系统。脚踏板仍能带动大链轮，但没有链条把运动传给后轮上的小链轮，踩踏就不能驱动后轮。"
+      }
+    },
+    "es.use-spanish-greeting-and-self-introduction": {
+      "slug": "hello",
+      "reason": "五年级预备级未列问候和自报姓名的分项要求。中学1级要求口头交流，原题只要求选句。",
+      "judgements": [
+        "凭 Hola 就能辨出问候语。选择含 me llamo Ana 的句子无法检验口头自我介绍。",
+        "Luis 用 me llamo 回答。与 te llamas 和 nos llamamos 比较可辨认第一人称单数，尚未检验独立口头应答。"
+      ],
+      "checks": [
+        "talk",
+        "person",
+        "scale17",
+        "scale20",
+        "school"
+      ],
+      "activity": {
+        "level": "西班牙语 · 中学1级 · 口语",
+        "prompt": "两人扮演 Ana 和 Luis。Ana 先打招呼并问姓名，Luis 回答后反问。交换角色，再用自己的名字说一遍。",
+        "answer": "Ana — Hola, ¿cómo te llamas?　Luis — Me llamo Luis. ¿Y tú?　Ana — Me llamo Ana. 两人都应能说出自己的名字并听懂对方的名字。"
+      }
+    },
+    "es.match-colour-word-to-a-labelled-object": {
+      "slug": "objects",
+      "reason": "六年级预备级未列借图认读要求。中学1级的读词要求包含图片，原题仅有文字选项。",
+      "judgements": [
+        "lápiz rojo 同时限定铅笔和红色。原题可以通过中文释义作答。",
+        "mochila azul 是蓝色书包。题干提到图片，原题没有配图，无法检查借图认读。"
+      ],
+      "checks": [
+        "picture",
+        "example",
+        "scale17",
+        "scale20",
+        "school"
+      ],
+      "activity": {
+        "level": "西班牙语 · 中学1级 · 借图认读",
+        "prompt": "读出标签 lápiz rojo。图中哪件物品符合？另外两件各有哪里不符？",
+        "answer": "选 C，红色铅笔。A 是蓝色铅笔，颜色不同。B 是红色书包，物品不同。"
+      },
+      "image": "objects.svg"
+    },
+    "es.follow-spanish-pictorial-signs-for-place": {
+      "slug": "doors",
+      "reason": "六年级预备级未列标识阅读要求。中学1级要求借图读懂标识，原题未提供图示。",
+      "judgements": [
+        "Biblioteca 指图书馆。选出中文词义只对应案例中的辨义环节。",
+        "Entrada 指入口。东侧由中文题干给出，选东侧无需读图或辨认西语方位词。"
+      ],
+      "checks": [
+        "sign",
+        "example",
+        "scale17",
+        "scale20",
+        "school"
+      ],
+      "activity": {
+        "level": "西班牙语 · 中学1级 · 公共标识",
+        "prompt": "看图判断这是什么场所。你第一次进去应该走哪扇门？离开时呢？请读出对应的门牌。",
+        "answer": "Biblioteca 是图书馆。进入走右侧 B 门 Entrada，离开走左侧 A 门 Salida。"
+      },
+      "image": "doors.svg"
+    }
+  },
+  "ru-2011": [
+    {
+      "section": "语言技能 · 表2 · 一级",
+      "outcome": "熟悉字母表的固定次序，按表认读相邻字母。",
+      "grade": 7,
+      "edition": "人教版七年级全一册（2012年审定）",
+      "printed_pages": "10",
+      "pdf_pages": "15",
+      "topics": [
+        "ru.pep7a-review-follow-order-of-the-russian-alphabet"
+      ],
+      "questions": []
+    }
+  ]
+}

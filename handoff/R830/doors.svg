@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 230" width="100%"
+     role="img" aria-labelledby="doors-title doors-desc"
+     font-family="Arial, 'PingFang SC', 'Microsoft YaHei', sans-serif">
+  <title id="doors-title">学校图书馆门牌</title>
+  <desc id="doors-desc">图书馆正面的上方写着 Biblioteca。下方并排两扇门，左侧 A 门上方写着 Salida，右侧 B 门上方写着 Entrada。</desc>
+  <rect x="3" y="3" width="594" height="224" rx="15" fill="#f4f9f8"/>
+  <g stroke="#143f53" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round">
+    <path fill="#fffdf5" d="M38 59h524v146H38Z"/>
+    <path fill="#badbdc" d="M38 59h524v12H38Z"/>
+    <path fill="#d8ecea" d="M24 60V48L300 10l276 38v12Z"/>
+    <path fill="#fffdf5" d="M142 60V33l158-22 158 22v27Z"/>
+    <path fill="#cae9ed" d="M59 91h64v90H59Zm418 0h64v90h-64Z"/>
+    <path d="M91 91v90m418-90v90M59 119h64m354 0h64" fill="none"/>
+    <path stroke="#fff" stroke-width="4" d="m68 109 10-10m22 10 10-10m376 10 10-10m22 10 10-10"/>
+    <g stroke-width="2">
+      <path fill="#edb466" d="M66 180v-22h8v22Zm36 0v-28h8v28Zm383 0v-31h8v31Zm34 0v-23h8v23Z"/>
+      <path fill="#469499" d="M74 180v-32h9v32Zm36 0v-20h7v20Zm383 0v-22h8v22Zm34 0v-29h8v29Z"/>
+    </g>
+    <path fill="#d8ecea" d="M54 181h74v7H54Zm418 0h74v7h-74Z"/>
+    <g fill="#4a9399">
+      <rect x="157" y="83" width="126" height="122" rx="4"/>
+      <rect x="317" y="83" width="126" height="122" rx="4"/>
+    </g>
+    <g fill="#fffdf5">
+      <rect x="151" y="75" width="138" height="39" rx="5"/>
+      <rect x="311" y="75" width="138" height="39" rx="5"/>
+    </g>
+    <g fill="#e4f5f4">
+      <rect x="170" y="124" width="100" height="54" rx="5"/>
+      <rect x="330" y="124" width="100" height="54" rx="5"/>
+    </g>
+    <path fill="#e8ac54" d="M249 186h18v6h-18Zm84 0h18v6h-18Z"/>
+    <path fill="#d8ecea" d="M136 205h328v10H136Z"/>
+    <path d="M20 205h116m328 0h116M120 215h360"/>
+  </g>
+  <g fill="#143f53" text-anchor="middle" font-weight="700">
+    <text x="300" y="49" font-size="30">Biblioteca</text>
+    <text x="220" y="103" font-size="25">Salida</text>
+    <text x="380" y="103" font-size="25">Entrada</text>
+    <text x="220" y="163" font-size="34">A</text>
+    <text x="380" y="163" font-size="34">B</text>
+  </g>
+</svg>
