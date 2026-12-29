@@ -310421,12 +310421,6 @@
       "reason": "用一件共同经历写出具体赠言。"
     },
     {
-      "prerequisite": "english.write-a-greeting-card-fit-occasion-and-reader",
-      "unlocks": "english.fj6b-party-p63",
-      "strength": "helpful",
-      "reason": "根据活动需要提出建议。"
-    },
-    {
       "prerequisite": "civics.share-a-material-with-a-fair-turn",
       "unlocks": "english.fj6b-party-p63",
       "strength": "helpful",
@@ -456413,9 +456407,9 @@
     {
       "id": "english.festival-feature-compare-one-shared-dimension.jijiao6-upper-p083-email-transfer",
       "topic": "english.festival-feature-compare-one-shared-dimension",
-      "prompt": "What should an exchange partner write if the Gregorian date of the Spring Festival varies across years?",
+      "prompt": "A class calendar shows Spring Festival in January last year and in February this year. Both are on the first day of the first lunar month. Which sentence fits both years?",
       "hint": "对照题面给出的细节，再选能由材料支持的回答。",
-      "feedback": "按日期、装饰与聚餐等同一维度读写，并限定当年信息。",
+      "feedback": "今年的日历标明春节在二月，去年在一月。两次都为农历正月初一，不能把今年的公历月份推广到每年。",
       "transfer": true,
       "type": "choice",
       "options": [

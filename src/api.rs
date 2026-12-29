@@ -90,7 +90,11 @@ pub fn router(graph: Catalog, path: &path::Path) -> Result<Router> {
             get(|| async {
                 (
                     [("Content-Type", "text/css; charset=utf-8")],
-                    include_str!("../ui/style.css"),
+                    concat!(
+                        include_str!("../ui/style.css"),
+                        "\n",
+                        include_str!("../ui/concepts.css")
+                    ),
                 )
             }),
         )
@@ -100,6 +104,20 @@ pub fn router(graph: Catalog, path: &path::Path) -> Result<Router> {
                 (
                     [("Content-Type", "text/javascript; charset=utf-8")],
                     include_str!("../ui/app.js"),
+                )
+            }),
+        )
+        .route(
+            "/concepts.js",
+            get(|| async {
+                (
+                    [("Content-Type", "text/javascript; charset=utf-8")],
+                    concat!(
+                        include_str!("../ui/concepts.js"),
+                        "\nmountConcepts(",
+                        include_str!("../content/concepts.json"),
+                        ", true);"
+                    ),
                 )
             }),
         )

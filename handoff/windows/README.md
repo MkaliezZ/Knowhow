@@ -1,5 +1,7 @@
 # Windows Codex 开发交接
 
+> R822 参阅[全库精简版](../R822/README.md)。运行 `python -B handoff/R822/build.py`、`python -B tests/check_r822_catalog.py` 和 `node tests/check_r822.js`。核对 23 科的 860 个知识点、253 条推荐关联及离线包，缺原件项目暂缓。
+
 > R821 参阅[关联与原件复核](../R821/README.md)。运行 `python -B handoff/R821/pages.py` 和 `python -B handoff/R814/guide.py` 核对地理、生物补读和 248 条关联。原 21 项没有新增整项印刷页。
 
 > R820 参阅[五科跨页阅读](../R820/README.md)。运行 `python -B handoff/R820/ranges.py` 和 `python -B tests/check_r820_lessons.py target/release/jenny-knowledge.exe`。按当前册次核对补读页和原题号。

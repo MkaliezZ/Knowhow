@@ -6,6 +6,8 @@
 >
 > Workbook · [Offline audio](https://github.com/MkaliezZ/Knowhow/releases/download/R744/Knowhow-R744-handoff-offline.zip) · [Online audio](https://github.com/MkaliezZ/Knowhow/releases/download/R744/Knowhow-R744-handoff.zip)　|　Grade worksheets · [Offline audio](https://github.com/MkaliezZ/Knowhow/releases/download/R744/Knowhow-R744-grades-1-9-offline.zip) · [Online audio](https://github.com/MkaliezZ/Knowhow/releases/download/R744/Knowhow-R744-grades-1-9.zip)　|　[SHA-256 checksums](https://github.com/MkaliezZ/Knowhow/releases/download/R744/SHA256SUMS.txt) · [Grade 9 math correction for Q21216](handoff/R744/README.md#q21216)
 
+> **All 23 subjects · R822** · [Download core concepts and worked examples](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R822/Knowhow-R822.zip) · [Scope and checks](handoff/R822/README.md)
+
 > **Concise edition · R818** · [Download the nine-subject guide](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R812/Knowhow-R812.zip) · [Scope and checks](handoff/R818/README.md)
 
 Knowhow links K–12 topics to textbook references and diagnostic questions. Teachers can choose a grade and volume, check basic understanding, then use transfer questions to see how learners apply an idea in a new setting.
@@ -21,7 +23,13 @@ cargo run --release --locked -- serve knowhow.sqlite 8799
 
 Open the [local learning interface](http://127.0.0.1:8799/). Sessions are stored locally in `knowhow.sqlite`. See the [API and setup guide in Chinese](docs/usage.md).
 
-## Current status · R821 (development)
+## Current status · R822 (development)
+
+**R822 Core concepts and links across the catalog** · [Subject totals](handoff/R822/subjects.csv) · [Recommended links](handoff/R822/links.csv) · [Selection and review](handoff/R822/README.md)
+
+The local app now opens on **860 distinct concepts** across 23 subjects, including 185 in mathematics and 123 in English. Search for “汽化与液化” to switch between science and physics examples of the same rule. Follow “一次函数与斜率” to a velocity–time graph in physics to find the average acceleration.
+
+Automated checks covered 43,507 tasks. We grouped 20,318 under concepts and kept 23,189 vocabulary entries, readings and other resources in the full library. We removed six unsupported links and clarified the English V228 transfer question. We checked the remaining 83,515 task links, reviewed 308 candidates individually and selected **187 within subjects and 66 across subjects**. These recommendations connect 305 concepts across all 23 subjects. The offline ZIP includes the complete audit tables. Individual review covered selected examples and links. Items missing original sources remain pending.
 
 **R821 Checking links against questions** · [Download the teacher’s guide](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R814/Knowhow-R814.zip) · [Review table](handoff/R821/relations.csv) · [Sources and scope](handoff/R821/README.md)
 
@@ -774,6 +782,7 @@ R686 added **60 topics and 120 questions** for 20 senior biology textbooks, 15 g
 
 ## Development and handoff
 
+- [R822 Core concepts across the catalog](handoff/R822/README.md) · [By subject](handoff/R822/subjects.csv) · [253 recommended links](handoff/R822/links.csv)
 - [R821 Question-level review and source history](handoff/R821/README.md) · [248 reviewed links](handoff/R821/relations.csv)
 - [R820 Multi-page sources in five subjects](handoff/R820/README.md) · [Geography question review](handoff/R820/questions.csv)
 - [R819 Geography and computing sources](handoff/R819/README.md) · [Link review](handoff/R819/relations.csv)

@@ -7,12 +7,14 @@
   <link rel="stylesheet" href="/style.css">
   <script src="/app.js" defer></script>
   <script src="/essentials.js" defer></script>
+  <script src="/concepts.js" defer></script>
 </head>
 <body>
   <header class="masthead">
     <div class="brand"><span>Jenny</span> 学习库</div>
     <nav aria-label="学习库导航">
-      <button data-view="essentials">知识提要</button>
+      <button data-view="concepts">核心知识点</button>
+      <button data-view="essentials">九科精讲</button>
       <button data-view="library" aria-current="page">全部资料</button>
       <button data-view="practice">诊断练习</button>
       <button data-view="history">学习档案</button>
@@ -20,10 +22,11 @@
   </header>
   <main>
     <p id="notice" role="status" hidden></p>
+    <section id="concepts" hidden aria-label="核心知识点"></section>
     <section id="essentials" hidden aria-label="知识提要"></section>
     <section id="library">
       <div class="heading">
-        <h1>找一个想学的知识点</h1>
+        <h1>查找原任务与教材资料</h1>
         <p id="metrics"></p>
       </div>
       <form id="filters" class="filters" aria-label="知识点筛选">
@@ -46,7 +49,7 @@
           <div id="detail"><p>在目录中选择一个知识点。</p></div>
           <section id="graph-area" hidden>
             <div class="graph-title">
-              <h2>学前与学后</h2>
+              <h2>原任务关联</h2>
               <div class="graph-controls">
                 <label>先修层数 <select id="depth"><option>1</option><option selected>2</option><option>3</option><option value="all">全部</option></select></label>
                 <button type="button" id="zoom-out" aria-label="缩小图谱">−</button>

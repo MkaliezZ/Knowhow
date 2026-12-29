@@ -10,13 +10,19 @@ def applications(audit, priority, topics, questions, edges, checks):
     uses, readings, shown = Counter(), Counter(), set()
     for row in audit:
         a, b = row['起点'], row['终点']
-        edge = pending.pop((a, b))
         task = code.get(b, code.get(a, 'R821'))
         same = topics[a]['subject'] == topics[b]['subject']
         require(row['组号'] == task and row['范围'] == ('同科' if same else '跨科'), row)
         q = questions[row['目标题号']]
         use = row['本题用途']
         require(q['topic'] == b and row['复核依据'].endswith('。'), row)
+        # R822 removed the six disputed links. Retain their evidence for the audit.
+        if use == '存疑':
+            require(task != 'R821' and (a, b) not in edges and (b, a) not in edges
+                    and not row['延伸例题'] and row['原强度'] == row['复核强度'] == 'helpful', row)
+            uses[use] += 1
+            continue
+        edge = pending.pop((a, b))
         require(row['复核强度'] == edge['strength'] and edge['reason'].strip(), row)
         require((use == '必要') == (edge['strength'] == 'required'), row)
         if task == 'R821':
@@ -133,9 +139,9 @@ def reviewed(index):
             if tid in scope:
                 checks[tid].append(link)
     require(not pending and catalog == {'required':72, 'helpful':2}, (pending, catalog))
-    require(counts == {'同科':425, '跨科':262, 'required':42, 'helpful':32,
+    require(counts == {'同科':424, '跨科':257, 'required':42, 'helpful':32,
                        '本批题':49, '延伸题':25}, counts)
-    require(detail == {'同科':147, '跨科':81}, detail)
+    require(detail == {'同科':146, '跨科':76}, detail)
     seen, pairs = set(), set()
     across = 0
     for row in examples:

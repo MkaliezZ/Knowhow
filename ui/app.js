@@ -58,7 +58,7 @@ async function run(action) {
 
 function switchView(name) {
   if (name !== 'library') detailSerial++;
-  for (const section of ['essentials', 'library', 'practice', 'history']) byId(section).hidden = section !== name;
+  for (const section of ['concepts', 'essentials', 'library', 'practice', 'history']) byId(section).hidden = section !== name;
   for (const control of document.querySelectorAll('[data-view]')) {
     if (control.dataset.view === name) control.setAttribute('aria-current', 'page');
     else control.removeAttribute('aria-current');

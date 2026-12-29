@@ -1,0 +1,57 @@
+#concepts { max-width: 1080px; margin: 0 auto 48px; }
+.concept-head, .concept-info, .concept-pager, .concept-years {
+  display: flex; align-items: center; flex-wrap: wrap; gap: 8px;
+}
+.concept-head { gap: 16px; margin: 38px 0 20px; }
+.concept-head h1 { margin: 0; }
+.concept-filters {
+  display: grid; grid-template-columns: minmax(180px, 2fr) minmax(184px, 1fr) 124px 124px; gap: 14px;
+}
+.concept-info { font-size: .95rem; color: var(--quiet); margin: 14px 0; }
+.concept-info [role=status] { margin-right: auto; }
+.concept-info button, .concept-relations button {
+  background: none; color: var(--accent); border: 0; padding: 5px; font-size: .95rem;
+  text-align: left; text-decoration: underline; text-underline-offset: 3px;
+}
+.concept-list { display: grid; gap: 12px; }
+.concept-card { background: var(--paper); border: 1px solid var(--border); border-radius: 12px; overflow-wrap: anywhere; }
+.concept-card > summary { display: block; position: relative; padding: 18px 48px 17px 20px; cursor: pointer; list-style: none; font-weight: 400; }
+.concept-card > summary::-webkit-details-marker { display: none; }
+.concept-card > summary::after { content: '+'; position: absolute; top: 13px; right: 20px; color: var(--accent); font-size: 1.35rem; }
+.concept-card[open] > summary::after { content: '−'; }
+.concept-card[open] { border-color: var(--accent); }
+.concept-card > summary strong { font-size: 1.12rem; color: var(--accent); }
+.concept-subject { display: inline-block; margin-right: 12px; color: var(--quiet); font-size: .9rem; }
+.concept-rule { display: block; line-height: 1.72; margin-top: 7px; }
+.concept-body { display: flex; align-items: flex-start; gap: 26px; margin: 0 20px; border-top: 1px solid var(--border); padding: 18px 0; }
+.concept-body p, .concept-body li { line-height: 1.65; margin: 6px 0; white-space: pre-line; }
+.concept-years { margin-bottom: 12px; }
+.concept-choices { display: flex; flex-wrap: wrap; gap: 6px; margin: 0 20px 12px; }
+.concept-choices button[aria-pressed=true] { background: var(--tint); color: var(--accent); border-color: var(--accent); }
+.concept-years button { min-height: 32px; padding: 4px 8px; font-size: .88rem; }
+.concept-years button[aria-pressed=true] { color: white; background: var(--accent); }
+.concept-example { flex: 1 1 54%; min-width: 0; }
+.concept-answer { background: #f1f7f7; border-radius: 8px; padding: 10px 14px; margin: 12px 0; }
+.concept-answer summary { cursor: pointer; color: var(--accent); }
+.concept-answer p:first-of-type { font-weight: 600; }
+.concept-relations { flex: 1 1 46%; font-size: .94rem; min-width: 0; }
+.concept-relations h3 { margin: 0 0 6px; font-size: 1rem; }
+.concept-relations div + div { padding-top: 8px; border-top: 1px dashed var(--border); }
+.concept-pager { justify-content: center; margin-top: 18px; }
+@media (max-width: 780px) {
+  .concept-head { margin-top: 22px; }
+  .concept-filters { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 9px; }
+  .concept-body { display: block; margin: 0 14px; }
+  .concept-relations { margin-top: 18px; }
+  .concept-card > summary { padding: 14px 34px 14px 14px; }
+  .concept-card > summary::after { right: 12px; }
+  .concept-info [role=status] { max-width: 100%; }
+}
+@media (max-width: 500px) {
+  .concept-filters label:nth-child(-n+2) { grid-column: 1 / -1; }
+  .concept-head { gap: 5px 14px; }
+}
+@media print {
+  .concept-filters, .concept-pager, .concept-info button { display: none; }
+  .concept-card { break-inside: avoid; }
+}

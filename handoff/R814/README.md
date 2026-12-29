@@ -28,11 +28,13 @@
 | [英语 V224–V243](english.md) | 20 个完整活动仍待核。六年级下册样本第 2–7 页中，V226、V227、V235、V238 可示范部分步骤 | [对读页、题号和证据限度](english.csv)分列。20 张原创卡对应 21 组、42 道不同题 |
 | [数学 V109](../R754/ratio.json) | [Ratio Sharing](https://www.mathsisfun.com/numbers/ratio-share.html) 按网页发布，无固定页码 | 按 The 3-Step Method 和 Example: The Plaster Mix 两个小标题定位 |
 
-数学[首次登记](https://github.com/MkaliezZ/Knowhow/blob/9cb433967a0d0ed7206f23bf5ce60af65faae02e/content/subjects/math.json#L350-L359)只有一条原网页引用。[后加的两个入口](https://github.com/MkaliezZ/Knowhow/blob/0a13fc92c67fc5ed9030ff681a7ddef6ccfc8a7b/content/subjects/math.json#L823-L855)仍指向同一网址，共用 q3、q4。原站页面和引用工具的四个文件摘要与原记录相符。上述 21 项本次回填 **0 项**。英语、数学主库未改。
+数学[首次登记](https://github.com/MkaliezZ/Knowhow/blob/9cb433967a0d0ed7206f23bf5ce60af65faae02e/content/subjects/math.json#L350-L359)只有一条原网页引用。[后加的两个入口](https://github.com/MkaliezZ/Knowhow/blob/0a13fc92c67fc5ed9030ff681a7ddef6ccfc8a7b/content/subjects/math.json#L823-L855)仍指向同一网址，共用 q3、q4。原站页面和引用工具的四个文件摘要与原记录相符。上述 21 项本次回填 **0 项**。R814 当时未改英语、数学主库。
 
 ## 关联如何核对
 
-[核对脚本](review.py)从主库提取这 107 项连出的和指向它们的 687 条关联，检查方向、重复或反向冲突、年级先后、理由和两端基础题与迁移题。425 条同科、262 条跨科。其中原 21 项涉及 147 条同科和 81 条跨科，均为辅助关联。
+[R822](../R822/README.md) 已移除 6 条存疑关联。当前 [核对脚本](review.py) 检查 681 条关联，同科 424 条、跨科 257 条。其中原 21 项涉及 222 条，同科 146 条、跨科 76 条。教师包未收录被移除的关系。
+
+R814 当时从主库提取这 107 项连出的和指向它们的 687 条关联，检查方向、重复或反向冲突、年级先后、理由和两端基础题与迁移题。425 条同科、262 条跨科。其中原 21 项涉及 147 条同科和 81 条跨科，均为辅助关联。
 
 最初从中选了 **95 条**对照具体题干和解法。箭头从提供知识或方法的任务指向应用任务。题干已给出相应结果，或可直接用其他方法作答时，该关联按本题的辅助理解处理。
 

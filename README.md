@@ -6,6 +6,8 @@
 >
 > 网页选练　[含离线录音](https://github.com/MkaliezZ/Knowhow/releases/download/R744/Knowhow-R744-handoff-offline.zip) · [在线录音](https://github.com/MkaliezZ/Knowhow/releases/download/R744/Knowhow-R744-handoff.zip)　｜　分年级题包　[含离线录音](https://github.com/MkaliezZ/Knowhow/releases/download/R744/Knowhow-R744-grades-1-9-offline.zip) · [在线录音](https://github.com/MkaliezZ/Knowhow/releases/download/R744/Knowhow-R744-grades-1-9.zip)　｜　[SHA-256 校验值](https://github.com/MkaliezZ/Knowhow/releases/download/R744/SHA256SUMS.txt) · [九年级数学 Q21216 勘误](handoff/R744/README.md#q21216)
 
+> **全库精简版 · R822**　[下载 23 科核心知识点与例题](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R822/Knowhow-R822.zip) · [使用与核验](handoff/R822/README.md)
+
 > **九科精简版 · R818**　[下载九科知识提要](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R812/Knowhow-R812.zip) · [使用与核验](handoff/R818/README.md)
 
 Knowhow 把中小学知识点、教材页码和诊断题连成一张图。教师可以按年级和册次选题，用基础题检查理解，再用迁移题观察学生能否把方法用到新情境。
@@ -21,7 +23,13 @@ cargo run --release --locked -- serve knowhow.sqlite 8799
 
 打开 [本地学习页](http://127.0.0.1:8799/)。诊断记录保存在本机的 `knowhow.sqlite`。详见[运行与接口参考](docs/usage.md)。
 
-## 当前进度 · R821（开发版）
+## 当前进度 · R822（开发版）
+
+**R822 全库知识点与关联精简**　[分科统计](handoff/R822/subjects.csv) · [推荐关联](handoff/R822/links.csv) · [筛选依据与核验范围](handoff/R822/README.md)
+
+本地学习页默认打开“核心知识点”。23 个学科共 **860 个知识点**，其中数学 185 个、英语 123 个。搜“汽化与液化”，同一条规律可切换科学和物理的例题。搜“一次函数与斜率”，可转到物理的运动图像，读出平均加速度。
+
+程序检查全库 43,507 项任务，20,318 项归入知识点，23,189 项词表、阅读与其他资料留在“全部资料”。移除 6 条存疑关联，修订英语 V228 迁移题。检查现存 83,515 条原任务关联，逐条复核 308 条候选，精选 **同科 187 条、跨科 66 条**。这些推荐涉及 23 科的 305 个知识点，离线包附全量核验表。缺原件的项目暂缓，未逐题重审全部原始资料。
 
 **R821 关联逐题复核**　[下载教师查证包](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R814/Knowhow-R814.zip) · [逐题核对表](handoff/R821/relations.csv) · [原页与核验范围](handoff/R821/README.md)
 
@@ -774,6 +782,7 @@ R686 为高中生物学 20 条、地理 15 条和地理图册 25 条记录新增
 
 ## 开发与交接
 
+- [R822 全库知识点与关联精简](handoff/R822/README.md) · [分科统计](handoff/R822/subjects.csv) · [253 条推荐关联](handoff/R822/links.csv)
 - [R821 关联逐题复核与原件溯源](handoff/R821/README.md) · [248 条关联](handoff/R821/relations.csv)
 - [R820 五科跨页阅读](handoff/R820/README.md) · [地理逐题复核](handoff/R820/questions.csv)
 - [R819 地理与信息科技原页](handoff/R819/README.md) · [关联复核表](handoff/R819/relations.csv)

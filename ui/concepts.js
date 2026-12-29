@@ -1,0 +1,255 @@
+// One compact, searchable view for the local service and the offline handoff.
+function mountConcepts({cards, links, linked = {}}, hosted = false) {
+  const root = document.getElementById('concepts');
+  const create = (tag, text, cls) => {
+    const node = document.createElement(tag);
+    if (text) node.textContent = text;
+    if (cls) node.className = cls;
+    return node;
+  };
+  function control(text, act, cls) {
+    const node = create('button', text, cls);
+    node.type = 'button';
+    node.addEventListener('click', act);
+    return node;
+  }
+  const key = c => c.subject + '/' + c.title;
+  const index = new Map(cards.map(c => [key(c), c]));
+  const related = new Map(cards.map(c => [key(c), []]));
+  for (const [from, to, note, a, b, scoped] of links) {
+    related.get(from).push({next:to, note, topic:b, forward:true, scoped});
+    related.get(to).push({next:from, note, topic:a, forward:false, scoped});
+  }
+  const norm = value => value.normalize('NFKC').toLowerCase().replace(/\s+/g, '');
+  const searchText = cards.map(c => norm([c.subject, c.title, c.rule].join(' ')));
+  const selections = new Map();
+  const head = create('div', '', 'concept-head');
+  head.append(create('h1', '核心知识点'), create('span', '展开看例题与关联', 'meta'));
+  const filters = create('div', '', 'concept-filters');
+  function field(name, node) {
+    const label = create('label', name);
+    node.setAttribute('aria-label', name);
+    label.append(node);
+    filters.append(label);
+    return node;
+  }
+  const query = field('搜索知识点', create('input'));
+  query.type = 'search';
+  query.placeholder = '例如 分数、过去时、运动、史料';
+  function choices(label, prompt, values) {
+    const sel = field(label, create('select'));
+    sel.add(new Option(prompt, ''));
+    for (const name of values) sel.add(new Option(name, name));
+    return sel;
+  }
+  const names = [...new Set(cards.map(c => c.subject))];
+  const subject = choices('学科', '全部学科', names);
+  const stage = choices('学段', '全部学段', ['学前', '小学', '初中', '高中']);
+  const grade = choices('例题年级', '全部年级', []);
+  const gradeText = n => n ? n + ' 年级' : '学前观察';
+  for (let n = 0; n <= 12; n++) grade.add(new Option(gradeText(n), String(n)));
+  const info = create('div', '', 'concept-info');
+  const status = create('span');
+  status.setAttribute('role', 'status');
+  const list = create('div', '', 'concept-list');
+  const pager = create('div', '', 'concept-pager');
+  const previous = control('上一页', () => page(-1));
+  const position = create('span');
+  const next = control('下一页', () => page(1));
+  pager.append(previous, position, next);
+  const remember = [];
+  let offset = 0;
+  const size = 8;
+  function clear() {
+    query.value = subject.value = stage.value = grade.value = '';
+    remember.length = 0;
+    refresh();
+  }
+  const back = control('返回上一个知识点', () => {
+    const last = remember.pop();
+    if (!last) return;
+    [subject.value, stage.value, grade.value, query.value, offset] = last.state;
+    render(last.open);
+  });
+  info.append(status, back, control('清除筛选', clear));
+  root.append(head, filters, info, list, pager);
+
+  function showTarget(id, source, task) {
+    remember.push({state: [subject.value, stage.value, grade.value, query.value, offset], open: source});
+    const target = index.get(id);
+    selections.set(id, task);
+    subject.value = target.subject;
+    stage.value = grade.value = '';
+    query.value = target.title;
+    offset = Math.floor(matches().findIndex(group => group.some(c => key(c) === id)) / size) * size;
+    render(id);
+  }
+  function matches() {
+    const q = norm(query.value);
+    const groups = new Map();
+    cards.forEach((c, i) => {
+      if (subject.value && c.subject !== subject.value) return;
+      if (!c.examples.some(ex => inScope(ex) && (!q || searchText[i].includes(q) || norm(ex[3]).includes(q)))) return;
+      // A shared rule has one heading. Its examples and links keep the original subject.
+      if (!groups.has(c.rule)) groups.set(c.rule, []);
+      groups.get(c.rule).push(c);
+    });
+    return [...groups.values()];
+  }
+  function inScope([, n, band]) {
+    return (!stage.value || stage.value === band) && (!grade.value || n === +grade.value);
+  }
+  function worked(c) {
+    const preferred = selections.get(key(c));
+    const exact = linked[preferred];
+    const examples = c.examples.filter(inScope).map(ex =>
+      exact && ex[1] === exact[1] && ex[2] === exact[2] ? exact : ex);
+    const q = norm(query.value);
+    const first = examples.find(ex => ex[0] === preferred)
+      || examples.find(ex => q && norm(ex[3]).includes(q)) || examples[0];
+    const block = create('section', '', 'concept-example');
+    const task = create('div');
+    function choose([id, , , title, item, observation, goal]) {
+      selections.set(key(c), id);
+      task.replaceChildren(create('strong', title));
+      if (goal) task.append(create('p', goal));
+      if (observation) task.append(create('p', observation.activity), create('p', observation.look_for));
+      if (item) {
+        const [, prompt, options, answer, explanation] = item;
+        task.append(create('p', prompt));
+        if (options.length) {
+          const ol = create('ol');
+          ol.type = 'A';
+          for (const opt of options) ol.append(create('li', opt));
+          task.append(ol);
+        }
+        const details = create('details', '', 'concept-answer');
+        details.append(create('summary', '核对答案'), create('p', answer), create('p', explanation));
+        task.append(details);
+      }
+      if (hosted) {
+        const btn = control(observation
+          ? '查看观察活动' : '查看原任务与练习', () => run(() => select(id)));
+        btn.dataset.topic = id;
+        task.append(btn);
+      }
+    }
+    const bar = create('div', '', 'concept-years');
+    for (const row of [...examples].sort((a,b) => a[1] - b[1])) {
+      const label = (row[1] === 6 ? row[2] : '') + gradeText(row[1]);
+      const btn = control(label, () => {
+        for (const el of bar.children) el.setAttribute('aria-pressed', String(el === btn));
+        choose(row);
+      });
+      bar.append(btn);
+      btn.setAttribute('aria-pressed', String(row === first));
+    }
+    choose(first);
+    block.append(bar, task);
+    return block;
+  }
+  function card(group, opened) {
+    let c = group.find(row => key(row) === opened) || group[0];
+    const id = key(c);
+    const details = create('details', '', 'concept-card');
+    details.dataset.key = id;
+    const summary = create('summary');
+    summary.append(create('span', group.map(row => row.subject).join(' · '), 'concept-subject'), create('strong', c.title),
+      create('span', c.rule, 'concept-rule'));
+    details.append(summary);
+    function expand() {
+      if (details.children.length > 1) return;
+      if (group.length > 1) {
+        const subjects = create('div', '', 'concept-choices');
+        for (const choice of group) {
+          const btn = control(choice.subject, () => {
+            c = choice;
+            for (const el of subjects.children) el.setAttribute('aria-pressed', String(el === btn));
+            details.querySelector('.concept-body').replaceWith(body(c));
+          });
+          btn.setAttribute('aria-pressed', String(c === choice));
+          subjects.append(btn);
+        }
+        details.append(subjects);
+      }
+      details.append(body(c));
+    }
+    function body(c) {
+      const id = key(c);
+      details.dataset.key = id;
+      const content = create('div', '', 'concept-body');
+      content.append(worked(c));
+      if (related.get(id).length) {
+        const aside = create('section', '', 'concept-relations');
+        aside.append(create('h3', '可以一起学'));
+        for (const link of related.get(id)) {
+          const target = index.get(link.next);
+          const row = create('div');
+          const direction = link.scoped === 2 ? '观察活动' : link.forward ? '应用' : '回顾';
+          row.append(create('span', target.subject === c.subject ? direction : '跨科' + direction, 'meta'),
+            control(target.subject + ' · ' + target.title, () => showTarget(link.next, id, link.topic)),
+            create('p', link.note));
+          if (hosted && link.scoped) row.append(control('查关联原任务', () => run(() => select(link.topic))));
+          aside.append(row);
+        }
+        content.append(aside);
+      }
+      return content;
+    }
+    details.addEventListener('toggle', () => { if (details.open) expand(); });
+    if (opened === id) { expand(); details.open = true; }
+    return details;
+  }
+  function render(opened) {
+    const rows = matches();
+    back.hidden = !remember.length;
+    status.textContent = rows.length ? (subject.value || '所有学科') + ' · ' + rows.length + ' 个知识点'
+      : '未找到对应的知识点。请更换关键词或清除筛选。';
+    list.replaceChildren(...rows.slice(offset, offset + size).map(group => card(group, opened)));
+    pager.hidden = rows.length <= size;
+    previous.disabled = !offset;
+    next.disabled = offset + size >= rows.length;
+    position.textContent = (Math.floor(offset / size) + 1) + ' / ' + Math.ceil(rows.length / size);
+    const focus = list.querySelector('details[open] summary');
+    if (focus) {
+      focus.focus();
+      focus.scrollIntoView?.({block:'nearest'});
+    }
+  }
+  function refresh() {
+    offset = 0;
+    remember.length = 0;
+    selections.clear();
+    render();
+  }
+  function page(delta) {
+    offset += delta * size;
+    render();
+    info.scrollIntoView?.({block:'start'});
+    list.querySelector('summary')?.focus({preventScroll:true});
+  }
+  query.addEventListener('input', refresh);
+  subject.addEventListener('change', () => {
+    if (!cards.some(c => (!subject.value || c.subject === subject.value) && c.examples.some(inScope))) {
+      stage.value = grade.value = '';
+    }
+    refresh();
+  });
+  function reconcile(other) {
+    // Grade 6 occurs in both primary and junior secondary programs.
+    if (stage.value && grade.value && !cards.some(c => c.examples.some(inScope))) {
+      other.value = '';
+    }
+    refresh();
+  }
+  stage.addEventListener('change', () => reconcile(grade));
+  grade.addEventListener('change', () => reconcile(stage));
+  if (hosted) {
+    document.querySelector('[data-view=concepts]').addEventListener('click', () => {
+      if (location.hash) history.replaceState(null, '', location.pathname + location.search);
+      switchView('concepts');
+    });
+    if (!new URLSearchParams(location.hash.slice(1)).get('topic')) switchView('concepts');
+  }
+  render();
+}
