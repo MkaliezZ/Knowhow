@@ -57,8 +57,11 @@ function detail(item) {
     assert.equal(summary.querySelector('.from').textContent, link.from);
     assert.equal(summary.querySelector('.arrow').textContent, '→');
     assert.equal(summary.querySelector('.to').textContent, link.to);
-    assert.equal(summary.querySelector('.badge').textContent,
+    assert.equal(summary.querySelector('.badge:not(.destination)').textContent,
       {required:'本题必需', helpful:'辅助理解'}[link.strength]);
+    const label = summary.querySelector('.destination');
+    assert.equal(!!label, !!link.targetGrade);
+    if (label) assert.ok(label.textContent.endsWith(link.targetSubject));
     summary.click();
     assert.equal(row.open, true);
     assert.deepEqual([...row.querySelectorAll('p span')].map(n => n.textContent), [link.prompt, link.reason]);
@@ -119,9 +122,15 @@ try {
   assert.match(map[0].prompt, /真方位 25 度/);
   assert.match(map[0].reason, /25° 加 180° 得 205°/);
   for (const r of priority) {
-    assert.equal(r.links.length, 1);
+    assert.equal(r.links.length, r.id === 'V227' ? 1 : 2);
     assert.equal(r.links[0].to, r.title);
     assert.equal(r.links[0].strength, 'helpful');
+    if (r.links.length === 2) {
+      const [, next] = r.links;
+      assert.equal(next.from, r.title);
+      assert.equal(next.strength, 'helpful');
+      assert.ok(next.targetGrade >= +r.grade && next.targetSubject);
+    }
     assert.equal(r.status, r.id === 'V109' ? '网页无固定页码' : '整项待核');
   }
   assert.deepEqual(priority.filter(r => r.pages.some(p => p.label.includes('部分步骤'))).map(r => r.id),
@@ -151,6 +160,10 @@ try {
     change('find', query);
     assert.ok(all('#list button').some(b => b.dataset.id === items[0].id), query);
   }
+  change('find', '延伸至高三化学');
+  results(priority.filter(r => r.id === 'V236'), true);
+  assert.match($('examples').textContent, /再次受力/);
+  change('find', '单摆');
   change('subject', '英语');
   results([]);
   change('find', '没有这项查证 84757931');

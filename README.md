@@ -21,7 +21,13 @@ cargo run --release --locked -- serve knowhow.sqlite 8799
 
 打开 [本地学习页](http://127.0.0.1:8799/)。诊断记录保存在本机的 `knowhow.sqlite`。详见[运行与接口参考](docs/usage.md)。
 
-## 当前进度 · R820（开发版）
+## 当前进度 · R821（开发版）
+
+**R821 关联逐题复核**　[下载教师查证包](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R814/Knowhow-R814.zip) · [逐题核对表](handoff/R821/relations.csv) · [原页与核验范围](handoff/R821/README.md)
+
+[原 21 项](handoff/R754/priority.csv)涉及 **228 条关联**。逐题复核后，199 条能帮助解题，23 条仅间接相关，6 条存疑。教师包保留 21 道示例，新增 20 道标明学科和年级的延伸题。搜 **V237**，看怎样分清水漫到台阶的时间和公告发布时间。
+
+地理和生物新增 5 处补读，另核 20 条关联，野外采样对矿物辨认由必要先修改为辅助。英语六下 20 项仍缺同版完整活动页，数学 V109 按原网页小节定位。原 21 项本次新增整项印刷页 **0 项**。
 
 **R820 五科跨页阅读**　[原页示例](handoff/R820/README.md) · [关联复核](handoff/R820/relations.csv) · [更新的地理练习包](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R796/Knowhow-R796-handoff.zip)
 
@@ -768,6 +774,7 @@ R686 为高中生物学 20 条、地理 15 条和地理图册 25 条记录新增
 
 ## 开发与交接
 
+- [R821 关联逐题复核与原件溯源](handoff/R821/README.md) · [248 条关联](handoff/R821/relations.csv)
 - [R820 五科跨页阅读](handoff/R820/README.md) · [地理逐题复核](handoff/R820/questions.csv)
 - [R819 地理与信息科技原页](handoff/R819/README.md) · [关联复核表](handoff/R819/relations.csv)
 - [R818 九科代表题复核](handoff/R818/README.md) · [逐题复核表](handoff/R818/review.csv)

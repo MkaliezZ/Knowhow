@@ -255,6 +255,7 @@ static LESSONS: LazyLock<Lessons> = LazyLock::new(|| {
     for data in [
         include_str!("../content/textbooks/lesson-notes.json"),
         include_str!("../content/textbooks/reading-ranges.json"),
+        include_str!("../content/textbooks/companion-pages.json"),
     ] {
         let readings: Lessons = serde_json::from_str(data).expect("读取同课原页索引失败");
         for (id, group) in readings {
@@ -438,7 +439,7 @@ mod tests {
     #[test]
     fn lesson_pages_follow_only_the_registered_book_and_questions() {
         let graph = Catalog::embedded().unwrap();
-        let mut counts = (0, 0);
+        let mut counts = (0, 0, 0);
         for id in LESSONS.keys() {
             let topic = &graph.topics[id];
             let readings = lesson_readings(topic);
@@ -448,7 +449,8 @@ mod tests {
                 counts.1 += usize::from(!page.previous.diagnostic_questions.is_empty());
                 let public = serde_json::to_value(page).unwrap();
                 assert!(public.get("previous").is_none());
-                assert!(page.reading.links.len() >= 2);
+                assert!(!page.reading.links.is_empty());
+                counts.2 += usize::from(page.reading.links.len() == 1);
                 let mut stale = topic.clone();
                 stale.editions[i].diagnostic_questions.push("other".into());
                 assert!(!lesson_readings(&stale).contains_key(&i));
@@ -457,7 +459,7 @@ mod tests {
                 assert!(!lesson_readings(&stale).contains_key(&i));
             }
         }
-        assert_eq!(counts, (1390, 27));
+        assert_eq!(counts, (1395, 28, 3));
     }
 
     #[test]

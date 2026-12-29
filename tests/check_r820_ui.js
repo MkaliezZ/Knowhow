@@ -5,21 +5,31 @@ const {readFileSync} = require('node:fs');
 const {join} = require('node:path');
 const {JSDOM} = require('jsdom');
 const read = path => readFileSync(join(__dirname, '..', path), 'utf8');
-const ranges = JSON.parse(read('content/textbooks/reading-ranges.json'));
+const companions = JSON.parse(read('content/textbooks/companion-pages.json'));
+const ranges = {...JSON.parse(read('content/textbooks/reading-ranges.json')), ...companions};
 const {window: w} = new JSDOM(read('ui/index.html'), {url: 'https://localhost/', runScripts: 'outside-only'});
 const find = s => w.document.querySelector(s);
 const tick = () => new Promise(resolve => setImmediate(resolve));
 const dam = 'geography.dujiangyan-irrigation-diversion-sediment-and-downstream-use';
 const port = 'geography.shanghai-industrial-transition-evidence-and-value-chain-upgrading';
 const ac = 'physics.count-current-direction-changes-from-complete-ac-cycles';
-// These are pre-existing practice permissions, checked independently by check_r820_lessons.py.
+const station = 'geography.field-station-id-map-position-photo-and-field-book-link';
+const specimen = 'geography.field-materials-sampling-permission-coding-and-origin-trace';
+const terrace = 'geography.river-terrace-relative-sequence-deposits-surface-and-incision';
+const ethics = 'biology.biotech-ethics-benefits-burdens-and-fair-access';
+// Page permissions come from the topic API, independently of linked readings and question IDs.
 const permitted = {
   [dam]: [2, 3], [port]: [1, 2], [ac]: [0, 1, 2, 3],
   'science.ruler-offset-endpoint-length': [0], 'science.land-water-heating-rate-model': [0],
   'science.count-equal-tiles-to-measure-length': [1], 'science.diagram-flowchart-decision': [2],
+  [station]: [1], [specimen]: [], [terrace]: [], [ethics]: [],
+};
+const companionPages = {
+  [station]: {0: [[352, 12]]}, [specimen]: {1: [[355, 15]]}, [terrace]: {0: [[143, 151]]},
+  [ethics]: {0: [[77, 4], [78, 5]], 2: [[77, 4], [78, 5]]},
 };
 const fixtures = new Map(), prompts = new Map(), posted = [];
-for (const subject of ['geography', 'physics', 'science']) {
+for (const subject of ['geography', 'physics', 'science', 'biology']) {
   const bank = JSON.parse(read('content/subjects/' + subject + '.json'));
   for (const topic of bank.topics.filter(t => permitted[t.id])) {
     const lesson_readings = {};
@@ -28,12 +38,12 @@ for (const subject of ['geography', 'physics', 'science']) {
       lesson_readings[i] = reading;
     }
     fixtures.set('/api/topics/' + topic.id, {topic, lesson_readings, practice_pages: permitted[topic.id],
-      sample_questions: [], source: {label: '课标', url: '/'}});
+      practice_sections: [], sample_questions: [], source: {label: '课标', url: '/'}});
     fixtures.set('/api/topics/' + topic.id + '/graph', {nodes: [topic], links: []});
   }
   for (const q of bank.questions) if (q.topic === ac) prompts.set(q.id, q);
 }
-fixtures.set('/api/coverage', {subjects: {地理: 2, 物理: 1, 科学: 4}});
+fixtures.set('/api/coverage', {subjects: {地理: 5, 物理: 1, 科学: 4, 生物: 1}});
 fixtures.set('/api/topics', {items: [], total: 0});
 fixtures.set('/api/facets', {unit: [], volume: [], edition: []});
 w.HTMLCanvasElement.prototype.getContext = () => ({});
@@ -69,10 +79,13 @@ function checkBox(box, row) {
 async function check() {
   w.eval(read('ui/app.js'));
   await tick();
-  let rejected = 0;
+  let rejected = 0, companionsChecked = 0;
   for (const id of Object.keys(permitted)) {
     await w.select(id, false);
+    const editions = fixtures.get('/api/topics/' + id).topic.editions;
     const sources = [...find('#detail').querySelectorAll(':scope > p.source')].slice(1);
+    assert.equal(Boolean(find('.page-picker')), Boolean(permitted[id].length), id);
+    if (id === station) assert.equal(find('.page-picker .meta a').href, editions[1].reference);
     const denied = [];
     for (const [k, row] of Object.entries(ranges[id])) {
       const links = checkBox(sources[k].nextElementSibling, row);
@@ -80,7 +93,7 @@ async function check() {
       if (id === dam) {
         assert.deepEqual(pdf, ['#page=87', '#page=88', '#page=89', '#page=55']);
         assert.match(links[3].textContent, /八年级下册.*50 页/);
-        assert.equal(links[3].href, fixtures.get('/api/topics/' + dam).topic.editions[0].reference);
+        assert.equal(links[3].href, editions[0].reference);
       } else if (id === port) {
         assert.deepEqual(pdf, ['#page=57', '#page=59', '#page=60']);
         assert.match(links[2].textContent, /相邻页定位.*55 页/);
@@ -89,6 +102,16 @@ async function check() {
         assert.deepEqual(links.map(a => Number(a.textContent.match(/印刷第 (\d+) 页/)[1])),
           k < 2 ? [171, 169] : [142, 140]);
         assert.equal(links[0].origin + links[0].pathname, links[1].origin + links[1].pathname);
+      } else if (companions[id]) {
+        assert.deepEqual(links.map(a => [Number(a.textContent.match(/印刷第 (\d+) 页/)[1]),
+          Number(a.hash.slice('#page='.length))]), companionPages[id][k]);
+        assert.ok([...sources[k].querySelectorAll('a')].some(a => a.href === row.previous.reference));
+        assert.ok(links.every(a => !editions.some(e => e.reference === a.href)));
+        if (id === terrace) {
+          assert.match(links[0].href, /type=print_pdf#page=151$/);
+          assert.match(editions[5].reference, /type=pdf#page=155$/);
+        }
+        companionsChecked++;
       }
       if (!permitted[id].includes(Number(k))) denied.push(row.previous);
     }
@@ -101,7 +124,8 @@ async function check() {
       rejected++;
     }
   }
-  assert.equal(rejected, 6);
+  assert.equal(companionsChecked, 5);
+  assert.equal(rejected, 11);
   assert.equal(posted.length, 0);
   await w.select(ac, false);
   const book = find('.page-picker select');
@@ -123,7 +147,7 @@ async function check() {
     find('[data-view=library]').click();
   }
   assert.equal(posted.length, 2);
-  console.log('R820: cross-volume and nonconsecutive pages, AC edition switches and read-only links OK');
+  console.log('R820–821: cross-volume and nonconsecutive pages, AC switches, 5 companions and 11 read-only links OK');
 }
 
 check().catch(error => { console.error(error); process.exitCode = 1; }).finally(() => w.close());

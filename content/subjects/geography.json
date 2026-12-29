@@ -98439,8 +98439,8 @@
     {
       "prerequisite": "geography.field-materials-sampling-permission-coding-and-origin-trace",
       "unlocks": "geography.common-rock-forming-minerals-quartz-feldspar-mica-calcite-evidence",
-      "strength": "required",
-      "reason": "先查样品身份和来源，再依据教师提供的性质记录识别。"
+      "strength": "helpful",
+      "reason": "样品编号能帮助核对性质记录的归属。拿到已配对的记录卡后，可以直接比较硬度和解理。"
     },
     {
       "prerequisite": "science.rocks-observe-grain-texture",
@@ -100480,7 +100480,7 @@
       "prerequisite": "geography.terrain-river-gradient",
       "unlocks": "geography.river-terrace-relative-sequence-deposits-surface-and-incision",
       "strength": "helpful",
-      "reason": "先在剖面确定现河床和相邻河谷面的高低差，再给相对下切过程排序。"
+      "reason": "判断流向时要比较沿河两点的高程。读阶地剖面也要比较高程，但参照物改为同一断面的现河床，不能只凭高差确定年代。"
     },
     {
       "prerequisite": "math.stat-select-a-data-source-by-matching-its-unit-scope-and-observation-window",
@@ -101266,7 +101266,7 @@
       "prerequisite": "geography.field-visit-safety-briefing-stop-criteria-and-backup",
       "unlocks": "geography.field-station-id-map-position-photo-and-field-book-link",
       "strength": "helpful",
-      "reason": "已有通信安排后，把约定的联络点编号和位置写入地图及记录，便于把报到条目对应到同一地点。"
+      "reason": "行前若已在地图上标好集合点，定位信号不稳定时可用它描述观察站的相对位置。照片仍须另记站号和朝向。"
     },
     {
       "prerequisite": "civics.public-responsibility-from-records",
@@ -104542,7 +104542,7 @@
       "prerequisite": "math.ratio-allocation",
       "unlocks": "geography.hunan-s3-allowance-balance",
       "strength": "helpful",
-      "reason": "在固定的配额总量下重新分配两方份额，检验相加是否仍等于总数。"
+      "reason": "按比分配后可将各份加总验算。配额转移后也能这样核对总数，双方余额则按转出的实际份数增减。"
     },
     {
       "prerequisite": "biology.map-life-functions-to-multiple-habitats",

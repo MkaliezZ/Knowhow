@@ -119,10 +119,38 @@ def records():
     return ranges, prior, topics, bank, active, companions
 
 
+def companion_sessions(api, base):
+    """The print counterpart must not turn a web citation into an exercise page."""
+    index = read(BOOKS / 'companion-pages.json')
+    station = 'geography.field-station-id-map-position-photo-and-field-book-link'
+    for tid, group in index.items():
+        result = api('topics/' + tid)
+        topic = result['topic']
+        expected = {i: {k: v for k, v in row.items() if k != 'previous'}
+                    for i, row in group.items()}
+        check(result.get('lesson_readings') == expected, tid)
+        check(result['practice_pages'] == ([1] if tid == station else []), tid)
+        check(result['practice_sections'] == [], tid)
+        for key, row in group.items():
+            entry = topic['editions'][int(key)]
+            check(entry == row['previous'], (tid, key))
+            if not entry.get('diagnostic_questions'):
+                ids = next(e['diagnostic_questions'] for e in topic['editions']
+                           if e.get('diagnostic_questions'))
+                entry = dict(entry, diagnostic_questions=ids)
+            request = selection(tid, entry.get('grade', topic['grade']), entry)
+            reject(api, base, tid, section=request)
+            reject(api, base, tid, page=request)
+            for link in row['links']:
+                reject(api, base, tid, page=dict(request, reference=link['url']))
+    print('R821 live OK · 5 registrations · 7 reading links cannot create page sessions')
+
+
 def live(executable, ranges, prior, topics, bank, active, companions):
     with serve(executable) as api:
         owner = api('learners', nickname='R820 跨页阅读')['id']
         base = f'learners/{owner}/diagnoses'
+        companion_sessions(api, base)
         for tid, group in ranges.items():
             detail = api('topics/' + tid)
             expected = {k: {f: row[f] for f in ('title', 'note', 'links')}

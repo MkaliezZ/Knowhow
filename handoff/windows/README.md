@@ -1,6 +1,8 @@
 # Windows Codex 开发交接
 
-> R820 请先读[五科跨页阅读](../R820/README.md)。运行 `python -B handoff/R820/ranges.py` 和 `python -B tests/check_r820_lessons.py target/release/jenny-knowledge.exe`。按当前册次核对补读页和原题号。
+> R821 参阅[关联与原件复核](../R821/README.md)。运行 `python -B handoff/R821/pages.py` 和 `python -B handoff/R814/guide.py` 核对地理、生物补读和 248 条关联。原 21 项没有新增整项印刷页。
+
+> R820 参阅[五科跨页阅读](../R820/README.md)。运行 `python -B handoff/R820/ranges.py` 和 `python -B tests/check_r820_lessons.py target/release/jenny-knowledge.exe`。按当前册次核对补读页和原题号。
 
 > R819 参阅[地理与信息科技原页](../R819/README.md)。运行 `python -B handoff/R819/lessons.py` 和 `python -B tests/check_r819_lessons.py target/release/jenny-knowledge.exe`。核对 301 处教材登记和 42 条关联。
 

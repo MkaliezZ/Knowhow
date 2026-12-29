@@ -21,7 +21,13 @@ cargo run --release --locked -- serve knowhow.sqlite 8799
 
 Open the [local learning interface](http://127.0.0.1:8799/). Sessions are stored locally in `knowhow.sqlite`. See the [API and setup guide in Chinese](docs/usage.md).
 
-## Current status · R820 (development)
+## Current status · R821 (development)
+
+**R821 Checking links against questions** · [Download the teacher’s guide](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R814/Knowhow-R814.zip) · [Review table](handoff/R821/relations.csv) · [Sources and scope](handoff/R821/README.md)
+
+We checked **228 links** involving the [original 21 items](handoff/R754/priority.csv). Of these, 199 help solve a specific question, 23 are indirect and 6 lack supporting evidence. The guide keeps the 21 original examples and adds 20 follow-up questions labelled by subject and grade. Search for **V237** to distinguish the time water reached the steps from the time the bulletin was posted.
+
+We added five reading supplements in geography and biology and reviewed another 20 links. Field sampling is now optional for identifying minerals from property cards. **No new complete print references** were confirmed for the original 21 items. The 20 English activities still need matching pages from the correct Grade 6 edition. Mathematics V109 uses headings in the original web article.
 
 **R820 Multi-page sources in five subjects** · [Examples](handoff/R820/README.md) · [Link review](handoff/R820/relations.csv) · [Updated geography workbook](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R796/Knowhow-R796-handoff.zip)
 
@@ -768,6 +774,7 @@ R686 added **60 topics and 120 questions** for 20 senior biology textbooks, 15 g
 
 ## Development and handoff
 
+- [R821 Question-level review and source history](handoff/R821/README.md) · [248 reviewed links](handoff/R821/relations.csv)
 - [R820 Multi-page sources in five subjects](handoff/R820/README.md) · [Geography question review](handoff/R820/questions.csv)
 - [R819 Geography and computing sources](handoff/R819/README.md) · [Link review](handoff/R819/relations.csv)
 - [R818 Nine-subject practice review](handoff/R818/README.md) · [Question-level review](handoff/R818/review.csv)

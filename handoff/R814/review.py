@@ -1,6 +1,44 @@
-"""Check catalog prerequisites and the retained map-reading example against target questions."""
+"""Check registration coverage and test each teaching link against a specific question."""
 from collections import Counter, defaultdict
 from field import CONTENT, HERE, read, rows, require, validate
+
+
+def applications(audit, priority, topics, questions, edges, checks):
+    """Only show a follow-on example when the original skill helps solve the new task."""
+    code = {v: k for k, v in priority.items()}
+    pending = dict(edges)
+    uses, readings, shown = Counter(), Counter(), set()
+    for row in audit:
+        a, b = row['起点'], row['终点']
+        edge = pending.pop((a, b))
+        task = code.get(b, code.get(a, 'R821'))
+        same = topics[a]['subject'] == topics[b]['subject']
+        require(row['组号'] == task and row['范围'] == ('同科' if same else '跨科'), row)
+        q = questions[row['目标题号']]
+        use = row['本题用途']
+        require(q['topic'] == b and row['复核依据'].endswith('。'), row)
+        require(row['复核强度'] == edge['strength'] and edge['reason'].strip(), row)
+        require((use == '必要') == (edge['strength'] == 'required'), row)
+        if task == 'R821':
+            readings[row['原强度'], edge['strength']] += 1
+        else:
+            require(row['原强度'] == 'helpful', row)
+            uses[use] += 1
+        if row['延伸例题']:
+            require(row['延伸例题'] == '是' and use == '辅助' and code.get(a) == task
+                    and task not in shown and len(checks[a]) == 1, row)
+            shown.add(task)
+            target = topics[b]
+            checks[a].append({'from': topics[a]['title'], 'to': target['title'],
+                              'strength': 'helpful', 'reason': row['复核依据'],
+                              'prompt': q['prompt'], 'targetGrade': target['grade'],
+                              'targetSubject': target['subject']})
+    require(not pending and uses == {'辅助': 199, '间接': 23, '存疑': 6}, (pending, uses))
+    require(readings == {('required', 'required'): 3, ('required', 'helpful'): 1,
+                         ('helpful', 'helpful'): 16}, readings)
+    # V227 has only incoming links. Do not reverse one to invent an application.
+    require(shown == set(priority) - {'V227'} and all(a != priority['V227'] for a, _ in edges), shown)
+    print('R821 · 228 links', dict(uses), '· 20 reading links · 20 follow-on tasks')
 
 
 def reviewed(index):
@@ -18,7 +56,10 @@ def reviewed(index):
     require(set(assignments) == scope21, '活动题号')
     review = rows('relations.csv')
     examples = rows('examples.csv')
-    ids = {r['目标题号'] for r in review+examples}
+    audit = rows('../R821/relations.csv')
+    audit_scope = scope21 | set(read(CONTENT / 'textbooks/companion-pages.json'))
+    audited = {}
+    ids = {r['目标题号'] for r in review+examples+audit}
     topics, questions, edges = {}, {}, {}
     placements = defaultdict(set)
     modes = defaultdict(set)
@@ -40,6 +81,9 @@ def reviewed(index):
                     questions[q['id']] = q
         for edge in data['links']:
             a, b = edge['prerequisite'], edge['unlocks']
+            if a in audit_scope or b in audit_scope:
+                require(a != b and (a,b) not in audited and (b,a) not in audited, edge)
+                audited[a,b] = edge
             if a in all_topics or b in all_topics:
                 require(a != b and (a,b) not in edges and (b,a) not in edges, edge)
                 edges[a,b] = edge
@@ -98,7 +142,9 @@ def reviewed(index):
         topic = priority[row['组号']]
         a, b, key = row['起点'], row['终点'], row['目标题号']
         require(topic == b and topic not in seen and (a,b) not in pairs, row)
-        require(edges[a,b]['strength'] == 'helpful' and questions[key]['topic'] == b, key)
+        require(edges[a,b]['strength'] == 'helpful' and questions[key]['topic'] == b
+                and any(r['起点'] == a and r['终点'] == b and r['本题用途'] == '辅助'
+                        for r in audit), key)
         require(key in assignments[b], key)
         across += topics[a]['subject'] != topics[b]['subject']
         require(row['复核依据'].endswith('。'), row)
@@ -108,6 +154,7 @@ def reviewed(index):
                               'strength':'helpful', 'reason':row['复核依据'],
                               'prompt':questions[key]['prompt']})
     require(seen == scope21 and across == 12, '原 21 项例题覆盖')
+    applications(audit, priority, topics, questions, audited, checks)
     print('理科主库关联', dict(catalog), '逐题复核', dict(counts),
           len(edges), 'links, including', dict(detail), 'for the original 21')
     for code, topic in priority.items():

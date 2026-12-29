@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="referrer" content="no-referrer">
-<title>原页查证 · Knowhow R814 教师版</title>
+<title>原页查证 · Knowhow R814 教师版 · R821 更新</title>
 <style>
 :root{--ink:#152f36;--dim:#50636b;--accent:#00685d;--line:#d5e0df;--mint:#e3f4ee}
 *{box-sizing:border-box}
@@ -142,13 +142,18 @@ for (const key of ['subject','status']) {
 }
 const normalize = s => s.normalize('NFKC').toLowerCase().replace(/\s+/g,'')
   .replace(/[‐‑–—]/g,'-').replace(/第(?=\d+页)/g,'');
+function destination(link) {
+  if (!link.targetGrade) return '';
+  const high = {10:'高一', 11:'高二', 12:'高三'};
+  return '延伸至' + (high[link.targetGrade] || link.targetGrade + '年级') + link.targetSubject;
+}
 const search = items.map(item => normalize([
   item.id, item.subject, item.grade + '年级', item.title, item.status, item.summary,
   ...item.pages.flatMap(p => {
     const pdf = p.url.match(/#page=(\d+)/);
     return [p.label, p.note, pdf ? 'PDF' + pdf[1] + '页' : ''];
   }),
-  ...item.links.flatMap(l => [l.from, l.to, l.reason, l.prompt])
+  ...item.links.flatMap(l => [l.from, l.to, l.reason, l.prompt, destination(l)])
 ].join('|')));
 let matches, offset;
 const size = 6;
@@ -177,6 +182,7 @@ function show(item) {
   for (const link of item.links) {
     const row = el('details'), title = el('summary');
     const needed = link.strength === 'required';
+    if (link.targetGrade) title.append(el('span', destination(link), 'badge destination'));
     title.append(el('span', needed ? '本题必需' : '辅助理解', 'badge' + (needed ? '' : ' indirect')),
       el('span', link.from, 'from'), el('span', '→', 'arrow'), el('span', link.to, 'to'));
     row.append(title);
