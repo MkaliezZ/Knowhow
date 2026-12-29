@@ -114,12 +114,16 @@ pub fn router(graph: Catalog, path: &path::Path) -> Result<Router> {
                     [("Content-Type", "text/javascript; charset=utf-8")],
                     concat!(
                         include_str!("../ui/concepts.js"),
-                        "\nmountConcepts(",
+                        "\n",
+                        include_str!("../ui/review.js"),
+                        "\nmountReviewedConcepts(",
                         include_str!("../content/concepts.json"),
                         ", true, ",
                         include_str!("../content/practice/concept-supplement.json"),
                         ", ",
                         include_str!("../content/practice/grade-concepts.json"),
+                        ", ",
+                        include_str!("../content/standards/r829.json"),
                         ");"
                     ),
                 )

@@ -8,7 +8,7 @@
 
 > **一至九年级英数订正包 · R828**　[网页选练](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R828/Knowhow-R828-handoff.zip) · [分年级题包](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R828/Knowhow-R828-grades-1-9.zip) · [R744 五道题勘误，含六年级英语 Q04732](handoff/R828/README.md#r744-题包勘误)　｜　录音需联网
 
-> **全库精简版 · R828**　[下载 23 科知识点、例题与自测，含英数离线录音](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R828/Knowhow-R828.zip) · [使用与核验](handoff/R828/README.md) · [校验值](handoff/R828/SHA256SUMS.txt)
+> **全库精简版 · R829**　[下载 23 科知识点、例题与自测，含英数离线录音](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R829/Knowhow-R829.zip) · [使用与核验](handoff/R829/README.md) · [校验值](handoff/R829/SHA256SUMS.txt)
 
 > **九科精简版 · R818**　[下载九科知识提要](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R812/Knowhow-R812.zip) · [使用与核验](handoff/R818/README.md)
 
@@ -25,7 +25,13 @@ cargo run --release --locked -- serve knowhow.sqlite 8799
 
 打开 [本地学习页](http://127.0.0.1:8799/)。诊断记录保存在本机的 `knowhow.sqlite`。详见[运行与接口参考](docs/usage.md)。
 
-## 当前进度 · R828（开发版）
+## 当前进度 · R829（开发版）
+
+**R829 复核剩余 6 项课标依据**　[逐项结论](handoff/R829/review.csv) · [12 道原题与答案](handoff/R829/questions.csv) · [补充原页](handoff/R829/sources.csv) · [分科统计](handoff/R829/subjects.csv) · [暂缓清单](handoff/R829/pending.csv)
+
+**补登 1 项、2 道原题，仅适用于四年级下册。** 在科学中搜“直线传播与影子”，选四年级，可分别练习木片挡光和移开玩具后暗形消失。原库保留一年级标签，登记依据为人教/鄂教版四下第 50 页和小学科学课标第 6.2.2 条。
+
+6 项均可切换基础题和迁移题。齿轮圈数、俄语字母顺序和小学西班牙语 3 项仍缺直接依据。原 666 项中累计有 652 项可查登记，涉及 1,046 道原题。缺同版课标原件的 9 项、英语和数学均保持原样。
 
 **R828 一至九年级英语与数学**　[分年级统计](handoff/R828/grades.csv) · [118 项归类调整](handoff/R828/moves.csv) · [英语关联](handoff/R828/english-links.json) · [数学关联](handoff/R828/math-links.json)
 
@@ -37,7 +43,7 @@ cargo run --release --locked -- serve knowhow.sqlite 8799
 
 **补登 3 个入口，其中 1 道基础题、2 项部分任务目标**。二年级武术基础题仅适用于沪教五四学制。科学三年级按教材对应的 2022 年初版课标登记食物营养成分鉴别，六年级只登记日月食模型中的光路分析。科学这 4 道原题均未登记。
 
-2,605 个入口中已有 **2,590 项**可查登记，含部分任务目标。仍有 6 项依据不足，另 9 项缺同版课标原件，保留原记录。英语、数学、原题和关联均未调整。
+截至 R827，2,605 个入口中有 **2,590 项**可查登记，含部分任务目标。当时有 6 项依据不足，另 9 项缺同版课标原件，保留原记录。英语、数学、原题和关联均未调整。
 
 **R826 再核 12 项课标依据**　[R826 离线包](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R826/Knowhow-R826.zip) · [逐项结论](handoff/R826/review.csv) · [24 道原题逐题定位](handoff/R826/questions.csv) · [暂缓清单](handoff/R824/pending.csv)
 
@@ -818,6 +824,7 @@ R686 为高中生物学 20 条、地理 15 条和地理图册 25 条记录新增
 
 ## 开发与交接
 
+- [R829 六项课标复核](handoff/R829/README.md) · [逐题依据](handoff/R829/questions.csv) · [补充原页](handoff/R829/sources.csv)
 - [R828 一至九年级英语与数学](handoff/R828/README.md) · [分年级统计](handoff/R828/grades.csv) · [归类调整](handoff/R828/moves.csv)
 - [R827 版本与年级核对](handoff/R827/README.md) · [9 项结论](handoff/R827/review.csv) · [补充原页](handoff/R827/sources.csv)
 - [R826 逐题定位](handoff/R826/README.md) · [12 项结论](handoff/R826/review.csv) · [24 道原题](handoff/R826/questions.csv)

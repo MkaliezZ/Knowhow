@@ -8,7 +8,7 @@
 
 > **Grades 1–9 English and math corrections · R828** · [Workbook](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R828/Knowhow-R828-handoff.zip) · [Grade worksheets](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R828/Knowhow-R828-grades-1-9.zip) · [Five R744 corrections including Grade 6 English Q04732](handoff/R828/README.md#r744-题包勘误) · Audio requires internet access
 
-> **All 23 subjects · R828** · [Core concepts, exercises and offline English audio](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R828/Knowhow-R828.zip) · [Scope and checks](handoff/R828/README.md) · [Checksums](handoff/R828/SHA256SUMS.txt)
+> **All 23 subjects · R829** · [Core concepts, exercises and offline English audio](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R829/Knowhow-R829.zip) · [Scope and checks](handoff/R829/README.md) · [Checksums](handoff/R829/SHA256SUMS.txt)
 
 > **Concise edition · R818** · [Download the nine-subject guide](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R812/Knowhow-R812.zip) · [Scope and checks](handoff/R818/README.md)
 
@@ -25,7 +25,13 @@ cargo run --release --locked -- serve knowhow.sqlite 8799
 
 Open the [local learning interface](http://127.0.0.1:8799/). Sessions are stored locally in `knowhow.sqlite`. See the [API and setup guide in Chinese](docs/usage.md).
 
-## Current status · R828 (development)
+## Current status · R829 (development)
+
+**R829 Review of six outstanding entries** · [Decisions](handoff/R829/review.csv) · [12 questions and answers](handoff/R829/questions.csv) · [Additional sources](handoff/R829/sources.csv) · [Subject totals](handoff/R829/subjects.csv) · [Deferred entries](handoff/R829/pending.csv)
+
+**One new mapping covers two questions for Grade 4, second term only.** In science, search for “直线传播与影子” and select Grade 4 to explore how blocking and restoring light affects a shadow. The catalog retains the original Grade 1 label. The mapping follows page 50 of the PEP/Hubei Education textbook and section 6.2.2 of the 2017 primary science standards.
+
+All six entries now offer both the basic and transfer questions. Gear rotations, Russian alphabet order and three primary Spanish activities still lack direct support. Of the original 666 entries, 652 now have references covering 1,046 questions. The nine entries awaiting original documents and all English and math materials are unchanged.
 
 **R828 English and math for Grades 1–9** · [Grade totals](handoff/R828/grades.csv) · [118 classification changes](handoff/R828/moves.csv) · [English links](handoff/R828/english-links.json) · [Math links](handoff/R828/math-links.json)
 
@@ -37,7 +43,7 @@ The workbooks cover 9,601 original tasks. For 9,519 tasks, a single curriculum e
 
 We added **one question reference and two partial task mappings**. The Grade 2 wushu question follows the Shanghai textbook for the five-year primary and four-year junior secondary system. In science, the evidence covers identifying nutrients in Grade 3 under the original 2022 standards and tracing light paths in Grade 6. The four science questions remain outside those references.
 
-**2,590 of 2,605 entries** now have a reference, including partial objectives. Six still need stronger evidence. We left the nine entries missing original documents, English, math, questions and links unchanged.
+At R827, **2,590 of 2,605 entries** had a reference, including partial objectives. Six needed stronger evidence. We left the nine entries missing original documents, English, math, questions and links unchanged.
 
 **R826 Review of the remaining 12 entries** · [R826 offline edition](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R826/Knowhow-R826.zip) · [Decisions](handoff/R826/review.csv) · [All 24 questions](handoff/R826/questions.csv) · [Deferred entries](handoff/R824/pending.csv)
 
@@ -818,6 +824,7 @@ R686 added **60 topics and 120 questions** for 20 senior biology textbooks, 15 g
 
 ## Development and handoff
 
+- [R829 Review of six curriculum mappings](handoff/R829/README.md) · [Question evidence](handoff/R829/questions.csv) · [Additional sources](handoff/R829/sources.csv)
 - [R828 English and math for Grades 1–9](handoff/R828/README.md) · [Grade totals](handoff/R828/grades.csv) · [Classification changes](handoff/R828/moves.csv)
 - [R827 Evidence by edition and grade](handoff/R827/README.md) · [Nine decisions](handoff/R827/review.csv) · [Additional sources](handoff/R827/sources.csv)
 - [R826 Standards by question](handoff/R826/README.md) · [12 decisions](handoff/R826/review.csv) · [24 questions](handoff/R826/questions.csv)
