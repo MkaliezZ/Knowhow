@@ -21,7 +21,13 @@ cargo run --release --locked -- serve knowhow.sqlite 8799
 
 Open the [local learning interface](http://127.0.0.1:8799/). Sessions are stored locally in `knowhow.sqlite`. See the [API and setup guide in Chinese](docs/usage.md).
 
-## Current status · R819 (development)
+## Current status · R820 (development)
+
+**R820 Multi-page sources in five subjects** · [Examples](handoff/R820/README.md) · [Link review](handoff/R820/relations.csv) · [Updated geography workbook](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R796/Knowhow-R796-handoff.zip)
+
+The local app now links individual pages for **1,089 existing entries** in physics, chemistry, biology, geography and general science. Of these, 1,068 are read-only and 21 retain their practice pairs. Search for `岷江分流图` to go from the irrigation project on page 82 of the first Grade 8 volume to the river diversion diagram on page 50 of the second volume.
+
+We corrected references on Brazilian industrial centres, population distribution and the time it takes fossil fuels to form. We reviewed 10 geography questions and 14 links. Two prerequisites are now optional. No complete print references were added for the [original 21 items](handoff/R820/README.md).
 
 **R819 Geography and computing sources** · [Examples](handoff/R819/README.md) · [42 reviewed links](handoff/R819/relations.csv) · [Geography questions](handoff/R819/geography.csv)
 
@@ -762,6 +768,7 @@ R686 added **60 topics and 120 questions** for 20 senior biology textbooks, 15 g
 
 ## Development and handoff
 
+- [R820 Multi-page sources in five subjects](handoff/R820/README.md) · [Geography question review](handoff/R820/questions.csv)
 - [R819 Geography and computing sources](handoff/R819/README.md) · [Link review](handoff/R819/relations.csv)
 - [R818 Nine-subject practice review](handoff/R818/README.md) · [Question-level review](handoff/R818/review.csv)
 - [R817 Textbook pages and prerequisites](handoff/R817/README.md) · [Link decisions](handoff/R817/relations.csv)

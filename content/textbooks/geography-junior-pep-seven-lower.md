@@ -55,7 +55,7 @@
 | [第 93 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8bc3c0a8-5f4b-4d80-8427-e5d35a8669ac.t/zh-CN/1772437430509/transcode/image/98.jpg) | 用多张地图解释美国农业带 | 结合农业区、地形及水热条件解释作物带分布。 |
 | [第 96 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8bc3c0a8-5f4b-4d80-8427-e5d35a8669ac.t/zh-CN/1772437430509/transcode/image/101.jpg) | 比较美国工业区的运输与技术网络 | 结合工业与高技术产业分布说明运输联系与创新联系。 |
 | [第 98 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8bc3c0a8-5f4b-4d80-8427-e5d35a8669ac.t/zh-CN/1772437430509/transcode/image/103.jpg) | 用流域与沿海城市图解释巴西的区域差异 | 结合巴西海岸和流域位置，在同一张图上区分沿海与内陆。 |
-| [第 102 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8bc3c0a8-5f4b-4d80-8427-e5d35a8669ac.t/zh-CN/1772437430509/transcode/image/107.jpg) | 用流域与沿海城市图解释巴西的区域差异 | 从东南沿海工业中心的资料出发，区分产业、人口分布及两者之间的解释。 |
+| [第 102 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8bc3c0a8-5f4b-4d80-8427-e5d35a8669ac.t/zh-CN/1772437430509/transcode/image/107.jpg) | 用流域与沿海城市图解释巴西的区域差异 | 正文列举三座工业中心，图10.14和图10.15是工厂照片。练习另设工业中心图，判断还需要哪些人口资料。 |
 | [第 105 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8bc3c0a8-5f4b-4d80-8427-e5d35a8669ac.t/zh-CN/1772437430509/transcode/image/110.jpg) | 用前后图像和风向检验巴西雨林变化的区域影响 | 从雨林开发图出发，将题给的土地覆盖变化和风向分层比较。 |
 | [第 106 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8bc3c0a8-5f4b-4d80-8427-e5d35a8669ac.t/zh-CN/1772437430509/transcode/image/111.jpg) | 用道路、用地与保护区图比较巴西的土地利用方案 | 按雨林开发与保护活动要求，比较道路、用地与保护区的安排。 |
 | [第 108 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8bc3c0a8-5f4b-4d80-8427-e5d35a8669ac.t/zh-CN/1772437430509/transcode/image/113.jpg) | 用存量与净变化解释热带雨林固碳 | 先区分碳储量与一段时间内的净变化，再判断固碳量。 |

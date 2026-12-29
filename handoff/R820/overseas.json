@@ -1,0 +1,113 @@
+[
+  {
+    "chapter": {
+      "url": "https://www.fao.org/4/x2465e/x2465e07.htm",
+      "sha256": "40dcbbfd0f12ef0fa04e0f14d415eccc3cd7a9b2111c946e44069a0f36027cb5",
+      "bytes": 137713
+    },
+    "pdf": {
+      "url": "https://www.fao.org/4/x2465e/x2465e00.pdf",
+      "sha256": "acad82d4db2a49b30811a95fc2a61610e42be4b1e279fb49314c977ade5848df",
+      "bytes": 847256
+    },
+    "pages": {
+      "27": [
+        19,
+        "表4.4和 §4.3.1.3 开始，单位努力渔获量及其解释条件"
+      ],
+      "28": [
+        20,
+        "续读 §4.3.1.3，渔具、季节和作业区域等可比条件"
+      ]
+    },
+    "readings": [
+      {
+        "topic": "geography.marine-fisheries-catch-effort-habitat-and-replenishment",
+        "index": 1,
+        "pages": [
+          27,
+          28
+        ],
+        "title": "单位努力渔获量",
+        "note": "先比较相同作业条件下每船天的渔获，再检查渔法、季节和作业区是否可比。单凭捕获率不能断定鱼群数量。",
+        "paired_indices": [
+          3,
+          4
+        ],
+        "paired_questions": [
+          "geography.marine-fisheries-catch-effort-habitat-and-replenishment.q1",
+          "geography.marine-fisheries-catch-effort-habitat-and-replenishment.q3"
+        ],
+        "limit": "原练习仍在实印20页。两年的船天和吨数是教学假设。幼鱼栖息地及巡查记录不由本节给出。"
+      }
+    ]
+  },
+  {
+    "chapter": {
+      "url": "https://ecampusontario.pressbooks.pub/fundamentalsopsmgmt/chapter/4-9-the-bottleneck-phenomenon-and-its-impact-on-process-capacity/",
+      "sha256": "891d968be1d932e1683aa79d1650b78c7aaec7fd213b98730e574d02d1b802b8",
+      "bytes": 99245
+    },
+    "pdf": {
+      "url": "https://openlibrary-repo.ecampusontario.ca/jspui/bitstream/123456789/2312/2/Fundamentals-of-Operations-Management-1724770083.pdf",
+      "sha256": "a326632af168fbc9ec398c5317790327f2192b6e36dcb946ce65d4a1ef44a607",
+      "bytes": 5163169
+    },
+    "pages": {
+      "133": [
+        117,
+        "串行三步在同一班次的产能，160、48、96件"
+      ],
+      "134": [
+        118,
+        "图4.9.1 手提袋四步工序，比较换设备和增员"
+      ],
+      "135": [
+        119,
+        "接上页，比较缝制提速与第三步增员后的交付量"
+      ]
+    },
+    "readings": [
+      {
+        "topic": "geography.potential-to-capability-with-chain-bottlenecks-and-substitution",
+        "index": 0,
+        "pages": [
+          133,
+          134,
+          135
+        ],
+        "title": "串行流程的交付上限",
+        "note": "把各环节换算到同一时段，再找出最小产能。提高某一环节的产能后，要重新比较各步的限制。",
+        "paired_indices": [
+          1,
+          2
+        ],
+        "paired_questions": [
+          "geography.potential-to-capability-with-chain-bottlenecks-and-substitution.q1",
+          "geography.potential-to-capability-with-chain-bottlenecks-and-substitution.q5"
+        ],
+        "limit": "原配题在实印117页。能源链情境、无旁路和跨日库存等条件取自题干，118、119页是手提袋例题。"
+      },
+      {
+        "topic": "geography.capability-improvement-prioritize-link-investment-and-outcomes",
+        "index": 0,
+        "pages": [
+          133,
+          134,
+          135
+        ],
+        "title": "把投入用在哪一步",
+        "note": "先对比同一班次各步的处理量，再看换设备或增员后哪一步最慢。只给较快环节提速，整条线可能没有增产。",
+        "paired_indices": [
+          2,
+          5
+        ],
+        "paired_questions": [
+          "geography.capability-improvement-prioritize-link-investment-and-outcomes.bom-p117-basic",
+          "geography.capability-improvement-prioritize-link-investment-and-outcomes.q3"
+        ],
+        "limit": "原配题在实印117页。服务点沿用三步产能，预算只够提升一个环节的情境由练习设定。118、119页给出增员后瓶颈改变的另一例。"
+      }
+    ]
+  }
+]

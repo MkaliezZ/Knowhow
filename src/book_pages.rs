@@ -251,8 +251,20 @@ pub(crate) struct LessonReading {
 
 type Lessons = BTreeMap<String, BTreeMap<usize, LessonReading>>;
 static LESSONS: LazyLock<Lessons> = LazyLock::new(|| {
-    serde_json::from_str(include_str!("../content/textbooks/lesson-notes.json"))
-        .expect("读取同课原页索引失败")
+    let mut all = Lessons::new();
+    for data in [
+        include_str!("../content/textbooks/lesson-notes.json"),
+        include_str!("../content/textbooks/reading-ranges.json"),
+    ] {
+        let readings: Lessons = serde_json::from_str(data).expect("读取同课原页索引失败");
+        for (id, group) in readings {
+            let entries = all.entry(id).or_default();
+            for (index, reading) in group {
+                assert!(entries.insert(index, reading).is_none(), "同课原页重复登记");
+            }
+        }
+    }
+    all
 });
 
 pub(crate) fn lesson_readings(topic: &Topic) -> BTreeMap<usize, &'static LessonReading> {
@@ -445,7 +457,7 @@ mod tests {
                 assert!(!lesson_readings(&stale).contains_key(&i));
             }
         }
-        assert_eq!(counts, (301, 6));
+        assert_eq!(counts, (1390, 27));
     }
 
     #[test]

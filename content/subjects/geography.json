@@ -4269,7 +4269,7 @@
           "grade": 7,
           "chapter": "第十章 西半球的国家",
           "unit": "第二节 巴西",
-          "location": "印刷第98–99页。巴西地形、水系和海陆位置；人口与城市布局另见本节第102页。",
+          "location": "印刷第98–99页。图10.9标出地形、水系和城市位置，正文介绍人口总量与构成。第102页列举东南部工业中心，人口分布需另查资料。",
           "reference": "https://jks-ai.bdfz.net/pdf/8bc3c0a8-5f4b-4d80-8427-e5d35a8669ac#page=103",
           "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=8bc3c0a8-5f4b-4d80-8427-e5d35a8669ac&catalogType=tchMaterial&subCatalog=tchMaterial"
         },
@@ -4279,7 +4279,7 @@
           "grade": 7,
           "chapter": "第十章 西半球的国家",
           "unit": "第二节 巴西",
-          "location": "印刷第102页。正文提及巴西东南沿海工业城市，补同点亚马孙水系图。",
+          "location": "印刷第102页。正文列举巴西东南部的工业中心。亚马孙水系和城市位置见第98页图10.9。",
           "reference": "https://jks-ai.bdfz.net/pdf/8bc3c0a8-5f4b-4d80-8427-e5d35a8669ac#page=107",
           "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=8bc3c0a8-5f4b-4d80-8427-e5d35a8669ac&catalogType=tchMaterial&subCatalog=tchMaterial"
         },
@@ -4305,7 +4305,7 @@
           "band": "初中",
           "unit": "第十章 西半球的国家",
           "chapter": "第十章 西半球的国家 · 第102页 · 用流域与沿海城市图解释巴西的区域差异",
-          "location": "印刷第 102 页 · 从东南沿海工业中心的资料出发，区分产业、人口分布及两者之间的解释。",
+          "location": "印刷第 102 页 · 正文列举三座工业中心，图10.14和图10.15是工厂照片。练习另设工业中心图，判断还需要哪些人口资料。",
           "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8bc3c0a8-5f4b-4d80-8427-e5d35a8669ac.t/zh-CN/1772437430509/transcode/image/107.jpg",
           "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=8bc3c0a8-5f4b-4d80-8427-e5d35a8669ac&catalogType=tchMaterial&subCatalog=dzjc",
           "diagnostic_questions": [
@@ -92781,8 +92781,8 @@
     {
       "prerequisite": "geography.china-water-resources-total-seasonal-and-per-person-balance",
       "unlocks": "geography.dujiangyan-irrigation-diversion-sediment-and-downstream-use",
-      "strength": "required",
-      "reason": "先理解季节性供需，再解释水利设施为何需要引水与分配。"
+      "strength": "helpful",
+      "reason": "了解丰枯季的供需差异有助于比较两期引水情况。解释分水路径时，沿图上进水口和灌渠即可找到用水点。"
     },
     {
       "prerequisite": "geography.flow-constriction-sediment-model-controls-and-limits",
@@ -97737,8 +97737,8 @@
     {
       "prerequisite": "geography.brazil-amazon-basin-and-coastal-urban-population",
       "unlocks": "geography.brasilia-capital-transfer-inland-site-and-regional-goals",
-      "strength": "required",
-      "reason": "先掌握巴西沿海与内陆人口和城市分布，再用新都位置分析区域政策。"
+      "strength": "helpful",
+      "reason": "沿海与内陆的区位差异有助于理解迁都背景。比较道路连接改善程度，可直接核对各市镇距新路廊的远近和通达变化。"
     },
     {
       "prerequisite": "geography.city-stage-transition-with-employment-and-built-form-series",
@@ -98980,7 +98980,7 @@
       "prerequisite": "geography.dujiangyan-irrigation-diversion-sediment-and-downstream-use",
       "unlocks": "geography.map-listed-irrigation-heritage-sites-with-a-date-and-categorical-key",
       "strength": "helpful",
-      "reason": "读懂灌溉工程的作用后，才能依据项目资料分清渠、堰或灌区等名录类型。"
+      "reason": "都江堰的分流实例帮助分清工程类型。判断图上空白和标记数差异，还要核对名录截止年份。"
     },
     {
       "prerequisite": "math.sample-representativeness",
@@ -176155,22 +176155,22 @@
       "topic": "geography.brazil-amazon-basin-and-coastal-urban-population",
       "type": "choice",
       "transfer": false,
-      "prompt": "巴西资料图标出东南沿海几处工业中心以及北部流域。只就这幅工业图而言，哪项结论有图上依据？",
+      "prompt": "小组把课文列举的三座工业中心标在巴西地图上，三个标记都在东南部。只画了这些标记的地图能支持哪项结论？",
       "options": [
         "北部整个流域没有居民",
         "港口一定是所有城市形成的唯一原因",
-        "图中若干工业中心集中在东南沿海"
+        "图中列出的工业中心集中在巴西东南部"
       ],
       "correct": 2,
       "hint": "先判断图例画的是工业中心、人口，还是城市发展原因。",
-      "feedback": "工业中心符号能说明图示产业分布；居民数和因果关系应另查资料。"
+      "feedback": "标记显示这三座工业中心的位置。要推断流域人口或城市形成的原因，还要查人口统计、交通和历史资料。"
     },
     {
       "id": "geography.brazil-amazon-basin-and-coastal-urban-population.geo-seven-lower-p102-transfer",
       "topic": "geography.brazil-amazon-basin-and-coastal-urban-population",
       "type": "choice",
       "transfer": true,
-      "prompt": "要解释沿海产业集聚和流域人口分布是否相关，现有一幅工业中心图，还需哪组资料？",
+      "prompt": "假设只有一幅巴西工业中心分布图。要研究沿海产业集聚和流域人口分布是否相关，还需哪组资料？",
       "options": [
         "一种工厂产品的广告照片",
         "同一时期的人口、交通与地形图，并核对比较区域尺度",

@@ -2,6 +2,8 @@
 
 [下载离线练习包](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R796/Knowhow-R796-handoff.zip) · [题组](review.csv) · [配题登记](readings.csv) · [课标](standards.csv) · [教材](books.csv) · [原页核查](folios.csv) · [高中对读](extension.csv)
 
+**R820 更正**　G0827 的工业中心分布图由题目另设。七下第 102 页的图 10.14 和图 10.15 是工厂照片。当前下载包已同步更新，题号和答案不变。[原页与题目说明](../R820/README.md)
+
 ## 从一页教材选题
 
 完整解压后，学生打开 `index.html`，教师打开 `teacher.html`。练习、解析和对读任务可以离线使用。教材原页及外部网页需要联网。课堂分发学生版时只复制 `index.html`、`reader.js` 和 `reader.css`，保留三者的相对位置。

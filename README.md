@@ -21,7 +21,13 @@ cargo run --release --locked -- serve knowhow.sqlite 8799
 
 打开 [本地学习页](http://127.0.0.1:8799/)。诊断记录保存在本机的 `knowhow.sqlite`。详见[运行与接口参考](docs/usage.md)。
 
-## 当前进度 · R819（开发版）
+## 当前进度 · R820（开发版）
+
+**R820 五科跨页阅读**　[原页示例](handoff/R820/README.md) · [关联复核](handoff/R820/relations.csv) · [更新的地理练习包](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R796/Knowhow-R796-handoff.zip)
+
+本地学习页为物理、化学、生物、地理和科学的 **1,089 处原有登记**补上逐页链接。1,068 处只读，21 处保留原题组。搜“岷江分流图”，可从八上第 82 页的灌溉工程项目直接跳到八下第 50 页的分水图。
+
+订正巴西工业中心与人口分布、化石能源形成时间的教材引用。复核 10 道地理题和 14 条关联，两条先修改为辅助。[原 21 项](handoff/R820/README.md)仍未补入整项印刷页。
 
 **R819 地理与信息科技原页**　[阅读示例](handoff/R819/README.md) · [42 条关联](handoff/R819/relations.csv) · [地理逐题复核](handoff/R819/geography.csv)
 
@@ -762,6 +768,7 @@ R686 为高中生物学 20 条、地理 15 条和地理图册 25 条记录新增
 
 ## 开发与交接
 
+- [R820 五科跨页阅读](handoff/R820/README.md) · [地理逐题复核](handoff/R820/questions.csv)
 - [R819 地理与信息科技原页](handoff/R819/README.md) · [关联复核表](handoff/R819/relations.csv)
 - [R818 九科代表题复核](handoff/R818/README.md) · [逐题复核表](handoff/R818/review.csv)
 - [R817 教材页与先修关系复核](handoff/R817/README.md) · [关联复核表](handoff/R817/relations.csv)
