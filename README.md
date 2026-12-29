@@ -8,7 +8,7 @@
 
 > **一至九年级英数订正包 · R828**　[网页选练](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R828/Knowhow-R828-handoff.zip) · [分年级题包](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R828/Knowhow-R828-grades-1-9.zip) · [R744 五道题勘误，含六年级英语 Q04732](handoff/R828/README.md#r744-题包勘误)　｜　录音需联网
 
-> **全库精简版 · R831**　[下载 23 科知识点、例题与自测，含英数离线录音](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R831/Knowhow-R831.zip) · [使用与核验](handoff/R831/README.md) · [校验值](handoff/R831/SHA256SUMS.txt)
+> **全库精简版 · R832**　[下载 23 科学习空间、例题与离线录音](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R832/Knowhow-R832.zip) · [使用与核验](handoff/R832/README.md) · [界面预览](handoff/R832/ux.md) · [校验值](handoff/R832/SHA256SUMS.txt)
 
 > **九科精简版 · R818**　[下载九科知识提要](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R812/Knowhow-R812.zip) · [使用与核验](handoff/R818/README.md)
 
@@ -25,7 +25,17 @@ cargo run --release --locked -- serve knowhow.sqlite 8799
 
 打开 [本地学习页](http://127.0.0.1:8799/)。诊断记录保存在本机的 `knowhow.sqlite`。详见[运行与接口参考](docs/usage.md)。
 
-## 当前进度 · R831（开发版）
+## 当前进度 · R832（开发版）
+
+**R832 学习空间与理化生知识点**　[界面调研与操作路径](handoff/R832/ux.md) · [知识点与题组](handoff/R832/cards.csv) · [分科统计](handoff/R832/subjects.csv) · [任务归类](handoff/R832/review.csv) · [教材原件](handoff/R832/books.csv)
+
+解压后打开 `index.html`，点“开始学习”，拖动物体看凸透镜怎样成像。也可以搜“质壁分离”直达题组，先做基础题，再做迁移题。答错的选择题进入复习清单，答对后移出。收藏、最近学习和复习清单保存在当前浏览器。电脑和手机都可使用。
+
+![Knowhow 学习首页，含搜索、学科入口和知识卡](handoff/R832/preview.png)
+
+**新增 140 张知识卡，另有 184 组题并入同一原理下。** 物理、化学、生物分别新增 58、49、33 张，现共 404 张。324 组练习包含 648 道原题，每组均有同年级、同版教材和同一条课标的依据。新增 114 条同科关联。
+
+原先未归类的 4,198 项中，300 项成为选练题组，1,472 项仅补归类，2,426 项继续保留为资料。另有 24 组题来自已归类但未展示的任务。英语、数学、缺原件的 9 项和依据不足的 5 项保持原样。
 
 **R831 理化生知识点与课标索引**　[新增知识卡](handoff/R831/cards.csv) · [分科统计](handoff/R831/subjects.csv) · [教材原页](handoff/R831/books.csv) · [课标索引](handoff/R831/standards.csv) · [五项复核](handoff/R831/recheck.csv)
 
@@ -836,6 +846,7 @@ R686 为高中生物学 20 条、地理 15 条和地理图册 25 条记录新增
 
 ## 开发与交接
 
+- [R832 学习空间与理化生知识点](handoff/R832/README.md) · [界面调研](handoff/R832/ux.md) · [知识点与题组](handoff/R832/cards.csv) · [归类明细](handoff/R832/review.csv)
 - [R831 理化生知识点与课标索引](handoff/R831/README.md) · [教材原页](handoff/R831/books.csv) · [课标原件](handoff/R831/originals.csv) · [五项复核](handoff/R831/recheck.csv)
 - [R830 五项复核与课堂练习](handoff/R830/README.md) · [逐题依据](handoff/R830/questions.csv) · [旧版目标对照](handoff/R830/historical.csv)
 - [R829 六项课标复核](handoff/R829/README.md) · [逐题依据](handoff/R829/questions.csv) · [补充原页](handoff/R829/sources.csv)

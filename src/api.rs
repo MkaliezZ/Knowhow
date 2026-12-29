@@ -93,7 +93,7 @@ pub fn router(graph: Catalog, path: &path::Path) -> Result<Router> {
                     concat!(
                         include_str!("../ui/style.css"),
                         "\n",
-                        include_str!("../ui/concepts.css")
+                        include_str!("../ui/study.css")
                     ),
                 )
             }),
@@ -127,14 +127,18 @@ pub fn router(graph: Catalog, path: &path::Path) -> Result<Router> {
                 (
                     [("Content-Type", "text/javascript; charset=utf-8")],
                     concat!(
-                        include_str!("../ui/concepts.js"),
+                        include_str!("../ui/study-art.js"),
+                        "\n",
+                        include_str!("../ui/lens.js"),
+                        "\n",
+                        include_str!("../ui/study.js"),
                         "\n",
                         include_str!("../ui/review.js"),
                         "\n",
                         include_str!("../ui/recheck.js"),
-                        "\n",
-                        include_str!("../ui/sciences.js"),
-                        "\nmountScienceConcepts(",
+                        "\nstartStudy(",
+                        include_str!("../handoff/R832/cards.json"),
+                        ", ",
                         include_str!("../handoff/R831/cards.json"),
                         ", ",
                         include_str!("../content/concepts.json"),

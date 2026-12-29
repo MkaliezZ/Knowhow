@@ -1,0 +1,1955 @@
+[
+  {
+    "title": "液体温度计的测温原理",
+    "rule": "常用液体温度计利用感温液体的热胀冷缩。用已知温度标定液柱高度，才能把高度读成温度。",
+    "topic": "physics.explain-a-liquid-in-glass-thermometer-reading-by-thermal-expansion-and-calibration",
+    "source": "moe-physics-2025",
+    "index": 1,
+    "edition": 2,
+    "pair": [
+      "physics.explain-a-liquid-in-glass-thermometer-reading-by-thermal-expansion-and-calibration.q1",
+      "physics.explain-a-liquid-in-glass-thermometer-reading-by-thermal-expansion-and-calibration.q3"
+    ],
+    "guidance": "试着解释为什么没有温标的液柱只能显示变化趋势。",
+    "related": "液体温度计测温",
+    "why": "等液柱稳定后再读数，是为了让感温液体的温度接近被测液体的温度。"
+  },
+  {
+    "title": "水循环中的物态变化",
+    "rule": "地表水蒸发成水蒸气，水蒸气遇冷可形成小水滴。降水落地后可形成径流、下渗或再次蒸发。",
+    "topic": "physics.trace-phase-changes-in-a-local-water-return-path",
+    "source": "moe-physics-2025",
+    "index": 3,
+    "edition": 1,
+    "pair": [
+      "physics.trace-phase-changes-in-a-local-water-return-path.q1",
+      "physics.trace-phase-changes-in-a-local-water-return-path.q2"
+    ],
+    "guidance": "从雨水落点追踪去向，分清水发生了相变还是只移动了位置。",
+    "related": "汽化与液化",
+    "why": "从河面蒸发到高空凝结，水经历了方向相反的两次物态变化。"
+  },
+  {
+    "title": "尺度比较与比例模型",
+    "rule": "比较两个长度要先统一单位。按同一比例缩放时，模型中两段长度的比应等于实际长度的比。",
+    "topic": "physics.compare-microscopic-and-astronomical-scales-after-unit-conversion",
+    "source": "moe-physics-2025",
+    "index": 11,
+    "edition": 3,
+    "pair": [
+      "physics.compare-microscopic-and-astronomical-scales-after-unit-conversion.q1",
+      "physics.compare-microscopic-and-astronomical-scales-after-unit-conversion.q2"
+    ],
+    "guidance": "分别检查模型上的物体直径和相互距离是否按同一比例缩放。",
+    "related": "读数与刻度",
+    "why": "先把刻度换成实际长度，再用统一单位的长度作比。"
+  },
+  {
+    "title": "光年与光的传播时间",
+    "rule": "光年是光在真空中一年传播的距离。按光速不变、距离近似不变的模型，距离越远，同一时刻收到的光发出得越早。",
+    "topic": "physics.compare-source-emission-times-from-light-year-distances-at-one-reception-time",
+    "source": "moe-physics-2025",
+    "index": 11,
+    "edition": 0,
+    "pair": [
+      "physics.compare-source-emission-times-from-light-year-distances-at-one-reception-time.r138-basic",
+      "physics.compare-source-emission-times-from-light-year-distances-at-one-reception-time.r138-transfer"
+    ],
+    "guidance": "将相距多少光年换成光传播了多少年，再比较信号的发出时间。",
+    "related": "平均速度",
+    "why": "用传播距离除以真空光速得到传播时间，光年已经把光速和一年的时间合在一起。"
+  },
+  {
+    "title": "累积测量",
+    "rule": "把许多个大小相近的量合起来测量，再用总量除以个数估算一个的平均值，可以减小仪器读数误差对单个结果的影响。",
+    "topic": "physics.infer-one-small-length-from-several-identical-parts-without-counting-gaps",
+    "source": "moe-physics-2025",
+    "index": 15,
+    "edition": 2,
+    "pair": [
+      "physics.infer-one-small-length-from-several-identical-parts-without-counting-gaps.q1",
+      "physics.infer-one-small-length-from-several-identical-parts-without-counting-gaps.q3"
+    ],
+    "guidance": "叠纸测厚时要数清张数，并控制按压程度，防止纸张受压变薄。",
+    "related": "测量误差与重复记录",
+    "why": "累积后再分摊能减小一次读数偏差的影响，但不能消除材料被压缩造成的偏差。"
+  },
+  {
+    "title": "匀速直线运动",
+    "rule": "物体沿直线向同一方向运动，任意相等时间内通过的路程都相等，才是匀速直线运动。",
+    "topic": "physics.identify-uniform-straight-line-motion-by-equal-distance-in-equal-time-and-constant-direction",
+    "source": "moe-physics-2025",
+    "index": 16,
+    "edition": 2,
+    "pair": [
+      "physics.identify-uniform-straight-line-motion-by-equal-distance-in-equal-time-and-constant-direction.q1",
+      "physics.identify-uniform-straight-line-motion-by-equal-distance-in-equal-time-and-constant-direction.q3"
+    ],
+    "guidance": "比较等时位置记录，检查方向和间距，有限的记录只能说明这一段符合模型。",
+    "related": "平均速度",
+    "why": "匀速直线运动中任一时段的平均速度都相同，变速运动的全程平均值不能替代各段速度。"
+  },
+  {
+    "title": "力的三要素",
+    "rule": "力的大小、方向和作用点都可能影响作用效果。画力的示意图时，用箭头标明方向，并标出作用点和力的大小。",
+    "topic": "physics.interpret-force-diagram-point-direction-magnitude",
+    "source": "moe-physics-2025",
+    "index": 18,
+    "edition": 2,
+    "pair": [
+      "physics.interpret-force-diagram-point-direction-magnitude.q1",
+      "physics.interpret-force-diagram-point-direction-magnitude.q3"
+    ],
+    "guidance": "比较两个力时，除了看箭头指向，还要看它们作用在物体的什么位置。",
+    "related": "力的作用与相互作用",
+    "why": "先确定受力物体，再把力的作用点和方向画到这个物体上。"
+  },
+  {
+    "title": "重心与悬挂法",
+    "rule": "重力的作用可等效为集中在重心。薄片自由悬挂并静止时，重心在经过悬点的竖直线上，两次悬挂所得不同直线的交点就是重心。",
+    "topic": "physics.test-center-of-gravity-with-two-suspensions",
+    "source": "moe-physics-2025",
+    "index": 17,
+    "edition": 2,
+    "pair": [
+      "physics.test-center-of-gravity-with-two-suspensions.q1",
+      "physics.test-center-of-gravity-with-two-suspensions.q3"
+    ],
+    "guidance": "均匀圆环的重心可以落在没有材料的圆心处。",
+    "related": "质量与重力",
+    "why": "利用重力竖直向下的方向，能从不同悬点画出重心所在的直线。"
+  },
+  {
+    "title": "重心与稳定性",
+    "rule": "在支承范围和重心投影位置相同的条件下，重心越低，物体通常越不容易倾倒。",
+    "topic": "physics.compare-tilting-stability-at-fixed-support-width",
+    "source": "moe-physics-2025",
+    "index": 17,
+    "edition": 0,
+    "pair": [
+      "physics.compare-tilting-stability-at-fixed-support-width.bnu-guo-eight-lower-r308-p40-basic",
+      "physics.compare-tilting-stability-at-fixed-support-width.bnu-guo-eight-lower-r308-p40-transfer"
+    ],
+    "guidance": "比较同一底宽的物体，把相同配重分别放在高处和低处。",
+    "related": "质量与重力",
+    "why": "重力的作用线越过支承边缘时，物体容易绕该边缘倾倒。"
+  },
+  {
+    "title": "斜面省力的条件",
+    "rule": "沿光滑斜面匀速向上拉物体时，拉力与重力之比等于斜面高度与长度之比。同样的提升高度下，斜面越长越省力。",
+    "topic": "physics.eight-lower-compare-ramps-with-a-matched-rise-before-inferring-effort",
+    "source": "moe-physics-2025",
+    "index": 20,
+    "edition": 0,
+    "pair": [
+      "physics.eight-lower-compare-ramps-with-a-matched-rise-before-inferring-effort.pep-eightlower-r231-p115-basic",
+      "physics.eight-lower-compare-ramps-with-a-matched-rise-before-inferring-effort.pep-eightlower-r231-p115-transfer"
+    ],
+    "guidance": "比较两条斜面前先看提升高度是否相同，省力也要多走距离。",
+    "related": "机械效率",
+    "why": "实际斜面还要克服摩擦做功，省力程度与机械效率需分别比较。"
+  },
+  {
+    "title": "差量法测液体密度",
+    "rule": "将部分液体倒入量筒，倒出前后的总质量之差是倒出液体的质量。若全部倒入量筒，就能用这份质量除以量得的体积求密度。",
+    "topic": "physics.measure-liquid-density-by-matching-transferred-volume-with-a-before-after-mass-difference",
+    "source": "moe-physics-2025",
+    "index": 6,
+    "edition": 2,
+    "pair": [
+      "physics.measure-liquid-density-by-matching-transferred-volume-with-a-before-after-mass-difference.q1",
+      "physics.measure-liquid-density-by-matching-transferred-volume-with-a-before-after-mass-difference.q3"
+    ],
+    "guidance": "若有液体洒在量筒外，找出质量差多算了哪一部分。",
+    "related": "托盘天平的调平与称量",
+    "why": "用同一架调平的天平先后称量，两次读数相减能扣除容器和剩余液体的质量。"
+  },
+  {
+    "title": "排水法测固体体积",
+    "rule": "将不溶于水、不吸水也不与水反应的固体完全浸没，排尽气泡且无水溢出时，量筒前后读数之差就是固体体积。",
+    "topic": "physics.avoid-bubble-water-uptake-and-incomplete-immersion-bias-in-an-irregular-solid-density-measurement",
+    "source": "moe-physics-2025",
+    "index": 6,
+    "edition": 2,
+    "pair": [
+      "physics.avoid-bubble-water-uptake-and-incomplete-immersion-bias-in-an-irregular-solid-density-measurement.q1",
+      "physics.avoid-bubble-water-uptake-and-incomplete-immersion-bias-in-an-irregular-solid-density-measurement.q3"
+    ],
+    "guidance": "若只浸入一部分，检查用整个物体的质量计算密度会偏向哪边。",
+    "related": "物态与形状、体积",
+    "why": "形状不规则的固体也占有一定体积，可利用排开的水来测量。"
+  },
+  {
+    "title": "称重法测浮力",
+    "rule": "用测力计悬挂物体，静止浸在液体中且不接触容器。忽略空气浮力，空气中示数减去液体中示数就是物体受到的浮力。",
+    "topic": "physics.infer-buoyant-force-from-two-spring-scale-readings",
+    "source": "moe-physics-2025",
+    "index": 23,
+    "edition": 2,
+    "pair": [
+      "physics.infer-buoyant-force-from-two-spring-scale-readings.q1",
+      "physics.infer-buoyant-force-from-two-spring-scale-readings.q3"
+    ],
+    "guidance": "算出示数差后，再检查测量时是否另有支持力。",
+    "related": "质量与重力",
+    "why": "静止时，向上的拉力与浮力之和等于物体的重力。"
+  },
+  {
+    "title": "物体的浮沉条件",
+    "rule": "静止浸没的物体释放后，若只受浮力和重力，浮力大于重力则上浮，小于重力则下沉，相等则悬浮。漂浮时也有浮力等于重力。",
+    "topic": "physics.predict-initial-floating-or-sinking-from-full-immersion-force-comparison",
+    "source": "moe-physics-2025",
+    "index": 23,
+    "edition": 2,
+    "pair": [
+      "physics.predict-initial-floating-or-sinking-from-full-immersion-force-comparison.q1",
+      "physics.predict-initial-floating-or-sinking-from-full-immersion-force-comparison.q3"
+    ],
+    "guidance": "追踪物体露出液面后排开液体的体积如何变化，解释何时达到平衡。"
+  },
+  {
+    "title": "漂浮体的浸入比例",
+    "rule": "均匀液体中自由漂浮的物体，浸入体积占总体积的比例等于物体平均密度与液体密度之比。忽略空气浮力。",
+    "topic": "physics.infer-liquid-density-from-the-submerged-fraction-of-the-same-floating-object",
+    "source": "moe-physics-2025",
+    "index": 23,
+    "edition": 0,
+    "pair": [
+      "physics.infer-liquid-density-from-the-submerged-fraction-of-the-same-floating-object.r141-pep-eight-p71-basic",
+      "physics.infer-liquid-density-from-the-submerged-fraction-of-the-same-floating-object.r141-pep-eight-p71-transfer"
+    ],
+    "guidance": "比较同一物体在两种液体中的浸入比例，浸入越少，液体密度越大。"
+  },
+  {
+    "title": "次声、可听声与超声",
+    "rule": "人耳通常能听到约20至20000赫兹的声音。低于20赫兹的是次声，高于20000赫兹的是超声。个人听觉范围有差异。",
+    "topic": "physics.distinguish-below-audible-and-above-audible-sound-from-sound-that-is-simply-weak",
+    "source": "moe-physics-2025",
+    "index": 25,
+    "edition": 3,
+    "pair": [
+      "physics.distinguish-below-audible-and-above-audible-sound-from-sound-that-is-simply-weak.bnu-guo-eight-upper-r301-p76-basic",
+      "physics.distinguish-below-audible-and-above-audible-sound-from-sound-that-is-simply-weak.bnu-guo-eight-upper-r301-p76-transfer"
+    ],
+    "guidance": "判断声波种类先读频率，不能只看声音强弱。",
+    "related": "音调、响度与音色",
+    "why": "频率影响音调，也决定声波是否落在通常的可听范围内。"
+  },
+  {
+    "title": "声音传递信息和能量",
+    "rule": "声波能传递信息，也能传递能量。通过回声判断目标位置主要利用信息，利用声波使物体振动主要利用能量。",
+    "topic": "physics.separate-using-an-echo-to-infer-an-object-from-using-sound-to-transfer-energy",
+    "source": "moe-physics-2025",
+    "index": 25,
+    "edition": 3,
+    "pair": [
+      "physics.separate-using-an-echo-to-infer-an-object-from-using-sound-to-transfer-energy.bnu-guo-eight-upper-r301-p85-basic",
+      "physics.separate-using-an-echo-to-infer-an-object-from-using-sound-to-transfer-energy.bnu-guo-eight-upper-r301-p85-transfer"
+    ],
+    "guidance": "先说清想从声音中知道什么，或想利用声波使什么发生变化。",
+    "related": "回声测距",
+    "why": "回声带回目标距离的信息，测出往返时间就能估计距离。"
+  },
+  {
+    "title": "折射成像与视深",
+    "rule": "从空气中观察清水下的物点，光从水进入空气时发生折射。沿进入眼睛的光线反向延长，看到的虚像通常比物点浅。",
+    "topic": "physics.check-apparent-depth-by-tracing-refracted-rays-back-to-a-shallower-virtual-position",
+    "source": "moe-physics-2025",
+    "index": 26,
+    "edition": 3,
+    "pair": [
+      "physics.check-apparent-depth-by-tracing-refracted-rays-back-to-a-shallower-virtual-position.bnu-guo-eight-upper-r302-p110-basic",
+      "physics.check-apparent-depth-by-tracing-refracted-rays-back-to-a-shallower-virtual-position.bnu-guo-eight-upper-r302-p110-transfer"
+    ],
+    "guidance": "分别画出水中物点和入眼折射光线的反向延长线。",
+    "related": "平面镜成像",
+    "why": "两种虚像都可用入眼光线的反向延长线定位，水下物体的像要按折射光路判断。"
+  },
+  {
+    "title": "有限平面镜的可见范围",
+    "rule": "先作出物点关于镜面的对称像点。眼睛与像点的连线穿过有效镜面，且实际光路没有被遮挡，才能看见该像点。",
+    "topic": "physics.test-which-parts-of-an-image-are-visible-through-a-finite-plane-mirror-with-a-line-of-sight",
+    "source": "moe-physics-2025",
+    "index": 27,
+    "edition": 2,
+    "pair": [
+      "physics.test-which-parts-of-an-image-are-visible-through-a-finite-plane-mirror-with-a-line-of-sight.q1",
+      "physics.test-which-parts-of-an-image-are-visible-through-a-finite-plane-mirror-with-a-line-of-sight.q3"
+    ],
+    "guidance": "镜面部分被盖住时，逐点检查反射位置，不能直接按遮挡比例裁剪像。",
+    "related": "平面镜成像",
+    "why": "物像对称确定像在哪里，反射点是否在镜面上决定人能否看到它。"
+  },
+  {
+    "title": "近视与远视的矫正",
+    "rule": "近视眼看远处时像落在视网膜前，可用凹透镜使光先发散。远视眼看近处时像易落在视网膜后，可用凸透镜帮助会聚。",
+    "topic": "physics.use-a-fixed-retina-screen-model-to-distinguish-front-and-back-focus-and-counteract-it-with-a-lens",
+    "source": "moe-physics-2025",
+    "index": 28,
+    "edition": 5,
+    "pair": [
+      "physics.use-a-fixed-retina-screen-model-to-distinguish-front-and-back-focus-and-counteract-it-with-a-lens.bnu-guo-eight-upper-r307-p141-basic",
+      "physics.use-a-fixed-retina-screen-model-to-distinguish-front-and-back-focus-and-counteract-it-with-a-lens.bnu-guo-eight-upper-r307-p141-transfer"
+    ],
+    "guidance": "固定视网膜模型的位置，判断附加镜片要使会聚点前移还是后移。",
+    "related": "透镜成像",
+    "why": "用凹透镜发散光、凸透镜会聚光的作用，判断应怎样移动焦点。"
+  },
+  {
+    "title": "凸透镜成像的大小",
+    "rule": "对实物，物距大于二倍焦距时成倒立缩小实像，在一倍与二倍焦距之间成倒立放大实像，小于一倍焦距时成正立放大虚像。",
+    "topic": "physics.select-a-lens-application-by-whether-it-needs-a-small-screen-image-a-large-screen-image-or-a-visible-virtual-image",
+    "source": "moe-physics-2025",
+    "index": 28,
+    "edition": 4,
+    "pair": [
+      "physics.select-a-lens-application-by-whether-it-needs-a-small-screen-image-a-large-screen-image-or-a-visible-virtual-image.bnu-guo-eight-upper-r307-p132-basic",
+      "physics.select-a-lens-application-by-whether-it-needs-a-small-screen-image-a-large-screen-image-or-a-visible-virtual-image.bnu-guo-eight-upper-r307-p132-transfer"
+    ],
+    "guidance": "把照相机、投影仪和放大镜的成像要求分别换成物距范围。",
+    "related": "透镜成像",
+    "why": "先按一倍焦距判断虚实，再比较物距和二倍焦距判断实像大小。"
+  },
+  {
+    "title": "显微镜与望远镜",
+    "rule": "复合显微镜的物镜把近处小物体成放大实像。开普勒式望远镜的物镜把远处大物体成缩小实像。两者再用目镜观察中间像。",
+    "topic": "physics.compare-the-intermediate-images-in-a-microscope-and-a-refracting-telescope",
+    "source": "moe-physics-2025",
+    "index": 28,
+    "edition": 0,
+    "pair": [
+      "physics.compare-the-intermediate-images-in-a-microscope-and-a-refracting-telescope.pep8u2012-p103-basic",
+      "physics.compare-the-intermediate-images-in-a-microscope-and-a-refracting-telescope.pep8u2012-p103-transfer"
+    ],
+    "guidance": "从物体一侧开始找物镜，比较两种仪器第一次成像的大小。",
+    "related": "光的折射",
+    "why": "物镜借助折射把物体发出的光会聚成实像，目镜再改变观察时的视角。"
+  },
+  {
+    "title": "物体的颜色",
+    "rule": "透明色片的颜色取决于它透过的色光，不透明物体的颜色取决于它反射的色光。光源中缺少相应色光时，物体可能显得很暗。",
+    "topic": "physics.distinguish-which-colours-are-transmitted-by-a-filter-and-reflected-by-a-surface",
+    "source": "moe-physics-2025",
+    "index": 29,
+    "edition": 0,
+    "pair": [
+      "physics.distinguish-which-colours-are-transmitted-by-a-filter-and-reflected-by-a-surface.bnu-guo-eight-upper-r302-p116-basic",
+      "physics.distinguish-which-colours-are-transmitted-by-a-filter-and-reflected-by-a-surface.bnu-guo-eight-upper-r302-p116-transfer"
+    ],
+    "guidance": "先列出照到物体上的色光，再判断其中哪些能进入眼睛。",
+    "related": "色光的混合",
+    "why": "确定各路色光能否通过滤片，再看留下的色光在白屏上叠加成什么颜色。"
+  },
+  {
+    "title": "日食的类型",
+    "rule": "日食时月球位于太阳与地球之间。从观察地点看，太阳圆面全部被遮住是日全食，部分被遮住是日偏食，外周留下一整圈亮边是日环食。",
+    "topic": "physics.separate-total-partial-and-annular-eclipse-zones-by-which-light-rays-are-blocked",
+    "source": "moe-physics-2025",
+    "index": 93,
+    "edition": 0,
+    "pair": [
+      "physics.separate-total-partial-and-annular-eclipse-zones-by-which-light-rays-are-blocked.bnu-guo-eight-upper-r302-p96-basic",
+      "physics.separate-total-partial-and-annular-eclipse-zones-by-which-light-rays-are-blocked.bnu-guo-eight-upper-r302-p96-transfer"
+    ],
+    "guidance": "改变观察位置时，重新检查太阳圆面被遮挡的范围。",
+    "related": "直线传播与影子",
+    "why": "沿太阳边缘与月球边缘画出光线，可比较不同位置的遮挡情况。"
+  },
+  {
+    "title": "小孔成像",
+    "rule": "光在同种均匀介质中沿直线传播。物体各点发出的光通过小孔后在屏上形成上下左右都颠倒的实像。",
+    "topic": "physics.jiaoke8-upper-pinhole",
+    "source": "moe-physics-2025",
+    "index": 94,
+    "edition": 0,
+    "pair": [
+      "physics.jiaoke8-upper-pinhole.jiaoke8-upper-page-67-basic",
+      "physics.jiaoke8-upper-pinhole.jiaoke8-upper-page-67-transfer"
+    ],
+    "guidance": "从物体的一个角画直线穿过小孔，延长到屏上判断它的像落在哪里。",
+    "related": "直线传播与影子",
+    "why": "小孔限制了通过的光线，逐点追踪光路就能区分物体的像和挡光形成的影子。"
+  },
+  {
+    "title": "红外线与热效应",
+    "rule": "红光之外还有人眼看不见的红外线。物体吸收红外线后可以升温，测量温度变化能帮助探测这种辐射。",
+    "topic": "physics.distinguish-invisible-radiation-evidence-from-an-untested-dark-spot",
+    "source": "moe-physics-2025",
+    "index": 102,
+    "edition": 0,
+    "pair": [
+      "physics.distinguish-invisible-radiation-evidence-from-an-untested-dark-spot.pep8-upper-ray-record-basic",
+      "physics.distinguish-invisible-radiation-evidence-from-an-untested-dark-spot.pep8-upper-ray-record-transfer"
+    ],
+    "guidance": "比较光谱不同区域的温升时，先核对初温、测量时间和环境条件。",
+    "related": "白光的色散",
+    "why": "棱镜把不同波长的光分开后，可以在可见光带的红端之外继续探测辐射。"
+  },
+  {
+    "title": "轮轴的力与半径",
+    "rule": "在理想轮轴上，两个切向力使轮轴向相反方向转动。平衡时，两个力与各自作用半径的乘积相等。",
+    "topic": "physics.suke9-upper-wheel-axle-ratio",
+    "source": "moe-physics-2025",
+    "index": 20,
+    "edition": 0,
+    "pair": [
+      "physics.suke9-upper-wheel-axle-ratio.suke9-upper-page-13-basic",
+      "physics.suke9-upper-wheel-axle-ratio.suke9-upper-page-13-transfer"
+    ],
+    "guidance": "先指出哪个力作用在大轮边缘，哪个力作用在小轴边缘。",
+    "related": "杠杆平衡",
+    "why": "切向力的力臂恰好等于作用半径，因此可用杠杆平衡条件分析轮轴。"
+  },
+  {
+    "title": "用排斥现象判断电性",
+    "rule": "已知带电体排斥另一轻小物体时，通常可判定两者带同种电荷。只观察到吸引时，还可能是带电体吸引了中性物体。",
+    "topic": "physics.infer-static-charge-from-repulsion-with-a-known-test-object",
+    "source": "moe-physics-2025",
+    "index": 30,
+    "edition": 3,
+    "pair": [
+      "physics.infer-static-charge-from-repulsion-with-a-known-test-object.q1",
+      "physics.infer-static-charge-from-repulsion-with-a-known-test-object.q3"
+    ],
+    "guidance": "分别记录排斥和吸引能支持哪些结论，再判断未知物体是否一定带电。",
+    "related": "原子结构与摩擦起电",
+    "why": "先根据电子得失确定参照物的电性，再根据排斥现象判断另一物体的电性。"
+  },
+  {
+    "title": "通电螺线管的磁极",
+    "rule": "用右手握住螺线管，让四指顺着线圈中电流的绕行方向，大拇指所指的一端就是螺线管的北极。",
+    "topic": "physics.determine-solenoid-poles-from-current-circulation-not-drawing-orientation",
+    "source": "moe-physics-2025",
+    "index": 32,
+    "edition": 4,
+    "pair": [
+      "physics.determine-solenoid-poles-from-current-circulation-not-drawing-orientation.q1",
+      "physics.determine-solenoid-poles-from-current-circulation-not-drawing-orientation.q3"
+    ],
+    "guidance": "先标出导线中的实际电流方向，转动纸面不会改变线圈的磁极。",
+    "related": "电流的磁效应",
+    "why": "螺线管的电流反向时，右手四指的绕向改变，南北极也随之互换。"
+  },
+  {
+    "title": "电磁继电器",
+    "rule": "控制电路中电磁铁的磁性变化能带动衔铁，改变受控电路中触点的通断。要结合触点原来的状态判断用电器是否工作。",
+    "topic": "physics.trace-a-relays-control-circuit-and-separate-switched-load-path",
+    "source": "moe-physics-2025",
+    "index": 32,
+    "edition": 5,
+    "pair": [
+      "physics.trace-a-relays-control-circuit-and-separate-switched-load-path.q1",
+      "physics.trace-a-relays-control-circuit-and-separate-switched-load-path.q3"
+    ],
+    "guidance": "在线路图上分别追踪控制回路和负载回路，衔铁动作后还要核对负载回路能否通电。",
+    "related": "简单电路",
+    "why": "继电器的触点相当于受控回路里的开关，闭合后还要看其余部分能否形成通路。"
+  },
+  {
+    "title": "滑动变阻器",
+    "rule": "均匀电阻丝的材料、温度和横截面积相同时，接入电路的电阻丝越长，电阻越大。接一端和滑片时，移动滑片可改变有效长度。",
+    "topic": "physics.infer-rheostat-change-from-the-connected-fixed-end-and-slider",
+    "source": "moe-physics-2025",
+    "index": 47,
+    "edition": 2,
+    "pair": [
+      "physics.infer-rheostat-change-from-the-connected-fixed-end-and-slider.q1",
+      "physics.infer-rheostat-change-from-the-connected-fixed-end-and-slider.q3"
+    ],
+    "guidance": "先标出所用的两个接线柱，再沿电流路径找出真正接入的电阻丝。",
+    "related": "导体的电阻",
+    "why": "滑片改变的是有效长度，可用电阻与长度的关系判断调节方向。"
+  },
+  {
+    "title": "电流方向与电子移动",
+    "rule": "规定正电荷定向移动的方向为电流方向。金属导线中自由电子的定向移动方向与电流方向相反。",
+    "topic": "physics.follow-conventional-current-and-electron-motion-in-a-metallic-dc-path",
+    "source": "moe-physics-2025",
+    "index": 47,
+    "edition": 4,
+    "pair": [
+      "physics.follow-conventional-current-and-electron-motion-in-a-metallic-dc-path.q1",
+      "physics.follow-conventional-current-and-electron-motion-in-a-metallic-dc-path.q3"
+    ],
+    "guidance": "在电池对外供电的回路上分别标出外电路电流和电子移动的方向。",
+    "related": "原子结构与摩擦起电",
+    "why": "电子带负电，沿导线定向移动时，对应的电流方向与它的移动方向相反。"
+  },
+  {
+    "title": "额定功率与实际功率",
+    "rule": "额定功率指用电器在额定条件下的功率。直流电路中的实际功率用实际电压和电流相乘得到，定值电阻的功率与电压平方成正比。",
+    "topic": "physics.compare-rated-and-actual-power-using-the-device-terminal-values",
+    "source": "moe-physics-2025",
+    "index": 50,
+    "edition": 2,
+    "pair": [
+      "physics.compare-rated-and-actual-power-using-the-device-terminal-values.q1",
+      "physics.compare-rated-and-actual-power-using-the-device-terminal-values.q3"
+    ],
+    "guidance": "先读清铭牌的适用条件，再用工作时的实际读数计算。",
+    "related": "电功与电功率",
+    "why": "将额定读数和实际读数分成两组，分别代入功率公式才有可比性。"
+  },
+  {
+    "title": "电动机的电功与电热",
+    "rule": "电动机正常转动时，输入的电能一部分转化为机械能，另一部分转化为内能等。电流恒定时，线圈发热量为I²Rt。",
+    "topic": "physics.distinguish-electric-work-from-resistive-heating-in-a-motor",
+    "source": "moe-physics-2025",
+    "index": 51,
+    "edition": 0,
+    "pair": [
+      "physics.distinguish-electric-work-from-resistive-heating-in-a-motor.pep-nine-r310-p122-basic",
+      "physics.distinguish-electric-work-from-resistive-heating-in-a-motor.pep-nine-r310-p122-transfer"
+    ],
+    "guidance": "比较同一时段的输入电能与线圈电热，核对是否还存在其他能量损失。",
+    "related": "焦耳定律与电热比较",
+    "why": "线圈发热按电流和电阻计算，不能把电动机消耗的全部电能都当成电热。"
+  },
+  {
+    "title": "家庭电路中的计量与保护",
+    "rule": "电能表累计记录用电量，断路器可在过载或短路等情况下切断电路。各部件的功能不同，线路图只能说明设计接法。",
+    "topic": "physics.distinguish-the-purposes-of-neutral-earth-and-metering-in-home-circuit-schematics",
+    "source": "moe-physics-2025",
+    "index": 52,
+    "edition": 2,
+    "pair": [
+      "physics.distinguish-the-purposes-of-neutral-earth-and-metering-in-home-circuit-schematics.q1",
+      "physics.distinguish-the-purposes-of-neutral-earth-and-metering-in-home-circuit-schematics.q3"
+    ],
+    "guidance": "在教材图上区分计量与保护装置，不能凭图中标记判断实物是否带电。",
+    "related": "安全用电与绝缘保护",
+    "why": "电路保护装置有各自的适用范围，不能替代绝缘保护。"
+  },
+  {
+    "title": "光纤导光",
+    "rule": "光从折射率较高的纤芯射向折射率较低的包层，在合适的入射角下会反复发生全反射，使光信号沿光纤传播。",
+    "topic": "physics.trace-light-guidance-and-loss-in-a-fiber-link",
+    "source": "moe-physics-2025",
+    "index": 35,
+    "edition": 2,
+    "pair": [
+      "physics.trace-light-guidance-and-loss-in-a-fiber-link.q1",
+      "physics.trace-light-guidance-and-loss-in-a-fiber-link.q3"
+    ],
+    "guidance": "追踪光在纤芯边界的反射，判断弯曲过度为什么可能带来损耗。",
+    "related": "电磁波与信息传播",
+    "why": "光也属于电磁波，光纤利用导光作用把载有信息的光送到接收端。"
+  },
+  {
+    "title": "广播信号的接收",
+    "rule": "接收广播时，调谐选出所需电台的信号，解调取出其中的声音信息，再由扬声器把电信号转成声音。",
+    "topic": "physics.distinguish-choosing-a-radio-signal-from-reproducing-its-audio",
+    "source": "moe-physics-2025",
+    "index": 85,
+    "edition": 0,
+    "pair": [
+      "physics.distinguish-choosing-a-radio-signal-from-reproducing-its-audio.pep9-current-p180-basic",
+      "physics.distinguish-choosing-a-radio-signal-from-reproducing-its-audio.pep9-current-p180-transfer"
+    ],
+    "guidance": "按选台、恢复声音信息、发声的顺序，找出每个环节的输入和输出。",
+    "related": "电磁波与信息传播",
+    "why": "不同电台可以使用不同载波频率，调谐就能从接收到的信号中选出一路。"
+  },
+  {
+    "title": "能量转化的方向性",
+    "rule": "能量守恒并不保证过程会自行逆转。热量自发地从高温处传向低温处，把热量从低温处送到高温处需要外界补偿。",
+    "topic": "physics.suke9-lower-recover",
+    "source": "moe-physics-2025",
+    "index": 55,
+    "edition": 0,
+    "pair": [
+      "physics.suke9-lower-recover.suke9-lower-page-101-basic",
+      "physics.suke9-lower-recover.suke9-lower-page-101-transfer"
+    ],
+    "guidance": "先核对系统与环境的总能量，再讨论能否在没有外界帮助时回到原状。",
+    "related": "热传递与内能",
+    "why": "温差决定热量自发传递的方向，追踪内能变化还要计入外界做功。"
+  },
+  {
+    "title": "电池容量与储能",
+    "rule": "电池容量的安时数表示可通过的电荷量。用标称电压近似平均放电电压时，电压的伏数乘容量的安时数，得到估计电能的瓦时数。",
+    "topic": "physics.estimate-battery-energy-from-nominal-voltage-and-ampere-hour-capacity",
+    "source": "moe-physics-2025",
+    "index": 50,
+    "edition": 0,
+    "pair": [
+      "physics.estimate-battery-energy-from-nominal-voltage-and-ampere-hour-capacity.r82-pep9-p90-basic",
+      "physics.estimate-battery-energy-from-nominal-voltage-and-ampere-hour-capacity.r82-pep9-p90-transfer"
+    ],
+    "guidance": "比较两块电池的电能前先核对电压，单看安时数不能确定谁储能更多。",
+    "related": "电功与电功率",
+    "why": "在电压近似不变时，把电流和放电时间相乘，就能用功率与时间的关系估算电能。"
+  },
+  {
+    "title": "质点模型",
+    "rule": "研究运动时，如果物体的大小、形状和转动对所求结果影响可忽略，就可以把质量集中到一个点上。",
+    "topic": "physics.falling-eraser-model",
+    "source": "moe-senior-physics-2025",
+    "index": 1,
+    "edition": 0,
+    "pair": [
+      "physics.falling-eraser-model.r685.basic",
+      "physics.falling-eraser-model.r685.transfer"
+    ],
+    "guidance": "同一块橡皮擦，记录重心高度和判断哪个角先着地，所需模型不同。",
+    "related": "路程与位移",
+    "why": "把物体视为质点后，用代表点的位置变化描述位移。"
+  },
+  {
+    "title": "瞬时速度",
+    "rule": "瞬时速度是时间间隔趋近于零时平均速度的极限。实测时可在目标时刻附近取足够短、位移仍能可靠测出的时间段估算。",
+    "topic": "physics.estimate-instantaneous-velocity-from-shrinking-centered-time-windows",
+    "source": "moe-senior-physics-2025",
+    "index": 2,
+    "edition": 4,
+    "pair": [
+      "physics.estimate-instantaneous-velocity-from-shrinking-centered-time-windows.q1",
+      "physics.estimate-instantaneous-velocity-from-shrinking-centered-time-windows.yue1-motion-p20-transfer"
+    ],
+    "guidance": "逐步缩短计时窗口，留意位移太小会放大读数误差的影响。",
+    "related": "运动图像",
+    "why": "在位置与时间图上把两点逐渐靠近，割线斜率趋近切线斜率。"
+  },
+  {
+    "title": "打点计时与时间间隔",
+    "rule": "打点频率为f时，相邻原始点之间的时间为1/f。从第一个点到第n个点共有n−1个间隔。",
+    "topic": "physics.recover-paper-tape-intervals-by-counting-gaps-not-marks",
+    "source": "moe-senior-physics-2025",
+    "index": 2,
+    "edition": 2,
+    "pair": [
+      "physics.recover-paper-tape-intervals-by-counting-gaps-not-marks.q1",
+      "physics.recover-paper-tape-intervals-by-counting-gaps-not-marks.yue1-motion-p21-transfer"
+    ],
+    "guidance": "先辨认原始点和选出的计数点，核对相邻计数点隔了几个原始间隔。",
+    "related": "测量误差与重复记录",
+    "why": "若把点数当间隔数，每次都会多算一段时间，重复计时不能消除这个偏差。"
+  },
+  {
+    "title": "匀变速直线运动的位置公式",
+    "rule": "规定原点、正方向和计时起点后，恒定加速度下的位置满足x＝x₀＋v₀t＋at²/2，位移为x−x₀。",
+    "topic": "physics.separate-initial-position-and-displacement-in-a-constant-acceleration-quadratic",
+    "source": "moe-senior-physics-2025",
+    "index": 2,
+    "edition": 1,
+    "pair": [
+      "physics.separate-initial-position-and-displacement-in-a-constant-acceleration-quadratic.q1",
+      "physics.separate-initial-position-and-displacement-in-a-constant-acceleration-quadratic.q3"
+    ],
+    "guidance": "平移坐标原点后，检查初末位置和位移分别怎样改变。",
+    "related": "匀变速直线运动的速度与位移",
+    "why": "给定时间时可直接求位置，消去时间后能用速度与位移的关系复核结果。"
+  },
+  {
+    "title": "自由落体与下落高度",
+    "rule": "在重力加速度近似恒定、忽略空气阻力且从静止开始下落时，h＝gt²/2。以t²为横轴、h为纵轴，直线斜率为g/2。",
+    "topic": "physics.fit-free-fall-acceleration-from-a-height-versus-time-squared-graph",
+    "source": "moe-senior-physics-2025",
+    "index": 3,
+    "edition": 2,
+    "pair": [
+      "physics.fit-free-fall-acceleration-from-a-height-versus-time-squared-graph.q1",
+      "physics.fit-free-fall-acceleration-from-a-height-versus-time-squared-graph.q3"
+    ],
+    "guidance": "检查释放时是否已有速度，再决定能否按直线斜率求重力加速度。",
+    "related": "自由落体的相对运动",
+    "why": "两物体共同下落时具有相同的重力加速度，但起始时刻可能不同，要分别计算下落时间。"
+  },
+  {
+    "title": "接触面的支持力",
+    "rule": "光滑接触面对物体的支持力垂直于接触面，指向离开接触面的一侧。普通接触只能推，不能拉。",
+    "topic": "physics.check-whether-a-contact-constraint-can-supply-the-required-normal-force",
+    "source": "moe-senior-physics-2025",
+    "index": 4,
+    "edition": 2,
+    "pair": [
+      "physics.check-whether-a-contact-constraint-can-supply-the-required-normal-force.q1",
+      "physics.check-whether-a-contact-constraint-can-supply-the-required-normal-force.q3"
+    ],
+    "guidance": "按保持接触的假设算出负支持力时，要重新检查物体是否已经离开接触面。",
+    "related": "弹性形变与弹力",
+    "why": "接触面的微小形变产生弹力，找出接触面才能确定支持力方向。"
+  },
+  {
+    "title": "轻绳的张力",
+    "rule": "绷紧的轻绳沿连接处的绳段拉物体。理想轻绳跨过光滑、质量可忽略的滑轮时，两侧张力大小相同，方向可不同。",
+    "topic": "physics.locate-tension-along-a-taut-string-and-check-when-equal-tension-is-valid",
+    "source": "moe-senior-physics-2025",
+    "index": 4,
+    "edition": 1,
+    "pair": [
+      "physics.locate-tension-along-a-taut-string-and-check-when-equal-tension-is-valid.q1",
+      "physics.locate-tension-along-a-taut-string-and-check-when-equal-tension-is-valid.q3"
+    ],
+    "guidance": "在每个连接点沿当地绳段画力，不要把张力大小相等误当成方向相同。",
+    "related": "滑轮与机械功",
+    "why": "滑轮可以改变绳段方向，理想模型中仍可用同一张力计算各段绳的作用。"
+  },
+  {
+    "title": "滑动摩擦力的大小",
+    "rule": "在常用的干摩擦模型中，滑动摩擦力大小为f＝μN，μ为动摩擦因数，N为接触面间的正压力大小。",
+    "topic": "physics.calculate-kinetic-friction-from-the-actual-normal-force-instead-of-weight",
+    "source": "moe-senior-physics-2025",
+    "index": 4,
+    "edition": 2,
+    "pair": [
+      "physics.calculate-kinetic-friction-from-the-actual-normal-force-instead-of-weight.q1",
+      "physics.calculate-kinetic-friction-from-the-actual-normal-force-instead-of-weight.q3"
+    ],
+    "guidance": "先由垂直接触面方向的受力求N，不能在斜面上直接用重力代替。",
+    "related": "摩擦力",
+    "why": "先判断接触面之间是否已发生滑动，再决定能否使用滑动摩擦力公式。"
+  },
+  {
+    "title": "力的正交分解",
+    "rule": "力F与x轴正向的夹角为θ时，沿x轴的分量为Fcosθ，垂直分量的大小为Fsinθ。分量正负由所选坐标轴决定。",
+    "topic": "physics.resolve-force-along-chosen-axes-and-check-components-recombine",
+    "source": "moe-senior-physics-2025",
+    "index": 5,
+    "edition": 2,
+    "pair": [
+      "physics.resolve-force-along-chosen-axes-and-check-components-recombine.q1",
+      "physics.resolve-force-along-chosen-axes-and-check-components-recombine.q3"
+    ],
+    "guidance": "用两个分力替代原力后，受力求和时不能再把原力加一次。",
+    "related": "合力与分力",
+    "why": "用两个正交分量合成后应得到原力，可据此检查方向和大小。"
+  },
+  {
+    "title": "整体法与隔离法",
+    "rule": "把几个物体作为一个系统时，系统内成对的相互作用力在合力中抵消。要求物体之间的作用力，需要隔离其中一部分分析。",
+    "topic": "physics.choose-a-system-boundary-to-separate-contact-forces-from-external-balance",
+    "source": "moe-senior-physics-2025",
+    "index": 5,
+    "edition": 1,
+    "pair": [
+      "physics.choose-a-system-boundary-to-separate-contact-forces-from-external-balance.required-one-physics-basic",
+      "physics.choose-a-system-boundary-to-separate-contact-forces-from-external-balance.q3"
+    ],
+    "guidance": "在图上圈定研究对象，判断绳的拉力或接触力是否跨过边界。",
+    "related": "力的作用与相互作用",
+    "why": "相互作用力作用在不同物体上，只有把双方纳入同一系统才能在系统合力中抵消。"
+  },
+  {
+    "title": "超重与失重",
+    "rule": "物体随水平秤台竖直运动且保持接触时，取向上为正，支持力N＝m(g＋a)。加速度向上时超重，加速度向下时失重。",
+    "topic": "physics.yue-required-one-stance-phases",
+    "source": "moe-senior-physics-2025",
+    "index": 6,
+    "edition": 0,
+    "pair": [
+      "physics.yue-required-one-stance-phases.yue-required-one-page-guide-p121-basic",
+      "physics.yue-required-one-stance-phases.yue-required-one-page-guide-p121-transfer"
+    ],
+    "guidance": "根据加速度方向判断秤的示数，单看物体正在上升还是下降不够。",
+    "related": "完全失重与视重",
+    "why": "将向下的加速度增大到g，支持力恰好降为零。"
+  },
+  {
+    "title": "量纲与单位检验",
+    "rule": "物理等式两边及相加减的各项应有相同量纲。用基本单位展开能排除部分错误，不能由此确定无量纲系数。",
+    "topic": "physics.derive-newtons-and-other-mechanical-units-from-the-quantity-equation",
+    "source": "moe-senior-physics-2025",
+    "index": 7,
+    "edition": 2,
+    "pair": [
+      "physics.derive-newtons-and-other-mechanical-units-from-the-quantity-equation.q1",
+      "physics.derive-newtons-and-other-mechanical-units-from-the-quantity-equation.q3"
+    ],
+    "guidance": "将牛顿展开成千克、米和秒的组合，再检查候选公式各项的单位。",
+    "related": "牛顿第二定律",
+    "why": "由F＝ma可知1牛顿等于1千克米每二次方秒。"
+  },
+  {
+    "title": "力与位置图像中的功",
+    "rule": "物体沿一条直线运动，在力的轴向分量与位置图上，沿位移方向累计的有向面积表示该力做的功。",
+    "topic": "physics.read-signed-work-from-a-force-versus-position-graph-with-direction-consistency",
+    "source": "moe-senior-physics-2025",
+    "index": 8,
+    "edition": 1,
+    "pair": [
+      "physics.read-signed-work-from-a-force-versus-position-graph-with-direction-consistency.q1",
+      "physics.read-signed-work-from-a-force-versus-position-graph-with-direction-consistency.q3"
+    ],
+    "guidance": "先确定运动从哪个位置到哪个位置，再按每段力与位移的方向确定正负。",
+    "related": "动能定理",
+    "why": "把各个力所做的功带符号相加，就可与动能变化量核对。"
+  },
+  {
+    "title": "瞬时功率",
+    "rule": "力的瞬时功率为P＝Fvcosθ，θ是力和受力点瞬时速度的夹角。受力点瞬时静止时，这个力的瞬时功率为零。",
+    "topic": "physics.interpret-instantaneous-power-from-the-force-projection-onto-velocity",
+    "source": "moe-senior-physics-2025",
+    "index": 8,
+    "edition": 3,
+    "pair": [
+      "physics.interpret-instantaneous-power-from-the-force-projection-onto-velocity.q1",
+      "physics.interpret-instantaneous-power-from-the-force-projection-onto-velocity.q3"
+    ],
+    "guidance": "取同一时刻的力和速度，先看沿运动方向的力分量。",
+    "related": "动能定理",
+    "why": "合力的瞬时功率给出动能在这一刻的变化快慢。"
+  },
+  {
+    "title": "重力做功与重力势能",
+    "rule": "在近地面重力可看作恒力时，重力做功W＝mg(h初−h末)，与路径无关，等于重力势能的减少量。",
+    "topic": "physics.compute-gravity-work-from-height-change-and-explain-path-independence",
+    "source": "moe-senior-physics-2025",
+    "index": 10,
+    "edition": 2,
+    "pair": [
+      "physics.compute-gravity-work-from-height-change-and-explain-path-independence.q1",
+      "physics.compute-gravity-work-from-height-change-and-explain-path-independence.q3"
+    ],
+    "guidance": "改变路径或重新选零势能面，先检查初末高度差是否改变。",
+    "related": "动能与势能",
+    "why": "只有重力做功时，重力势能减少多少，动能就增加多少。"
+  },
+  {
+    "title": "弹簧的弹性势能",
+    "rule": "在胡克定律适用范围内，取弹簧原长处势能为零，弹性势能为kx²/2，x是伸长量或压缩量。",
+    "topic": "physics.estimate-elastic-energy-from-the-loading-curve-relative-to-the-undeformed-state",
+    "source": "moe-senior-physics-2025",
+    "index": 10,
+    "edition": 2,
+    "pair": [
+      "physics.estimate-elastic-energy-from-the-loading-curve-relative-to-the-undeformed-state.q1",
+      "physics.estimate-elastic-energy-from-the-loading-curve-relative-to-the-undeformed-state.q3"
+    ],
+    "guidance": "看弹力大小与形变量图下的三角形面积，判断形变量加倍时储能怎样变化。",
+    "related": "弹性形变与弹力",
+    "why": "弹力大小从零随形变量均匀增加，计算储能要计入整个形变过程。"
+  },
+  {
+    "title": "曲线运动的速度与合力",
+    "rule": "物体沿光滑曲线运动且速率不为零时，速度沿轨迹切线。合力沿切线的分量改变速率，垂直速度的分量改变速度方向。",
+    "topic": "physics.separate-tangential-and-normal-effects-of-the-net-force-on-a-curve",
+    "source": "moe-senior-physics-2025",
+    "index": 12,
+    "edition": 2,
+    "pair": [
+      "physics.separate-tangential-and-normal-effects-of-the-net-force-on-a-curve.q1",
+      "physics.separate-tangential-and-normal-effects-of-the-net-force-on-a-curve.q3"
+    ],
+    "guidance": "把合力按平行和垂直于速度的方向分开，分别判断快慢和转向。",
+    "related": "圆周运动",
+    "why": "匀速圆周运动的合力垂直于速度，只改变速度方向。"
+  },
+  {
+    "title": "斜抛运动的射程",
+    "rule": "忽略空气阻力、重力加速度恒定且落点与抛出点等高时，初速相同、仰角互余的两次斜抛射程相等，较大仰角对应较长飞行时间。",
+    "topic": "physics.check-the-equal-height-range-angle-rule-before-using-it",
+    "source": "moe-senior-physics-2025",
+    "index": 13,
+    "edition": 1,
+    "pair": [
+      "physics.check-the-equal-height-range-angle-rule-before-using-it.q1",
+      "physics.check-the-equal-height-range-angle-rule-before-using-it.q3"
+    ],
+    "guidance": "改成从高台抛出后，先检查落点是否仍与起点等高。",
+    "related": "运动合成与平抛",
+    "why": "斜抛的水平分运动仍为匀速运动，竖直分运动有初速度，飞行时间随抛射角改变。"
+  },
+  {
+    "title": "小船渡河的运动合成",
+    "rule": "匀速水流中，船对岸的速度是船相对水的速度与水流速度的矢量和。渡河时间由河宽和垂直河岸的速度分量决定。",
+    "topic": "physics.crossing-conversion",
+    "source": "moe-senior-physics-2025",
+    "index": 13,
+    "edition": 0,
+    "pair": [
+      "physics.crossing-conversion.pep-required-two-r341-p9-basic",
+      "physics.crossing-conversion.pep-required-two-r341-p9-transfer"
+    ],
+    "guidance": "先求渡河时间，再把沿岸速度分量乘以同一段时间求漂移距离。",
+    "related": "运动合成与平抛",
+    "why": "两个方向的分运动用时相同，沿岸漂移不应另加一段渡河时间。"
+  },
+  {
+    "title": "同轴转动与皮带传动",
+    "rule": "刚性固定在同一转轴上的各点角速度相同。皮带不打滑时，接触处轮缘的线速率等于皮带速率。",
+    "topic": "physics.apply-the-right-equality-for-no-slip-belt-rims-and-rigid-common-shafts",
+    "source": "moe-senior-physics-2025",
+    "index": 14,
+    "edition": 1,
+    "pair": [
+      "physics.apply-the-right-equality-for-no-slip-belt-rims-and-rigid-common-shafts.q1",
+      "physics.apply-the-right-equality-for-no-slip-belt-rims-and-rigid-common-shafts.q3"
+    ],
+    "guidance": "先找相同的是角速度还是线速率，再用v＝ωr比较两个轮缘。"
+  },
+  {
+    "title": "凸形轨道顶点的支持力",
+    "rule": "物体经过凸形圆弧轨道最高点，仅受重力和竖直向上的支持力时，mg−N＝mv²/r。普通轨道能维持接触须满足N≥0。",
+    "topic": "physics.check-normal-force-sign-at-a-vertical-arc-crest-and-contrast-with-a-pushing-constraint",
+    "source": "moe-senior-physics-2025",
+    "index": 14,
+    "edition": 1,
+    "pair": [
+      "physics.check-normal-force-sign-at-a-vertical-arc-crest-and-contrast-with-a-pushing-constraint.q1",
+      "physics.check-normal-force-sign-at-a-vertical-arc-crest-and-contrast-with-a-pushing-constraint.q3"
+    ],
+    "guidance": "如果算出N小于零，重新判断物体能否沿原圆弧运动。"
+  },
+  {
+    "title": "开普勒第二定律",
+    "rule": "在中心天体引力主导的椭圆轨道上，行星与太阳的连线在相等时间内扫过相等面积，行星在近日点比远日点快。",
+    "topic": "physics.use-equal-swept-areas-to-interpret-unequal-orbital-speeds",
+    "source": "moe-senior-physics-2025",
+    "index": 87,
+    "edition": 1,
+    "pair": [
+      "physics.use-equal-swept-areas-to-interpret-unequal-orbital-speeds.q1",
+      "physics.use-equal-swept-areas-to-interpret-unequal-orbital-speeds.q3"
+    ],
+    "guidance": "先核对观察时间是否相同，再区分扫过的面积与走过的弧长。",
+    "related": "引力与轨道",
+    "why": "引力始终指向太阳，行星在椭圆轨道不同位置的速率会改变。"
+  },
+  {
+    "title": "开普勒第三定律",
+    "rule": "绕同一中心天体运行且自身质量可忽略时，轨道周期的平方与椭圆半长轴的立方成正比，T²/a³为常量。",
+    "topic": "physics.apply-kepler-period-scaling-to-semimajor-axes-with-a-common-central-mass",
+    "source": "moe-senior-physics-2025",
+    "index": 87,
+    "edition": 2,
+    "pair": [
+      "physics.apply-kepler-period-scaling-to-semimajor-axes-with-a-common-central-mass.q1",
+      "physics.apply-kepler-period-scaling-to-semimajor-axes-with-a-common-central-mass.q3"
+    ],
+    "guidance": "先确认中心天体相同，椭圆轨道不能把瞬时距离当作半长轴。",
+    "related": "引力与轨道",
+    "why": "圆轨道是椭圆的特殊情形，半长轴就是轨道半径。"
+  },
+  {
+    "title": "环绕速度与逃逸速度",
+    "rule": "在理想模型中，地球近地圆轨道的环绕速度约为每秒7.9千米，从地表摆脱地球引力束缚所需的最小速度约为每秒11.2千米。",
+    "topic": "physics.distinguish-circular-orbit-speed-and-earth-and-solar-escape-conditions",
+    "source": "moe-senior-physics-2025",
+    "index": 16,
+    "edition": 2,
+    "pair": [
+      "physics.distinguish-circular-orbit-speed-and-earth-and-solar-escape-conditions.q1",
+      "physics.distinguish-circular-orbit-speed-and-earth-and-solar-escape-conditions.q3"
+    ],
+    "guidance": "若还需摆脱太阳引力束缚，应把相对地球的速度和地球公转速度按方向合成。"
+  },
+  {
+    "title": "牛顿力学的适用范围",
+    "rule": "宏观物体的速度远小于光速、引力较弱，且所需精度允许时，通常可以使用牛顿力学。高速、强引力或精密计时问题可能需要相对论修正。",
+    "topic": "physics.choose-when-a-newtonian-model-is-a-sufficient-approximation",
+    "source": "moe-senior-physics-2025",
+    "index": 88,
+    "edition": 3,
+    "pair": [
+      "physics.choose-when-a-newtonian-model-is-a-sufficient-approximation.q1",
+      "physics.choose-when-a-newtonian-model-is-a-sufficient-approximation.q3"
+    ],
+    "guidance": "同一运动条件下，比较任务允许的误差和经典近似带来的偏差。"
+  },
+  {
+    "title": "真空光速不变",
+    "rule": "在任何惯性参考系中测得的真空光速都相同，与光源或观察者的运动无关。这个结论不能直接套用于光在物质中的传播速度。",
+    "topic": "physics.light-invariance",
+    "source": "moe-senior-physics-2025",
+    "index": 18,
+    "edition": 0,
+    "pair": [
+      "physics.light-invariance.pep-required-two-r341-p65-basic",
+      "physics.light-invariance.pep-required-two-r341-p65-transfer"
+    ],
+    "guidance": "先核对传播介质和参考系，再判断能否把光速同光源速度直接相加。",
+    "related": "参照物与相对运动",
+    "why": "比较两个参考系中的测量结果时，要注意经典速度相加的适用范围。"
+  },
+  {
+    "title": "谱线红移",
+    "rule": "同一条谱线的观测波长大于实验室波长，称为红移。相对变化量为波长增加量除以实验室波长。",
+    "topic": "physics.infer-expansion-from-matching-spectral-lines-while-keeping-distinct-lines-of-evidence",
+    "source": "moe-senior-physics-2025",
+    "index": 19,
+    "edition": 4,
+    "pair": [
+      "physics.infer-expansion-from-matching-spectral-lines-while-keeping-distinct-lines-of-evidence.q1",
+      "physics.infer-expansion-from-matching-spectral-lines-while-keeping-distinct-lines-of-evidence.q3"
+    ],
+    "guidance": "单个天体的红移不能单独证明宇宙膨胀，还要比较许多天体的距离与红移。"
+  },
+  {
+    "title": "恒星的演化",
+    "rule": "恒星的初始质量会影响其演化结局。类太阳恒星通常最终成为白矮星，大质量恒星晚期核心坍缩可能留下中子星或黑洞。",
+    "topic": "physics.reason-about-typical-stellar-life-paths-from-initial-mass-and-evidence-rather-than-color-alone",
+    "source": "moe-senior-physics-2025",
+    "index": 19,
+    "edition": 2,
+    "pair": [
+      "physics.reason-about-typical-stellar-life-paths-from-initial-mass-and-evidence-rather-than-color-alone.q1",
+      "physics.reason-about-typical-stellar-life-paths-from-initial-mass-and-evidence-rather-than-color-alone.q3"
+    ],
+    "guidance": "恒星演化时间很长，可比较不同演化阶段的大量恒星来检验演化模型。"
+  },
+  {
+    "title": "赫罗图中的温度与光度",
+    "rule": "常见赫罗图的横轴表示恒星表面温度，向右温度降低，纵轴表示光度，向上光度增大。读图前应先确认坐标含义与方向。",
+    "topic": "physics.yue-required-two-stellar-axes",
+    "source": "moe-senior-physics-2025",
+    "index": 19,
+    "edition": 0,
+    "pair": [
+      "physics.yue-required-two-stellar-axes.yue-required-two-page-guide-p134-basic",
+      "physics.yue-required-two-stellar-axes.yue-required-two-page-guide-p134-transfer"
+    ],
+    "guidance": "比较两颗恒星时，先比较横坐标，再比较纵坐标，区分温度与光度。"
+  },
+  {
+    "title": "哈勃定律",
+    "rule": "在近距宇宙的简化膨胀模型中，忽略星系自身运动的影响时，退行速度与距离近似成正比，v＝H₀d。",
+    "topic": "physics.sh2-galaxy",
+    "source": "moe-senior-physics-2025",
+    "index": 19,
+    "edition": 0,
+    "pair": [
+      "physics.sh2-galaxy.sh-required-two-r355-p107-basic",
+      "physics.sh2-galaxy.sh-required-two-r355-p107-transfer"
+    ],
+    "guidance": "将距离换成与题给哈勃常量相配的单位，再求退行速度。"
+  },
+  {
+    "title": "固有时间与时间延缓",
+    "rule": "两个事件在同一惯性系的同一地点发生，当地一只钟测得的间隔就是固有时间。相对它运动的惯性系测得两事件的时间间隔更长。",
+    "topic": "physics.compare-time-and-length-measurements-by-specifying-frames-and-events",
+    "source": "moe-senior-physics-2025",
+    "index": 127,
+    "edition": 4,
+    "pair": [
+      "physics.compare-time-and-length-measurements-by-specifying-frames-and-events.q1",
+      "physics.compare-time-and-length-measurements-by-specifying-frames-and-events.q3"
+    ],
+    "guidance": "先找能在同一地点记录两个事件的钟，区分事件发生的时刻和光信号到达的时刻。",
+    "related": "参照物与相对运动",
+    "why": "明确两事件在哪个参考系中同地发生，才能判断谁测到的是固有时间。"
+  },
+  {
+    "title": "静电感应与电荷再分布",
+    "rule": "外部带电体靠近孤立导体时，导体内自由电荷会重新分布，但导体的净电荷不变。接地后导体可以与大地交换电荷。",
+    "topic": "physics.distinguish-charge-separation-by-induction-from-net-charging-through-ground",
+    "source": "moe-senior-physics-2025",
+    "index": 20,
+    "edition": 2,
+    "pair": [
+      "physics.distinguish-charge-separation-by-induction-from-net-charging-through-ground.q1",
+      "physics.distinguish-charge-separation-by-induction-from-net-charging-through-ground.q3"
+    ],
+    "guidance": "把靠近、接地、断开和移开按先后顺序列出，检查哪个阶段有电荷进出。",
+    "related": "电荷与静电",
+    "why": "电荷重新分布可以造成局部带电，导体整体电荷量改变才需要跨边界的转移。"
+  },
+  {
+    "title": "电场线",
+    "rule": "电场线上各点的切线方向就是当地电场方向，同一幅图中线越密的地方场越强。电场不为零处，电场线不会相交。",
+    "topic": "physics.read-field-line-tangents-density-and-uniqueness-within-a-model",
+    "source": "moe-senior-physics-2025",
+    "index": 22,
+    "edition": 2,
+    "pair": [
+      "physics.read-field-line-tangents-density-and-uniqueness-within-a-model.q1",
+      "physics.read-field-line-tangents-density-and-uniqueness-within-a-model.q3"
+    ],
+    "guidance": "先由电场线判断正电荷的受力方向，再判断是否有足够信息确定运动方向。",
+    "related": "电场强度与电场力",
+    "why": "电场线给出场强方向，负电荷的电场力方向要反过来。"
+  },
+  {
+    "title": "静电屏蔽",
+    "rule": "导体达到静电平衡时，导体材料内部的电场为零。封闭导体的空腔内若没有电荷，外部静电场不会在腔内产生电场。",
+    "topic": "physics.explain-electrostatic-shielding-by-conductor-equilibrium-and-cavity-conditions",
+    "source": "moe-senior-physics-2025",
+    "index": 23,
+    "edition": 2,
+    "pair": [
+      "physics.explain-electrostatic-shielding-by-conductor-equilibrium-and-cavity-conditions.q1",
+      "physics.explain-electrostatic-shielding-by-conductor-equilibrium-and-cavity-conditions.q3"
+    ],
+    "guidance": "判断腔内电场前要检查腔内是否另放了带电体。",
+    "related": "电荷与静电",
+    "why": "导体中的自由电荷重新分布，直到导体材料内部的合电场为零。"
+  },
+  {
+    "title": "等势面与电场方向",
+    "rule": "静电场方向垂直于等势面，指向电势降低的一侧。相邻等势面的电势差相等时，面越密处场强通常越大。",
+    "topic": "physics.infer-field-direction-and-relative-strength-from-spaced-equipotential-contours",
+    "source": "moe-senior-physics-2025",
+    "index": 24,
+    "edition": 1,
+    "pair": [
+      "physics.infer-field-direction-and-relative-strength-from-spaced-equipotential-contours.q1",
+      "physics.infer-field-direction-and-relative-strength-from-spaced-equipotential-contours.q3"
+    ],
+    "guidance": "等势线标值间隔不同时，要先比较单位法向距离内的电势变化。",
+    "related": "电势差与电场功",
+    "why": "在同一等势面上移动电荷，始末电势差为零，电场力做功也为零。"
+  },
+  {
+    "title": "匀强电场中的电势差",
+    "rule": "匀强电场中，甲乙两点电势差U甲乙＝Ed，d为从甲到乙的位移在场强方向上的有向投影。沿垂直电场方向移动时电势不变。",
+    "topic": "physics.field-along-component",
+    "source": "moe-senior-physics-2025",
+    "index": 24,
+    "edition": 0,
+    "pair": [
+      "physics.field-along-component.pep-required-three-r336-p36-basic",
+      "physics.field-along-component.pep-required-three-r336-p36-transfer"
+    ],
+    "guidance": "先把位移投影到电场方向，再判断电势差正负。",
+    "related": "电势差与电场功",
+    "why": "电荷从甲到乙时，将沿电场的位移代入电势差公式，再乘带符号的电荷量就得到电场力做功。"
+  },
+  {
+    "title": "带电粒子在匀强电场中的偏转",
+    "rule": "粒子垂直电场方向进入匀强电场且只受电场力时，入射方向速度不变，电场方向的加速度为qE/m，偏移量大小与运动时间的平方成正比。",
+    "topic": "physics.sideways-time-square",
+    "source": "moe-senior-physics-2025",
+    "index": 22,
+    "edition": 0,
+    "pair": [
+      "physics.sideways-time-square.pep-required-three-r336-p46-basic",
+      "physics.sideways-time-square.pep-required-three-r336-p46-transfer"
+    ],
+    "guidance": "将板长除以入射速度求通过时间，再计算横向偏移量。",
+    "related": "运动合成与平抛",
+    "why": "与平抛类似，一个分运动匀速，另一个分运动从静止开始匀加速。"
+  },
+  {
+    "title": "电流与电荷量",
+    "rule": "通过某一截面的平均电流等于这段时间内通过该截面的净电荷量除以时间。规定正方向后，反向通过的电荷量要带符号。",
+    "topic": "physics.compute-average-current-from-net-charge-through-one-cross-section-and-a-time-window",
+    "source": "moe-senior-physics-2025",
+    "index": 29,
+    "edition": 1,
+    "pair": [
+      "physics.compute-average-current-from-net-charge-through-one-cross-section-and-a-time-window.q1",
+      "physics.compute-average-current-from-net-charge-through-one-cross-section-and-a-time-window.q3"
+    ],
+    "guidance": "电流中途反向时，先分段计算通过的电荷量，再求全程平均电流。",
+    "related": "电流表与电压表",
+    "why": "电流表接在被测路径中，记录的电流反映电荷通过这条路径的快慢。"
+  },
+  {
+    "title": "分压电路的负载效应",
+    "rule": "两个电阻串联分压时，输出端接入负载会改变该段的等效电阻。总电压不变时，负载与下臂并联会使下臂电压降低。",
+    "topic": "physics.calculate-loaded-voltage-divider-using-the-loads-parallel-equivalent",
+    "source": "moe-senior-physics-2025",
+    "index": 28,
+    "edition": 2,
+    "pair": [
+      "physics.calculate-loaded-voltage-divider-using-the-loads-parallel-equivalent.q1",
+      "physics.calculate-loaded-voltage-divider-using-the-loads-parallel-equivalent.q3"
+    ],
+    "guidance": "先标出负载实际接在哪两个节点之间，再合并并联部分并重新分压。",
+    "related": "伏安法测电阻",
+    "why": "电压表也是并联接入的负载，内阻不够大时会改变被测电路的工作状态。"
+  },
+  {
+    "title": "电动势与电源功率",
+    "rule": "电动势表示电源内非静电力搬运单位正电荷所做的功。直流电源供电时，电源总功率为EI，输出功率为UI。",
+    "topic": "physics.relate-electromotive-force-to-energy-per-charge-and-the-loaded-circuit-equation",
+    "source": "moe-senior-physics-2025",
+    "index": 29,
+    "edition": 2,
+    "pair": [
+      "physics.relate-electromotive-force-to-energy-per-charge-and-the-loaded-circuit-equation.q1",
+      "physics.relate-electromotive-force-to-energy-per-charge-and-the-loaded-circuit-equation.q3"
+    ],
+    "guidance": "区分电源的总功率、外电路获得的功率和电源内部的发热功率。",
+    "related": "含内阻的电路",
+    "why": "将E＝U＋Ir两边都乘电流I，可看出总功率如何分给外电路和内阻。"
+  },
+  {
+    "title": "电源与负载的工作点",
+    "rule": "在同一电压与电流坐标系中，电源路端电压曲线和负载伏安特性的交点同时满足两者的关系，给出电路可能的工作点。",
+    "topic": "physics.source-and-load-voltage-current-intersection",
+    "source": "moe-senior-physics-2025",
+    "index": 29,
+    "edition": 0,
+    "pair": [
+      "physics.source-and-load-voltage-current-intersection.q1",
+      "physics.source-and-load-voltage-current-intersection.q2"
+    ],
+    "guidance": "改变负载后重新找交点，不能假定路端电压始终不变。",
+    "related": "含内阻的电路",
+    "why": "将U＝E−Ir画成电源特性直线，就能和负载曲线一起读出电流与路端电压。"
+  },
+  {
+    "title": "直线电流周围的磁场",
+    "rule": "长直导线电流产生的磁场绕导线分布。右手拇指指向电流方向，四指弯曲的方向就是磁场环绕方向。",
+    "topic": "physics.predict-the-field-circulation-around-a-straight-current-with-a-consistent-viewing-side",
+    "source": "moe-senior-physics-2025",
+    "index": 33,
+    "edition": 2,
+    "pair": [
+      "physics.predict-the-field-circulation-around-a-straight-current-with-a-consistent-viewing-side.q1",
+      "physics.predict-the-field-circulation-around-a-straight-current-with-a-consistent-viewing-side.q3"
+    ],
+    "guidance": "先说明从导线哪一端观察，再判断磁场沿顺时针还是逆时针方向。",
+    "related": "磁极与磁场",
+    "why": "小磁针北极静止时的指向可用来检验导线附近的磁场方向。"
+  },
+  {
+    "title": "磁通量",
+    "rule": "匀强磁场穿过平面的磁通量为Φ＝BScosθ，θ是磁场与所选平面法线的夹角。法线反向时磁通量变号。",
+    "topic": "physics.interpret-oriented-magnetic-flux-sign-and-zero-without-confusing-it-with-the-field",
+    "source": "moe-senior-physics-2025",
+    "index": 34,
+    "edition": 1,
+    "pair": [
+      "physics.interpret-oriented-magnetic-flux-sign-and-zero-without-confusing-it-with-the-field.q1",
+      "physics.interpret-oriented-magnetic-flux-sign-and-zero-without-confusing-it-with-the-field.q3"
+    ],
+    "guidance": "整个面的净磁通量为零时，检查是否有方向相反的磁通量相互抵消。",
+    "related": "法拉第电磁感应定律",
+    "why": "先统一法线方向求磁通量的变化量，再用变化率判断感应电动势大小。"
+  },
+  {
+    "title": "游标卡尺读数",
+    "rule": "常见顺向游标卡尺调零正确时，读数等于游标零线对应的主尺整毫米数，加上游标对齐线序号与分度值的乘积。",
+    "topic": "physics.test-a-candidate-vernier-reading-against-the-closest-alignment-and-main-scale",
+    "source": "moe-senior-physics-2025",
+    "index": 146,
+    "edition": 0,
+    "pair": [
+      "physics.test-a-candidate-vernier-reading-against-the-closest-alignment-and-main-scale.r279-p94-basic",
+      "physics.test-a-candidate-vernier-reading-against-the-closest-alignment-and-main-scale.r279-p94-transfer"
+    ],
+    "guidance": "游标零线恰好对准主尺整毫米线时，游标部分读零。",
+    "related": "读数与刻度",
+    "why": "主尺给出整毫米部分，游标用两尺格距的微小差别补出不足一毫米的部分。"
+  },
+  {
+    "title": "螺旋测微器的分度值",
+    "rule": "螺杆转一周前进一个螺距。可动刻度每格表示的长度等于螺距除以每周等分格数。",
+    "topic": "physics.compute-a-screw-scale-step-from-pitch-per-turn-and-number-of-equal-parts",
+    "source": "moe-senior-physics-2025",
+    "index": 146,
+    "edition": 0,
+    "pair": [
+      "physics.compute-a-screw-scale-step-from-pitch-per-turn-and-number-of-equal-parts.r279-p95-basic",
+      "physics.compute-a-screw-scale-step-from-pitch-per-turn-and-number-of-equal-parts.r279-p95-transfer"
+    ],
+    "guidance": "先分清每转一周和每转一格对应的位移，再核对单位。"
+  },
+  {
+    "title": "指针式多用电表的欧姆挡",
+    "rule": "常见指针式欧姆表的零欧刻度在右端，刻度间距不均匀，电阻值等于欧姆刻度示数乘所选倍率。",
+    "topic": "physics.read-an-analog-ohmmeter-scale-with-range-multiplier-and-rezeroing",
+    "source": "moe-senior-physics-2025",
+    "index": 148,
+    "edition": 2,
+    "pair": [
+      "physics.read-an-analog-ohmmeter-scale-with-range-multiplier-and-rezeroing.q1",
+      "physics.read-an-analog-ohmmeter-scale-with-range-multiplier-and-rezeroing.q3"
+    ],
+    "guidance": "在模拟表盘上先找欧姆刻度和倍率，换挡后要重新调零。",
+    "related": "电流表与电压表",
+    "why": "同一表盘可以有多排刻度，先按测量功能和挡位选对读数方法。"
+  },
+  {
+    "title": "反冲运动",
+    "rule": "系统所受外力的总冲量可忽略时，分离前后总动量守恒。若系统原来静止，分离成两部分后，两部分动量等大反向。",
+    "topic": "physics.use-an-isolated-recoil-model-to-pair-opposite-momentum-changes",
+    "source": "moe-senior-physics-2025",
+    "index": 42,
+    "edition": 1,
+    "pair": [
+      "physics.use-an-isolated-recoil-model-to-pair-opposite-momentum-changes.q1",
+      "physics.use-an-isolated-recoil-model-to-pair-opposite-momentum-changes.q3"
+    ],
+    "guidance": "将喷出的物质和留下的物体都计入系统，比较两者的质量和速度。",
+    "related": "动量与冲量",
+    "why": "反冲时两部分相互作用的冲量等大反向，合在一起不改变系统总动量。"
+  },
+  {
+    "title": "一维弹性碰撞",
+    "rule": "在外力总冲量可忽略的一维弹性碰撞中，碰后分离速率等于碰前接近速率。质量相等的两物体发生弹性正碰后交换速度。",
+    "topic": "physics.apply-relative-speed-reversal-to-a-one-dimensional-elastic-collision",
+    "source": "moe-senior-physics-2025",
+    "index": 43,
+    "edition": 1,
+    "pair": [
+      "physics.apply-relative-speed-reversal-to-a-one-dimensional-elastic-collision.q1",
+      "physics.apply-relative-speed-reversal-to-a-one-dimensional-elastic-collision.q3"
+    ],
+    "guidance": "既要核对相对速率，还要用带方向的速度检查总动量。",
+    "related": "弹性与非弹性碰撞",
+    "why": "一维弹性碰撞同时满足总动量和总动能守恒，可以据此求出两个物体的末速度。"
+  },
+  {
+    "title": "简谐运动的回复力",
+    "rule": "做简谐运动时，回复力与偏离平衡位置的位移大小成正比、方向相反，F＝−kx，其中k为正的常量。",
+    "topic": "physics.simple-harmonic-restoring-force",
+    "source": "moe-senior-physics-2025",
+    "index": 45,
+    "edition": 2,
+    "pair": [
+      "physics.simple-harmonic-restoring-force.q1",
+      "physics.simple-harmonic-restoring-force.q2"
+    ],
+    "guidance": "先按正方向确定位置的符号，再用负号判断回复力的方向。",
+    "related": "弹性形变与弹力",
+    "why": "水平理想弹簧振子以弹力作为回复力，伸长和压缩时弹力都指向平衡位置。"
+  },
+  {
+    "title": "简谐运动的相位",
+    "rule": "简谐运动可写成x＝Acos(ωt＋φ)。相位每增加2π完成一次振动，周期T＝2π/ω。同一位移可能对应相反的速度。",
+    "topic": "physics.read-harmonic-state-and-next-event-from-phase-in-a-displacement-time-trace",
+    "source": "moe-senior-physics-2025",
+    "index": 45,
+    "edition": 1,
+    "pair": [
+      "physics.read-harmonic-state-and-next-event-from-phase-in-a-displacement-time-trace.q1",
+      "physics.read-harmonic-state-and-next-event-from-phase-in-a-displacement-time-trace.q3"
+    ],
+    "guidance": "看位移与时间图时，在相同位移处还要比较曲线斜率的正负。",
+    "related": "运动图像",
+    "why": "图线的纵坐标给出位移，斜率给出速度，两项一起才能判断振动状态是否重复。"
+  },
+  {
+    "title": "单摆周期",
+    "rule": "在小角度摆动且阻力可忽略的理想单摆模型中，周期T＝2π√(L/g)。摆长L是悬点到小球重心的距离。",
+    "topic": "physics.check-small-angle-pendulum-conditions-and-compare-period-by-length-and-gravity",
+    "source": "moe-senior-physics-2025",
+    "index": 46,
+    "edition": 2,
+    "pair": [
+      "physics.check-small-angle-pendulum-conditions-and-compare-period-by-length-and-gravity.q1",
+      "physics.check-small-angle-pendulum-conditions-and-compare-period-by-length-and-gravity.q3"
+    ],
+    "guidance": "比较两个摆的周期时，先把小球半径计入有效摆长。"
+  },
+  {
+    "title": "阻尼振动",
+    "rule": "有阻力而没有外界持续供能时，振动的机械能逐渐耗散，振幅通常逐渐减小。稳定的受迫振动可以靠外界补充损失的能量。",
+    "topic": "physics.free-damped-and-driven-oscillation-energy-audit",
+    "source": "moe-senior-physics-2025",
+    "index": 47,
+    "edition": 0,
+    "pair": [
+      "physics.free-damped-and-driven-oscillation-energy-audit.q1",
+      "physics.free-damped-and-driven-oscillation-energy-audit.q2"
+    ],
+    "guidance": "比较连续几次偏离平衡位置的最大距离，区分振幅减小与周期变化。",
+    "related": "受迫振动与共振",
+    "why": "受迫振动达到稳态后，每周期外力输入的能量可补偿阻尼造成的损失。"
+  },
+  {
+    "title": "横波与纵波",
+    "rule": "机械波中，介质质点的振动方向与传播方向垂直的是横波，二者平行的是纵波。",
+    "topic": "physics.distinguish-transverse-and-longitudinal-motion-by-local-displacement-and-propagation",
+    "source": "moe-senior-physics-2025",
+    "index": 48,
+    "edition": 2,
+    "pair": [
+      "physics.distinguish-transverse-and-longitudinal-motion-by-local-displacement-and-propagation.q1",
+      "physics.distinguish-transverse-and-longitudinal-motion-by-local-displacement-and-propagation.q3"
+    ],
+    "guidance": "先追踪一个介质点怎样运动，再看振动传向哪里。",
+    "related": "波速、波长与频率",
+    "why": "波向前传播时，介质质点在平衡位置附近振动，质点的运动方向未必是波的传播方向。"
+  },
+  {
+    "title": "波形图与振动图",
+    "rule": "波形图记录同一时刻各位置的位移，振动图记录同一位置在不同时刻的位移。相邻波峰的横坐标差分别表示波长和周期。",
+    "topic": "physics.compare-spatial-wave-snapshots-and-single-point-time-series-with-their-own-scales",
+    "source": "moe-senior-physics-2025",
+    "index": 48,
+    "edition": 2,
+    "pair": [
+      "physics.compare-spatial-wave-snapshots-and-single-point-time-series-with-their-own-scales.q1",
+      "physics.compare-spatial-wave-snapshots-and-single-point-time-series-with-their-own-scales.q3"
+    ],
+    "guidance": "先读横轴单位，再将两图读出的波长和周期对应起来。",
+    "related": "波速、波长与频率",
+    "why": "从空间图读波长、从时间图读周期，两者相除可求波速。"
+  },
+  {
+    "title": "行波中质点的振动方向",
+    "rule": "对沿一个方向传播且波形不变的横波，某点随后出现的位移可从来波一侧紧邻处的波形判断。传播方向相反时，振动方向也可能相反。",
+    "topic": "physics.infer-instantaneous-particle-motion-from-a-traveling-wave-snapshot-and-direction",
+    "source": "moe-senior-physics-2025",
+    "index": 48,
+    "edition": 1,
+    "pair": [
+      "physics.infer-instantaneous-particle-motion-from-a-traveling-wave-snapshot-and-direction.q1",
+      "physics.infer-instantaneous-particle-motion-from-a-traveling-wave-snapshot-and-direction.q3"
+    ],
+    "guidance": "在非波峰、波谷的位置，把整条波形沿传播方向微移，再比较该点前后的高度。"
+  },
+  {
+    "title": "同相波源的干涉",
+    "rule": "两列同频同相的波在同一均匀介质中传播，路程差为整数倍波长处振动加强，为奇数倍半波长处振动减弱。减弱处还需等振幅才会完全相消。",
+    "topic": "physics.wave-interference-path-difference",
+    "source": "moe-senior-physics-2025",
+    "index": 49,
+    "edition": 1,
+    "pair": [
+      "physics.wave-interference-path-difference.q1",
+      "physics.wave-interference-path-difference.q2"
+    ],
+    "guidance": "用路程差除以波长，先判断加强或减弱，再查振幅。",
+    "related": "波的干涉与衍射",
+    "why": "两个波源初相相同时，路程差决定两列波到达同一点时的相位差。"
+  },
+  {
+    "title": "多普勒效应",
+    "rule": "声源与观察者沿连线相互接近时，通常接收到的频率比声源频率高，远离时较低。声源本身的振动频率可以不变。",
+    "topic": "physics.explain-doppler-frequency-shifts-from-wavefront-spacing-and-receiver-crossing-rate",
+    "source": "moe-senior-physics-2025",
+    "index": 50,
+    "edition": 2,
+    "pair": [
+      "physics.explain-doppler-frequency-shifts-from-wavefront-spacing-and-receiver-crossing-rate.q1",
+      "physics.explain-doppler-frequency-shifts-from-wavefront-spacing-and-receiver-crossing-rate.q3"
+    ],
+    "guidance": "比较相同时间里收到的波峰数，避免把声音变响当作音调升高。",
+    "related": "音调、响度与音色",
+    "why": "音调取决于接收到的频率，声源运动可使听到的音调发生变化。"
+  },
+  {
+    "title": "折射定律",
+    "rule": "光通过两种介质的界面时，n₁sinθ₁＝n₂sinθ₂。两角都从界面法线量起，n₁和n₂是相应介质的折射率。",
+    "topic": "physics.infer-refractive-index-from-a-sine-plot-and-diagnose-offset-errors",
+    "source": "moe-senior-physics-2025",
+    "index": 152,
+    "edition": 1,
+    "pair": [
+      "physics.infer-refractive-index-from-a-sine-plot-and-diagnose-offset-errors.q1",
+      "physics.infer-refractive-index-from-a-sine-plot-and-diagnose-offset-errors.q3"
+    ],
+    "guidance": "比较多组读数时检验两个角的正弦之比，不能直接用角度之比求折射率。"
+  },
+  {
+    "title": "全反射与临界角",
+    "rule": "光从折射率n₁较大的介质射向折射率n₂较小的介质时，临界角C满足sinC＝n₂/n₁。入射角大于C时发生全反射。",
+    "topic": "physics.invert-a-critical-angle-measurement-to-a-refractive-index-ratio",
+    "source": "moe-senior-physics-2025",
+    "index": 52,
+    "edition": 1,
+    "pair": [
+      "physics.invert-a-critical-angle-measurement-to-a-refractive-index-ratio.q1",
+      "physics.invert-a-critical-angle-measurement-to-a-refractive-index-ratio.q3"
+    ],
+    "guidance": "先检查光从哪一侧入射，再看折射率之比能否作为临界角的正弦。"
+  },
+  {
+    "title": "双缝干涉的条纹间距",
+    "rule": "单色光双缝干涉中，在远屏、近轴条件下，相邻亮纹间距Δx≈Lλ/d，L是双缝到屏的距离，d是两缝间距。",
+    "topic": "physics.measure-multiple-fringe-centers-with-correct-index-gaps-to-estimate-light-wavelength",
+    "source": "moe-senior-physics-2025",
+    "index": 53,
+    "edition": 3,
+    "pair": [
+      "physics.measure-multiple-fringe-centers-with-correct-index-gaps-to-estimate-light-wavelength.q1",
+      "physics.measure-multiple-fringe-centers-with-correct-index-gaps-to-estimate-light-wavelength.q3"
+    ],
+    "guidance": "跨多条亮纹测量时，用两端亮纹中心的距离除以间隔数。",
+    "related": "波的干涉与衍射",
+    "why": "两缝发出的相干光在屏上叠加，邻近亮纹对应的光程差相差一个波长。"
+  },
+  {
+    "title": "单缝衍射与分辨率",
+    "rule": "单色光经过单缝产生衍射，中央亮纹宽度为左右第一条暗纹之间的距离。其他条件相同时，缝越窄，中央亮纹越宽。",
+    "topic": "physics.predict-single-slit-central-width-using-small-angle-minima-and-check-resolution-conditions",
+    "source": "moe-senior-physics-2025",
+    "index": 53,
+    "edition": 1,
+    "pair": [
+      "physics.predict-single-slit-central-width-using-small-angle-minima-and-check-resolution-conditions.q1",
+      "physics.predict-single-slit-central-width-using-small-angle-minima-and-check-resolution-conditions.q3"
+    ],
+    "guidance": "从中心到第一条暗纹只有中央亮纹宽度的一半，再想光斑变宽为何妨碍分辨细节。",
+    "related": "波的干涉与衍射",
+    "why": "缝宽相对波长减小时，衍射更明显，屏上的光更分散。"
+  },
+  {
+    "title": "光的偏振",
+    "rule": "理想偏振片只让电场沿透振方向的分量通过。两片偏振片的透振方向相互垂直时，理想情况下透射光强为零。",
+    "topic": "physics.use-two-polarizers-and-rotation-controls-to-evidence-a-transverse-light-property",
+    "source": "moe-senior-physics-2025",
+    "index": 53,
+    "edition": 2,
+    "pair": [
+      "physics.use-two-polarizers-and-rotation-controls-to-evidence-a-transverse-light-property.q1",
+      "physics.use-two-polarizers-and-rotation-controls-to-evidence-a-transverse-light-property.q3"
+    ],
+    "guidance": "旋转检偏片比较明暗，最暗时还有光要检查背景光、漏光和两轴夹角。"
+  },
+  {
+    "title": "激光的方向性与相干性",
+    "rule": "激光通常具有较好的方向性和相干性。方向性看光束传播时的发散程度，相干性看两束光能否保持稳定的相位关系。",
+    "topic": "physics.link-laser-directionality-spectral-width-and-coherence-to-appropriate-evidence",
+    "source": "moe-senior-physics-2025",
+    "index": 54,
+    "edition": 3,
+    "pair": [
+      "physics.link-laser-directionality-spectral-width-and-coherence-to-appropriate-evidence.select-one-page-basic",
+      "physics.link-laser-directionality-spectral-width-and-coherence-to-appropriate-evidence.q3"
+    ],
+    "guidance": "光斑很小只能提供方向性的线索，要检验相干性还需观察干涉。"
+  },
+  {
+    "title": "带电粒子在磁场中的螺旋运动",
+    "rule": "非相对论带电粒子在匀强磁场中仅受磁场力时，平行于磁场的速度分量不变，垂直分量对应圆周运动。两分量均非零时轨迹是螺旋线。",
+    "topic": "physics.predict-a-helical-path-by-combining-parallel-drift-and-perpendicular-circular-motion",
+    "source": "moe-senior-physics-2025",
+    "index": 56,
+    "edition": 1,
+    "pair": [
+      "physics.predict-a-helical-path-by-combining-parallel-drift-and-perpendicular-circular-motion.q1",
+      "physics.predict-a-helical-path-by-combining-parallel-drift-and-perpendicular-circular-motion.q3"
+    ],
+    "guidance": "用沿场方向的速率乘圆周运动周期求螺距，先判断垂直分量是否为零。",
+    "related": "带电粒子在磁场中的圆周运动",
+    "why": "用垂直磁场的速度分量算半径，再加上沿场方向的匀速运动。"
+  },
+  {
+    "title": "速度选择器",
+    "rule": "带电粒子同时垂直于匀强电场和匀强磁场运动，两种力反向且忽略其他力时，速率v＝E/B的粒子能沿直线通过。",
+    "topic": "physics.velocity-selector-balance",
+    "source": "moe-senior-physics-2025",
+    "index": 56,
+    "edition": 0,
+    "pair": [
+      "physics.velocity-selector-balance.pep-elective-two-r323-p12-basic",
+      "physics.velocity-selector-balance.pep-elective-two-r323-p12-transfer"
+    ],
+    "guidance": "将粒子电荷反号后，分别判断电场力和磁场力怎样变化。",
+    "related": "磁场对电流和电荷的力",
+    "why": "电场力和磁场力大小分别为|q|E和|q|vB，平衡时电荷量大小可以约去。"
+  },
+  {
+    "title": "磁偏转与质荷比",
+    "rule": "非相对论粒子以相同速率垂直进入同一匀强磁场，仅受磁场力时，轨道半径与质量和电荷量绝对值之比成正比。",
+    "topic": "physics.interpret-mass-spectrometer-curvature-under-fixed-speed-field-and-charge-conditions",
+    "source": "moe-senior-physics-2025",
+    "index": 57,
+    "edition": 2,
+    "pair": [
+      "physics.interpret-mass-spectrometer-curvature-under-fixed-speed-field-and-charge-conditions.q1",
+      "physics.interpret-mass-spectrometer-curvature-under-fixed-speed-field-and-charge-conditions.q3"
+    ],
+    "guidance": "比较两条轨迹前要核对入射速率和磁感应强度，不能只凭半径大小比较质量。",
+    "related": "带电粒子在磁场中的圆周运动",
+    "why": "由半径公式整理出m/|q|＝Br/v，便能用轨迹比较质荷比。"
+  },
+  {
+    "title": "导体切割磁感线的电动势",
+    "rule": "直导体在匀强磁场中平动，导体、速度、磁场三方向两两垂直时，动生电动势大小为BLv，L为有效长度。",
+    "topic": "physics.calculate-motional-emf-from-the-relative-orientations-of-rod-motion-and-field",
+    "source": "moe-senior-physics-2025",
+    "index": 59,
+    "edition": 2,
+    "pair": [
+      "physics.calculate-motional-emf-from-the-relative-orientations-of-rod-motion-and-field.q1",
+      "physics.calculate-motional-emf-from-the-relative-orientations-of-rod-motion-and-field.q3"
+    ],
+    "guidance": "确定电势较高的一端时，先判断正电荷随杆运动时所受磁场力的方向。",
+    "related": "法拉第电磁感应定律",
+    "why": "杆在单位时间扫过的面积为Lv，相应磁通量变化率的大小为BLv。"
+  },
+  {
+    "title": "涡流",
+    "rule": "变化的磁场可在整块导体内部激起沿闭合路径流动的感应电流，称为涡流。涡流通过有电阻的材料时会发热。",
+    "topic": "physics.infer-eddy-current-heating-from-closed-local-paths-and-control-comparisons",
+    "source": "moe-senior-physics-2025",
+    "index": 60,
+    "edition": 2,
+    "pair": [
+      "physics.infer-eddy-current-heating-from-closed-local-paths-and-control-comparisons.q1",
+      "physics.infer-eddy-current-heating-from-closed-local-paths-and-control-comparisons.q3"
+    ],
+    "guidance": "比较不同材料的发热量时，先确认驱动条件和样品形状是否可比。",
+    "related": "电磁感应",
+    "why": "导体内部也能形成闭合路径，穿过这些路径的磁通量变化时就能产生感应电流。"
+  },
+  {
+    "title": "自感",
+    "rule": "线圈中的电流变化时，自身磁通量随之改变，产生的感应电动势阻碍原电流的变化。恒定电流在线圈状态不变时不产生自感电动势。",
+    "topic": "physics.predict-self-induction-polarity-when-current-rises-or-falls-and-compare-transients",
+    "source": "moe-senior-physics-2025",
+    "index": 60,
+    "edition": 2,
+    "pair": [
+      "physics.predict-self-induction-polarity-when-current-rises-or-falls-and-compare-transients.q1",
+      "physics.predict-self-induction-polarity-when-current-rises-or-falls-and-compare-transients.q3"
+    ],
+    "guidance": "分别考察电流增大和减小时的作用，留意被阻碍的是电流的变化。",
+    "related": "电磁感应",
+    "why": "楞次定律同样适用于由线圈自身电流变化引起的感应现象。"
+  },
+  {
+    "title": "互感",
+    "rule": "一个线圈中的电流变化，若引起穿过另一个线圈的磁通量变化，另一个线圈中就产生感应电动势。",
+    "topic": "physics.separate-mutual-induction-from-self-induction-using-two-isolated-coil-circuits",
+    "source": "moe-senior-physics-2025",
+    "index": 34,
+    "edition": 1,
+    "pair": [
+      "physics.separate-mutual-induction-from-self-induction-using-two-isolated-coil-circuits.q1",
+      "physics.separate-mutual-induction-from-self-induction-using-two-isolated-coil-circuits.q3"
+    ],
+    "guidance": "两个线圈即使没有导线直接相连，也可能通过变化的磁场发生联系。",
+    "related": "变压器与输电",
+    "why": "变压器利用互感，使原线圈的交变电流在副线圈中产生感应电动势。"
+  },
+  {
+    "title": "交流发电机的感应电动势",
+    "rule": "线圈在匀强磁场中绕垂直于磁场的轴匀速转动时，磁通量随时间按正弦规律变化。磁通量达到极值时电动势为零，过零时电动势大小最大。",
+    "topic": "physics.connect-a-rotating-coils-flux-extrema-and-induced-emf-phase-in-a-generator",
+    "source": "moe-senior-physics-2025",
+    "index": 61,
+    "edition": 2,
+    "pair": [
+      "physics.connect-a-rotating-coils-flux-extrema-and-induced-emf-phase-in-a-generator.q1",
+      "physics.connect-a-rotating-coils-flux-extrema-and-induced-emf-phase-in-a-generator.q3"
+    ],
+    "guidance": "保持转速不变而增大磁感应强度，分别判断电动势峰值和频率怎样变化。",
+    "related": "法拉第电磁感应定律",
+    "why": "感应电动势取决于磁通量变化的快慢，可用磁通量图线的斜率判断。"
+  },
+  {
+    "title": "正弦交变电压",
+    "rule": "正弦电压u＝Uₘsin(ωt＋φ)中，Uₘ为峰值，ω为角频率，频率f＝ω/(2π)，周期T＝1/f。",
+    "topic": "physics.sine-ac-instant",
+    "source": "moe-senior-physics-2025",
+    "index": 61,
+    "edition": 0,
+    "pair": [
+      "physics.sine-ac-instant.pep-elective-two-r323-p56-basic",
+      "physics.sine-ac-instant.pep-elective-two-r323-p56-transfer"
+    ],
+    "guidance": "先看时间的单位，再区分正弦函数前面的系数与时间前面的系数。",
+    "related": "交变电流的有效值",
+    "why": "从正弦表达式中读出的峰值除以√2，才是相应的有效值。"
+  },
+  {
+    "title": "LC电磁振荡",
+    "rule": "理想LC电路中，电容器的电场能与线圈的磁场能周期性转化，振荡周期T＝2π√(LC)。",
+    "topic": "physics.compare-lc-frequency-and-period-when-inductance-or-capacitance-is-changed",
+    "source": "moe-senior-physics-2025",
+    "index": 65,
+    "edition": 2,
+    "pair": [
+      "physics.compare-lc-frequency-and-period-when-inductance-or-capacitance-is-changed.q1",
+      "physics.compare-lc-frequency-and-period-when-inductance-or-capacitance-is-changed.q3"
+    ],
+    "guidance": "比较周期先看电感和电容的乘积，改变初始电荷量可以只改变振荡能量。",
+    "related": "电容与电荷量",
+    "why": "电容器放电时极板所带电荷量减少，电流可使线圈中储存的磁场能增加。"
+  },
+  {
+    "title": "调幅与调频",
+    "rule": "用载波传递信息时，调幅主要让载波振幅随信号改变，调频主要让载波的瞬时频率随信号改变。",
+    "topic": "physics.compare-amplitude-and-frequency-modulation-by-tracking-which-carrier-feature-encodes-information",
+    "source": "moe-senior-physics-2025",
+    "index": 66,
+    "edition": 2,
+    "pair": [
+      "physics.compare-amplitude-and-frequency-modulation-by-tracking-which-carrier-feature-encodes-information.q1",
+      "physics.compare-amplitude-and-frequency-modulation-by-tracking-which-carrier-feature-encodes-information.q3"
+    ],
+    "guidance": "先判断信息写在波形的哪个特征里，再选择能提取这个特征的解调方法。",
+    "related": "电磁波与信息传播",
+    "why": "载波负责传播，接收端要读出振幅或频率所携带的信息。"
+  },
+  {
+    "title": "传感器与信号转换",
+    "rule": "传感器能感受被测量的变化，并将它转换成便于处理的信号。电学传感器可将光照、温度等变化转换成电阻、电压等变化。",
+    "topic": "physics.map-a-sensor-chain-from-the-physical-input-to-a-calibrated-electrical-output",
+    "source": "moe-senior-physics-2025",
+    "index": 68,
+    "edition": 2,
+    "pair": [
+      "physics.map-a-sensor-chain-from-the-physical-input-to-a-calibrated-electrical-output.q1",
+      "physics.map-a-sensor-chain-from-the-physical-input-to-a-calibrated-electrical-output.q3"
+    ],
+    "guidance": "沿输入、敏感元件和输出依次查找，区分检测环节与后续执行环节。"
+  },
+  {
+    "title": "光敏电阻分压",
+    "rule": "常见光敏电阻受光增强时电阻变小。在总电压不变的串联分压电路中，它两端的电压降低，另一只定值电阻两端的电压升高。",
+    "topic": "physics.infer-photoresistor-divider-output-direction-from-its-placement-not-just-illumination",
+    "source": "moe-senior-physics-2025",
+    "index": 69,
+    "edition": 2,
+    "pair": [
+      "physics.infer-photoresistor-divider-output-direction-from-its-placement-not-just-illumination.q1",
+      "physics.infer-photoresistor-divider-output-direction-from-its-placement-not-just-illumination.q3"
+    ],
+    "guidance": "先在图上标出输出端跨接的元件，再判断光照增强时输出如何变化。",
+    "related": "导体的电阻",
+    "why": "比较电阻大小时要考虑材料和外界条件，光敏材料还会受光照影响。"
+  },
+  {
+    "title": "双阈值控制",
+    "rule": "采用两个不同阈值切换开关时，输入在两阈值之间时开关保持原有状态。小幅波动不连续越过两个阈值时，可减少频繁切换。",
+    "topic": "physics.test-a-sensor-control-state-machine-with-hysteresis-and-repeated-threshold-crossings",
+    "source": "moe-senior-physics-2025",
+    "index": 156,
+    "edition": 1,
+    "pair": [
+      "physics.test-a-sensor-control-state-machine-with-hysteresis-and-repeated-threshold-crossings.q1",
+      "physics.test-a-sensor-control-state-machine-with-hysteresis-and-repeated-threshold-crossings.q3"
+    ],
+    "guidance": "分别沿输入上升和下降的方向读图，判断进入两阈值之间前开关处于什么状态。"
+  },
+  {
+    "title": "油膜法估测分子大小",
+    "rule": "假设纯油酸在水面形成紧密排列的单分子层，分子的尺度可用纯油酸体积除以油膜面积估算。",
+    "topic": "physics.compute-oil-film-molecular-scale-from-solute-fraction-drop-volume-and-film-area",
+    "source": "moe-senior-physics-2025",
+    "index": 71,
+    "edition": 2,
+    "pair": [
+      "physics.compute-oil-film-molecular-scale-from-solute-fraction-drop-volume-and-film-area.q1",
+      "physics.compute-oil-film-molecular-scale-from-solute-fraction-drop-volume-and-film-area.q3"
+    ],
+    "guidance": "要扣除溶剂体积，并把体积和面积换成相配的单位。",
+    "related": "公平比较",
+    "why": "改变油酸用量后，仍需在油膜充分展开、接近单层时按同一方法测面积。",
+    "display": [
+      "5 × 10⁻¹⁰ 米",
+      null
+    ]
+  },
+  {
+    "title": "分子间的作用力",
+    "rule": "在常用的分子力模型中，分子间距小于平衡距离时合力表现为斥力，大于平衡距离时表现为引力，距离很远时作用很弱。",
+    "topic": "physics.infer-attractive-and-repulsive-net-molecular-forces-from-relative-distance-and-equilibrium",
+    "source": "moe-senior-physics-2025",
+    "index": 71,
+    "edition": 2,
+    "pair": [
+      "physics.infer-attractive-and-repulsive-net-molecular-forces-from-relative-distance-and-equilibrium.q1",
+      "physics.infer-attractive-and-repulsive-net-molecular-forces-from-relative-distance-and-equilibrium.q3"
+    ],
+    "guidance": "比较平衡距离和很远两种情形，辨认合力接近零的不同原因。"
+  },
+  {
+    "title": "布朗运动",
+    "rule": "布朗运动是悬浮在流体中的微小颗粒受到周围分子不均衡撞击而产生的无规则运动，它间接反映分子的热运动。",
+    "topic": "physics.distinguish-brownian-particle-motion-from-directly-observing-molecules-and-drift",
+    "source": "moe-senior-physics-2025",
+    "index": 72,
+    "edition": 2,
+    "pair": [
+      "physics.distinguish-brownian-particle-motion-from-directly-observing-molecules-and-drift.q1",
+      "physics.distinguish-brownian-particle-motion-from-directly-observing-molecules-and-drift.q3"
+    ],
+    "guidance": "先辨认显微镜中能看见的对象，再解释为什么较小的颗粒通常运动得更明显。",
+    "related": "扩散与分子热运动",
+    "why": "扩散表现为物质逐渐混合，布朗运动表现为悬浮颗粒无规则移动，都与分子热运动有关。"
+  },
+  {
+    "title": "气体分子速率分布",
+    "rule": "一定温度下，处于热平衡的气体分子速率有快有慢。同种气体温度升高时，平均速率增大，两个温度下的速率分布仍可重叠。",
+    "topic": "physics.compare-same-gas-speed-distributions-at-different-temperatures-without-assuming-every-particle-speeds-up",
+    "source": "moe-senior-physics-2025",
+    "index": 72,
+    "edition": 1,
+    "pair": [
+      "physics.compare-same-gas-speed-distributions-at-different-temperatures-without-assuming-every-particle-speeds-up.q1",
+      "physics.compare-same-gas-speed-distributions-at-different-temperatures-without-assuming-every-particle-speeds-up.q3"
+    ],
+    "guidance": "比较相同速率区间所占的比例，不能凭单个分子的速率判断哪一团气体更热。",
+    "related": "气体状态变化",
+    "why": "宏观温度描述大量分子热运动的统计特征，不能从单个分子的运动直接读出。"
+  },
+  {
+    "title": "晶体与非晶体",
+    "rule": "常见晶体的微粒在空间中有规则地周期排列，非晶体缺少这种长程有序结构。外形规则的物体也可能是人工加工出来的。",
+    "topic": "physics.solid-order-repetition",
+    "source": "moe-senior-physics-2025",
+    "index": 73,
+    "edition": 0,
+    "pair": [
+      "physics.solid-order-repetition.pep-selective-three-r337-p31-basic",
+      "physics.solid-order-repetition.pep-selective-three-r337-p31-transfer"
+    ],
+    "guidance": "先看内部排列是否呈周期性，再判断规则外形能否单独作为证据。"
+  },
+  {
+    "title": "液晶与偏振光",
+    "rule": "液晶具有流动性，分子取向又有一定的有序性。在典型液晶显示结构中，电场可改变分子取向，配合偏振片调节透光强弱。",
+    "topic": "physics.distinguish-liquid-crystal-orientation-and-optical-response-in-a-display-model",
+    "source": "moe-senior-physics-2025",
+    "index": 73,
+    "edition": 2,
+    "pair": [
+      "physics.distinguish-liquid-crystal-orientation-and-optical-response-in-a-display-model.q1",
+      "physics.distinguish-liquid-crystal-orientation-and-optical-response-in-a-display-model.q3"
+    ],
+    "guidance": "判断显示亮度变化的原因时，区分背光、液晶层和偏振片的作用。"
+  },
+  {
+    "title": "润湿与毛细现象",
+    "rule": "能润湿管壁的液体在细管中通常上升，不能润湿的通常下降。液体和管壁材料等条件相同时，管越细，液面高度差通常越大。",
+    "topic": "physics.predict-capillary-rise-or-depression-from-wetting-meniscus-and-tube-size",
+    "source": "moe-senior-physics-2025",
+    "index": 75,
+    "edition": 2,
+    "pair": [
+      "physics.predict-capillary-rise-or-depression-from-wetting-meniscus-and-tube-size.q1",
+      "physics.predict-capillary-rise-or-depression-from-wetting-meniscus-and-tube-size.q3"
+    ],
+    "guidance": "比较管径前先检查管壁涂层是否改变了润湿条件。",
+    "related": "液体的表面张力",
+    "why": "弯曲液面上的表面张力和管壁的润湿情况共同影响细管内液面的升降。"
+  },
+  {
+    "title": "气体压强的微观解释",
+    "rule": "大量气体分子撞击器壁并传递动量，形成气体压强。相同温度下，理想气体单位体积内的分子越多，压强越大。",
+    "topic": "physics.explain-gas-pressure-from-wall-collision-momentum-transfer-and-ensemble-averaging",
+    "source": "moe-senior-physics-2025",
+    "index": 76,
+    "edition": 2,
+    "pair": [
+      "physics.explain-gas-pressure-from-wall-collision-momentum-transfer-and-ensemble-averaging.q1",
+      "physics.explain-gas-pressure-from-wall-collision-momentum-transfer-and-ensemble-averaging.q3"
+    ],
+    "guidance": "比较单位面积在相同时间内受到的撞击，注意观察时间太短时读数容易波动。",
+    "related": "气体状态变化",
+    "why": "一定量气体等温压缩后分子数密度增大，这能解释压强为什么增大。"
+  },
+  {
+    "title": "气体膨胀做功",
+    "rule": "活塞横截面积为S、移动距离为x时，体积变化量的大小为Sx。气体克服恒定外压p膨胀时，对外做功W＝pΔV。",
+    "topic": "physics.piston-volume-work",
+    "source": "moe-senior-physics-2025",
+    "index": 77,
+    "edition": 0,
+    "pair": [
+      "physics.piston-volume-work.pep-selective-three-r337-p65-basic",
+      "physics.piston-volume-work.pep-selective-three-r337-p65-transfer"
+    ],
+    "guidance": "把体积变化量换成立方米，再用帕斯卡作压强单位计算功。",
+    "related": "热力学第一定律",
+    "why": "气体膨胀对外做正功，代入以外界对气体做功为正的内能关系式时要改用负号。"
+  },
+  {
+    "title": "制冷机的能量收支",
+    "rule": "制冷机完成一个循环，向高温处放出的热量等于从低温处吸收的热量与外界输入功之和。",
+    "topic": "physics.explain-why-a-refrigerator-needs-work-to-move-heat-to-a-warmer-region",
+    "source": "moe-senior-physics-2025",
+    "index": 79,
+    "edition": 2,
+    "pair": [
+      "physics.explain-why-a-refrigerator-needs-work-to-move-heat-to-a-warmer-region.q1",
+      "physics.explain-why-a-refrigerator-needs-work-to-move-heat-to-a-warmer-region.q3"
+    ],
+    "guidance": "判断敞开冰箱门能否给封闭房间降温时，把吸热端、放热端和输入的电能都算入。",
+    "related": "热力学第一定律",
+    "why": "完整循环后工质回到初态，内能变化为零，据此核对吸热、放热和外界做功。"
+  },
+  {
+    "title": "α粒子散射与核式结构",
+    "rule": "大多数α粒子穿过金箔时方向几乎不变，极少数发生大角度偏转。这说明原子的正电荷和绝大部分质量集中在很小的原子核内。",
+    "topic": "physics.infer-a-small-dense-positive-nucleus-from-rare-large-angle-scattering-and-mostly-straight-passages",
+    "source": "moe-senior-physics-2025",
+    "index": 80,
+    "edition": 2,
+    "pair": [
+      "physics.infer-a-small-dense-positive-nucleus-from-rare-large-angle-scattering-and-mostly-straight-passages.q1",
+      "physics.infer-a-small-dense-positive-nucleus-from-rare-large-angle-scattering-and-mostly-straight-passages.q3"
+    ],
+    "guidance": "分别解释大量直穿和少数大角度偏转，检查模型能否同时容纳两类证据。",
+    "related": "原子能级与光谱",
+    "why": "核式结构说明电荷如何分布，原子光谱的分立性还需要能级模型解释。"
+  },
+  {
+    "title": "光谱与元素鉴别",
+    "rule": "原子在不同能级之间跃迁可产生有特定波长的谱线。比较一组特征谱线的位置，可帮助识别发光或吸收光的元素。",
+    "topic": "physics.identify-spectrum-source-by-sets-of-wavelengths-not-single-line-brightness",
+    "source": "moe-senior-physics-2025",
+    "index": 80,
+    "edition": 0,
+    "pair": [
+      "physics.identify-spectrum-source-by-sets-of-wavelengths-not-single-line-brightness.pepselect3-r221-p85-basic",
+      "physics.identify-spectrum-source-by-sets-of-wavelengths-not-single-line-brightness.pepselect3-r221-p85-transfer"
+    ],
+    "guidance": "先统一波长单位并校准刻度，单条谱线偶然重合不足以确认元素。",
+    "related": "原子能级与光谱",
+    "why": "能级差决定光子的能量和对应波长，因此可由多条谱线识别元素。"
+  },
+  {
+    "title": "核子数与同位素",
+    "rule": "原子核的质量数A等于质子数Z与中子数N之和。质子数相同、中子数不同的原子核互为同位素。",
+    "topic": "physics.decode-nuclide-notation-using-proton-neutron-and-electron-counts-with-separated-roles",
+    "source": "moe-senior-physics-2025",
+    "index": 81,
+    "edition": 2,
+    "pair": [
+      "physics.decode-nuclide-notation-using-proton-neutron-and-electron-counts-with-separated-roles.q1",
+      "physics.decode-nuclide-notation-using-proton-neutron-and-electron-counts-with-separated-roles.q3"
+    ],
+    "guidance": "由质量数减质子数求中子数，再按质子数判断是不是同种元素。"
+  },
+  {
+    "title": "核力的作用范围",
+    "rule": "核力是核子之间的短程相互作用。在原子核尺度的适当距离上，它能提供很强的吸引作用，核子相距很远时可忽略。",
+    "topic": "physics.compare-short-range-nuclear-binding-and-electric-repulsion-with-four-interaction-roles",
+    "source": "moe-senior-physics-2025",
+    "index": 81,
+    "edition": 3,
+    "pair": [
+      "physics.compare-short-range-nuclear-binding-and-electric-repulsion-with-four-interaction-roles.q1",
+      "physics.compare-short-range-nuclear-binding-and-electric-repulsion-with-four-interaction-roles.q3"
+    ],
+    "guidance": "解释质子为何能共同存在于原子核内时，要同时考虑电斥力与核力。",
+    "related": "结合能与质量亏损",
+    "why": "核子结合形成原子核时，核子之间的相互作用与结合能有关。"
+  },
+  {
+    "title": "放射性衰变中的核变化",
+    "rule": "α衰变使质量数减少4、核电荷数减少2。β⁻衰变使质量数不变、核电荷数增加1。发射γ光子时两者都不变。",
+    "topic": "physics.distinguish-alpha-beta-minus-and-gamma-emissions-by-charge-and-nuclear-number-changes",
+    "source": "moe-senior-physics-2025",
+    "index": 82,
+    "edition": 1,
+    "pair": [
+      "physics.distinguish-alpha-beta-minus-and-gamma-emissions-by-charge-and-nuclear-number-changes.q1",
+      "physics.distinguish-alpha-beta-minus-and-gamma-emissions-by-charge-and-nuclear-number-changes.q3"
+    ],
+    "guidance": "先比较母核与子核的质量数、核电荷数，再核对放出粒子的电性。",
+    "related": "半衰期与衰变",
+    "why": "衰变类型描述单个核发生了什么变化，半衰期描述大量同种核的衰变快慢。"
+  },
+  {
+    "title": "光电效应与遏止电压",
+    "rule": "单光子光电效应中，遏止电压的大小U满足eU＝hν−W₀，W₀为逸出功。固定金属和入射频率，只增强光照通常不会提高最大初动能。",
+    "topic": "physics.interpret-stopping-voltage-versus-frequency-and-separate-current-from-maximal-energy",
+    "source": "moe-senior-physics-2025",
+    "index": 85,
+    "edition": 1,
+    "pair": [
+      "physics.interpret-stopping-voltage-versus-frequency-and-separate-current-from-maximal-energy.q1",
+      "physics.interpret-stopping-voltage-versus-frequency-and-separate-current-from-maximal-energy.q3"
+    ],
+    "guidance": "要确认达到遏止电压，应检查光电流是否降为零，不能只看电流变小。",
+    "related": "光子与光电效应",
+    "why": "当电场力做的负功恰好抵消光电子的最大初动能时，就可确定遏止电压。"
+  },
+  {
+    "title": "德布罗意波长",
+    "rule": "实物粒子也有波动性。动量大小为p的粒子，对应的德布罗意波长λ＝h/p，h为普朗克常量。",
+    "topic": "physics.relate-de-broglie-wavelength-to-momentum-and-choose-when-wave-effects-are-observable",
+    "source": "moe-senior-physics-2025",
+    "index": 86,
+    "edition": 7,
+    "pair": [
+      "physics.relate-de-broglie-wavelength-to-momentum-and-choose-when-wave-effects-are-observable.q1",
+      "physics.relate-de-broglie-wavelength-to-momentum-and-choose-when-wave-effects-are-observable.pep-s3-index-p92-transfer"
+    ],
+    "guidance": "比较物质波波长时先算动量大小，不能只比较速率或质量。",
+    "related": "光子与光电效应",
+    "why": "光电效应显示光具有粒子性，电子衍射则显示实物粒子也有波动性。"
+  }
+]

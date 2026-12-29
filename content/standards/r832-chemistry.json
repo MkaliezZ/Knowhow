@@ -1,0 +1,1452 @@
+[
+  {
+    "title": "熔点、沸点与物态",
+    "rule": "同一压强下，能依次熔化和沸腾的纯物质在平衡时，低于熔点为固态，两点之间为液态，高于沸点为气态。相变温度处可能两相共存。",
+    "topic": "chemistry.infer-a-pure-substances-stable-phase-from-tabulated-transition-temperatures",
+    "source": "moe-chemistry-2025",
+    "index": 9,
+    "edition": 0,
+    "pair": [
+      "chemistry.infer-a-pure-substances-stable-phase-from-tabulated-transition-temperatures.r105-phase-basic",
+      "chemistry.infer-a-pure-substances-stable-phase-from-tabulated-transition-temperatures.r105-phase-transfer"
+    ],
+    "guidance": "用同一压强下各自的熔点和沸点判断两种物质在同一温度下的状态。",
+    "related": "物理变化与化学变化",
+    "why": "物态变化只改变物质的状态。核对熔点和沸点可以解释为何加热后物质仍有原来的化学组成。"
+  },
+  {
+    "title": "原子个数比与分子式",
+    "rule": "最简原子个数比只能确定各元素原子数的比例。已知一个分子中的原子总数时，用总数除以最简比各项之和，得到各项要乘的倍数。",
+    "topic": "chemistry.test-whether-a-reduced-count-ratio-alone-identifies-a-particle",
+    "source": "moe-chemistry-2025",
+    "index": 14,
+    "edition": 0,
+    "pair": [
+      "chemistry.test-whether-a-reduced-count-ratio-alone-identifies-a-particle.pep9u-r224-p98-basic",
+      "chemistry.test-whether-a-reduced-count-ratio-alone-identifies-a-particle.pep9u-r224-p98-transfer"
+    ],
+    "guidance": "先判断只有比例时能否确定分子式，再用给定的原子总数还原各元素的原子数。",
+    "related": "微粒与物质构成",
+    "why": "从分子模型数出各类原子，约分后要辨认哪些关于单个分子的信息丢失了。"
+  },
+  {
+    "title": "吸湿与潮解",
+    "rule": "固体吸收空气中的水分后，如果逐渐溶解在吸收的水里而形成溶液，就发生了潮解。仅有吸水增重还不能确认潮解。",
+    "topic": "chemistry.separate-moisture-uptake-and-deliquescence",
+    "source": "moe-chemistry-2025",
+    "index": 9,
+    "edition": 0,
+    "pair": [
+      "chemistry.separate-moisture-uptake-and-deliquescence.pep-nine-lower-r328-p71-basic",
+      "chemistry.separate-moisture-uptake-and-deliquescence.pep-nine-lower-r328-p71-transfer"
+    ],
+    "guidance": "分开寻找吸收水分和形成自身水溶液的记录。",
+    "related": "溶液与分散体系",
+    "why": "辨认潮解时要确认固体已经成为溶质，表面只是沾水还不够。"
+  },
+  {
+    "title": "稀释对酸碱性的影响",
+    "rule": "常温下，常见稀酸或稀碱只用纯水继续稀释时，酸的 pH 升高，碱的 pH 降低，都趋近于 7，不会因此越过中性变成相反的酸碱性。",
+    "topic": "chemistry.alkaline-dilution-curve",
+    "source": "moe-chemistry-2025",
+    "index": 31,
+    "edition": 0,
+    "pair": [
+      "chemistry.alkaline-dilution-curve.ky-nine-lower-r324-p73-basic",
+      "chemistry.alkaline-dilution-curve.ky-nine-lower-r324-p73-transfer"
+    ],
+    "guidance": "读稀释曲线时，先看起点的酸碱性，再核对变化方向和极限。",
+    "related": "酸碱指示剂的变色",
+    "why": "稀释后指示剂可能变色，要结合变色范围和 pH 判断，不能仅凭褪色就说溶液变酸。"
+  },
+  {
+    "title": "石灰石、生石灰与熟石灰",
+    "rule": "石灰石的主要成分是碳酸钙 CaCO₃，生石灰的主要成分是氧化钙 CaO，熟石灰的主要成分是氢氧化钙 Ca(OH)₂。三者分别对应盐、氧化物和碱。",
+    "topic": "chemistry.lime-names",
+    "source": "moe-chemistry-2025",
+    "index": 8,
+    "edition": 0,
+    "pair": [
+      "chemistry.lime-names.ky-nine-lower-r324-p80-basic",
+      "chemistry.lime-names.ky-nine-lower-r324-p80-transfer"
+    ],
+    "guidance": "从主要成分的化学式反查材料名称，再按组成核对分类。",
+    "related": "酸碱盐的组成",
+    "why": "同样含钙，碳酸钙含碳酸根，氢氧化钙含氢氧根，两者所属类别不同。"
+  },
+  {
+    "title": "碳酸钠与碳酸氢钠",
+    "rule": "纯碱又叫苏打，是 Na₂CO₃。小苏打是 NaHCO₃。两者都是盐，按一个化学式单位比较，后者少一个钠原子、多一个氢原子。",
+    "topic": "chemistry.soda-formula-difference",
+    "source": "moe-chemistry-2025",
+    "index": 8,
+    "edition": 0,
+    "pair": [
+      "chemistry.soda-formula-difference.ky-nine-lower-r324-p95-basic",
+      "chemistry.soda-formula-difference.ky-nine-lower-r324-p95-transfer"
+    ],
+    "guidance": "先辨认俗名，再核对每种元素的下标，避免把名称中的“碱”当作物质类别。",
+    "related": "元素与物质",
+    "why": "按元素种类核对两种钠盐，碳酸氢钠含氢，碳酸钠不含氢。"
+  },
+  {
+    "title": "有机物与含碳无机物",
+    "rule": "有机物含有碳元素，但并非所有含碳化合物都归为有机物。葡萄糖是有机物，一氧化碳、二氧化碳和碳酸盐等通常归为无机物。",
+    "topic": "chemistry.classify-familiar-organic-and-inorganic-compounds-with-carbon-containing-exceptions",
+    "source": "moe-chemistry-2025",
+    "index": 4,
+    "edition": 1,
+    "pair": [
+      "chemistry.classify-familiar-organic-and-inorganic-compounds-with-carbon-containing-exceptions.q1",
+      "chemistry.classify-familiar-organic-and-inorganic-compounds-with-carbon-containing-exceptions.q3"
+    ],
+    "guidance": "按物质本身的成分分类，燃烧生成物的类别不能直接套到原物质上。",
+    "related": "化学反应中的元素守恒",
+    "why": "燃烧生成二氧化碳能帮助追踪碳元素的来源，但不能直接确定原物质属于哪一类化合物。"
+  },
+  {
+    "title": "常量元素与微量元素",
+    "rule": "人体常量元素和微量元素按它们在人体中的含量区分。微量元素含量很少，也可能是必需元素，含量高低不能用来判断作用大小。",
+    "topic": "chemistry.interpret-essential-elements-and-trace-elements-by-function-form-and-amount",
+    "source": "moe-chemistry-2025",
+    "index": 23,
+    "edition": 1,
+    "pair": [
+      "chemistry.interpret-essential-elements-and-trace-elements-by-function-form-and-amount.q1",
+      "chemistry.interpret-essential-elements-and-trace-elements-by-function-form-and-amount.q3"
+    ],
+    "guidance": "先看分类依据，再判断能否由人体需要某种元素推断摄入越多越好。",
+    "related": "成分的质量分数",
+    "why": "比较人体中的元素含量要用同一整体作分母，食品中某元素的质量分数不能代替它在人体中的比例。"
+  },
+  {
+    "title": "供能营养物质",
+    "rule": "糖类、油脂和蛋白质是人体三类主要供能营养物质。维生素也是有机物，却不属于这三类。",
+    "topic": "chemistry.separate-nutrient-category-and-energy",
+    "source": "moe-chemistry-2025",
+    "index": 23,
+    "edition": 0,
+    "pair": [
+      "chemistry.separate-nutrient-category-and-energy.pep-nine-lower-r328-p101-basic",
+      "chemistry.separate-nutrient-category-and-energy.pep-nine-lower-r328-p101-transfer"
+    ],
+    "guidance": "把按组成分类和按供能作用分类分别列出，再检查有无反例。"
+  },
+  {
+    "title": "热塑性与热固性塑料",
+    "rule": "热塑性塑料能在适当条件下反复受热软化、冷却变硬。热固性塑料固化后，再加热不能像原来那样软化成形。",
+    "topic": "chemistry.choose-a-plastic-category-using-only-a-second-cycle-observation-record",
+    "source": "moe-chemistry-2025",
+    "index": 61,
+    "edition": 0,
+    "pair": [
+      "chemistry.choose-a-plastic-category-using-only-a-second-cycle-observation-record.r241-p115-basic",
+      "chemistry.choose-a-plastic-category-using-only-a-second-cycle-observation-record.r241-p115-transfer"
+    ],
+    "guidance": "用第二次受热时的形态记录判断能否反复成形，只看首次成形证据不足。",
+    "related": "聚合物与材料性质",
+    "why": "高分子链之间交联成网后难以相互滑动，可用来解释热固性塑料固化后的表现。"
+  },
+  {
+    "title": "蒸发与降温析晶量",
+    "rule": "按末温的溶解度 S 计算，剩余 m 克水最多溶解 mS/100 克溶质。若只损失水且析出无水晶体，平衡时原溶质超过该上限的部分就是析晶量。",
+    "topic": "chemistry.trace-constant-temperature-evaporation-before-and-after-saturation",
+    "source": "moe-chemistry-2025",
+    "index": 50,
+    "edition": 0,
+    "pair": [
+      "chemistry.trace-constant-temperature-evaporation-before-and-after-saturation.pep9l-classification-life-p52-basic",
+      "chemistry.trace-constant-temperature-evaporation-before-and-after-saturation.pep9l-classification-life-p52-transfer"
+    ],
+    "guidance": "蒸发时先扣除失去的水，降温时改用新温度的溶解度，两种情况都要先判断是否达到饱和。",
+    "related": "溶解与结晶",
+    "why": "选定结晶方法后，用实际水量和末温下的溶解度判断有多少溶质仍留在母液中。"
+  },
+  {
+    "title": "胶体与丁达尔效应",
+    "rule": "光束通过胶体时，分散质粒子散射光，从侧面可看到较明亮的光路。相同条件下，真溶液通常没有这样明显的光路。",
+    "topic": "chemistry.interpret-a-visible-scattered-beam-with-an-optical-blank-and-clean-surfaces",
+    "source": "moe-senior-chemistry-2025",
+    "index": 11,
+    "edition": 1,
+    "pair": [
+      "chemistry.interpret-a-visible-scattered-beam-with-an-optical-blank-and-clean-surfaces.q1",
+      "chemistry.interpret-a-visible-scattered-beam-with-an-optical-blank-and-clean-surfaces.q3"
+    ],
+    "guidance": "先与空白比较，再检查光源、容器和背景照明是否相同。",
+    "related": "溶液与分散体系",
+    "why": "分散粒子大小会影响光的散射，可借此比较胶体与真溶液。"
+  },
+  {
+    "title": "影响化学反应速率的因素",
+    "rule": "其他条件相同时，提高温度、增大反应物浓度或增大固体反应物的接触面积，通常能加快反应。比较时要用相同的反应进度指标。",
+    "topic": "chemistry.separate-concentration-temperature-and-surface-area-effects-in-rate-data",
+    "source": "moe-senior-chemistry-2025",
+    "index": 39,
+    "edition": 3,
+    "pair": [
+      "chemistry.separate-concentration-temperature-and-surface-area-effects-in-rate-data.q1",
+      "chemistry.separate-concentration-temperature-and-surface-area-effects-in-rate-data.q3"
+    ],
+    "guidance": "先排查同时改变的因素，再判断测量方法和计时标准是否一致。",
+    "related": "化学反应速率",
+    "why": "比较同一反应达到同一进度的时间，可以检查改变一个条件后速率是否提高。"
+  },
+  {
+    "title": "离子的大量共存",
+    "rule": "同一溶液中的离子若能大量反应生成沉淀、气体或弱电解质，或能发生显著的氧化还原反应，就不能大量共存。",
+    "topic": "chemistry.evaluate-ion-coexistence-with-an-explicit-solution-condition-and-one-counterexample",
+    "source": "moe-senior-chemistry-2025",
+    "index": 23,
+    "edition": 2,
+    "pair": [
+      "chemistry.evaluate-ion-coexistence-with-an-explicit-solution-condition-and-one-counterexample.q1",
+      "chemistry.evaluate-ion-coexistence-with-an-explicit-solution-condition-and-one-counterexample.q3"
+    ],
+    "guidance": "把溶液酸碱性隐含的 H⁺ 或 OH⁻ 也列入候选，再逐对检查。",
+    "related": "复分解反应",
+    "why": "复分解反应会消耗某些离子，写出相互反应的离子后就能排除不可能大量共存的组合。"
+  },
+  {
+    "title": "焰色试验",
+    "rule": "某些金属元素会呈现特征焰色，钠呈黄色，钾呈紫色。强烈的钠黄光可能掩盖钾的焰色，未观察到紫色不能直接排除钾。",
+    "topic": "chemistry.attribute-a-flame-test-signal-using-blank-controls-and-mixture-limits",
+    "source": "moe-senior-chemistry-2025",
+    "index": 19,
+    "edition": 2,
+    "pair": [
+      "chemistry.attribute-a-flame-test-signal-using-blank-controls-and-mixture-limits.q1",
+      "chemistry.attribute-a-flame-test-signal-using-blank-controls-and-mixture-limits.q3"
+    ],
+    "guidance": "先对比已知样和空白，再考虑较弱的颜色是否被遮盖。",
+    "related": "公平比较",
+    "why": "把光照和观察条件固定，用已知样检验能否分辨目标焰色，减少背景干扰。"
+  },
+  {
+    "title": "氧化钠与过氧化钠",
+    "rule": "Na₂O 中氧为－2价，Na₂O₂ 中氧为－1价。两者与水反应都能生成氢氧化钠，过氧化钠还会产生氧气。",
+    "topic": "chemistry.distinguish-sodium-oxide-and-peroxide-by-oxygen-state-and-recorded-products",
+    "source": "moe-senior-chemistry-2025",
+    "index": 24,
+    "edition": 2,
+    "pair": [
+      "chemistry.distinguish-sodium-oxide-and-peroxide-by-oxygen-state-and-recorded-products.q1",
+      "chemistry.distinguish-sodium-oxide-and-peroxide-by-oxygen-state-and-recorded-products.q3"
+    ],
+    "guidance": "先用电中性核对氧的价态，再看哪项产物记录能区分两者。",
+    "related": "氧气的检验",
+    "why": "在产物中辨认氧气可以帮助区分两种含氧化合物，只有气泡记录还不够。"
+  },
+  {
+    "title": "氯水的酸性与漂白性",
+    "rule": "氯气与水反应生成盐酸和次氯酸，氯由 0 价分别变为－1 价和＋1 价。次氯酸有氧化性，可使某些有色物质褪色。",
+    "topic": "chemistry.explain-chlorine-water-speciation-and-bleaching-with-controlled-records",
+    "source": "moe-senior-chemistry-2025",
+    "index": 25,
+    "edition": 2,
+    "pair": [
+      "chemistry.explain-chlorine-water-speciation-and-bleaching-with-controlled-records.q1",
+      "chemistry.explain-chlorine-water-speciation-and-bleaching-with-controlled-records.q3"
+    ],
+    "guidance": "在纸面记录中，把酸碱指示剂显色和随后被氧化褪色分开解释。",
+    "related": "酸碱指示剂的变色",
+    "why": "指示剂的颜色若同时受酸碱性和氧化作用影响，最终颜色便不能单独用于推断 pH。"
+  },
+  {
+    "title": "铁的氧化物与平均价态",
+    "rule": "在 FeO 和 Fe₂O₃ 中，铁分别为＋2 价和＋3 价。Fe₃O₄ 中铁的平均价态为＋8/3，按中学模型每个化学式单位含一个二价铁和两个三价铁。",
+    "topic": "chemistry.distinguish-common-iron-oxides-by-formula-average-charge-and-phase-evidence",
+    "source": "moe-senior-chemistry-2025",
+    "index": 24,
+    "edition": 3,
+    "pair": [
+      "chemistry.distinguish-common-iron-oxides-by-formula-average-charge-and-phase-evidence.q1",
+      "chemistry.distinguish-common-iron-oxides-by-formula-average-charge-and-phase-evidence.q3"
+    ],
+    "guidance": "先用氧的价态求铁的总价，再区分平均值和具体离子的电荷。",
+    "related": "亚铁离子与铁离子的转化",
+    "why": "分别核对 Fe²⁺ 与 Fe³⁺ 的电荷，就能检查混合价态模型能否解释整体电中性。"
+  },
+  {
+    "title": "两性氧化物",
+    "rule": "两性氧化物既能与酸反应，又能与强碱反应，表现出酸性氧化物和碱性氧化物的性质。氧化铝是常见例子。",
+    "topic": "chemistry.alumina-two-criteria",
+    "source": "moe-senior-chemistry-2025",
+    "index": 21,
+    "edition": 0,
+    "pair": [
+      "chemistry.alumina-two-criteria.pep-required-one-r342-p82-basic",
+      "chemistry.alumina-two-criteria.pep-required-one-r342-p82-transfer"
+    ],
+    "guidance": "先按组成判断是否为氧化物，再核对两类反应，避免把铝单质也算进来。",
+    "related": "铝的氧化膜与耐蚀性",
+    "why": "铝表面的保护膜主要含氧化铝，膜能否保持完整与周围介质的酸碱性有关。"
+  },
+  {
+    "title": "硫酸根离子的检验",
+    "rule": "Ba²⁺ 与 SO₄²⁻ 能形成难溶于稀盐酸的白色硫酸钡沉淀。判定硫酸根的来源，还需排除其他沉淀和试剂带来的硫酸根。",
+    "topic": "chemistry.read-sulfate-precipitation-records-with-a-specific-control-for-similar-solids",
+    "source": "moe-senior-chemistry-2025",
+    "index": 19,
+    "edition": 2,
+    "pair": [
+      "chemistry.read-sulfate-precipitation-records-with-a-specific-control-for-similar-solids.q1",
+      "chemistry.read-sulfate-precipitation-records-with-a-specific-control-for-similar-solids.q3"
+    ],
+    "guidance": "沿着已确认的固相追踪离子，再用空白检验是否有外来干扰。",
+    "related": "氯离子的检验",
+    "why": "硫酸钡和氯化银都呈白色，鉴别时还要核对参与反应的离子和干扰来源。"
+  },
+  {
+    "title": "含硫物质的价态与类别",
+    "rule": "分析含硫物质时，分别看硫的化合价和物质类别。例如 SO₂ 和亚硫酸盐中的硫同为＋4 价，前者是氧化物，后者是盐。",
+    "topic": "chemistry.trace-sulfur-across-an-oxidation-state-map-and-distinguish-the-species-at-each-step",
+    "source": "moe-senior-chemistry-2025",
+    "index": 25,
+    "edition": 1,
+    "pair": [
+      "chemistry.trace-sulfur-across-an-oxidation-state-map-and-distinguish-the-species-at-each-step.q1",
+      "chemistry.trace-sulfur-across-an-oxidation-state-map-and-distinguish-the-species-at-each-step.q3"
+    ],
+    "guidance": "先由整个微粒的电荷求硫的价态，再检查同价态的物质是否具有相同组成。",
+    "related": "离子的电荷",
+    "why": "计算亚硫酸根中硫的化合价，要让各原子的化合价之和等于该离子的电荷数。"
+  },
+  {
+    "title": "氮的固定",
+    "rule": "游离态氮转化为化合态氮称为氮的固定。判断时要追踪氮是否由 N₂ 进入含氮化合物，已有硝酸盐的位置改变不属于固氮。",
+    "topic": "chemistry.distinguish-molecular-nitrogen-fixation-from-transport-or-concentration-changes",
+    "source": "moe-senior-chemistry-2025",
+    "index": 25,
+    "edition": 1,
+    "pair": [
+      "chemistry.distinguish-molecular-nitrogen-fixation-from-transport-or-concentration-changes.q1",
+      "chemistry.distinguish-molecular-nitrogen-fixation-from-transport-or-concentration-changes.q3"
+    ],
+    "guidance": "沿含氮物质的去向区分化学转化和物质迁移。",
+    "related": "化学反应中的元素守恒",
+    "why": "固氮前后氮原子没有消失，变化的是它们所在的物质和结合形式。"
+  },
+  {
+    "title": "氨与铵根离子",
+    "rule": "氨分子 NH₃ 接受一个 H⁺ 形成 NH₄⁺。同一份水样中，氨和铵根的比例可以改变，氮元素总量仍可保持不变。",
+    "topic": "chemistry.distinguish-ammonia-and-ammonium-in-aqueous-particle-models",
+    "source": "moe-senior-chemistry-2025",
+    "index": 25,
+    "edition": 2,
+    "pair": [
+      "chemistry.distinguish-ammonia-and-ammonium-in-aqueous-particle-models.q1",
+      "chemistry.distinguish-ammonia-and-ammonium-in-aqueous-particle-models.q3"
+    ],
+    "guidance": "把一个粒子的电荷与整份样品中的氮原子总数分开核对。",
+    "related": "离子的电荷",
+    "why": "NH₃ 不带电，接受带一个单位正电荷的 H⁺ 后形成带一个单位正电荷的铵根离子。"
+  },
+  {
+    "title": "硝酸的酸性与氧化性",
+    "rule": "硝酸溶液呈酸性。若硝酸中＋5价的氮变成较低价态的氮，说明这部分硝酸在反应中被还原，表现出氧化性。",
+    "topic": "chemistry.separate-the-oxidizing-role-of-a-nitrate-system-from-an-acidity-only-explanation",
+    "source": "moe-senior-chemistry-2025",
+    "index": 25,
+    "edition": 2,
+    "pair": [
+      "chemistry.separate-the-oxidizing-role-of-a-nitrate-system-from-an-acidity-only-explanation.q1",
+      "chemistry.separate-the-oxidizing-role-of-a-nitrate-system-from-an-acidity-only-explanation.q3"
+    ],
+    "guidance": "先读反应前后氮的价态，不能用酸碱性读数代替价态证据。"
+  },
+  {
+    "title": "硅与二氧化硅",
+    "rule": "硅是单质，可用作半导体材料。二氧化硅是氧化物，高纯二氧化硅是常见光纤材料。含硅这一点不能确定材料的具体性质。",
+    "topic": "chemistry.match-silicon-and-silica-to-different-properties-and-material-functions",
+    "source": "moe-senior-chemistry-2025",
+    "index": 68,
+    "edition": 1,
+    "pair": [
+      "chemistry.match-silicon-and-silica-to-different-properties-and-material-functions.q1",
+      "chemistry.match-silicon-and-silica-to-different-properties-and-material-functions.q3"
+    ],
+    "guidance": "先核对化学组成，再看给出的性能能否满足用途要求。",
+    "related": "常见材料的分类",
+    "why": "同属含硅材料，芯片和光纤对导电性、透光性等性能的要求不同。"
+  },
+  {
+    "title": "石油的分馏与裂化",
+    "rule": "分馏利用沸点差异分离原有组分，各馏分通常仍是混合物。裂化会把较大的烃分子转化为较小的分子，生成新物质。",
+    "topic": "chemistry.differentiate-crude-oil-fractionation-from-cracking-by-comparing-molecular-inventories",
+    "source": "moe-senior-chemistry-2025",
+    "index": 64,
+    "edition": 2,
+    "pair": [
+      "chemistry.differentiate-crude-oil-fractionation-from-cracking-by-comparing-molecular-inventories.q1",
+      "chemistry.differentiate-crude-oil-fractionation-from-cracking-by-comparing-molecular-inventories.q3"
+    ],
+    "guidance": "对照原料与产品所含的分子，再区分馏分的沸程和纯物质的沸点。",
+    "related": "物质分离的依据",
+    "why": "蒸馏与分馏都利用挥发性的差异，分离得到的组分是否纯净仍须检查。"
+  },
+  {
+    "title": "有机物的取代反应",
+    "rule": "有机物分子里的某个原子或原子团被其他原子或原子团替代，属于取代反应。原来离开的部分仍要在产物中找到去向。",
+    "topic": "chemistry.identify-substitution-by-mapping-a-replaced-atom-group-without-changing-the-carbon-skeleton",
+    "source": "moe-senior-chemistry-2025",
+    "index": 52,
+    "edition": 4,
+    "pair": [
+      "chemistry.identify-substitution-by-mapping-a-replaced-atom-group-without-changing-the-carbon-skeleton.q1",
+      "chemistry.identify-substitution-by-mapping-a-replaced-atom-group-without-changing-the-carbon-skeleton.q3"
+    ],
+    "guidance": "沿同一个碳原子比较连接的变化，再检查其他产物有没有漏画。",
+    "related": "化学反应中的元素守恒",
+    "why": "用元素守恒核对反应式，可以发现只画出取代产物而漏掉其他产物的问题。"
+  },
+  {
+    "title": "碳碳双键的加成",
+    "rule": "简单烯烃发生加成时，碳碳双键变成单键，原来双键两端的碳各与一个新原子或原子团相连。",
+    "topic": "chemistry.track-the-alkene-double-bond-through-a-two-site-addition-model",
+    "source": "moe-senior-chemistry-2025",
+    "index": 52,
+    "edition": 2,
+    "pair": [
+      "chemistry.track-the-alkene-double-bond-through-a-two-site-addition-model.q1",
+      "chemistry.track-the-alkene-double-bond-through-a-two-site-addition-model.q3"
+    ],
+    "guidance": "先核对双键两端新增的连接，单凭颜色变浅不能唯一判定加成。",
+    "related": "碳碳三键的分步加成",
+    "why": "双键和三键每完成一步简单加成，两个碳之间的键级都降低一，两端各新增一条单键。"
+  },
+  {
+    "title": "乙醇与乙酸的鉴别",
+    "rule": "乙醇含醇羟基，乙酸含羧基。常见水溶液中，乙酸显酸性，能与碳酸盐反应产生二氧化碳，乙醇通常没有这种表现。",
+    "topic": "chemistry.interpret-matched-ethanol-and-acetic-acid-lab-records-with-independent-identity-and-acidity-evidence",
+    "source": "moe-senior-chemistry-2025",
+    "index": 56,
+    "edition": 1,
+    "pair": [
+      "chemistry.interpret-matched-ethanol-and-acetic-acid-lab-records-with-independent-identity-and-acidity-evidence.q2",
+      "chemistry.interpret-matched-ethanol-and-acetic-acid-lab-records-with-independent-identity-and-acidity-evidence.q3"
+    ],
+    "guidance": "先把候选限定为乙醇和乙酸，再排查空白中已经存在的气泡。",
+    "related": "二氧化碳的检验与去向",
+    "why": "用二氧化碳的特征检验补充冒泡记录，才能更有把握地解释乙酸与碳酸盐的反应。"
+  },
+  {
+    "title": "酯化反应与酯基",
+    "rule": "乙酸与乙醇的酯化反应生成乙酸乙酯和水。产物中的酯基为 —C(＝O)—O—，反应可逆，产物与剩余原料可以共存。",
+    "topic": "chemistry.trace-ester-formation-by-accounting-for-the-carboxyl-carbon-and-water-atoms",
+    "source": "moe-senior-chemistry-2025",
+    "index": 52,
+    "edition": 3,
+    "pair": [
+      "chemistry.trace-ester-formation-by-accounting-for-the-carboxyl-carbon-and-water-atoms.q1",
+      "chemistry.trace-ester-formation-by-accounting-for-the-carboxyl-carbon-and-water-atoms.q3"
+    ],
+    "guidance": "从乙酸乙酯中找到酯基，再比较反应前后的成分，避免把原料剩余误作未反应。",
+    "related": "有机物的结构与异构",
+    "why": "识别酯基要看羰基碳与另一个氧原子的连接，不能只数氧原子个数。"
+  },
+  {
+    "title": "单糖、二糖和多糖",
+    "rule": "单糖不能再水解成更简单的糖。每个麦芽糖分子完全水解得两个葡萄糖分子，每个蔗糖分子得一个葡萄糖和一个果糖分子。淀粉由许多葡萄糖单元连接而成。",
+    "topic": "chemistry.compare-glucose-disaccharide-and-starch-hydrolysis-by-tracking-sugar-units",
+    "source": "moe-senior-chemistry-2025",
+    "index": 53,
+    "edition": 2,
+    "pair": [
+      "chemistry.compare-glucose-disaccharide-and-starch-hydrolysis-by-tracking-sugar-units.q1",
+      "chemistry.compare-glucose-disaccharide-and-starch-hydrolysis-by-tracking-sugar-units.q3"
+    ],
+    "guidance": "先按糖单元数分类，再分别算出各类二糖水解生成的葡萄糖分子数。",
+    "related": "糖类水解与还原性",
+    "why": "不同二糖水解后都可能产生还原糖，具体产物的种类和数量要从结构单元判断。"
+  },
+  {
+    "title": "油脂的结构与水解",
+    "rule": "常见油脂是甘油与高级脂肪酸形成的三酯。每个分子完全水解可得到一个甘油分子和三个脂肪酸分子或相应的盐，脂肪酸种类可以不同。",
+    "topic": "chemistry.read-oil-and-fat-structure-as-triesters-and-track-their-hydrolysis-products",
+    "source": "moe-senior-chemistry-2025",
+    "index": 53,
+    "edition": 5,
+    "pair": [
+      "chemistry.read-oil-and-fat-structure-as-triesters-and-track-their-hydrolysis-products.q1",
+      "chemistry.read-oil-and-fat-structure-as-triesters-and-track-their-hydrolysis-products.q3"
+    ],
+    "guidance": "沿一个甘油骨架数酯键，再按油脂分子个数换算脂肪酸片段总数。",
+    "related": "有机物的碳架表示",
+    "why": "读油脂结构简式时，先找到甘油的三个碳，再逐一定位与脂肪酸片段相接的氧。"
+  },
+  {
+    "title": "蛋白质变性与水解",
+    "rule": "蛋白质变性主要改变空间结构，肽链可以保持完整。水解会使肽键断裂，产生较短的肽或氨基酸。",
+    "topic": "chemistry.separate-protein-denaturation-from-peptide-hydrolysis-with-sequence-and-product-evidence",
+    "source": "moe-senior-chemistry-2025",
+    "index": 53,
+    "edition": 2,
+    "pair": [
+      "chemistry.separate-protein-denaturation-from-peptide-hydrolysis-with-sequence-and-product-evidence.q1",
+      "chemistry.separate-protein-denaturation-from-peptide-hydrolysis-with-sequence-and-product-evidence.q3"
+    ],
+    "guidance": "将功能变化与主链断裂的证据分开，单看絮状物不能确定发生了水解。",
+    "related": "聚合物与材料性质",
+    "why": "高分子链的空间排列变化就可能改变性质，要判断主链是否断裂还需检查片段。"
+  },
+  {
+    "title": "体系与环境的热量传递",
+    "rule": "先划定研究的体系。热量从环境传入体系记为正，从体系传向环境记为负。体系内各部分之间的传热不计入跨越体系边界的净热量。",
+    "topic": "chemistry.interpret-chemical-system-energy-by-fixing-the-boundary-and-identifying-heat-and-work",
+    "source": "moe-senior-chemistry-2025",
+    "index": 74,
+    "edition": 2,
+    "pair": [
+      "chemistry.interpret-chemical-system-energy-by-fixing-the-boundary-and-identifying-heat-and-work.q1",
+      "chemistry.interpret-chemical-system-energy-by-fixing-the-boundary-and-identifying-heat-and-work.q3"
+    ],
+    "guidance": "改变研究范围后，重新判断杯壁和液体是否在同一边界内。",
+    "related": "反应热与焓变",
+    "why": "判断反应吸热还是放热，先确认温度记录反映的是反应体系还是周围环境。"
+  },
+  {
+    "title": "由键能估算反应焓变",
+    "rule": "气态分子反应的焓变可用反应物断键吸收的总能量减去产物成键释放的总能量来估算。每种键能都要乘以相应的键数。",
+    "topic": "chemistry.infer-one-missing-positive-bond-energy-from-a-signed-enthalpy-model",
+    "source": "moe-senior-chemistry-2025",
+    "index": 74,
+    "edition": 0,
+    "pair": [
+      "chemistry.infer-one-missing-positive-bond-energy-from-a-signed-enthalpy-model.pep1-r208-p21-basic",
+      "chemistry.infer-one-missing-positive-bond-energy-from-a-signed-enthalpy-model.pep1-r208-p21-transfer"
+    ],
+    "guidance": "列式时把释放能量的大小作为减项，再按相同键的数量反求单个未知量。",
+    "related": "反应热与焓变",
+    "why": "从断键、成键两部分分别核算能量，两者之差的正负对应反应吸热或放热。"
+  },
+  {
+    "title": "自由能与反应方向",
+    "rule": "恒温恒压且只做体积功时，ΔG＝ΔH－TΔS。ΔG 小于零时正向反应有自发趋势，等于零时达到平衡，大于零时逆向有自发趋势。",
+    "topic": "chemistry.apply-the-enthalpy-entropy-temperature-criterion-to-separate-driving-force-from-rate",
+    "source": "moe-senior-chemistry-2025",
+    "index": 85,
+    "edition": 1,
+    "pair": [
+      "chemistry.apply-the-enthalpy-entropy-temperature-criterion-to-separate-driving-force-from-rate.q1",
+      "chemistry.apply-the-enthalpy-entropy-temperature-criterion-to-separate-driving-force-from-rate.q3"
+    ],
+    "guidance": "温度用开尔文，先把焓变和温度乘熵变的单位统一，自发趋势不能决定反应快慢。",
+    "related": "物态变化与熵变",
+    "why": "熵变对反应方向的影响随温度变化，需要比较 TΔS 与 ΔH。"
+  },
+  {
+    "title": "有效碰撞",
+    "rule": "发生反应的碰撞要有足够的能量和合适的取向。有效碰撞次数等于碰撞总次数乘有效碰撞所占比例。",
+    "topic": "chemistry.collision-share",
+    "source": "moe-senior-chemistry-2025",
+    "index": 86,
+    "edition": 0,
+    "pair": [
+      "chemistry.collision-share.sujiao-principles-r314-p45-basic",
+      "chemistry.collision-share.sujiao-principles-r314-p45-transfer"
+    ],
+    "guidance": "在相同时间和体积内比较有效碰撞次数，碰撞总次数多的一组未必反应更快。",
+    "related": "催化剂的判据",
+    "why": "催化剂提供活化能较低的反应途径，使更多碰撞有机会引起反应。"
+  },
+  {
+    "title": "活化能与反应路径",
+    "rule": "分步反应的能量图中，每一步正向活化能取该步峰顶与该步起点的能量之差。催化剂改变反应路径，同一始末状态之间的焓变不变。",
+    "topic": "chemistry.locate-local-activation-barriers-and-intermediates-along-competing-reaction-pathways",
+    "source": "moe-senior-chemistry-2025",
+    "index": 86,
+    "edition": 2,
+    "pair": [
+      "chemistry.locate-local-activation-barriers-and-intermediates-along-competing-reaction-pathways.q1",
+      "chemistry.locate-local-activation-barriers-and-intermediates-along-competing-reaction-pathways.q3"
+    ],
+    "guidance": "后一步要从它前面的谷底量起，比较整体焓变只看始末两端。",
+    "related": "催化剂的判据",
+    "why": "催化剂可以改变反应所需跨越的能垒，帮助解释反应加快而总焓变保持不变。"
+  },
+  {
+    "title": "瞬时速率与平均速率",
+    "rule": "浓度随时间变化的曲线上，某时刻切线斜率的绝对值表示该物质当时的变化速率。两时刻之间割线斜率的绝对值表示相应时段的平均速率。",
+    "topic": "chemistry.read-instantaneous-reaction-rate-from-a-concentration-tangent-and-separate-it-from-a-secant",
+    "source": "moe-senior-chemistry-2025",
+    "index": 86,
+    "edition": 3,
+    "pair": [
+      "chemistry.read-instantaneous-reaction-rate-from-a-concentration-tangent-and-separate-it-from-a-secant.q1",
+      "chemistry.read-instantaneous-reaction-rate-from-a-concentration-tangent-and-separate-it-from-a-secant.q3"
+    ],
+    "guidance": "求瞬时速率时在切线上选两点，别把曲线上的两个端点当成切线上的点。",
+    "related": "读数与刻度",
+    "why": "由图求斜率要分别读出两点的时间差和浓度差，并留意两轴的刻度与单位。"
+  },
+  {
+    "title": "浓度商与平衡移动方向",
+    "rule": "气相反应中，用生成物的浓度幂之积除以反应物的浓度幂之积得到 Q，各指数取对应的计量数。对同一温度和反应方程式，Q＜K 时净反应正向进行，Q＞K 时逆向进行，Q＝K 时达到平衡。",
+    "topic": "chemistry.predict-net-reaction-direction-by-comparing-an-instantaneous-quotient-with-the-matching-k",
+    "source": "moe-senior-chemistry-2025",
+    "index": 85,
+    "edition": 1,
+    "pair": [
+      "chemistry.predict-net-reaction-direction-by-comparing-an-instantaneous-quotient-with-the-matching-k.q1",
+      "chemistry.predict-net-reaction-direction-by-comparing-an-instantaneous-quotient-with-the-matching-k.q3"
+    ],
+    "guidance": "方程式反向书写时，K 和 Q 都要取倒数，再按新方向比较。",
+    "related": "化学平衡",
+    "why": "平衡时浓度商等于平衡常数，改变组成后比较两个数就能预测净反应方向。"
+  },
+  {
+    "title": "平衡组成与转化率",
+    "rule": "以反应物被消耗的量除以它的起始量得到转化率。求平衡组成时，先按方程式系数之比写各物质的变化量，再由初始量推得平衡量。",
+    "topic": "chemistry.calculate-equilibrium-conversion-with-an-initial-change-equilibrium-material-balance",
+    "source": "moe-senior-chemistry-2025",
+    "index": 90,
+    "edition": 1,
+    "pair": [
+      "chemistry.calculate-equilibrium-conversion-with-an-initial-change-equilibrium-material-balance.q1",
+      "chemistry.calculate-equilibrium-conversion-with-an-initial-change-equilibrium-material-balance.q3"
+    ],
+    "guidance": "同一物质的起始量和剩余量要用相同单位，恒容时也可用浓度之差计算转化率。",
+    "related": "化学计量与限量",
+    "why": "实际达到平衡时，投料可能尚未完全反应。计算转化率要用已消耗的量。"
+  },
+  {
+    "title": "改变浓度后的平衡移动",
+    "rule": "恒温恒容下，加入一种反应物会使它的浓度立即升高。若平衡向消耗它的方向移动，其浓度随后回落，但未必回到原值。",
+    "topic": "chemistry.track-immediate-and-rebalanced-changes-after-an-isothermal-concentration-perturbation",
+    "source": "moe-senior-chemistry-2025",
+    "index": 91,
+    "edition": 1,
+    "pair": [
+      "chemistry.track-immediate-and-rebalanced-changes-after-an-isothermal-concentration-perturbation.q1",
+      "chemistry.track-immediate-and-rebalanced-changes-after-an-isothermal-concentration-perturbation.q3"
+    ],
+    "guidance": "依次标明最初平衡、刚加料和新平衡三个时刻，分别比较读数。",
+    "related": "化学平衡",
+    "why": "比较三个时刻的浓度，能分清外界直接造成的改变和平衡移动产生的改变。"
+  },
+  {
+    "title": "体积变化与气相平衡",
+    "rule": "恒温压缩理想气体混合物，各反应气体浓度瞬间按同一倍数增大。原处于平衡时，反应向气体计量数之和较小的一侧移动，两侧相等则不移动。",
+    "topic": "chemistry.compression-q-factor",
+    "source": "moe-senior-chemistry-2025",
+    "index": 91,
+    "edition": 0,
+    "pair": [
+      "chemistry.compression-q-factor.sujiao-principles-r314-p69-basic",
+      "chemistry.compression-q-factor.sujiao-principles-r314-p69-transfer"
+    ],
+    "guidance": "把共同倍数代入浓度商，分别核对分子和分母中各浓度的指数。",
+    "related": "物质的量与摩尔质量",
+    "why": "固定物质的量时体积减半，浓度加倍。方程式的气体系数决定这些倍数能否在浓度商中抵消。"
+  },
+  {
+    "title": "水的离子积与中性",
+    "rule": "稀水溶液中，给定温度下 [H⁺][OH⁻]≈Kw。中性时两种离子浓度相等，均为该温度下水的离子积的平方根，中性 pH 随温度而变。",
+    "topic": "chemistry.relate-water-ion-product-and-neutrality-to-the-temperature-specific-hydrogen-ion-level",
+    "source": "moe-senior-chemistry-2025",
+    "index": 95,
+    "edition": 1,
+    "pair": [
+      "chemistry.relate-water-ion-product-and-neutrality-to-the-temperature-specific-hydrogen-ion-level.q1",
+      "chemistry.relate-water-ion-product-and-neutrality-to-the-temperature-specific-hydrogen-ion-level.q3"
+    ],
+    "guidance": "用题给温度对应的水的离子积，不能把 25 ℃ 时的中性读数套用于所有温度。",
+    "related": "电离与水解",
+    "why": "盐的水解能使两种离子的浓度不相等，判断酸碱性仍要满足同温下水的离子积关系。"
+  },
+  {
+    "title": "pH 与氢离子浓度",
+    "rule": "在稀溶液的浓度近似下，用 mol/L 表示氢离子浓度，pH 等于该数值的负常用对数。pH 每升高 1，氢离子浓度降为原来的十分之一。",
+    "topic": "chemistry.pep-principles-ph-ratio",
+    "source": "moe-senior-chemistry-2025",
+    "index": 105,
+    "edition": 0,
+    "pair": [
+      "chemistry.pep-principles-ph-ratio.pep-principles-page-guide-p70-basic",
+      "chemistry.pep-principles-ph-ratio.pep-principles-page-guide-p70-transfer"
+    ],
+    "guidance": "先比较 pH 的大小，再把差值换算成 10 的幂，留意浓度变化的方向。",
+    "related": "物质的量浓度",
+    "why": "将氢离子浓度用十进对数表示，能在同一标度上比较相差多个数量级的溶液。"
+  },
+  {
+    "title": "溶液中的电荷守恒",
+    "rule": "电中性溶液中，各阳离子浓度乘其电荷数后的总和，等于各阴离子浓度乘其电荷数绝对值后的总和。",
+    "topic": "chemistry.write-distinct-charge-and-element-balances-for-ion-speciation-in-a-salt-solution",
+    "source": "moe-senior-chemistry-2025",
+    "index": 95,
+    "edition": 2,
+    "pair": [
+      "chemistry.write-distinct-charge-and-element-balances-for-ion-speciation-in-a-salt-solution.q1",
+      "chemistry.write-distinct-charge-and-element-balances-for-ion-speciation-in-a-salt-solution.q3"
+    ],
+    "guidance": "按正负离子分栏，多价离子要乘相应倍数，题中列出的氢离子和氢氧根离子也要计入。",
+    "related": "离子的电荷",
+    "why": "把单个离子的电荷数乘以浓度，就能按相同体积核对正负电荷总量。"
+  },
+  {
+    "title": "弱酸的电离常数",
+    "rule": "一元弱酸 HA 的电离平衡为 HA⇌H⁺＋A⁻。稀溶液中可用平衡浓度计算 Ka≈[H⁺][A⁻]/[HA]，同温下 Ka 越大，酸性越强。",
+    "topic": "chemistry.calculate-and-compare-weak-acid-ionization-constants-from-equilibrium-particle-concentrations",
+    "source": "moe-senior-chemistry-2025",
+    "index": 96,
+    "edition": 1,
+    "pair": [
+      "chemistry.calculate-and-compare-weak-acid-ionization-constants-from-equilibrium-particle-concentrations.q1",
+      "chemistry.calculate-and-compare-weak-acid-ionization-constants-from-equilibrium-particle-concentrations.q3"
+    ],
+    "guidance": "式中分母用平衡时未电离的 HA 浓度，不能直接用投料时的总浓度。",
+    "related": "电离与水解",
+    "why": "弱酸只有一部分分子电离，计算时既要保留未电离分子，也要计入生成的离子。"
+  },
+  {
+    "title": "多元弱酸的分步电离",
+    "rule": "多元弱酸逐步失去 H⁺。二元弱酸 H₂X 先形成 HX⁻，再由 HX⁻ 形成 X²⁻。每一步都有对应的电离常数。",
+    "topic": "chemistry.choose-the-correct-step-in-a-polyprotic-acid-ionization-scheme-with-charge-bookkeeping",
+    "source": "moe-senior-chemistry-2025",
+    "index": 96,
+    "edition": 2,
+    "pair": [
+      "chemistry.choose-the-correct-step-in-a-polyprotic-acid-ionization-scheme-with-charge-bookkeeping.q1",
+      "chemistry.choose-the-correct-step-in-a-polyprotic-acid-ionization-scheme-with-charge-bookkeeping.q3"
+    ],
+    "guidance": "写下一步时沿用上一步生成的酸式酸根，电离常数的分母也要随之改变。",
+    "related": "电离与水解",
+    "why": "分步写出酸的电离平衡，能区分每一步失去质子的微粒，也能判断酸式酸根还可能发生哪些变化。"
+  },
+  {
+    "title": "共轭酸碱的常数关系",
+    "rule": "同温下，共轭酸 HA 的 Ka 与共轭碱 A⁻ 的 Kb 之积等于水的离子积 Kw。酸越弱，其共轭碱越强。",
+    "topic": "chemistry.relate-conjugate-acid-ionization-and-base-hydrolysis-constants-at-one-temperature",
+    "source": "moe-senior-chemistry-2025",
+    "index": 97,
+    "edition": 2,
+    "pair": [
+      "chemistry.relate-conjugate-acid-ionization-and-base-hydrolysis-constants-at-one-temperature.q1",
+      "chemistry.relate-conjugate-acid-ionization-and-base-hydrolysis-constants-at-one-temperature.q3"
+    ],
+    "guidance": "把 HA 的电离式和 A⁻ 的水解式相加，先确认中间物种能够相消。"
+  },
+  {
+    "title": "沉淀的析出条件与分离",
+    "rule": "在稀溶液近似下，难溶盐 MX 刚达到饱和时，[M⁺][X⁻]＝Ksp。比较各盐的析出条件要计入溶液中对应离子的实际浓度。",
+    "topic": "chemistry.evaluate-selective-precipitation-and-solid-conversion-with-competing-ion-thresholds",
+    "source": "moe-senior-chemistry-2025",
+    "index": 98,
+    "edition": 1,
+    "pair": [
+      "chemistry.evaluate-selective-precipitation-and-solid-conversion-with-competing-ion-thresholds.q1",
+      "chemistry.evaluate-selective-precipitation-and-solid-conversion-with-competing-ion-thresholds.q3"
+    ],
+    "guidance": "先求一种盐的析出临界浓度，再查所得固体是否混有另一种盐。",
+    "related": "沉淀与溶解平衡",
+    "why": "比较离子积与溶度积可以预测沉淀趋势，已经析出的固体是否纯净则需另查成分。"
+  },
+  {
+    "title": "滴定指示剂与终点误差",
+    "rule": "选择酸碱指示剂时，变色范围应尽量落在化学计量点附近的 pH 突跃区内。若终点出现过早，用偏小的滴定液体积计算会低估待测物的量。",
+    "topic": "chemistry.choose-a-titration-indicator-from-the-steep-ph-interval",
+    "source": "moe-senior-chemistry-2025",
+    "index": 101,
+    "edition": 0,
+    "pair": [
+      "chemistry.choose-a-titration-indicator-from-the-steep-ph-interval.pep-sc1-p68-basic",
+      "chemistry.choose-a-titration-indicator-from-the-steep-ph-interval.pep-sc1-p68-transfer"
+    ],
+    "guidance": "把变色范围与滴定曲线的突跃区比较，再由终点体积判断误差方向。",
+    "related": "强酸与强碱的中和滴定",
+    "why": "计算浓度要求知道达到化学计量点所需的体积，指示剂给出的终点只是对该点的近似。"
+  },
+  {
+    "title": "一次电池与二次电池",
+    "rule": "一次电池按设计放电后通常不能充电再用。二次电池可在规定条件下利用外部电能使放电产物发生逆向转化，完成多次充放电循环。",
+    "topic": "chemistry.distinguish-primary-and-secondary-batteries-from-matched-charge-discharge-processes",
+    "source": "moe-senior-chemistry-2025",
+    "index": 83,
+    "edition": 1,
+    "pair": [
+      "chemistry.distinguish-primary-and-secondary-batteries-from-matched-charge-discharge-processes.q1",
+      "chemistry.distinguish-primary-and-secondary-batteries-from-matched-charge-discharge-processes.q3"
+    ],
+    "guidance": "先判断能否反复恢复放电能力，再分别标出充电和放电时的能量方向。",
+    "related": "原电池",
+    "why": "二次电池放电时按原电池分析，充电时由外电源推动逆向反应。"
+  },
+  {
+    "title": "燃料电池的能量输出",
+    "rule": "燃料电池将持续供给的燃料和氧化剂的化学能转化为电能。开路电压不能说明已向负载供电，还需接通负载时的电流和电压。",
+    "topic": "chemistry.audit-a-model-fuel-cell-experiment-with-input-supply-load-response-and-open-circuit-controls",
+    "source": "moe-senior-chemistry-2025",
+    "index": 79,
+    "edition": 2,
+    "pair": [
+      "chemistry.audit-a-model-fuel-cell-experiment-with-input-supply-load-response-and-open-circuit-controls.q1",
+      "chemistry.audit-a-model-fuel-cell-experiment-with-input-supply-load-response-and-open-circuit-controls.q3"
+    ],
+    "guidance": "比较供电表现要同时核对供料量、负载和记录时段。",
+    "related": "原电池",
+    "why": "开路时外电路没有持续电流，接入负载并形成完整通路后才能连续输出电能。"
+  },
+  {
+    "title": "金属的电解精炼",
+    "rule": "以铜为例，粗铜在阳极失电子形成铜离子，铜离子在阴极得电子沉积。核算铜的去向时，还要检查电解液与阳极残渣中的铜。",
+    "topic": "chemistry.track-metal-transfer-in-electrorefining-by-linking-anode-loss-cathode-gain-and-impurity-fates",
+    "source": "moe-senior-chemistry-2025",
+    "index": 76,
+    "edition": 3,
+    "pair": [
+      "chemistry.track-metal-transfer-in-electrorefining-by-linking-anode-loss-cathode-gain-and-impurity-fates.q1",
+      "chemistry.track-metal-transfer-in-electrorefining-by-linking-anode-loss-cathode-gain-and-impurity-fates.q3"
+    ],
+    "guidance": "按同一种元素逐项核对转入阴极、留在溶液和进入残渣的质量。",
+    "related": "电解原理",
+    "why": "用阳极氧化、阴极还原确定金属转移方向，再按各部分实际成分核对回收量。"
+  },
+  {
+    "title": "电化学腐蚀与牺牲阳极保护",
+    "rule": "两种金属导电连接并接触同一电解质时，较易氧化的金属可作阳极优先被腐蚀，使作阴极的另一金属受到保护。",
+    "topic": "chemistry.assess-coating-defects-with-galvanic-series-and-exposed-area-evidence",
+    "source": "moe-senior-chemistry-2025",
+    "index": 76,
+    "edition": 2,
+    "pair": [
+      "chemistry.assess-coating-defects-with-galvanic-series-and-exposed-area-evidence.q1",
+      "chemistry.assess-coating-defects-with-galvanic-series-and-exposed-area-evidence.q3"
+    ],
+    "guidance": "分析镀层破损后的情况，先确认电子和离子通路，再比较两种金属在该环境中的氧化倾向。",
+    "related": "铁的锈蚀",
+    "why": "表面隔离层破损后，铁是否仍受到保护还取决于镀层能否作为牺牲阳极。"
+  },
+  {
+    "title": "置换反应",
+    "rule": "一种单质和一种化合物反应，生成另一种单质和另一种化合物，属于置换反应。常用 A＋BC→AC＋B 表示这类组成变化。",
+    "topic": "chemistry.beijing9-lower-replace-pattern",
+    "source": "moe-chemistry-2025",
+    "index": 18,
+    "edition": 0,
+    "pair": [
+      "chemistry.beijing9-lower-replace-pattern.beijing9-lower-page-16-basic",
+      "chemistry.beijing9-lower-replace-pattern.beijing9-lower-page-16-transfer"
+    ],
+    "guidance": "先辨认各物质是单质还是化合物，再比较反应前后哪种元素被置换出来。",
+    "related": "金属活动性",
+    "why": "金属从盐溶液中置换出另一种金属是常见实例，还可用金属活动性判断这种置换是否发生。"
+  },
+  {
+    "title": "缓慢氧化与燃烧",
+    "rule": "有氧呼吸、铁的锈蚀等过程都涉及缓慢氧化。氧化可以缓慢释放能量，不一定像燃烧那样有明显的光和热。",
+    "topic": "chemistry.hujiao-nine-upper-folio-46",
+    "source": "moe-chemistry-2025",
+    "index": 17,
+    "edition": 0,
+    "pair": [
+      "chemistry.hujiao-nine-upper-folio-46.hujiao-nine-upper-page-46-basic",
+      "chemistry.hujiao-nine-upper-folio-46.hujiao-nine-upper-page-46-transfer"
+    ],
+    "guidance": "先找物质发生氧化的证据，再看反应快慢和能量释放的表现。",
+    "related": "铁的锈蚀",
+    "why": "铁的锈蚀能说明即使没有火焰，金属仍可能与氧气等发生缓慢反应。"
+  },
+  {
+    "title": "空气中氧气体积分数的测定",
+    "rule": "如果仅氧气被完全移除，没有气体补入或泄漏，且前后温度和压强相同，减少的气体体积除以原气体体积即为氧气体积分数。",
+    "topic": "chemistry.hujiao-nine-upper-folio-38",
+    "source": "moe-chemistry-2025",
+    "index": 5,
+    "edition": 0,
+    "pair": [
+      "chemistry.hujiao-nine-upper-folio-38.hujiao-nine-upper-page-38-basic",
+      "chemistry.hujiao-nine-upper-folio-38.hujiao-nine-upper-page-38-transfer"
+    ],
+    "guidance": "用原体积作分母，核对减少的体积是否全部来自氧气。",
+    "related": "氧气的检验",
+    "why": "检验氧气靠助燃现象，测定其含量还要记录反应前后的体积变化。"
+  },
+  {
+    "title": "pH 测量的精度",
+    "rule": "用试纸和标准比色卡估测 pH 时，应按色阶分辨能力报告近似值。四舍五入后相同的记录，原始 pH 可能不同。",
+    "topic": "chemistry.beijing9-lower-ph-resolution",
+    "source": "moe-chemistry-2025",
+    "index": 31,
+    "edition": 0,
+    "pair": [
+      "chemistry.beijing9-lower-ph-resolution.beijing9-lower-page-67-basic",
+      "chemistry.beijing9-lower-ph-resolution.beijing9-lower-page-67-transfer"
+    ],
+    "guidance": "先看色卡刻度，再判断已取整的读数能否证明恰好中性。",
+    "related": "读数与刻度",
+    "why": "读数能保留到哪一位，取决于所用工具的刻度和分辨能力。"
+  },
+  {
+    "title": "氧化物的判别",
+    "rule": "由两种元素组成、其中一种是氧元素的化合物叫氧化物。氧气是单质，碳酸钙含三种元素，都不属于氧化物。",
+    "topic": "chemistry.hujiao-nine-upper-folio-96",
+    "source": "moe-chemistry-2025",
+    "index": 60,
+    "edition": 0,
+    "pair": [
+      "chemistry.hujiao-nine-upper-folio-96.hujiao-nine-upper-page-96-basic",
+      "chemistry.hujiao-nine-upper-folio-96.hujiao-nine-upper-page-96-transfer"
+    ],
+    "guidance": "先确认是化合物，再按元素种类核对组成，不能只查有没有氧。",
+    "related": "水的组成",
+    "why": "水由氢、氧两种元素组成，能用它与氧气的组成差异解释为什么水属于氧化物。"
+  },
+  {
+    "title": "含杂质原料的反应计算",
+    "rule": "杂质不参与目标反应时，先用原料质量乘纯度求有效成分质量，再按反应质量比求理论产量。还要确认其他反应物足量。",
+    "topic": "chemistry.hujiao-nine-upper-folio-132",
+    "source": "moe-chemistry-2025",
+    "index": 72,
+    "edition": 0,
+    "pair": [
+      "chemistry.hujiao-nine-upper-folio-132.hujiao-nine-upper-page-132-basic",
+      "chemistry.hujiao-nine-upper-folio-132.hujiao-nine-upper-page-132-transfer"
+    ],
+    "guidance": "注意纯度与杂质质量分数互补，算产量时用实际参加反应的纯物质质量。",
+    "related": "成分的质量分数",
+    "why": "原料中的有效成分质量分数就是这里的纯度，可由此扣除不参与反应的杂质。"
+  },
+  {
+    "title": "化石能源的不可再生性",
+    "rule": "煤、石油和天然气的自然形成时间远长于人类消耗它们的时间，属于不可再生能源。发现新储层会增加已知储量，却不代表资源在短期内得到补充。",
+    "topic": "chemistry.identify-fossil-fuel-origin-and-renewability-with-the-replenishment-timescale",
+    "source": "moe-chemistry-2025",
+    "index": 75,
+    "edition": 4,
+    "pair": [
+      "chemistry.identify-fossil-fuel-origin-and-renewability-with-the-replenishment-timescale.q1",
+      "chemistry.identify-fossil-fuel-origin-and-renewability-with-the-replenishment-timescale.q3"
+    ],
+    "guidance": "区分燃料形成、发现储层和燃烧产生新物质三个过程。",
+    "related": "碳排放与净排放",
+    "why": "核算化石燃料使用造成的排放，需要区分开采的燃料和燃烧生成的二氧化碳。"
+  },
+  {
+    "title": "酸雨与温室效应",
+    "rule": "二氧化硫和氮氧化物等在大气中转化形成酸性物质，会加剧酸雨。二氧化碳等温室气体能吸收地表发出的部分红外辐射。",
+    "topic": "chemistry.beijing-nine-upper-bj-emissions",
+    "source": "moe-chemistry-2025",
+    "index": 26,
+    "edition": 0,
+    "pair": [
+      "chemistry.beijing-nine-upper-bj-emissions.beijing-nine-upper-page-guide-p131-basic",
+      "chemistry.beijing-nine-upper-bj-emissions.beijing-nine-upper-page-guide-p131-transfer"
+    ],
+    "guidance": "把排放物与相应的环境作用配对，一种污染物的排放数据不能代替另一种。",
+    "related": "二氧化碳的性质",
+    "why": "二氧化碳溶于水可使自然降水略显酸性，这与硫、氮氧化物加剧酸雨需要区分。"
+  },
+  {
+    "title": "电子跃迁与原子光谱",
+    "rule": "原子吸收能量可从低能级跃迁到高能级，发光跃迁则由高到低。单光子跃迁的能级差为 hν，取决于谱线频率，不能用亮度代替。",
+    "topic": "chemistry.infer-quantized-energy-gaps-from-matched-absorption-and-emission-lines",
+    "source": "moe-senior-chemistry-2025",
+    "index": 107,
+    "edition": 1,
+    "pair": [
+      "chemistry.infer-quantized-energy-gaps-from-matched-absorption-and-emission-lines.q1",
+      "chemistry.infer-quantized-energy-gaps-from-matched-absorption-and-emission-lines.q3"
+    ],
+    "guidance": "先用高低能级之差求能量，再区分每个光子的能量与谱线强弱。",
+    "related": "核外电子排布",
+    "why": "电子处于不同能量状态，能级间的特定差值对应原子光谱中的特定频率。"
+  },
+  {
+    "title": "泡利原理与洪特规则",
+    "rule": "一个轨道最多容纳两个自旋相反的电子。基态原子的同一亚层有多个等能轨道时，电子先尽量以相同的自旋方向分别占据，再成对。",
+    "topic": "chemistry.test-pauli-exclusion-and-hund-filling-in-orbital-box-diagrams",
+    "source": "moe-senior-chemistry-2025",
+    "index": 108,
+    "edition": 1,
+    "pair": [
+      "chemistry.test-pauli-exclusion-and-hund-filling-in-orbital-box-diagrams.q1",
+      "chemistry.test-pauli-exclusion-and-hund-filling-in-orbital-box-diagrams.q3"
+    ],
+    "guidance": "先核对每个轨道框内的箭头方向，再数等能轨道中的未成对电子。",
+    "related": "核外电子排布",
+    "why": "把电子排布式换成轨道框，可以进一步检查电子如何分布和配对。"
+  },
+  {
+    "title": "逐级电离能",
+    "rule": "第一电离能对应气态基态中性原子失去第一个电子所需的最低能量。第二电离能对应气态基态一价正离子再失去一个电子。",
+    "topic": "chemistry.read-successive-ionization-energies-by-locating-a-core-electron-jump",
+    "source": "moe-senior-chemistry-2025",
+    "index": 109,
+    "edition": 1,
+    "pair": [
+      "chemistry.read-successive-ionization-energies-by-locating-a-core-electron-jump.q1",
+      "chemistry.read-successive-ionization-energies-by-locating-a-core-electron-jump.q3"
+    ],
+    "guidance": "比较两种元素失去第一个电子的难易时，要比较同一级的电离能。",
+    "related": "元素周期律",
+    "why": "分析第一电离能的周期性时，应先排除把不同级次的电离能混在一起的情况。"
+  },
+  {
+    "title": "永久偶极、诱导偶极与瞬时偶极",
+    "rule": "极性分子的永久偶极源于自身电荷分布。邻近电场可使电荷重新分布而产生诱导偶极，电子分布的短时波动也能形成瞬时偶极。",
+    "topic": "chemistry.distinguish-given-permanent-induced-and-instantaneous-charge-patterns-on-paper",
+    "source": "moe-senior-chemistry-2025",
+    "index": 115,
+    "edition": 0,
+    "pair": [
+      "chemistry.distinguish-given-permanent-induced-and-instantaneous-charge-patterns-on-paper.r267-p73-basic",
+      "chemistry.distinguish-given-permanent-induced-and-instantaneous-charge-patterns-on-paper.r267-p73-transfer"
+    ],
+    "guidance": "观察电荷分布何时出现偏向，是否随邻近分子或时间改变。",
+    "related": "分子间作用力",
+    "why": "不同来源的偶极之间可以产生吸引，非极性分子之间也存在色散作用。"
+  },
+  {
+    "title": "σ 键与 π 键",
+    "rule": "轨道沿核间轴迎头重叠形成 σ 键，平行的 p 轨道在核间轴两侧并排重叠形成 π 键。常见碳碳三键含一个 σ 键和两个 π 键。",
+    "topic": "chemistry.distinguish-sigma-and-pi-bonds-from-head-on-and-sideways-orbital-overlap",
+    "source": "moe-senior-chemistry-2025",
+    "index": 116,
+    "edition": 1,
+    "pair": [
+      "chemistry.distinguish-sigma-and-pi-bonds-from-head-on-and-sideways-orbital-overlap.q1",
+      "chemistry.distinguish-sigma-and-pi-bonds-from-head-on-and-sideways-orbital-overlap.q3"
+    ],
+    "guidance": "先标出两个原子核的连线，再辨认轨道相对这条线的重叠方向。",
+    "related": "化学键与电子对",
+    "why": "在共用电子对模型上补充轨道重叠方式，就能区分多重键中的两类共价键。"
+  },
+  {
+    "title": "键长与势能最低点",
+    "rule": "在简单双原子分子的势能曲线上，最低点的横坐标是平衡核间距，即键长。改变势能零点不会改变这个距离。",
+    "topic": "chemistry.locate-a-bonding-models-lowest-energy-with-a-specified-separation-reference",
+    "source": "moe-senior-chemistry-2025",
+    "index": 116,
+    "edition": 0,
+    "pair": [
+      "chemistry.locate-a-bonding-models-lowest-energy-with-a-specified-separation-reference.r265-p39-basic",
+      "chemistry.locate-a-bonding-models-lowest-energy-with-a-specified-separation-reference.r265-p39-transfer"
+    ],
+    "guidance": "分别读取谷底的横坐标和纵坐标，判断平移能量标尺会影响哪一个量。",
+    "related": "化学键与电子对",
+    "why": "相互吸引和排斥共同决定稳定核间距，形成共价键后两个原子核并不会重合。"
+  },
+  {
+    "title": "杂化轨道与电子域",
+    "rule": "在常见主族元素的局域成键模型中，两个、三个和四个电子域通常分别对应 sp、sp² 和 sp³ 杂化。孤电子对也占据轨道。",
+    "topic": "chemistry.map-sp-sp2-and-sp3-hybridization-to-sigma-frameworks-and-remaining-p-orbitals",
+    "source": "moe-senior-chemistry-2025",
+    "index": 117,
+    "edition": 3,
+    "pair": [
+      "chemistry.map-sp-sp2-and-sp3-hybridization-to-sigma-frameworks-and-remaining-p-orbitals.q1",
+      "chemistry.map-sp-sp2-and-sp3-hybridization-to-sigma-frameworks-and-remaining-p-orbitals.q3"
+    ],
+    "guidance": "数成键方向时多重键按一个方向计，再检查有没有孤电子对。",
+    "related": "分子的空间结构",
+    "why": "先确定电子域的排列，再去掉孤电子对所占的位置，才得到只显示原子的分子构型。"
+  },
+  {
+    "title": "分子手性",
+    "rule": "一个分子若不能通过整体旋转和平移与自身镜像重合，就具有手性。比较时要保持各原子的连接和空间相对位置不变。",
+    "topic": "chemistry.test-molecular-chirality-by-superposing-mirror-models-and-checking-four-distinct-groups",
+    "source": "moe-senior-chemistry-2025",
+    "index": 117,
+    "edition": 3,
+    "pair": [
+      "chemistry.test-molecular-chirality-by-superposing-mirror-models-and-checking-four-distinct-groups.q1",
+      "chemistry.test-molecular-chirality-by-superposing-mirror-models-and-checking-four-distinct-groups.q3"
+    ],
+    "guidance": "在镜像模型中逐一对应取代基，特别检查朝向纸面前后的标记。",
+    "related": "分子的空间结构",
+    "why": "平面投影可能遮挡原子的前后位置，检验镜像能否重合需要完整的三维结构。"
+  },
+  {
+    "title": "立方晶胞的粒子均摊",
+    "rule": "在三维平移堆积的常规立方晶胞中，顶点、棱上、面上和内部的粒子分别按 1/8、1/4、1/2 和 1 计入一个晶胞。",
+    "topic": "chemistry.count-effective-crystal-unit-cell-particles-with-vertex-edge-face-and-interior-sharing",
+    "source": "moe-senior-chemistry-2025",
+    "index": 118,
+    "edition": 2,
+    "pair": [
+      "chemistry.count-effective-crystal-unit-cell-particles-with-vertex-edge-face-and-interior-sharing.q1",
+      "chemistry.count-effective-crystal-unit-cell-particles-with-vertex-edge-face-and-interior-sharing.q3"
+    ],
+    "guidance": "按位置分摊后分别合计各类粒子数，再约成最简组成比。",
+    "related": "晶体结构",
+    "why": "相邻晶胞共享边界上的粒子，计算组成时要把邻胞共同拥有的部分分摊。"
+  },
+  {
+    "title": "等径球的密堆积",
+    "rule": "等径球最密堆积的层间位置有两种常见重复方式。六方最密堆积按 ABAB… 排列，立方最密堆积按 ABCABC… 排列。",
+    "topic": "chemistry.read-which-close-packed-layers-repeat-the-same-projected-sites",
+    "source": "moe-senior-chemistry-2025",
+    "index": 118,
+    "edition": 0,
+    "pair": [
+      "chemistry.read-which-close-packed-layers-repeat-the-same-projected-sites.r271-p99-basic",
+      "chemistry.read-which-close-packed-layers-repeat-the-same-projected-sites.r271-p99-transfer"
+    ],
+    "guidance": "前两层相同时，查看第三层的投影是否回到第一层的位置。",
+    "related": "晶体结构",
+    "why": "晶体的周期性体现在各层如何重复，局部两层相同不能确定整个晶体的堆积方式。"
+  },
+  {
+    "title": "液晶的流动性与有序性",
+    "rule": "液晶具有流动性，又保留一定的分子排列秩序。例如向列液晶中分子中心不固定在三维晶格上，但长轴倾向沿同一方向排列。",
+    "topic": "chemistry.recognize-liquid-crystal-orientational-order-without-assuming-fixed-crystal-positions",
+    "source": "moe-senior-chemistry-2025",
+    "index": 118,
+    "edition": 3,
+    "pair": [
+      "chemistry.recognize-liquid-crystal-orientational-order-without-assuming-fixed-crystal-positions.q1",
+      "chemistry.recognize-liquid-crystal-orientational-order-without-assuming-fixed-crystal-positions.q3"
+    ],
+    "guidance": "考察分子位置和取向两种信息，取向变化本身不能证明发生了化学变化。",
+    "related": "晶体结构",
+    "why": "区分位置的周期排列与取向的一致性，有助于解释液晶为什么能流动又表现出方向差异。"
+  },
+  {
+    "title": "超分子的主客体识别",
+    "rule": "主体的孔腔与客体既要在形状和大小上相配，还要具备合适的分子间作用位点。单凭尺寸接近通常无法确定结合能力。",
+    "topic": "chemistry.predict-host-guest-recognition-in-supramolecular-assemblies-from-size-shape-and-contact-evidence",
+    "source": "moe-senior-chemistry-2025",
+    "index": 125,
+    "edition": 2,
+    "pair": [
+      "chemistry.predict-host-guest-recognition-in-supramolecular-assemblies-from-size-shape-and-contact-evidence.q1",
+      "chemistry.predict-host-guest-recognition-in-supramolecular-assemblies-from-size-shape-and-contact-evidence.q3"
+    ],
+    "guidance": "先按空间尺寸筛选，再用相同条件下的结合数据验证作用位点是否匹配。",
+    "related": "分子间作用力",
+    "why": "两个客体即使大小相近，形成氢键等相互作用的能力也可能不同。"
+  },
+  {
+    "title": "同系物的判断",
+    "rule": "结构相似、分子组成相差一个或若干个 CH₂ 的有机化合物互为同系物。要同时核对结构类别和组成差。",
+    "topic": "chemistry.check-shared-structural-family-before-using-a-repeated-methylene-composition-step",
+    "source": "moe-senior-chemistry-2025",
+    "index": 51,
+    "edition": 0,
+    "pair": [
+      "chemistry.check-shared-structural-family-before-using-a-repeated-methylene-composition-step.r281-p8-basic",
+      "chemistry.check-shared-structural-family-before-using-a-repeated-methylene-composition-step.r281-p8-transfer"
+    ],
+    "guidance": "先看碳骨架与官能团的类型是否相符，再按分子式计算相差几个 CH₂。",
+    "related": "链状烷烃、烯烃和炔烃",
+    "why": "乙烷和丙烷都属于链状烷烃，且相差一个 CH₂，满足同系物的两个条件。"
+  },
+  {
+    "title": "烃的不饱和度",
+    "rule": "对常见中性烃 CₙHₘ，不饱和度为 (2n＋2－m)/2。每个独立的环或双键贡献 1，每个三键贡献 2。",
+    "topic": "chemistry.unsaturation-budget",
+    "source": "moe-senior-chemistry-2025",
+    "index": 51,
+    "edition": 0,
+    "pair": [
+      "chemistry.unsaturation-budget.luke-organic-r337-p129-basic",
+      "chemistry.unsaturation-budget.luke-organic-r337-p129-transfer"
+    ],
+    "guidance": "先算比同碳数链状烷烃少几个氢，再列出可能的环和多重键组合。",
+    "related": "链状烷烃、烯烃和炔烃",
+    "why": "以链状烷烃的通式为基准，可由氢原子数的差额缩小可能的烃结构范围。"
+  },
+  {
+    "title": "烷烃的母链与取代基位次",
+    "rule": "简单支链烷烃以最长连续碳链作母链。给母链编号时，从两端所得位次逐项比较，优先选择首个不同位次较小的一组。",
+    "topic": "chemistry.verify-a-named-carbon-structure-by-checking-each-locant-and-total-site-count",
+    "source": "moe-senior-chemistry-2025",
+    "index": 137,
+    "edition": 0,
+    "pair": [
+      "chemistry.verify-a-named-carbon-structure-by-checking-each-locant-and-total-site-count.r281-p12-basic",
+      "chemistry.verify-a-named-carbon-structure-by-checking-each-locant-and-total-site-count.r281-p12-transfer"
+    ],
+    "guidance": "从名称还原母链长度和各甲基的位置，同一碳上的多个取代基要分别记录位号。",
+    "related": "有机物的碳架表示",
+    "why": "还原碳骨架时，母链上的碳和支链中的碳分别计数，再检查各碳的成键情况。"
+  },
+  {
+    "title": "质谱的质荷比",
+    "rule": "质谱横坐标 m/z 表示离子质量数值与电荷数绝对值之比。在题设整数质量模型中，质量数值可由 m/z 乘电荷数绝对值得到。",
+    "topic": "chemistry.interpret-mass-to-charge-peaks-with-known-ion-charge",
+    "source": "moe-senior-chemistry-2025",
+    "index": 127,
+    "edition": 0,
+    "pair": [
+      "chemistry.interpret-mass-to-charge-peaks-with-known-ion-charge.q1",
+      "chemistry.interpret-mass-to-charge-peaks-with-known-ion-charge.q2"
+    ],
+    "guidance": "先核对离子带几个单位电荷，同一峰位可能对应不同质量的离子。",
+    "related": "核磁共振氢谱的判读",
+    "why": "质谱提供离子质量与电荷的信息，氢谱反映氢的化学环境，两类证据可以共同约束候选结构。"
+  },
+  {
+    "title": "红外光谱与官能团",
+    "rule": "分子中的化学键振动可产生特征红外吸收。特征吸收带可帮助筛选官能团，共有一种吸收带的分子仍可能有不同结构。",
+    "topic": "chemistry.distinguish-ir-functional-group-evidence-from-complete-organic-connectivity",
+    "source": "moe-senior-chemistry-2025",
+    "index": 138,
+    "edition": 2,
+    "pair": [
+      "chemistry.distinguish-ir-functional-group-evidence-from-complete-organic-connectivity.q1",
+      "chemistry.distinguish-ir-functional-group-evidence-from-complete-organic-connectivity.q3"
+    ],
+    "guidance": "遇到缺少预期吸收的记录，先检查信号强度和峰是否重叠。",
+    "related": "核磁共振氢谱的判读",
+    "why": "红外光谱给出官能团线索，再结合氢谱的信号组数和积分比，可进一步排除候选结构。"
+  },
+  {
+    "title": "烷烃结构与沸点",
+    "rule": "同压下，常见直链烷烃的沸点一般随碳原子数增多而升高。分子式相同的烷烃，支链越多，沸点通常越低。",
+    "topic": "chemistry.interpret-alkane-boiling-trends-from-homologous-size-and-branching-with-matched-data",
+    "source": "moe-senior-chemistry-2025",
+    "index": 139,
+    "edition": 1,
+    "pair": [
+      "chemistry.interpret-alkane-boiling-trends-from-homologous-size-and-branching-with-matched-data.q1",
+      "chemistry.interpret-alkane-boiling-trends-from-homologous-size-and-branching-with-matched-data.q3"
+    ],
+    "guidance": "比较支链影响时选分子式相同的样品，比较链长时尽量保持骨架类型一致。",
+    "related": "分子间作用力",
+    "why": "分子大小和形状会影响分子间作用力，可以用来解释烷烃沸点的总体变化。"
+  },
+  {
+    "title": "烯烃的顺反异构",
+    "rule": "碳碳双键限制自由旋转。双键两端的碳各连两个不同的原子或基团时，可能存在几何异构。2-丁烯的两个甲基同侧为顺式，异侧为反式。",
+    "topic": "chemistry.judge-geometric-isomerism-at-a-double-bond-by-testing-substituents-on-both-ends",
+    "source": "moe-senior-chemistry-2025",
+    "index": 133,
+    "edition": 2,
+    "pair": [
+      "chemistry.judge-geometric-isomerism-at-a-double-bond-by-testing-substituents-on-both-ends.q1",
+      "chemistry.judge-geometric-isomerism-at-a-double-bond-by-testing-substituents-on-both-ends.q3"
+    ],
+    "guidance": "分别核对双键两端所连基团，再看转动整张图是否改变了同侧或异侧关系。",
+    "related": "有机物的结构与异构",
+    "why": "顺反异构体的原子连接次序相同，差别在于基团相对双键的空间排列。"
+  },
+  {
+    "title": "苯环的离域结构",
+    "rule": "苯的六个碳原子共面，环上六条碳碳键等长，π 电子在环上离域。交替单双键的画法不能解释为实际存在长短交替的键。",
+    "topic": "chemistry.interpret-aromatic-ring-bond-equalization-and-distinguish-it-from-three-independent-alkene-bonds",
+    "source": "moe-senior-chemistry-2025",
+    "index": 139,
+    "edition": 1,
+    "pair": [
+      "chemistry.interpret-aromatic-ring-bond-equalization-and-distinguish-it-from-three-independent-alkene-bonds.q1",
+      "chemistry.interpret-aromatic-ring-bond-equalization-and-distinguish-it-from-three-independent-alkene-bonds.q3"
+    ],
+    "guidance": "先把结构简式与测得的键长分开，再判断能否照搬普通烯烃的反应规律。",
+    "related": "碳碳三键的分步加成",
+    "why": "局域的碳碳三键与苯环中离域的 π 电子有不同的分布，不能只数图中的线条来预测加成。"
+  },
+  {
+    "title": "羟基所处的结构环境",
+    "rule": "羟基直接连在饱和碳上时可为醇羟基，直接连在芳香环碳上为酚羟基。—COOH 中的 —OH 属于羧基的一部分，不另计为醇羟基。",
+    "topic": "chemistry.identify-all-relevant-organic-functional-groups-without-double-counting-nested-motifs",
+    "source": "moe-senior-chemistry-2025",
+    "index": 134,
+    "edition": 1,
+    "pair": [
+      "chemistry.identify-all-relevant-organic-functional-groups-without-double-counting-nested-motifs.q1",
+      "chemistry.identify-all-relevant-organic-functional-groups-without-double-counting-nested-motifs.q3"
+    ],
+    "guidance": "先圈出完整羧基，再逐一检查其他羟基所连碳原子的类型。"
+  },
+  {
+    "title": "醛与酮的区分",
+    "rule": "在醛和酮之间判断时，醛的羰基碳至少连一个氢原子，酮的羰基碳则与两个碳原子直接相连。",
+    "topic": "chemistry.use-immediate-carbonyl-carbon-neighbors-to-classify-aldehydes-and-ketones",
+    "source": "moe-senior-chemistry-2025",
+    "index": 133,
+    "edition": 0,
+    "pair": [
+      "chemistry.use-immediate-carbonyl-carbon-neighbors-to-classify-aldehydes-and-ketones.r291-p72-basic",
+      "chemistry.use-immediate-carbonyl-carbon-neighbors-to-classify-aldehydes-and-ketones.r291-p72-transfer"
+    ],
+    "guidance": "只看到 C＝O 还不够，要补全羰基碳的另外两条键。"
+  },
+  {
+    "title": "胺与酰胺",
+    "rule": "在简单胺与酰胺中，先看氮是否与酰基的羰基碳直接相连。酰胺氮的孤电子对可参与共轭，接受质子的能力通常弱于简单脂肪胺。",
+    "topic": "chemistry.differentiate-amines-amides-and-esters-by-direct-attachment-to-carbonyls-and-electron-pair-roles",
+    "source": "moe-senior-chemistry-2025",
+    "index": 134,
+    "edition": 1,
+    "pair": [
+      "chemistry.differentiate-amines-amides-and-esters-by-direct-attachment-to-carbonyls-and-electron-pair-roles.q1",
+      "chemistry.differentiate-amines-amides-and-esters-by-direct-attachment-to-carbonyls-and-electron-pair-roles.q3"
+    ],
+    "guidance": "从氮的直接邻接关系辨认酰胺，再判断能否仅凭孤电子对推断碱性。"
+  },
+  {
+    "title": "醇的氧化与羰基形成",
+    "rule": "在保留碳骨架并生成羰基的氧化中，伯醇可先生成醛，仲醇可生成酮。叔醇连接羟基的碳没有氢，不能按此方式直接生成羰基。",
+    "topic": "chemistry.predict-primary-secondary-and-tertiary-alcohol-oxidation-outcomes-from-the-carbon-bearing-oh",
+    "source": "moe-senior-chemistry-2025",
+    "index": 140,
+    "edition": 1,
+    "pair": [
+      "chemistry.predict-primary-secondary-and-tertiary-alcohol-oxidation-outcomes-from-the-carbon-bearing-oh.q1",
+      "chemistry.predict-primary-secondary-and-tertiary-alcohol-oxidation-outcomes-from-the-carbon-bearing-oh.q3"
+    ],
+    "guidance": "先找与羟基相连的碳，数它直接连接的碳原子和氢原子，再检查四价条件。"
+  },
+  {
+    "title": "取代反应与消去反应",
+    "rule": "卤代烃发生取代时，原卤素位置换成其他原子或基团。常见消去反应中，卤素和邻碳上的氢一起脱去，相邻碳之间形成新的多重键。",
+    "topic": "chemistry.distinguish-substitution-from-elimination-in-a-haloalkane-paper-model-by-tracing-neighboring-sites",
+    "source": "moe-senior-chemistry-2025",
+    "index": 140,
+    "edition": 1,
+    "pair": [
+      "chemistry.distinguish-substitution-from-elimination-in-a-haloalkane-paper-model-by-tracing-neighboring-sites.q1",
+      "chemistry.distinguish-substitution-from-elimination-in-a-haloalkane-paper-model-by-tracing-neighboring-sites.q3"
+    ],
+    "guidance": "不能只看卤素是否离开，还要查邻碳和碳碳键发生了什么变化。",
+    "related": "链状烷烃、烯烃和炔烃",
+    "why": "碳碳单键变为双键后，原来的饱和碳骨架出现了烯烃的结构特征。"
+  },
+  {
+    "title": "酯的水解",
+    "rule": "常见羧酸酯 R—C(＝O)—O—R′ 水解时，羰基一侧形成羧酸或羧酸盐，另一侧形成醇 R′OH。",
+    "topic": "chemistry.trace-ester-hydrolysis-fragments-under-acidic-or-basic-models-with-charge-and-atom-balances",
+    "source": "moe-senior-chemistry-2025",
+    "index": 140,
+    "edition": 1,
+    "pair": [
+      "chemistry.trace-ester-hydrolysis-fragments-under-acidic-or-basic-models-with-charge-and-atom-balances.q1",
+      "chemistry.trace-ester-hydrolysis-fragments-under-acidic-or-basic-models-with-charge-and-atom-balances.q3"
+    ],
+    "guidance": "按酯基两侧分别数碳原子，核对水解产物是否包含原有全部碳。"
+  },
+  {
+    "title": "多步反应的总收率",
+    "rule": "无回收和额外补料的连续单一路线中，按各步理论产量计算的收率依次相乘，就是总收率。比较环境影响还要另看能耗和废物。",
+    "topic": "chemistry.compare-multistep-organic-route-yield-and-material-impact-with-a-common-product-basis",
+    "source": "moe-senior-chemistry-2025",
+    "index": 142,
+    "edition": 2,
+    "pair": [
+      "chemistry.compare-multistep-organic-route-yield-and-material-impact-with-a-common-product-basis.q1",
+      "chemistry.compare-multistep-organic-route-yield-and-material-impact-with-a-common-product-basis.q3"
+    ],
+    "guidance": "把百分数化成小数后相乘，再按同量同纯度的最终产品比较路线。",
+    "related": "化学计量与限量",
+    "why": "上一步实际得到的中间产物限制下一步的投料量，因此各步损失会连续影响最终产量。"
+  },
+  {
+    "title": "高分子链的支化与交联",
+    "rule": "每个单元最多连接两个其他单元时，只能形成链或环。出现更多连接位点才有可能形成支链或交联网络，是否成网取决于实际连接情况。",
+    "topic": "chemistry.predict-linear-branch-and-network-polymer-topology-from-the-number-of-available-linking-sites",
+    "source": "moe-senior-chemistry-2025",
+    "index": 151,
+    "edition": 2,
+    "pair": [
+      "chemistry.predict-linear-branch-and-network-polymer-topology-from-the-number-of-available-linking-sites.q1",
+      "chemistry.predict-linear-branch-and-network-polymer-topology-from-the-number-of-available-linking-sites.q3"
+    ],
+    "guidance": "先数可连接的位点，再区分可能的结构和已经得到证实的结构。",
+    "related": "聚合物与材料性质",
+    "why": "同类单元形成线性链或交联网络后，链段活动能力不同，材料的受热表现也可能不同。"
+  },
+  {
+    "title": "淀粉与纤维素",
+    "rule": "淀粉和纤维素完全水解都得到葡萄糖，但葡萄糖单元的连接方式不同。淀粉含 α 型糖苷键，纤维素靠 β-1,4-糖苷键连接。",
+    "topic": "chemistry.compare-starch-and-cellulose-by-linkage-orientation-and-aggregate-structure-rather-than-monomer-alone",
+    "source": "moe-senior-chemistry-2025",
+    "index": 152,
+    "edition": 1,
+    "pair": [
+      "chemistry.compare-starch-and-cellulose-by-linkage-orientation-and-aggregate-structure-rather-than-monomer-alone.q1",
+      "chemistry.compare-starch-and-cellulose-by-linkage-orientation-and-aggregate-structure-rather-than-monomer-alone.q3"
+    ],
+    "guidance": "比较总糖量或最终水解产物，只能说明部分组成信息，还要核对单元间的连接。",
+    "related": "糖类水解与还原性",
+    "why": "水解后都可能检出葡萄糖，因此共同的还原性信号无法区分原样中的两种多糖。"
+  },
+  {
+    "title": "氨基酸的两性离子",
+    "rule": "简单氨基酸可以同时含带正电的 —NH₃⁺ 和带负电的 —COO⁻。若侧链不带电，两处电荷相抵，整体呈电中性。",
+    "topic": "chemistry.track-the-amino-and-carboxyl-sites-of-an-amino-acid-across-given-acid-base-environments",
+    "source": "moe-senior-chemistry-2025",
+    "index": 158,
+    "edition": 1,
+    "pair": [
+      "chemistry.track-the-amino-and-carboxyl-sites-of-an-amino-acid-across-given-acid-base-environments.q1",
+      "chemistry.track-the-amino-and-carboxyl-sites-of-an-amino-acid-across-given-acid-base-environments.q3"
+    ],
+    "guidance": "分别保留局部电荷标记，再求整个微粒的净电荷。"
+  },
+  {
+    "title": "肽键与氨基酸残基",
+    "rule": "肽键连接相邻的氨基酸残基。单条无支链、未成环的肽链含 n 个残基时，主链上有 n－1 个肽键。",
+    "topic": "chemistry.read-peptide-bond-positions-and-chain-direction-from-amino-acid-residue-diagrams",
+    "source": "moe-senior-chemistry-2025",
+    "index": 152,
+    "edition": 1,
+    "pair": [
+      "chemistry.read-peptide-bond-positions-and-chain-direction-from-amino-acid-residue-diagrams.q1",
+      "chemistry.read-peptide-bond-positions-and-chain-direction-from-amino-acid-residue-diagrams.q3"
+    ],
+    "guidance": "把残基与残基之间的连接分开数，套用公式前先确认没有成环。",
+    "related": "高分子与单体",
+    "why": "线性缩合每连接两个相邻单元形成一处连接，链的两个端点决定连接数比单元数少一。"
+  },
+  {
+    "title": "蛋白质的结构层次",
+    "rule": "氨基酸残基的排列顺序属于一级结构，局部规则折叠属于二级结构，单条肽链的整体空间构象属于三级结构，多个亚基的组合可形成四级结构。",
+    "topic": "chemistry.distinguish-protein-sequence-local-folding-three-dimensional-shape-and-subunit-assembly",
+    "source": "moe-senior-chemistry-2025",
+    "index": 152,
+    "edition": 2,
+    "pair": [
+      "chemistry.distinguish-protein-sequence-local-folding-three-dimensional-shape-and-subunit-assembly.q1",
+      "chemistry.distinguish-protein-sequence-local-folding-three-dimensional-shape-and-subunit-assembly.q3"
+    ],
+    "guidance": "把残基次序、局部折叠和亚基组合的证据分开，折叠改变不能直接证明肽键断裂。",
+    "related": "高分子与单体",
+    "why": "先确定一条链中组成单元的次序，再考虑同一条链如何折叠以及多条链如何组合。"
+  },
+  {
+    "title": "实验室异常情况的识别与报告",
+    "rule": "药品标签缺失、器材破损时应暂停相关操作，提醒同伴并报告教师。不能凭外观猜测药品身份，或自行处理不明物质。",
+    "topic": "chemistry.hujiao-nine-upper-folio-26",
+    "source": "moe-chemistry-2025",
+    "index": 56,
+    "edition": 0,
+    "pair": [
+      "chemistry.hujiao-nine-upper-folio-26.hujiao-nine-upper-page-26-basic",
+      "chemistry.hujiao-nine-upper-folio-26.hujiao-nine-upper-page-26-transfer"
+    ],
+    "guidance": "分别核对药品身份和器材状态，判断何时要停止使用并请教师核实。"
+  },
+  {
+    "title": "实验观察与推断",
+    "rule": "观察记录应写明样品、条件、时间和直接看到或测得的现象。物质身份和变化原因属于推断，要另列支持它们的证据。",
+    "topic": "chemistry.separate-measurement-records-from-evidence-based-chemical-inferences",
+    "source": "moe-chemistry-2025",
+    "index": 35,
+    "edition": 1,
+    "pair": [
+      "chemistry.separate-measurement-records-from-evidence-based-chemical-inferences.q1",
+      "chemistry.separate-measurement-records-from-evidence-based-chemical-inferences.q3"
+    ],
+    "guidance": "先挑出另一组能直接复核的观察，再判断哪些解释仍需补充检验。",
+    "related": "公平比较",
+    "why": "不同小组要比较观察结果，先核对观察时点和测量条件是否一致。"
+  },
+  {
+    "title": "配合物形成的证据",
+    "rule": "中心离子与配体结合形成配合物后，颜色或光谱可能改变。比较同条件下各组分与混合样的特征信号，有助于判断是否形成新物种。",
+    "topic": "chemistry.validate-a-simple-complex-formation-experiment-with-reference-species-and-competing-explanations",
+    "source": "moe-senior-chemistry-2025",
+    "index": 120,
+    "edition": 3,
+    "pair": [
+      "chemistry.validate-a-simple-complex-formation-experiment-with-reference-species-and-competing-explanations.q2",
+      "chemistry.validate-a-simple-complex-formation-experiment-with-reference-species-and-competing-explanations.q3"
+    ],
+    "guidance": "先排除单纯的稀释效应，再检查现有资料能否区分新物种与原有组分。",
+    "related": "配位键与配位数",
+    "why": "特征信号可以提示有新配合物形成，确定配位数还需要直接反映中心与配体连接的结构证据。"
+  }
+]

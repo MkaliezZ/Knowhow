@@ -8,7 +8,7 @@
 
 > **Grades 1–9 English and math corrections · R828** · [Workbook](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R828/Knowhow-R828-handoff.zip) · [Grade worksheets](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R828/Knowhow-R828-grades-1-9.zip) · [Five R744 corrections including Grade 6 English Q04732](handoff/R828/README.md#r744-题包勘误) · Audio requires internet access
 
-> **All 23 subjects · R831** · [Core concepts, exercises and offline English audio](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R831/Knowhow-R831.zip) · [Scope and checks](handoff/R831/README.md) · [Checksums](handoff/R831/SHA256SUMS.txt)
+> **All 23 subjects · R832** · [Download the study space, exercises and offline audio](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R832/Knowhow-R832.zip) · [Scope and checks](handoff/R832/README.md) · [Preview](handoff/R832/ux.md) · [Checksums](handoff/R832/SHA256SUMS.txt)
 
 > **Concise edition · R818** · [Download the nine-subject guide](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R812/Knowhow-R812.zip) · [Scope and checks](handoff/R818/README.md)
 
@@ -25,7 +25,17 @@ cargo run --release --locked -- serve knowhow.sqlite 8799
 
 Open the [local learning interface](http://127.0.0.1:8799/). Sessions are stored locally in `knowhow.sqlite`. See the [API and setup guide in Chinese](docs/usage.md).
 
-## Current status · R831 (development)
+## Current status · R832 (development)
+
+**R832 Study space and science concepts** · [Interface research and learning paths](handoff/R832/ux.md) · [Concepts and exercises](handoff/R832/cards.csv) · [Subject totals](handoff/R832/subjects.csv) · [Task decisions](handoff/R832/review.csv) · [Textbook sources](handoff/R832/books.csv)
+
+Unzip the download, open `index.html` and select “开始学习” to move an object in front of a convex lens and see how the image changes. Search for “质壁分离” to try a basic question and a transfer question. Missed multiple-choice questions enter the review list and leave it when answered correctly. Bookmarks, recent activity and the review list stay in the current browser. The layout supports desktop and mobile screens.
+
+![Knowhow study space with search, subject shortcuts and concept cards](handoff/R832/preview.png)
+
+**140 new concept cards and 184 additional exercise pairs grouped under the same principles.** Physics gained 58 cards, chemistry 49 and biology 33, bringing the three subjects to 404 cards. Each of the 324 pairs draws on one textbook edition for the assigned grade and one curriculum entry. The update reuses 648 questions and adds 114 links within subjects.
+
+Of the 4,198 previously unassigned tasks, 300 now appear as exercise pairs, 1,472 gained a concept label only and 2,426 remain reference material. Another 24 pairs came from previously classified tasks without a practice entry. English, math, the nine entries awaiting source documents and the five with insufficient evidence are unchanged.
 
 **R831 Physics, chemistry and biology** · [New cards](handoff/R831/cards.csv) · [Subject totals](handoff/R831/subjects.csv) · [Textbook pages](handoff/R831/books.csv) · [Curriculum index](handoff/R831/standards.csv) · [Five entries reviewed](handoff/R831/recheck.csv)
 
@@ -836,6 +846,7 @@ R686 added **60 topics and 120 questions** for 20 senior biology textbooks, 15 g
 
 ## Development and handoff
 
+- [R832 Study space and science concepts](handoff/R832/README.md) · [Interface research](handoff/R832/ux.md) · [Concepts and exercises](handoff/R832/cards.csv) · [Task decisions](handoff/R832/review.csv)
 - [R831 Three science subjects and curriculum index](handoff/R831/README.md) · [Textbook pages](handoff/R831/books.csv) · [Curriculum sources](handoff/R831/originals.csv) · [Five entries reviewed](handoff/R831/recheck.csv)
 - [R830 Five curriculum checks and classroom exercises](handoff/R830/README.md) · [Question evidence](handoff/R830/questions.csv) · [Earlier edition](handoff/R830/historical.csv)
 - [R829 Review of six curriculum mappings](handoff/R829/README.md) · [Question evidence](handoff/R829/questions.csv) · [Additional sources](handoff/R829/sources.csv)

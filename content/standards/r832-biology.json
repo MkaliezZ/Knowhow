@@ -1,0 +1,1369 @@
+[
+  {
+    "title": "连续分裂与细胞数",
+    "rule": "在每轮所有细胞都一分为二、没有细胞死亡或移出的模型中，每过一轮，细胞总数就变为原来的两倍。",
+    "topic": "biology.north-r358-split-count",
+    "source": "moe-biology-2025",
+    "index": 5,
+    "edition": 1,
+    "pair": [
+      "biology.north-r358-split-count.r381-bi-p31-basic",
+      "biology.north-r358-split-count.r381-bi-p31-transfer"
+    ],
+    "guidance": "从起始细胞数逐轮乘二，第一幅图表示起点时不计入分裂轮数。",
+    "related": "细胞周期与有丝分裂",
+    "why": "细胞数翻倍要等到分裂完成，只完成遗传物质的复制时，细胞数还没有增加。"
+  },
+  {
+    "title": "鱼的游泳与呼吸",
+    "rule": "鱼靠躯干部和尾部的摆动以及鳍的协调作用游泳。水流过鳃丝时，水中的氧进入鳃丝的毛细血管。",
+    "topic": "biology.fish-body-fin-and-trunk-function",
+    "source": "moe-biology-2025",
+    "index": 13,
+    "edition": 1,
+    "pair": [
+      "biology.fish-body-fin-and-trunk-function.q1",
+      "biology.fish-body-fin-and-trunk-function.q3"
+    ],
+    "guidance": "区分产生推进力的运动和完成气体交换的结构，模型结果只适用于给定条件。",
+    "related": "鸟的肺与气囊",
+    "why": "水流经鱼鳃、空气流经鸟肺，都让呼吸器官持续接触含氧的介质。"
+  },
+  {
+    "title": "哺乳动物的牙齿分工",
+    "rule": "许多哺乳动物的门齿适于切断食物，犬齿适于撕裂，臼齿较宽的咀嚼面适于磨碎食物。不同类群的牙齿组合有差异。",
+    "topic": "biology.mammal-dentition-and-feeding-evidence",
+    "source": "moe-biology-2025",
+    "index": 13,
+    "edition": 1,
+    "pair": [
+      "biology.mammal-dentition-and-feeding-evidence.q1",
+      "biology.mammal-dentition-and-feeding-evidence.q3"
+    ],
+    "guidance": "对照上一页的牙齿图，结合整套牙齿和磨损痕迹判断食性。",
+    "related": "消化与吸收",
+    "why": "牙齿把食物切碎或磨细，增加食物与消化液的接触面积。"
+  },
+  {
+    "title": "碳在生物圈中的循环",
+    "rule": "绿色植物通过光合作用把二氧化碳中的碳转入有机物。碳沿食物链传递，生物呼吸和燃料燃烧等过程能让碳以二氧化碳的形式回到大气。",
+    "topic": "biology.jishao-r357-carbon-return",
+    "source": "moe-biology-2025",
+    "index": 26,
+    "edition": 0,
+    "pair": [
+      "biology.jishao-r357-carbon-return.evidence-f122-basic",
+      "biology.jishao-r357-carbon-return.evidence-f122-transfer"
+    ],
+    "guidance": "从大气中的二氧化碳出发，顺着箭头找出一条经过植物和动物又回到大气的路径。",
+    "related": "食物链与食物网",
+    "why": "动物取食植物时，植物有机物中的一部分碳随食物进入动物体内。"
+  },
+  {
+    "title": "胚与幼苗的对应关系",
+    "rule": "菜豆种子萌发时，胚根发育成根，胚芽发育成茎和叶，胚轴伸长形成连接根和茎的部分，子叶提供早期生长所需的营养。",
+    "topic": "biology.jishao-eight-upper-embryo-mapping",
+    "source": "moe-biology-2025",
+    "index": 30,
+    "edition": 0,
+    "pair": [
+      "biology.jishao-eight-upper-embryo-mapping.f58-basic",
+      "biology.jishao-eight-upper-embryo-mapping.f58-transfer"
+    ],
+    "guidance": "从幼苗的根、茎叶和根茎连接处往回追，逐一指出胚的对应部位。",
+    "related": "叶芽与枝条的发育",
+    "why": "幼苗最初的茎叶由胚芽发育而来，后来新的枝条又能由叶芽发育而来。"
+  },
+  {
+    "title": "芽的着生位置与发育结果",
+    "rule": "按着生位置，枝条顶端的是顶芽，侧面的是侧芽。按发育结果，叶芽长成枝条，花芽形成花，混合芽可形成枝条和花。",
+    "topic": "biology.jishao-eight-upper-bud-criteria",
+    "source": "moe-biology-2025",
+    "index": 33,
+    "edition": 0,
+    "pair": [
+      "biology.jishao-eight-upper-bud-criteria.f70-basic",
+      "biology.jishao-eight-upper-bud-criteria.f70-transfer"
+    ],
+    "guidance": "同一枚芽可以按两个标准各取一个名称，分别核对它长在哪里和将来发育成什么。",
+    "related": "叶芽与枝条的发育",
+    "why": "判断一枚侧芽能否发育为枝条，还要看芽内结构和发育结果。"
+  },
+  {
+    "title": "植物呼吸与储藏",
+    "rule": "植物收获后，活细胞仍会呼吸并消耗有机物。适当降温能减慢许多果蔬的呼吸，降低含水量也能减慢适合干藏的种子的呼吸。",
+    "topic": "biology.plant-storage-ventilation-respiration-tradeoff",
+    "source": "moe-biology-2025",
+    "index": 41,
+    "edition": 1,
+    "pair": [
+      "biology.plant-storage-ventilation-respiration-tradeoff.q1",
+      "biology.plant-storage-ventilation-respiration-tradeoff.q3"
+    ],
+    "guidance": "比较同一批材料时，注意含水量、温度和储藏时间，过低的温度也可能造成损伤。",
+    "related": "光合作用与呼吸",
+    "why": "采下的果实仍会通过呼吸消耗先前由光合作用积累的有机物。"
+  },
+  {
+    "title": "碳排放与碳中和",
+    "rule": "同一范围、同一时段内，二氧化碳净排放量等于排放量减去移除量。二者相等时可实现碳中和，此时仍可能有排放。",
+    "topic": "biology.jishao-eight-upper-net-carbon",
+    "source": "moe-biology-2025",
+    "index": 43,
+    "edition": 0,
+    "pair": [
+      "biology.jishao-eight-upper-net-carbon.f115-basic",
+      "biology.jishao-eight-upper-net-carbon.f115-transfer"
+    ],
+    "guidance": "先对齐统计范围和单位，再分别计算两个地区的净排放量。",
+    "related": "生态足迹与资源需求",
+    "why": "核算生态足迹时会考虑吸收废物的需求，核算净排放时则要扣除实际移除的量。"
+  },
+  {
+    "title": "非条件反射与条件反射",
+    "rule": "非条件反射是生来就有的反射。条件反射在生活经历中形成，原本无关的信号也能逐渐引起特定反应。",
+    "topic": "biology.bnu-seven-lower-folio-92",
+    "source": "moe-biology-2025",
+    "index": 58,
+    "edition": 0,
+    "pair": [
+      "biology.bnu-seven-lower-folio-92.bnu-seven-lower-page-92-basic",
+      "biology.bnu-seven-lower-folio-92.bnu-seven-lower-page-92-transfer"
+    ],
+    "guidance": "比较吸吮和听到熟悉铃声后的反应，找出是否需要后天学习的证据。",
+    "related": "反射与神经调节",
+    "why": "反射弧说明反应经由哪些结构完成，形成经历则帮助区分反射的类型。"
+  },
+  {
+    "title": "内分泌与外分泌",
+    "rule": "外分泌腺的分泌物经导管排出，内分泌细胞释放的激素进入体液。胰腺的外分泌部把胰液送入小肠，胰岛分泌的激素可随血液运输。",
+    "topic": "biology.bnu-seven-lower-folio-111",
+    "source": "moe-biology-2025",
+    "index": 61,
+    "edition": 0,
+    "pair": [
+      "biology.bnu-seven-lower-folio-111.bnu-seven-lower-page-111-basic",
+      "biology.bnu-seven-lower-folio-111.bnu-seven-lower-page-111-transfer"
+    ],
+    "guidance": "连读本页末段和下一页，沿分泌物的去向辨认胰腺的两种功能。",
+    "related": "消化与吸收",
+    "why": "胰液中的消化酶进入小肠后，参与食物的化学性消化。"
+  },
+  {
+    "title": "人的受精与早期发育",
+    "rule": "人的卵细胞通常在输卵管内与精子结合。受精卵分裂形成早期胚胎，发育至胚泡阶段后植入子宫内膜。",
+    "topic": "biology.early-development-landmarks",
+    "source": "moe-biology-2025",
+    "index": 75,
+    "edition": 0,
+    "pair": [
+      "biology.early-development-landmarks.r674.basic",
+      "biology.early-development-landmarks.r674.transfer"
+    ],
+    "guidance": "按排卵、受精、早期分裂和着床的顺序，把事件与图中的位置对应起来。",
+    "related": "体内受精与体外受精",
+    "why": "人的受精和着床都发生在母体内，两个过程的地点不同。"
+  },
+  {
+    "title": "鸟卵的结构与功能",
+    "rule": "鸟卵的卵壳和卵壳膜有保护作用，壳上的气孔允许气体交换。卵黄提供主要营养，受精卵的胚盘在适宜条件下能发育成胚胎。",
+    "topic": "biology.bird-egg-shell-membranes-nutrient-positions",
+    "source": "moe-biology-2025",
+    "index": 76,
+    "edition": 1,
+    "pair": [
+      "biology.bird-egg-shell-membranes-nutrient-positions.q1",
+      "biology.bird-egg-shell-membranes-nutrient-positions.q3"
+    ],
+    "guidance": "在剖面图上区分保护、营养和发育部位，看到胚盘还不能确定能孵出幼鸟。",
+    "related": "体内受精与体外受精",
+    "why": "鸟在体内受精，卵产出后胚胎还能在卵内继续发育。"
+  },
+  {
+    "title": "完全显性与不完全显性",
+    "rule": "对一对相对性状，杂合子的表现与一种纯合子相同，称为完全显性。杂合子表现为两种纯合子之间的中间类型，称为不完全显性。",
+    "topic": "biology.jishao-r357-middle-flower",
+    "source": "moe-biology-2025",
+    "index": 80,
+    "edition": 0,
+    "pair": [
+      "biology.jishao-r357-middle-flower.evidence-f25-basic",
+      "biology.jishao-r357-middle-flower.evidence-f25-transfer"
+    ],
+    "guidance": "比较金鱼草红花和白花纯系的后代，留意粉红色处在两种亲本花色之间。",
+    "related": "遗传性状与相对性状",
+    "why": "比较显性关系前要锁定同一种生物的同一性状，例如只比较金鱼草的花色。"
+  },
+  {
+    "title": "人工选择",
+    "rule": "人们按需要保留某些具有可遗传特征的个体作为亲本，经过多代选择，群体中这些特征可能变得更常见，形成不同品种。",
+    "topic": "biology.suke-r356-variety-and-human-preference",
+    "source": "moe-biology-2025",
+    "index": 82,
+    "edition": 0,
+    "pair": [
+      "biology.suke-r356-variety-and-human-preference.evidence-f120-basic",
+      "biology.suke-r356-variety-and-human-preference.evidence-f120-transfer"
+    ],
+    "guidance": "金鱼照片能显示尾鳍差异，判断差异的由来还需要历代选择的记录。",
+    "related": "自然选择",
+    "why": "两种选择都能使可遗传性状的比例发生变化，人工选择还要追踪人的选择标准。"
+  },
+  {
+    "title": "蕨类植物的孢子囊",
+    "rule": "许多蕨类植物叶背的褐色隆起是孢子囊群，一个囊群含多个孢子囊，囊内可形成许多孢子。",
+    "topic": "biology.distinguish-fern-sorus-sporangium-and-spore-in-a-leaf-image",
+    "source": "moe-biology-2025",
+    "index": 102,
+    "edition": 0,
+    "pair": [
+      "biology.distinguish-fern-sorus-sporangium-and-spore-in-a-leaf-image.pep7u-sorus-basic",
+      "biology.distinguish-fern-sorus-sporangium-and-spore-in-a-leaf-image.pep7u-sorus-transfer"
+    ],
+    "guidance": "先认清图中圈的是囊群、单个囊还是孢子，再判断能统计哪一层的数量。",
+    "related": "植物类群的区别",
+    "why": "蕨类植物有根、茎、叶和输导组织，却依靠孢子繁殖，不形成种子。"
+  },
+  {
+    "title": "鸟翼运动与胸肌",
+    "rule": "鸟的前肢特化成翼，发达的胸肌附着在胸骨等处。有关肌肉收缩时牵动翼骨，使翼上下扇动。",
+    "topic": "biology.connect-bird-chest-support-and-muscle-to-wing-motion-by-reading-two-diagrams",
+    "source": "moe-biology-2025",
+    "index": 102,
+    "edition": 1,
+    "pair": [
+      "biology.connect-bird-chest-support-and-muscle-to-wing-motion-by-reading-two-diagrams.suke-seven-lower-r304-p42-basic",
+      "biology.connect-bird-chest-support-and-muscle-to-wing-motion-by-reading-two-diagrams.suke-seven-lower-r304-p42-transfer"
+    ],
+    "guidance": "对照外形图和内部结构图，把胸肌的附着位置与翼的运动联系起来。",
+    "related": "骨、关节与运动",
+    "why": "人屈伸前臂和鸟扇动翅膀都需要肌肉收缩，通过骨和关节完成动作。"
+  },
+  {
+    "title": "树干的年轮",
+    "rule": "在季节变化明显的地区，许多木本植物一年中形成的木质部疏密不同，横切面常呈深浅相间的环带。一组完整的早材和晚材通常构成一个年轮。",
+    "topic": "biology.north-r358-rings",
+    "source": "moe-biology-2025",
+    "index": 107,
+    "edition": 0,
+    "pair": [
+      "biology.north-r358-rings.evidence-f131-basic",
+      "biology.north-r358-rings.evidence-f131-transfer"
+    ],
+    "guidance": "按图例从内向外数完整组合，遇到缺轮、假轮或残缺截面时，估算树龄需另找依据。",
+    "related": "木质部与韧皮部",
+    "why": "树干年轮出现在逐年增厚的木质部中，沿半径可以观察不同年份形成的木质部。"
+  },
+  {
+    "title": "植物对无机盐的需要",
+    "rule": "植物需要多种无机盐，所需的量各有不同。某些元素需要量虽小，却会影响特定发育阶段，例如缺硼可能影响油菜结实。",
+    "topic": "biology.separate-small-mineral-requirement-from-absence-of-biological-effect",
+    "source": "moe-biology-2025",
+    "index": 108,
+    "edition": 0,
+    "pair": [
+      "biology.separate-small-mineral-requirement-from-absence-of-biological-effect.pep7l-growth-p13-basic",
+      "biology.separate-small-mineral-requirement-from-absence-of-biological-effect.pep7l-growth-p13-transfer"
+    ],
+    "guidance": "只比较开花前的株高，还无法判断两株油菜在结果阶段是否也表现相同。",
+    "related": "植物的水分运输",
+    "why": "根从土壤溶液中吸收无机盐，导管把水和无机盐运往其他部位。"
+  },
+  {
+    "title": "心率与心输出量",
+    "rule": "一侧心室每次收缩泵出的血量叫每搏输出量。每搏输出量较稳定时，它与每分钟心跳次数的乘积就是这侧心室每分钟的输出量。",
+    "topic": "biology.bnu-seven-lower-folio-47",
+    "source": "moe-biology-2025",
+    "index": 111,
+    "edition": 0,
+    "pair": [
+      "biology.bnu-seven-lower-folio-47.bnu-seven-lower-page-47-basic",
+      "biology.bnu-seven-lower-folio-47.bnu-seven-lower-page-47-transfer"
+    ],
+    "guidance": "对照上一页的定义，统一单位再分别算出两个模型每分钟的输出量。",
+    "related": "血液循环",
+    "why": "心室收缩推动血液进入动脉，每分钟的供血量与每次泵出的量和心跳次数都有关。"
+  },
+  {
+    "title": "肺活量与呼吸频率",
+    "rule": "尽力吸气后再尽力呼出的气体量称为肺活量，常用毫升表示。呼吸频率表示单位时间内的呼吸次数。",
+    "topic": "biology.vital-capacity-label",
+    "source": "moe-biology-2025",
+    "index": 112,
+    "edition": 0,
+    "pair": [
+      "biology.vital-capacity-label.pep7-lower-r324-f97-basic",
+      "biology.vital-capacity-label.pep7-lower-r324-f97-transfer"
+    ],
+    "guidance": "只知道每分钟呼吸几次，还不能推出肺活量或每分钟通气的总量。",
+    "related": "肺通气与气体交换",
+    "why": "胸廓容积的变化使空气进出肺，呼吸的次数和每次进出的气量是不同的记录。"
+  },
+  {
+    "title": "冠脉循环",
+    "rule": "心肌也需要血液供应。冠状动脉从主动脉基部发出，分支深入心肌形成毛细血管网，向心肌细胞输送氧和营养物质，并带走代谢废物。",
+    "topic": "biology.bnu-seven-lower-folio-54",
+    "source": "moe-biology-2025",
+    "index": 111,
+    "edition": 0,
+    "pair": [
+      "biology.bnu-seven-lower-folio-54.bnu-seven-lower-page-54-basic",
+      "biology.bnu-seven-lower-folio-54.bnu-seven-lower-page-54-transfer"
+    ],
+    "guidance": "把心腔中的血流和进入心肌的血流分开标记，沿冠状动脉找到发生物质交换的部位。",
+    "related": "血液循环",
+    "why": "体循环有一条分支通向心肌，心脏既推动血液循环，也靠循环系统供养自身。"
+  },
+  {
+    "title": "遗传棋盘格中的概率",
+    "rule": "若双亲的基因型都是Aa，各自产生A和a两类配子的机会相等，随机结合时AA、Aa、aa的概率比为1∶2∶1。在完全显性模型中，显性与隐性表现的概率比为3∶1。",
+    "topic": "biology.jishao-r357-card-possibilities",
+    "source": "moe-biology-2025",
+    "index": 118,
+    "edition": 0,
+    "pair": [
+      "biology.jishao-r357-card-possibilities.evidence-f34-basic",
+      "biology.jishao-r357-card-possibilities.evidence-f34-transfer"
+    ],
+    "guidance": "先保留四种等可能的组合，再合并两种来源的Aa，最后按性状统计。"
+  },
+  {
+    "title": "人体的四种基本组织",
+    "rule": "上皮组织常有保护、分泌等功能，肌肉组织能收缩，神经组织能感受刺激、传递信息，结缔组织有支持、连接或运输等功能，血液也属于结缔组织。",
+    "topic": "biology.animal-tissue-by-primary-function",
+    "source": "moe-biology-2025",
+    "index": 142,
+    "edition": 1,
+    "pair": [
+      "biology.animal-tissue-by-primary-function.q1",
+      "biology.animal-tissue-by-primary-function.q3"
+    ],
+    "guidance": "从覆盖体表、产生运动、传递信号和运输物质等线索推断组织类别。",
+    "related": "生物体的结构层次",
+    "why": "同一器官中可以存在多种组织，例如胃壁中既有上皮组织，又有肌肉组织。"
+  },
+  {
+    "title": "植物的分生组织",
+    "rule": "植物体中保持分裂能力、持续产生新细胞的细胞群叫分生组织。根尖和芽中都有分生组织，产生的新细胞能继续生长或分化。",
+    "topic": "biology.north-r358-meristem",
+    "source": "moe-biology-2025",
+    "index": 142,
+    "edition": 0,
+    "pair": [
+      "biology.north-r358-meristem.evidence-f65-basic",
+      "biology.north-r358-meristem.evidence-f65-transfer"
+    ],
+    "guidance": "在根尖和芽的不同图中寻找相同的功能线索，判断哪一部分持续产生新细胞。",
+    "related": "叶芽与枝条的发育",
+    "why": "叶芽内的分生组织不断产生新细胞，使枝条长出新的结构。"
+  },
+  {
+    "title": "植物分类检索图",
+    "rule": "检索图每个分叉都用一组特征区分候选类群。先确认上一层的特征，再沿符合记录的分支往下查。下一层证据冲突时，保留已确认的层级。",
+    "topic": "biology.organism-dichotomous-key-trace",
+    "source": "moe-biology-2025",
+    "index": 145,
+    "edition": 2,
+    "pair": [
+      "biology.organism-dichotomous-key-trace.pep7u-key-basic",
+      "biology.organism-dichotomous-key-trace.pep7u-key-transfer"
+    ],
+    "guidance": "按本图依次检查种子、花和果实，再看叶脉和子叶，缺少证据时停在最近能确认的分支。",
+    "related": "植物类群的区别",
+    "why": "种子外是否有果皮包被，能把有种子植物继续分成被子植物和裸子植物。"
+  },
+  {
+    "title": "单性花与两性花",
+    "rule": "同一朵花里既有雄蕊又有雌蕊，称为两性花。只有雄蕊或只有雌蕊的花是单性花，分别叫雄花和雌花。",
+    "topic": "biology.flower-sex-structure",
+    "source": "moe-biology-2025",
+    "index": 152,
+    "edition": 0,
+    "pair": [
+      "biology.flower-sex-structure.suke-seven-lower-r315-p108-basic",
+      "biology.flower-sex-structure.suke-seven-lower-r315-p108-transfer"
+    ],
+    "guidance": "逐朵判断花蕊的组成，同一株上分别有雄花和雌花也不能合算为一朵两性花。",
+    "related": "开花、传粉与结果",
+    "why": "雄蕊产生花粉，雌蕊的柱头接受花粉。花蕊的分布会影响花粉传递的途径。"
+  },
+  {
+    "title": "毛细血管与物质交换",
+    "rule": "毛细血管分布广、管壁薄，血液流速较慢。这些特点有利于血液与周围组织之间交换氧、营养物质和代谢废物。",
+    "topic": "biology.vessel-wall-lumen-capillary-exchange",
+    "source": "moe-biology-2025",
+    "index": 159,
+    "edition": 1,
+    "pair": [
+      "biology.vessel-wall-lumen-capillary-exchange.q1",
+      "biology.vessel-wall-lumen-capillary-exchange.q3"
+    ],
+    "guidance": "读图时区分沿血管前进的箭头与穿过管壁的箭头，后者表示物质交换。",
+    "related": "血液的组成",
+    "why": "红细胞携带的氧可在组织处释放，再通过毛细血管壁进入周围组织。"
+  },
+  {
+    "title": "静脉瓣与血液回流",
+    "rule": "四肢静脉中的静脉瓣能向心脏方向开启，血液有倒流趋势时瓣膜关闭。瓣膜限制血流方向，持续流动还需要压强差。",
+    "topic": "biology.venous-valves-flow-and-backflow",
+    "source": "moe-biology-2025",
+    "index": 163,
+    "edition": 1,
+    "pair": [
+      "biology.venous-valves-flow-and-backflow.q1",
+      "biology.venous-valves-flow-and-backflow.q3"
+    ],
+    "guidance": "用只有阀门、没有供压装置的管道模型，区分防倒流与提供动力两种作用。"
+  },
+  {
+    "title": "人的常染色体与性染色体",
+    "rule": "人的普通有核体细胞通常有23对染色体，其中22对为常染色体，另1对为性染色体。按条数计分别是44条和2条。",
+    "topic": "biology.pep8l-pairs-and-pieces",
+    "source": "moe-biology-2025",
+    "index": 78,
+    "edition": 0,
+    "pair": [
+      "biology.pep8l-pairs-and-pieces.pep8-lower-r349-f43-basic",
+      "biology.pep8l-pairs-and-pieces.pep8-lower-r349-f43-transfer"
+    ],
+    "guidance": "先看题目要数全部染色体还是其中一类，再决定用对数还是条数作答。",
+    "related": "染色体与遗传信息",
+    "why": "染色体是遗传信息的载体，按对或按条统计都要先确定细胞类型。"
+  },
+  {
+    "title": "碳骨架与分子结构",
+    "rule": "许多生物大分子的基本单位以相连的碳原子为骨架。即使组成元素和原子数目相同，原子的连接方式也可能不同。",
+    "topic": "biology.cell-carbon-skeleton-composition-and-structure",
+    "source": "moe-senior-biology-2025",
+    "index": 7,
+    "edition": 1,
+    "pair": [
+      "biology.cell-carbon-skeleton-composition-and-structure.q1",
+      "biology.cell-carbon-skeleton-composition-and-structure.q3"
+    ],
+    "guidance": "在模型上找出主链和分支，判断元素组成是否足以确定物质的种类。",
+    "related": "淀粉与纤维素",
+    "why": "葡萄糖单位的连接方式改变后，多糖的结构和功能也可能不同。"
+  },
+  {
+    "title": "细胞成分的鲜重与干重",
+    "rule": "在只去除水分的模型中，鲜重等于干重与水的质量之和。求某成分的质量分数时，要把该成分的质量除以题目指定的鲜重或干重。",
+    "topic": "biology.cell-wet-dry-mass-common-denominator",
+    "source": "moe-senior-biology-2025",
+    "index": 7,
+    "edition": 1,
+    "pair": [
+      "biology.cell-wet-dry-mass-common-denominator.q1",
+      "biology.cell-wet-dry-mass-common-denominator.q3"
+    ],
+    "guidance": "在题给的质量不变时，改用干重作分母会改变非水成分的质量分数。",
+    "related": "自由水与结合水",
+    "why": "鲜重中的水既包括自由水，也包括结合水，估算总含水量时都要考虑。"
+  },
+  {
+    "title": "无机盐的生理作用",
+    "rule": "有些无机元素是特定化合物的组成成分，例如镁是叶绿素的组成元素。许多无机盐以离子形式存在，参与维持细胞的正常生命活动。",
+    "topic": "biology.cell-mineral-molecular-component-versus-ion-function",
+    "source": "moe-senior-biology-2025",
+    "index": 9,
+    "edition": 1,
+    "pair": [
+      "biology.cell-mineral-molecular-component-versus-ion-function.q1",
+      "biology.cell-mineral-molecular-component-versus-ion-function.q3"
+    ],
+    "guidance": "结构图能显示元素属于哪种分子，生理功能还要结合相应的功能资料判断。"
+  },
+  {
+    "title": "二糖与组成它的单糖",
+    "rule": "一个二糖分子由两个单糖分子脱水缩合而成。蔗糖由葡萄糖和果糖组成，麦芽糖由两个葡萄糖组成，乳糖由葡萄糖和半乳糖组成。",
+    "topic": "biology.double-sugar",
+    "source": "moe-senior-biology-2025",
+    "index": 10,
+    "edition": 0,
+    "pair": [
+      "biology.double-sugar.pep-cells-r332-p24-basic",
+      "biology.double-sugar.pep-cells-r332-p24-transfer"
+    ],
+    "guidance": "比较二糖图示时同时核对两个单糖单位的种类，分子式相同的二糖也可能有不同的组成单位。",
+    "related": "淀粉与纤维素",
+    "why": "二糖由两个单糖单位组成，多糖由许多单糖单位连接而成。"
+  },
+  {
+    "title": "脂肪的储能与保温",
+    "rule": "脂肪是细胞内重要的储能物质。等质量的脂肪完全氧化时通常比糖类释放更多能量。皮下脂肪层还能减少身体散热。",
+    "topic": "biology.reserve-fat",
+    "source": "moe-senior-biology-2025",
+    "index": 11,
+    "edition": 0,
+    "pair": [
+      "biology.reserve-fat.pep-cells-r332-p26-basic",
+      "biology.reserve-fat.pep-cells-r332-p26-transfer"
+    ],
+    "guidance": "比较总能量时，把每克释放的能量乘以质量，再按题意求和或作差。"
+  },
+  {
+    "title": "蛋白质的空间结构与功能",
+    "rule": "蛋白质的功能与其空间结构密切相关。变性会破坏原有的空间结构，即使肽链仍然完整，蛋白质也可能失去原有活性。",
+    "topic": "biology.cell-protein-folding-versus-sequence-change",
+    "source": "moe-senior-biology-2025",
+    "index": 12,
+    "edition": 1,
+    "pair": [
+      "biology.cell-protein-folding-versus-sequence-change.q1",
+      "biology.cell-protein-folding-versus-sequence-change.q3"
+    ],
+    "guidance": "读资料时分开检查空间形态与肽链长度，单凭失活不能推出肽链已经断裂。",
+    "related": "氨基酸的共同结构",
+    "why": "氨基酸连接成肽链，肽链还要折叠成一定的空间结构才能承担相应功能。"
+  },
+  {
+    "title": "DNA与RNA的组成",
+    "rule": "DNA含脱氧核糖，RNA含核糖。两者常见的碱基中，腺嘌呤、鸟嘌呤和胞嘧啶相同，另一个通常分别是胸腺嘧啶和尿嘧啶。",
+    "topic": "biology.cell-dna-rna-constituents-versus-sequence-information",
+    "source": "moe-senior-biology-2025",
+    "index": 13,
+    "edition": 1,
+    "pair": [
+      "biology.cell-dna-rna-constituents-versus-sequence-information.q1",
+      "biology.cell-dna-rna-constituents-versus-sequence-information.q3"
+    ],
+    "guidance": "先看五碳糖的种类，再看有区别的碱基，只有共有成分时保留判断。",
+    "related": "基因表达",
+    "why": "转录产生的RNA与作为模板的DNA在五碳糖和碱基种类上都有差异。"
+  },
+  {
+    "title": "细胞骨架",
+    "rule": "真核细胞的细胞骨架是由蛋白质纤维组成的网架，能维持细胞形态、支撑细胞器，也参与细胞内物质运输。",
+    "topic": "biology.cell-cytoskeleton-shape-and-directed-traffic",
+    "source": "moe-senior-biology-2025",
+    "index": 14,
+    "edition": 0,
+    "pair": [
+      "biology.cell-cytoskeleton-shape-and-directed-traffic.q1",
+      "biology.cell-cytoskeleton-shape-and-directed-traffic.q2"
+    ],
+    "guidance": "静态图只能显示囊泡与纤维的位置关系，判断移动方向要看同一囊泡的连续图像。",
+    "related": "细胞结构与功能",
+    "why": "观察细胞器分布时，细胞骨架能帮助解释细胞内部的支撑和联系。"
+  },
+  {
+    "title": "细胞间的信息交流",
+    "rule": "细胞之间可借体液运输信号分子，也可通过相邻细胞表面的直接接触交流。高等植物的相邻细胞之间还可通过胞间连丝传递信息。",
+    "topic": "biology.cell-signal-contact-fluid-channel-pathways",
+    "source": "moe-senior-biology-2025",
+    "index": 15,
+    "edition": 0,
+    "pair": [
+      "biology.cell-signal-contact-fluid-channel-pathways.q1",
+      "biology.cell-signal-contact-fluid-channel-pathways.q2"
+    ],
+    "guidance": "沿信号路径区分远距离运输和相邻细胞间的联系，事件先后还不足以确定传递途径。",
+    "related": "激素与体液调节",
+    "why": "激素随血液到达远处，能识别相应激素的靶细胞才作出反应。"
+  },
+  {
+    "title": "分泌蛋白的运输路径",
+    "rule": "典型的分泌蛋白在核糖体上合成，进入内质网加工，再经囊泡送往高尔基体。分泌囊泡与细胞膜融合后，将蛋白质释放到细胞外。",
+    "topic": "biology.cell-secretory-protein-route-and-traffic-block",
+    "source": "moe-senior-biology-2025",
+    "index": 18,
+    "edition": 1,
+    "pair": [
+      "biology.cell-secretory-protein-route-and-traffic-block.q1",
+      "biology.cell-secretory-protein-route-and-traffic-block.q3"
+    ],
+    "guidance": "沿教材图追踪同一种蛋白质先后出现的位置，单看最终位置还不能确定经过的路线。"
+  },
+  {
+    "title": "胞吞与胞吐",
+    "rule": "胞吞时，细胞膜包围物质并形成进入细胞内部的囊泡。胞吐时，囊泡膜与细胞膜融合，内容物释放到细胞外。",
+    "topic": "biology.cell-vesicle-cargo-and-membrane-topology",
+    "source": "moe-senior-biology-2025",
+    "index": 26,
+    "edition": 1,
+    "pair": [
+      "biology.cell-vesicle-cargo-and-membrane-topology.q1",
+      "biology.cell-vesicle-cargo-and-membrane-topology.q3"
+    ],
+    "guidance": "跟踪膜的轮廓和囊泡内外的位置，进入囊泡的物质仍可能与细胞质基质隔着一层膜。",
+    "related": "跨膜运输",
+    "why": "辨别物质进出细胞的方式时，要看物质本身是否穿过膜，还是由囊泡包裹运输。"
+  },
+  {
+    "title": "光反应与碳同化",
+    "rule": "绿色植物在类囊体薄膜上进行光反应，产生ATP和NADPH。叶绿体基质中的碳同化利用二者合成有机物，不直接依赖光。",
+    "topic": "biology.cell-photosynthesis-light-reaction-carbon-coupling",
+    "source": "moe-senior-biology-2025",
+    "index": 30,
+    "edition": 1,
+    "pair": [
+      "biology.cell-photosynthesis-light-reaction-carbon-coupling.q1",
+      "biology.cell-photosynthesis-light-reaction-carbon-coupling.q3"
+    ],
+    "guidance": "光照停止后，已有的ATP和NADPH能暂时支持碳同化，注意区分短时与持续的变化。",
+    "related": "ATP与ADP的相互转化",
+    "why": "光反应形成的ATP参与碳同化，产生的ADP和无机磷酸又能用于合成ATP。"
+  },
+  {
+    "title": "有氧呼吸与无氧呼吸",
+    "rule": "有氧呼吸利用氧，将葡萄糖彻底氧化成二氧化碳和水。无氧呼吸不需要氧参与，葡萄糖分解不彻底。等量葡萄糖经过有氧呼吸通常能产生更多ATP。",
+    "topic": "biology.cell-respiration-oxygen-limited-path-and-products",
+    "source": "moe-senior-biology-2025",
+    "index": 31,
+    "edition": 1,
+    "pair": [
+      "biology.cell-respiration-oxygen-limited-path-and-products.q1",
+      "biology.cell-respiration-oxygen-limited-path-and-products.q3"
+    ],
+    "guidance": "判断一个组织的呼吸方式时，先看不同部位的供氧和产物，局部耗氧不能代表全部细胞。",
+    "related": "ATP与ADP的相互转化",
+    "why": "两种呼吸都能为合成ATP提供能量，利用同量葡萄糖时，转化为ATP中化学能的量有差别。"
+  },
+  {
+    "title": "细胞衰老与增殖状态",
+    "rule": "细胞衰老会伴随结构和功能的多种变化。细胞仍可存活而不再分裂，暂时停止分裂的细胞也可能重新进入细胞周期。",
+    "topic": "biology.cell-senescence-versus-quiescence-with-follow-up",
+    "source": "moe-senior-biology-2025",
+    "index": 35,
+    "edition": 2,
+    "pair": [
+      "biology.cell-senescence-versus-quiescence-with-follow-up.q1",
+      "biology.cell-senescence-versus-quiescence-with-follow-up.q3"
+    ],
+    "guidance": "判断衰老时要结合长期记录和多项特征，单次观察到没有分裂证据不足。",
+    "related": "细胞周期与有丝分裂",
+    "why": "观察某一时刻的细胞是否正在分裂，与判断它以后能否再次进入细胞周期，需要不同的证据。"
+  },
+  {
+    "title": "细胞自噬",
+    "rule": "细胞可借助自噬分解自身部分成分，回收其中的物质。例如衰老或受损的细胞器可被清除，细胞本身仍能存活。",
+    "topic": "biology.cell-autophagy-component-reuse-versus-cell-death",
+    "source": "moe-senior-biology-2025",
+    "index": 35,
+    "edition": 0,
+    "pair": [
+      "biology.cell-autophagy-component-reuse-versus-cell-death.q1",
+      "biology.cell-autophagy-component-reuse-versus-cell-death.q2"
+    ],
+    "guidance": "先确定图中被分解的是局部结构还是整个细胞，细胞器变少不能直接说明细胞死亡。",
+    "related": "细胞凋亡",
+    "why": "凋亡涉及整个细胞生命的结束，细胞自噬可帮助活细胞更新内部成分。"
+  },
+  {
+    "title": "基因与DNA片段",
+    "rule": "在以DNA为遗传物质的生物中，基因是具有遗传效应的DNA片段。一个DNA分子上可有多个基因，也存在基因之间的区段。",
+    "topic": "biology.inheritance-gene-functional-boundary-versus-unannotated-dna",
+    "source": "moe-senior-biology-2025",
+    "index": 43,
+    "edition": 1,
+    "pair": [
+      "biology.inheritance-gene-functional-boundary-versus-unannotated-dna.q1",
+      "biology.inheritance-gene-functional-boundary-versus-unannotated-dna.q3"
+    ],
+    "guidance": "片段长度不能确定其遗传效应，尚未查明功能的区段也可能具有作用。",
+    "related": "染色体与遗传信息",
+    "why": "把染色体、DNA和基因按层次排列，能看清遗传效应与物质载体的关系。"
+  },
+  {
+    "title": "DNA的双螺旋结构",
+    "rule": "典型双链DNA的两条链反向平行，脱氧核糖与磷酸交替排列构成外侧骨架，内侧碱基按A与T、G与C互补配对。",
+    "topic": "biology.inheritance-dna-antiparallel-backbone-and-pairing-model",
+    "source": "moe-senior-biology-2025",
+    "index": 44,
+    "edition": 1,
+    "pair": [
+      "biology.inheritance-dna-antiparallel-backbone-and-pairing-model.q1",
+      "biology.inheritance-dna-antiparallel-backbone-and-pairing-model.q3"
+    ],
+    "guidance": "分开核对外侧骨架、碱基配对和两链方向，图中缺少方向标记时要保留判断。",
+    "related": "染色体与遗传信息",
+    "why": "双螺旋描述DNA分子本身的结构，DNA与蛋白质结合还能形成更高层次的结构。"
+  },
+  {
+    "title": "DNA的半保留复制",
+    "rule": "双链DNA复制一次后，形成的两个双链DNA分子各保留一条原有链和一条新链。再复制一轮时，最初的两条链仍分别保留在两个分子中。",
+    "topic": "biology.inheritance-semiconservative-replication-label-tracing",
+    "source": "moe-senior-biology-2025",
+    "index": 45,
+    "edition": 1,
+    "pair": [
+      "biology.inheritance-semiconservative-replication-label-tracing.q1",
+      "biology.inheritance-semiconservative-replication-label-tracing.q3"
+    ],
+    "guidance": "在纸面模型中用两种颜色表示旧链和新链，比较两轮后的组成能区分首轮预测相同的模型。",
+    "related": "细胞周期与有丝分裂",
+    "why": "细胞在分裂前完成DNA复制，复制完成后每个子代DNA分子都保留一条模板链。"
+  },
+  {
+    "title": "表观遗传",
+    "rule": "生物的基因碱基序列保持不变，基因表达和表型却发生能遗传的变化，这类现象称为表观遗传。",
+    "topic": "biology.inheritance-epigenetic-state-versus-dna-sequence-change",
+    "source": "moe-senior-biology-2025",
+    "index": 47,
+    "edition": 1,
+    "pair": [
+      "biology.inheritance-epigenetic-state-versus-dna-sequence-change.q1",
+      "biology.inheritance-epigenetic-state-versus-dna-sequence-change.q3"
+    ],
+    "guidance": "判断资料能否支持表观遗传时，既看变化能否延续，也要考虑共同环境等其他解释。",
+    "related": "基因表达",
+    "why": "基因序列相同的细胞也可能有不同的表达状态，判断表观遗传还要查明这种差异能否传递。"
+  },
+  {
+    "title": "独立遗传性状的联合概率",
+    "rule": "两种性状独立遗传时，后代同时出现两种指定表现的概率等于各自概率的乘积。给定后代总数时，乘以联合概率可得期望数。",
+    "topic": "biology.inheritance-dihybrid-phenotype-product-and-complement",
+    "source": "moe-senior-biology-2025",
+    "index": 51,
+    "edition": 1,
+    "pair": [
+      "biology.inheritance-dihybrid-phenotype-product-and-complement.q1",
+      "biology.inheritance-dihybrid-phenotype-product-and-complement.q3"
+    ],
+    "guidance": "先分别求出两种表现的概率，再确认题目给了独立条件，小样本的实际数目可能偏离期望。",
+    "related": "减数分裂与受精",
+    "why": "非同源染色体上的非等位基因在减数分裂中可以自由组合，这是独立遗传的重要基础。"
+  },
+  {
+    "title": "X染色体的传递",
+    "rule": "在常规XX、XY模型中，女儿的一条X染色体来自父亲，另一条来自母亲。儿子的X染色体来自母亲，Y染色体来自父亲。",
+    "topic": "biology.inheritance-x-linked-transmission-paths",
+    "source": "moe-senior-biology-2025",
+    "index": 52,
+    "edition": 1,
+    "pair": [
+      "biology.inheritance-x-linked-transmission-paths.q1",
+      "biology.inheritance-x-linked-transmission-paths.q3"
+    ],
+    "guidance": "只讨论X染色体非同源区段上的基因，父子有相同的性状也不能据此认定父亲把该基因直接传给儿子。",
+    "related": "减数分裂与受精",
+    "why": "受精时父母各提供一条性染色体，可以据此追踪子代X染色体的来源。"
+  },
+  {
+    "title": "互换与基因重组",
+    "rule": "减数分裂时，同源染色体的非姐妹染色单体之间可以互换对应区段，使原有的等位基因出现新组合。",
+    "topic": "biology.inheritance-crossing-over-rearranges-existing-alleles",
+    "source": "moe-senior-biology-2025",
+    "index": 57,
+    "edition": 1,
+    "pair": [
+      "biology.inheritance-crossing-over-rearranges-existing-alleles.q1",
+      "biology.inheritance-crossing-over-rearranges-existing-alleles.q3"
+    ],
+    "guidance": "在只有一次互换的示意图中，先看互换位置是否处在两个标记之间，再判断标记的组合是否改变。",
+    "related": "减数分裂与受精",
+    "why": "同源染色体分离前发生的互换，可让同一条染色单体带有来自不同亲本的区段。"
+  },
+  {
+    "title": "染色体组与数目变异",
+    "rule": "染色体数目变化可以是个别染色体增减，也可以是整组增减。在同源多倍体模型中，每类染色体都增加一份，才相当于增加一个完整的染色体组。",
+    "topic": "biology.inheritance-chromosome-number-whole-set-versus-single-copy",
+    "source": "moe-senior-biology-2025",
+    "index": 58,
+    "edition": 1,
+    "pair": [
+      "biology.inheritance-chromosome-number-whole-set-versus-single-copy.q1",
+      "biology.inheritance-chromosome-number-whole-set-versus-single-copy.q3"
+    ],
+    "guidance": "先按染色体类型分组计数，总条数能被组内条数整除还不足以证明整组增加。"
+  },
+  {
+    "title": "种群中的基因频率",
+    "rule": "某等位基因的频率等于它的份数占该位点全部等位基因份数的比例。对二倍体常染色体位点，AA计两份A，Aa计一份A，总份数是个体数的两倍。",
+    "topic": "biology.evolution-allele-frequency-diploid-copy-denominator",
+    "source": "moe-senior-biology-2025",
+    "index": 73,
+    "edition": 1,
+    "pair": [
+      "biology.evolution-allele-frequency-diploid-copy-denominator.q1",
+      "biology.evolution-allele-frequency-diploid-copy-denominator.q3"
+    ],
+    "guidance": "先分别统计目标基因和全部等位基因的份数，再相除，注意杂合子的贡献。",
+    "related": "种群数量与密度",
+    "why": "统计种群先数个体，求基因频率还要把每个个体携带的基因份数计入。"
+  },
+  {
+    "title": "同源结构与共同祖先",
+    "rule": "不同生物的某些器官虽然外形和用途不同，基本结构和相对位置却能一一对应。这类同源结构能为共同祖先提供证据。",
+    "topic": "biology.align-corresponding-forelimb-bones-before-comparing-functions",
+    "source": "moe-senior-biology-2025",
+    "index": 75,
+    "edition": 0,
+    "pair": [
+      "biology.align-corresponding-forelimb-bones-before-comparing-functions.basic",
+      "biology.align-corresponding-forelimb-bones-before-comparing-functions.transfer"
+    ],
+    "guidance": "从肩部向远端比较骨骼的排列和连接方式，只有功能相似还不足以判定同源。",
+    "related": "演化与共同祖先",
+    "why": "鲸的鳍状肢和蝙蝠的翼保留了相似的前肢骨骼排列，可以与其他演化证据相互印证。"
+  },
+  {
+    "title": "物种间的协同进化",
+    "rule": "两个物种在长期相互作用中，可能彼此施加选择压力，使双方的可遗传特征逐代改变。捕食关系和互利关系中都可能出现协同进化。",
+    "topic": "biology.reciprocal-change-evidence",
+    "source": "moe-senior-biology-2025",
+    "index": 76,
+    "edition": 0,
+    "pair": [
+      "biology.reciprocal-change-evidence.bnu-ecology-r311-p12-basic",
+      "biology.reciprocal-change-evidence.bnu-ecology-r311-p12-transfer"
+    ],
+    "guidance": "花形与访花动物口器相配能提示研究方向，判断协同进化还需双方跨代相互影响的证据。",
+    "related": "种间关系与生态位",
+    "why": "种间关系描述双方怎样相互作用，协同进化还要考察这种作用对双方后代的长期影响。"
+  },
+  {
+    "title": "产热与散热",
+    "rule": "人体体温相对稳定时，一段时间内产热量与散热量大致相等。寒冷时，皮肤血管收缩使流经皮肤的血量减少，有助于减少散热。",
+    "topic": "biology.regulation-thermal-balance-production-loss-and-feedback",
+    "source": "moe-senior-biology-2025",
+    "index": 83,
+    "edition": 1,
+    "pair": [
+      "biology.regulation-thermal-balance-production-loss-and-feedback.q1",
+      "biology.regulation-thermal-balance-production-loss-and-feedback.q3"
+    ],
+    "guidance": "在同一时段内用产热量减去散热量，再判断身体储存的热量如何变化。",
+    "related": "汗腺与排泄",
+    "why": "汗液在皮肤表面蒸发时吸收热量，这是人体增加散热的一种方式。"
+  },
+  {
+    "title": "神经系统的分级调节",
+    "rule": "脊髓中的低级中枢能完成一些基本反射，脑中的高级中枢能对低级中枢进行调控。局部反射和有意识的控制可以共同参与同一项活动。",
+    "topic": "biology.regulation-visceral-reflex-versus-voluntary-control",
+    "source": "moe-senior-biology-2025",
+    "index": 90,
+    "edition": 1,
+    "pair": [
+      "biology.regulation-visceral-reflex-versus-voluntary-control.q1",
+      "biology.regulation-visceral-reflex-versus-voluntary-control.q3"
+    ],
+    "guidance": "沿排尿反射示意图，区分传入信号、脊髓反射和脑对反射的调控。",
+    "related": "反射与神经调节",
+    "why": "反射弧体现信号的传入与传出，分级调节还解释了其他中枢怎样影响反射。"
+  },
+  {
+    "title": "大脑皮层与语言活动",
+    "rule": "听懂话语、理解文字、说话和书写需要大脑皮层多个区域参与。不同语言任务涉及的功能有区别，其中一项受影响时，其他能力仍可能保留。",
+    "topic": "biology.regulation-cortical-language-task-dissociation-and-scope",
+    "source": "moe-senior-biology-2025",
+    "index": 91,
+    "edition": 3,
+    "pair": [
+      "biology.regulation-cortical-language-task-dissociation-and-scope.q1",
+      "biology.regulation-cortical-language-task-dissociation-and-scope.q3"
+    ],
+    "guidance": "对照本页和下一页的语言功能图，用相同题意的口语和文字记录区分听见声音与理解话语。",
+    "related": "感觉器官与神经",
+    "why": "耳接收声音，听懂话语还需要大脑对语言信息作进一步处理。"
+  },
+  {
+    "title": "学习与记忆的保持",
+    "rule": "学习能使人获得新的知识和技能，记忆让信息得以保存和再现。刚学会时能答对，尚不足以判断一段时间后能保留多少。",
+    "topic": "biology.regulation-memory-immediate-versus-delayed-retention",
+    "source": "moe-senior-biology-2025",
+    "index": 91,
+    "edition": 0,
+    "pair": [
+      "biology.regulation-memory-immediate-versus-delayed-retention.q1",
+      "biology.regulation-memory-immediate-versus-delayed-retention.q2"
+    ],
+    "guidance": "比较两组的保持效果，要对齐学习材料、测验间隔和评分方法。",
+    "related": "公平比较",
+    "why": "间隔长短本身会影响回忆成绩，因此比较学习方式时要控制测验时间。"
+  },
+  {
+    "title": "血糖的来源与去向",
+    "rule": "血糖来自食物消化吸收、肝糖原分解等途径，又会被组织细胞摄取利用或转成糖原等物质储存。血糖相对稳定时，供给和利用仍可同时进行。",
+    "topic": "biology.regulation-glucose-feedback-fed-fasting-and-flux",
+    "source": "moe-senior-biology-2025",
+    "index": 94,
+    "edition": 1,
+    "pair": [
+      "biology.regulation-glucose-feedback-fed-fasting-and-flux.q1",
+      "biology.regulation-glucose-feedback-fed-fasting-and-flux.q3"
+    ],
+    "guidance": "结合进食前后的变化，先找出补充血糖和消耗血糖的途径，再解释曲线趋于平稳的原因。",
+    "related": "激素调节的反馈",
+    "why": "血糖升高时胰岛素促进组织细胞摄取、利用和储存葡萄糖，有助于血糖回落。"
+  },
+  {
+    "title": "水分平衡与渴觉",
+    "rule": "人体缺水使细胞外液渗透压升高时，下丘脑的渗透压感受器受到刺激。大脑皮层形成渴觉，同时抗利尿激素释放增加，促进肾脏重吸收水。",
+    "topic": "biology.zj-water-branches",
+    "source": "moe-senior-biology-2025",
+    "index": 95,
+    "edition": 0,
+    "pair": [
+      "biology.zj-water-branches.zhejiang-regulation-r351-p53-basic",
+      "biology.zj-water-branches.zhejiang-regulation-r351-p53-transfer"
+    ],
+    "guidance": "在图中分别沿增加饮水和减少排水两条路径，判断它们如何共同缓解缺水。",
+    "related": "尿的形成",
+    "why": "抗利尿激素能促进肾小管和集合管对水的重吸收，从而减少尿量。"
+  },
+  {
+    "title": "二氧化碳与呼吸调节",
+    "rule": "在正常生理范围内，体液中二氧化碳浓度升高可使呼吸加深、加快，促进二氧化碳排出，减小原来的偏差。",
+    "topic": "biology.regulation-carbon-dioxide-breathing-feedback-curve",
+    "source": "moe-senior-biology-2025",
+    "index": 96,
+    "edition": 1,
+    "pair": [
+      "biology.regulation-carbon-dioxide-breathing-feedback-curve.q1",
+      "biology.regulation-carbon-dioxide-breathing-feedback-curve.q3"
+    ],
+    "guidance": "呼吸频率相同时，还要比较每次有效通气的气量和气体浓度差，才能判断排出量。",
+    "related": "人体的内环境",
+    "why": "二氧化碳浓度变化会引发调节反应，使内环境保持相对稳定。"
+  },
+  {
+    "title": "免疫功能失调",
+    "rule": "免疫反应过强或不足都可能影响机体。对通常无害的物质产生异常强烈的免疫反应，可能涉及过敏。某一环节功能不足时，其他环节仍可能发挥作用。",
+    "topic": "biology.regulation-immune-dysfunction-target-and-response-type",
+    "source": "moe-senior-biology-2025",
+    "index": 101,
+    "edition": 1,
+    "pair": [
+      "biology.regulation-immune-dysfunction-target-and-response-type.q1",
+      "biology.regulation-immune-dysfunction-target-and-response-type.q3"
+    ],
+    "guidance": "只按课堂模型所给的反应对象和强弱分类，不能由一个环节推断整个免疫系统的状态。",
+    "related": "免疫系统的分工",
+    "why": "免疫系统包括多种细胞和分子，判断异常时要定位到具体功能。"
+  },
+  {
+    "title": "植物激素的协同与拮抗",
+    "rule": "不同植物激素对同一生理过程可有相互促进或相互制约的作用。判断作用关系要指明发育阶段和观察指标。",
+    "topic": "biology.zj-cooperation-term",
+    "source": "moe-senior-biology-2025",
+    "index": 104,
+    "edition": 0,
+    "pair": [
+      "biology.zj-cooperation-term.zhejiang-regulation-r351-p112-basic",
+      "biology.zj-cooperation-term.zhejiang-regulation-r351-p112-transfer"
+    ],
+    "guidance": "先看两种激素对同一指标的影响方向，再用共同作用的资料判断是否彼此增强或抵消。",
+    "related": "植物激素的作用",
+    "why": "明确各激素单独影响的过程后，才便于比较它们对同一过程的共同作用。"
+  },
+  {
+    "title": "根与茎的向重性",
+    "rule": "重力可以影响植物的生长方向。通常，根朝重力方向生长，表现出正向重力性，茎背离重力方向生长，表现出负向重力性。",
+    "topic": "biology.regulation-gravitropism-direction-and-light-confounds",
+    "source": "moe-senior-biology-2025",
+    "index": 106,
+    "edition": 1,
+    "pair": [
+      "biology.regulation-gravitropism-direction-and-light-confounds.q1",
+      "biology.regulation-gravitropism-direction-and-light-confounds.q3"
+    ],
+    "guidance": "用实际重力方向作为参照，旋转图片不改变植物相对于重力的生长方向。",
+    "related": "幼苗的向光性",
+    "why": "光和重力都能影响生长方向，比较两个因素时要分别确定光源和重力的方向。"
+  },
+  {
+    "title": "植物的春化作用",
+    "rule": "有些植物经历一段低温后才容易开花，这种低温促进开花的作用称为春化作用。植物此前的温度经历也能影响后来的发育。",
+    "topic": "biology.regulation-plant-temperature-history-and-stage-response",
+    "source": "moe-senior-biology-2025",
+    "index": 106,
+    "edition": 1,
+    "pair": [
+      "biology.regulation-plant-temperature-history-and-stage-response.q1",
+      "biology.regulation-plant-temperature-history-and-stage-response.q3"
+    ],
+    "guidance": "比较有无低温经历的同种植物时，后续的温度和光照条件也要相同。",
+    "related": "公平比较",
+    "why": "两组的低温经历和后续日照都有差异时，单凭开花差异难以确认是哪一个因素起作用。"
+  },
+  {
+    "title": "光敏色素与光信号",
+    "rule": "光敏色素是植物感受光信号的一类受体，主要吸收红光和远红光。吸收光后，它的状态发生变化，进而影响植物的生长发育。",
+    "topic": "biology.regulation-phytochrome-perception-versus-energy-capture",
+    "source": "moe-senior-biology-2025",
+    "index": 106,
+    "edition": 0,
+    "pair": [
+      "biology.regulation-phytochrome-perception-versus-energy-capture.q1",
+      "biology.regulation-phytochrome-perception-versus-energy-capture.q2"
+    ],
+    "guidance": "区分光提供能量和光传递信号两种作用，只有生长结果的差异还不能确定是哪种受体起作用。",
+    "related": "幼苗的向光性",
+    "why": "幼苗向光弯曲也涉及光信号的感受，不同光反应可以由不同的受体参与。"
+  },
+  {
+    "title": "群落的丰富度与均匀度",
+    "rule": "物种丰富度反映群落有多少个物种，均匀度反映个体在不同物种之间分配得是否均衡。物种数相同的群落，均匀度可以不同。",
+    "topic": "biology.ecology-richness-evenness-and-dominance-profile",
+    "source": "moe-senior-biology-2025",
+    "index": 112,
+    "edition": 2,
+    "pair": [
+      "biology.ecology-richness-evenness-and-dominance-profile.q1",
+      "biology.ecology-richness-evenness-and-dominance-profile.q3"
+    ],
+    "guidance": "先数物种，再比较各物种个体占总数的比例，关注数量是否集中在少数物种上。",
+    "related": "物种数与个体数",
+    "why": "同样的物种数和个体总数，可以对应不同的各物种个体数分布。"
+  },
+  {
+    "title": "年龄结构与种群趋势",
+    "rule": "种群的年龄结构是各年龄组个体数所占的比例。其他条件相近时，幼年个体占比较大的种群，今后进入繁殖期的个体可能更多。",
+    "topic": "biology.ecology-age-structure-projection-and-assumptions",
+    "source": "moe-senior-biology-2025",
+    "index": 113,
+    "edition": 1,
+    "pair": [
+      "biology.ecology-age-structure-projection-and-assumptions.q1",
+      "biology.ecology-age-structure-projection-and-assumptions.q3"
+    ],
+    "guidance": "先用各年龄组人数除以本种群总数，再比较比例，并留意死亡和迁移也会改变趋势。",
+    "related": "种群数量与密度",
+    "why": "种群当前总数相同，年龄组成仍可能不同，潜在增长趋势也会不同。"
+  },
+  {
+    "title": "环境容纳量",
+    "rule": "在一定环境条件下，环境能长期维持的某种生物的最大种群数量称为环境容纳量，常用K表示。资源或空间条件变化时，K也可能变化。",
+    "topic": "biology.ecology-carrying-capacity-changing-habitat-and-overshoot",
+    "source": "moe-senior-biology-2025",
+    "index": 114,
+    "edition": 1,
+    "pair": [
+      "biology.ecology-carrying-capacity-changing-habitat-and-overshoot.q1",
+      "biology.ecology-carrying-capacity-changing-habitat-and-overshoot.q3"
+    ],
+    "guidance": "连读上一页的定义和本页的讨论，区分环境能维持的数量、实际数量与历史最高值。"
+  },
+  {
+    "title": "种群的J形增长",
+    "rule": "在资源和空间充足、限制因素很少的理想模型中，种群在相等时间内按固定倍数增长。倍数大于1时，种群越大，同样时间内新增的个体越多。",
+    "topic": "biology.ecology-exponential-growth-ratio-and-short-window",
+    "source": "moe-senior-biology-2025",
+    "index": 114,
+    "edition": 1,
+    "pair": [
+      "biology.ecology-exponential-growth-ratio-and-short-window.q1",
+      "biology.ecology-exponential-growth-ratio-and-short-window.q4"
+    ],
+    "guidance": "比较相邻两次的数量比前先核对时间间隔，短期记录符合模型也不能直接外推到长期。"
+  },
+  {
+    "title": "种群的密度制约",
+    "rule": "有些因素对种群的影响强度随种群密度变化。例如资源总量一定时，密度增大可能加剧个体间的竞争，影响出生率或死亡率。",
+    "topic": "biology.ecology-density-dependent-effect-and-environmental-driver",
+    "source": "moe-senior-biology-2025",
+    "index": 115,
+    "edition": 1,
+    "pair": [
+      "biology.ecology-density-dependent-effect-and-environmental-driver.q1",
+      "biology.ecology-density-dependent-effect-and-environmental-driver.q3"
+    ],
+    "guidance": "如果较密的地块也更干，比较时要把密度差异和水分差异分开。",
+    "related": "种间关系与生态位",
+    "why": "同种个体之间也会争夺资源，辨认竞争时要先确定双方是否属于同一物种。"
+  },
+  {
+    "title": "初生演替与次生演替",
+    "rule": "初生演替可从没有原有土壤的裸岩开始。次生演替发生在原有植被消失、土壤条件基本保留的地点，还可能保留种子或地下茎。",
+    "topic": "biology.ecology-primary-secondary-succession-starting-materials",
+    "source": "moe-senior-biology-2025",
+    "index": 117,
+    "edition": 1,
+    "pair": [
+      "biology.ecology-primary-secondary-succession-starting-materials.q1",
+      "biology.ecology-primary-secondary-succession-starting-materials.q3"
+    ],
+    "guidance": "看地块历史和原有土壤的保留情况，只看当下地面是否裸露容易误判。",
+    "related": "群落结构与演替",
+    "why": "群落都会随时间变化，演替开始时保留的土壤和种源能影响后续进程。"
+  },
+  {
+    "title": "荒漠植物的水分适应",
+    "rule": "荒漠植物可通过深根扩大吸水范围，通过肥厚的肉质茎贮水，或通过叶片退化等特征减少蒸腾。不同结构能从不同环节改善水分收支。",
+    "topic": "biology.separate-water-capture-storage-and-conservation-in-habitat-traits",
+    "source": "moe-senior-biology-2025",
+    "index": 118,
+    "edition": 1,
+    "pair": [
+      "biology.separate-water-capture-storage-and-conservation-in-habitat-traits.q1",
+      "biology.separate-water-capture-storage-and-conservation-in-habitat-traits.q2"
+    ],
+    "guidance": "比较两种植物时，分开记录吸水量、储水量变化和蒸腾失水量。",
+    "related": "植物器官与生长",
+    "why": "同为营养器官，根、茎、叶在荒漠环境里能以不同方式帮助植物利用有限的水。"
+  },
+  {
+    "title": "碳库与碳收支",
+    "rule": "碳库是储存碳的部分，例如植被和土壤。期末储量等于期初储量加上期间输入量再减去输出量。同一系统内部的转移不改变系统总储量。",
+    "topic": "biology.ecology-carbon-cycle-reservoirs-flux-and-boundaries",
+    "source": "moe-senior-biology-2025",
+    "index": 122,
+    "edition": 1,
+    "pair": [
+      "biology.ecology-carbon-cycle-reservoirs-flux-and-boundaries.q1",
+      "biology.ecology-carbon-cycle-reservoirs-flux-and-boundaries.q3"
+    ],
+    "guidance": "先画清核算边界，判断植物中的碳进入土壤时，哪些碳库的储量发生了变化。",
+    "related": "生态系统的组成",
+    "why": "把生产者、消费者和非生物环境分别看作碳库，可以沿碳循环图追踪碳的转移。"
+  },
+  {
+    "title": "生态工程中的物质循环",
+    "rule": "一个环节产生的废物可以成为另一个环节的资源，提高物质利用率。系统内部有物质循环时，收获带出的物质和外界补给仍需分别计算。",
+    "topic": "biology.ecology-engineering-circular-use-material-balance-and-losses",
+    "source": "moe-senior-biology-2025",
+    "index": 123,
+    "edition": 1,
+    "pair": [
+      "biology.ecology-engineering-circular-use-material-balance-and-losses.book-cycle-basic",
+      "biology.ecology-engineering-circular-use-material-balance-and-losses.book-cycle-transfer"
+    ],
+    "guidance": "核对同一时期的物质收支，内部再利用的部分不能重复计作外部输入。",
+    "related": "生态系统的组成",
+    "why": "分解者能把有机废物中的物质转回环境，其中一部分可再次被生产者利用。"
+  },
+  {
+    "title": "抵抗力与恢复力",
+    "rule": "生态系统的抵抗力体现为受干扰时保持结构和功能的能力，恢复力体现为受损后恢复原有状态的能力。两者需要分别评价。",
+    "topic": "biology.ecology-resistance-resilience-separate-metrics",
+    "source": "moe-senior-biology-2025",
+    "index": 129,
+    "edition": 3,
+    "pair": [
+      "biology.ecology-resistance-resilience-separate-metrics.q1",
+      "biology.ecology-resistance-resilience-separate-metrics.q4"
+    ],
+    "guidance": "在干扰强度和起点可比时，分别看受扰期间的最大偏离和恢复到同一标准所需的时间。"
+  },
+  {
+    "title": "生态系统的正反馈与负反馈",
+    "rule": "变化经过一系列相互作用又影响原来的过程，形成反馈。反馈减弱最初变化时为负反馈，放大最初变化时为正反馈。",
+    "topic": "biology.feedback-effect-direction",
+    "source": "moe-senior-biology-2025",
+    "index": 131,
+    "edition": 0,
+    "pair": [
+      "biology.feedback-effect-direction.bnu-ecology-r311-p93-basic",
+      "biology.feedback-effect-direction.bnu-ecology-r311-p93-transfer"
+    ],
+    "guidance": "从最先变化的量出发，沿箭头回到起点，判断原来的升降趋势会被抑制还是加强。",
+    "related": "食物链与食物网",
+    "why": "兔增多使草减少，食物减少又限制兔的增长，食物关系能形成负反馈。"
+  },
+  {
+    "title": "生物多样性的价值",
+    "rule": "生物多样性有提供食物和原料等直接价值，有保持水土、调节气候等间接价值，还可能有尚未发现的潜在价值。",
+    "topic": "biology.ecology-biodiversity-service-categories-and-indicator-choice",
+    "source": "moe-senior-biology-2025",
+    "index": 135,
+    "edition": 1,
+    "pair": [
+      "biology.ecology-biodiversity-service-categories-and-indicator-choice.q1",
+      "biology.ecology-biodiversity-service-categories-and-indicator-choice.q4"
+    ],
+    "guidance": "评价湿地调蓄作用时，可在相近降雨下查看水流峰值等记录，市场价格不能反映全部生态功能。",
+    "related": "生物多样性",
+    "why": "保护多种生物及其栖息地，也有助于维持它们共同提供的生态服务。"
+  },
+  {
+    "title": "就地保护与易地保护",
+    "rule": "就地保护在原生境中保护物种及其生态系统。易地保护把保护对象迁到其他适宜地点加以保护。评价保护效果还要关注遗传多样性和长期存续。",
+    "topic": "biology.ecology-conservation-genetic-representation-and-release-outcomes",
+    "source": "moe-senior-biology-2025",
+    "index": 135,
+    "edition": 2,
+    "pair": [
+      "biology.ecology-conservation-genetic-representation-and-release-outcomes.q1",
+      "biology.ecology-conservation-genetic-representation-and-release-outcomes.q3"
+    ],
+    "guidance": "个体多未必代表遗传来源广，判断野外种群能否维持还要看后续的存活和繁殖记录。",
+    "related": "生物多样性",
+    "why": "保护物种时还要保留种内的遗传差异，以及维持其生存的生境。"
+  },
+  {
+    "title": "生态系统的自我维持",
+    "rule": "生物能生长、繁殖和更新，也能通过相互作用形成有一定自我调节能力的整体。生态工程中的自生原理重视系统自身的更新和维持能力。",
+    "topic": "biology.ecology-engineering-self-organization-resources-and-establishment",
+    "source": "moe-senior-biology-2025",
+    "index": 136,
+    "edition": 1,
+    "pair": [
+      "biology.ecology-engineering-self-organization-resources-and-establishment.q1",
+      "biology.ecology-engineering-self-organization-resources-and-establishment.q3"
+    ],
+    "guidance": "比较恢复效果时，查看人工投入减少后，生物能否继续更新并维持群落结构。",
+    "related": "群落结构与演替",
+    "why": "植被能否自然更新关系到群落以后的变化，一次调查的覆盖率只能反映当前状态。"
+  },
+  {
+    "title": "网状脉与平行脉",
+    "rule": "叶脉中有输导组织。网状脉的侧脉反复分支，彼此连接成网。平行脉的主要叶脉大致平行排列，其间也可有细小横脉。",
+    "topic": "biology.read-leaf-venation-from-the-pattern-of-connected-veins",
+    "source": "moe-biology-2025",
+    "index": 134,
+    "edition": 0,
+    "pair": [
+      "biology.read-leaf-venation-from-the-pattern-of-connected-veins.pep7u-veins-basic",
+      "biology.read-leaf-venation-from-the-pattern-of-connected-veins.pep7u-veins-transfer"
+    ],
+    "guidance": "即使叶片照片转了方向，也能比较主要叶脉的走向和连接方式，局部脉纹通常不足以确定物种。"
+  },
+  {
+    "title": "样方与种群密度估计",
+    "rule": "用样方估计植物种群密度时，样点要能代表调查区域。不同地段的面积不等时，可先估计各地段的密度，再按面积占比加权平均。",
+    "topic": "biology.ecology-quadrat-random-placement-boundary-and-strata",
+    "source": "moe-senior-biology-2025",
+    "index": 3,
+    "edition": 2,
+    "pair": [
+      "biology.ecology-quadrat-random-placement-boundary-and-strata.q1",
+      "biology.ecology-quadrat-random-placement-boundary-and-strata.q3"
+    ],
+    "guidance": "只选植株特别密集的地点会使结果偏高，分区资料中要看清各区面积。",
+    "related": "物种数与个体数",
+    "why": "估计一种植物的密度，要数一定面积中的该种个体，不能只列物种名称。"
+  },
+  {
+    "title": "质壁分离与复原",
+    "rule": "具有大液泡的活植物细胞失水时，原生质层比细胞壁收缩得多，二者可能分离。细胞仍有活性并重新吸水时，原生质层可再贴近细胞壁。",
+    "topic": "biology.cell-plasmolysis-wall-boundary-and-recovery",
+    "source": "moe-senior-biology-2025",
+    "index": 24,
+    "edition": 1,
+    "pair": [
+      "biology.cell-plasmolysis-wall-boundary-and-recovery.q1",
+      "biology.cell-plasmolysis-wall-boundary-and-recovery.q3"
+    ],
+    "guidance": "在同一细胞的前后图中分别追踪两层边界，动物细胞没有细胞壁，失水缩小也不能称为质壁分离。",
+    "related": "渗透与水的净移动",
+    "why": "水的净移动使液泡体积改变，原生质层和细胞壁的伸缩性差异使分离现象可见。"
+  },
+  {
+    "title": "光合作用的限制因素",
+    "rule": "光照、二氧化碳供应和温度等都能影响光合速率。某一条件改变后，原来起主要限制作用的因素可能随之改变。",
+    "topic": "biology.cell-photosynthesis-limiting-factor-paired-curves",
+    "source": "moe-senior-biology-2025",
+    "index": 30,
+    "edition": 1,
+    "pair": [
+      "biology.cell-photosynthesis-limiting-factor-paired-curves.q1",
+      "biology.cell-photosynthesis-limiting-factor-paired-curves.q3"
+    ],
+    "guidance": "曲线出现平台时，对比相同光强下其他条件改变前后的速率，单条曲线不能确定全部限制因素。"
+  },
+  {
+    "title": "伴X遗传中的条件概率",
+    "rule": "在常规XY模型中，儿子的一条X染色体来自母亲。求儿子中表现某种伴X隐性性状的比例，分母取儿子总数。求全部子代中符合条件的比例，分母取全部子代数。",
+    "topic": "biology.inheritance-x-linked-joint-versus-sex-conditional-probability",
+    "source": "moe-senior-biology-2025",
+    "index": 52,
+    "edition": 1,
+    "pair": [
+      "biology.inheritance-x-linked-joint-versus-sex-conditional-probability.q1",
+      "biology.inheritance-x-linked-joint-versus-sex-conditional-probability.q3"
+    ],
+    "guidance": "先圈出题目限定的群体，再判断需要计算其中的比例，还是同时符合两个条件的概率。"
+  },
+  {
+    "title": "种群间的基因流",
+    "rule": "一个种群的等位基因通过繁殖等途径进入另一个种群的基因库，就发生了基因流。个体迁移的数量不能单独决定实际的遗传贡献。",
+    "topic": "biology.evolution-gene-flow-weighted-mixture-and-boundary",
+    "source": "moe-senior-biology-2025",
+    "index": 69,
+    "edition": 2,
+    "pair": [
+      "biology.evolution-gene-flow-weighted-mixture-and-boundary.q1",
+      "biology.evolution-gene-flow-weighted-mixture-and-boundary.q3"
+    ],
+    "guidance": "比较两批迁入者时，核对其等位基因怎样传到下一代，再计算对受体种群的贡献。",
+    "related": "地理隔离与生殖隔离",
+    "why": "地理障碍可减少接触，生殖隔离可阻碍繁殖，两者都可能限制基因交流。"
+  },
+  {
+    "title": "内环境的酸碱缓冲",
+    "rule": "体液中的缓冲物质能减小一定范围内酸碱变化对pH的影响，缓冲能力有限。在起点和扰动可比时，pH变化幅度越小，显示的缓冲作用越强。",
+    "topic": "biology.regulation-buffer-ph-response-and-capacity",
+    "source": "moe-senior-biology-2025",
+    "index": 83,
+    "edition": 1,
+    "pair": [
+      "biology.regulation-buffer-ph-response-and-capacity.q1",
+      "biology.regulation-buffer-ph-response-and-capacity.q3"
+    ],
+    "guidance": "读曲线时比较每组相对自身初值的变化量，不能只看终点高低。",
+    "related": "人体的内环境",
+    "why": "缓冲作用帮助内环境的pH保持相对稳定，允许一定幅度的波动。"
+  },
+  {
+    "title": "生长素的浓度与生长反应",
+    "rule": "同一器官对不同浓度生长素的反应可能不同，较低浓度能促进生长，过高浓度可抑制生长。根、芽和茎的敏感程度也有差异。",
+    "topic": "biology.regulation-auxin-dose-organ-and-baseline-comparison",
+    "source": "moe-senior-biology-2025",
+    "index": 104,
+    "edition": 1,
+    "pair": [
+      "biology.regulation-auxin-dose-organ-and-baseline-comparison.q1",
+      "biology.regulation-auxin-dose-organ-and-baseline-comparison.q3"
+    ],
+    "guidance": "按图中同一器官的对照值判断促进或抑制，曲线下降时仍可能高于对照。",
+    "related": "植物激素的作用",
+    "why": "说一种植物激素能促进生长时，需要同时指明作用部位、浓度和发育状态。"
+  },
+  {
+    "title": "植物激素的相对含量",
+    "rule": "植物器官的发育有时与两种激素的相对含量有关。两种激素含量按相同倍数增加时，比值保持不变，各自的含量却增加了。",
+    "topic": "biology.regulation-plant-hormone-ratio-versus-absolute-levels",
+    "source": "moe-senior-biology-2025",
+    "index": 104,
+    "edition": 0,
+    "pair": [
+      "biology.regulation-plant-hormone-ratio-versus-absolute-levels.q1",
+      "biology.regulation-plant-hormone-ratio-versus-absolute-levels.q2"
+    ],
+    "guidance": "比较时对齐器官、发育阶段和单位，固定分子与分母的顺序，再分别报告比值和各自的含量。",
+    "related": "植物激素的作用",
+    "why": "同一发育阶段常有多种激素参与，比较它们的相对含量可补充单种激素的记录。"
+  },
+  {
+    "title": "光周期与开花",
+    "rule": "许多植物的开花与昼夜长短有关。有些植物对连续黑暗的时长敏感，夜间短暂光照就可能改变开花反应。不同植物的反应条件有差异。",
+    "topic": "biology.regulation-photoperiod-night-interruption-and-flowering",
+    "source": "moe-senior-biology-2025",
+    "index": 106,
+    "edition": 2,
+    "pair": [
+      "biology.regulation-photoperiod-night-interruption-and-flowering.q1",
+      "biology.regulation-photoperiod-night-interruption-and-flowering.q3"
+    ],
+    "guidance": "比较昼长相同的记录时，再核对暗期是否连续，并把结论限定到相应的植物。"
+  },
+  {
+    "title": "群落的垂直与水平结构",
+    "rule": "群落中不同物种在高度或水深上呈现分层，属于垂直结构。在同一平面上随地形、土壤等条件出现斑块分布，属于水平结构。",
+    "topic": "biology.ecology-vertical-stratification-and-horizontal-mosaic-sampling",
+    "source": "moe-senior-biology-2025",
+    "index": 112,
+    "edition": 1,
+    "pair": [
+      "biology.ecology-vertical-stratification-and-horizontal-mosaic-sampling.q1",
+      "biology.ecology-vertical-stratification-and-horizontal-mosaic-sampling.q3"
+    ],
+    "guidance": "先看图表示剖面还是平面，只记录一层的资料不能代表整个群落。"
+  },
+  {
+    "title": "消费者的能量收支",
+    "rule": "在教材的简化模型中，消费者的同化量等于摄入量减去粪便中未同化的能量。同化量再减去呼吸消耗，才是用于生长、发育和繁殖的能量。",
+    "topic": "biology.ecology-consumption-assimilation-production-energy-balance",
+    "source": "moe-senior-biology-2025",
+    "index": 122,
+    "edition": 1,
+    "pair": [
+      "biology.ecology-consumption-assimilation-production-energy-balance.q1",
+      "biology.ecology-consumption-assimilation-production-energy-balance.q4"
+    ],
+    "guidance": "按图中箭头先区分未同化的部分与同化后的消耗，注意两次扣除的起点。",
+    "related": "生态金字塔",
+    "why": "比较不同营养级获得的能量时，需要分清消费者摄入了多少与真正同化了多少。"
+  }
+]
