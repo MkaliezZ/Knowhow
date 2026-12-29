@@ -36,7 +36,8 @@ def tables(tasks, patch):
             check(mode in ('BT', 'B', 'T', 'K') and 'comparison' not in record, tid)
             code, section, goal = patch['clauses'][index]
             why, printed, pages, key = patch['notes'][tid]
-            check(code == ref and index >= 1536 and tid not in patch['pending'], tid)
+            refs = [code] + ([record['transfer'][0]] if 'transfer' in record else [])
+            check(refs == ref.split() and index >= 1536 and tid not in patch['pending'], tid)
         else:
             check(mode in ('P', 'XBT') and not ref and tid not in patch['notes'], tid)
             key, section, printed, pages, goal = record['comparison']

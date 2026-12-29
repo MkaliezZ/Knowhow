@@ -121,8 +121,8 @@ async function verify(hosted) {
       const registration = block.querySelector('.concept-proof');
       if (extra.evidence[id]) {
         const [kind, ref, label, location] = extra.evidence[id];
-        const lines = [label, location, '原题登记情况 · ' + kind];
-        const {comparison, book, scope} = extra.review[id] || {};
+        const {comparison, book, scope, transfer, edition_grade} = extra.review[id] || {};
+        const lines = [label, location, '原题登记情况 · ' + (transfer ? '两题分条，先列基础题' : kind)];
         if (ref !== null) {
           const [source, section, outcome] = extra.clauses[ref];
           lines.push(section, '条目概述 · ' + outcome, source);
@@ -141,12 +141,20 @@ async function verify(hosted) {
             const [key, section, printed, pages] = comparison;
             const link = registration.querySelector('a');
             assert.equal(link.href, extra.originals[key].url + '#page=' + pages.split('–')[0], id);
-            const prefix = scope === 'XBT' ? '跨科旁证' : '核对原页';
+            const prefix = edition_grade ? '仅供' + edition_grade + '年级教材对照' :
+              scope === 'XBT' ? '跨科旁证' : '核对原页';
             assert.equal(link.textContent, prefix + '（未登记） · ' + section + ' · 印刷第 ' + printed + ' 页', id);
           }
         }
         const proofLinks = all(registration, 'a');
-        assert.equal(proofLinks.length, Number(!!(comparison || extra.notes[id])) + Number(!!book), id);
+        assert.equal(proofLinks.length, Number(!!(comparison || extra.notes[id])) + Number(!!book) + Number(!!transfer), id);
+        if (transfer) {
+          const [code, title, goal, why, printed, pages, key] = transfer;
+          lines.push('迁移题 · ' + title, '条目概述 · ' + goal, code, '对应理由 · ' + why);
+          const {label, url} = extra.originals[key];
+          assert.equal(proofLinks[1].href, url + '#page=' + pages.split('–')[0], id);
+          assert.equal(proofLinks[1].textContent, label + ' · 印刷第 ' + printed + ' 页 · PDF 第 ' + pages + ' 页', id);
+        }
         if (book) {
           lines.push(book[3]);
           assert.equal(proofLinks.at(-1).textContent, '教材原页 · ' + book[0], id);

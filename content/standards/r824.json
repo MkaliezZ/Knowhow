@@ -69,36 +69,37 @@
       "label": "教育部《普通高中艺术课程标准（2017年版2020年修订）》",
       "url": "https://www.ictr.edu.cn/Uploads/File/2025/02/07/13.%E6%99%AE%E9%80%9A%E9%AB%98%E4%B8%AD%E8%89%BA%E6%9C%AF%E8%AF%BE%E7%A8%8B%E6%A0%87%E5%87%86%EF%BC%882017%E5%B9%B4%E7%89%882020%E5%B9%B4%E4%BF%AE%E8%AE%A2%EF%BC%89.20250207211518.pdf",
       "sha256": "fbdaf07e7ca27e87f5bb7465a31df014c1f4fb811131cd142793ba1fa0b05c23"
+    },
+    "science-2017": {
+      "label": "教育部《义务教育小学科学课程标准》（2017年版，仅对应当版教材）",
+      "url": "https://www.moe.gov.cn/srcsite/A26/s8001/201702/W020170215542129302110.pdf",
+      "sha256": "4c9ad9c14ac23cc82c57456497c01150f97fdc9f8da142650ab27042f4b48aa1"
     }
   },
   "_pending": {
     "ru.pep7a-review-follow-order-of-the-russian-alphabet": {
       "category": "依据不足",
-      "reason": "七上第68页确有字母路径游戏。课标第14页要求读音，第21页要求认读，第54页字母序只说明词表编排。补缺字母与判断连续次序都未找到相应要求。"
+      "reason": "课标第14、21、46页规定读音、认读和书写，第54页说明词表编排。教材虽要求按序走迷宫，未查到要求学生补出 Ё 或按顺序从 Щ 走到 Э 的课标条目。"
     },
     "es.follow-spanish-pictorial-signs-for-place": {
       "category": "依据不足",
-      "reason": "第10页将六年级列在预备级。第20页的公共标识阅读属初中1级，不能直接用于六年级的图书馆标牌和入口辨认。"
+      "reason": "读图书馆标牌、按出入口标志选门与该条目接近。第10、11页将1级列入初中，第64页未列六年级预备级读标识要求。"
     },
     "es.match-colour-word-to-a-labelled-object": {
       "category": "依据不足",
-      "reason": "第10页区分预备级与初中1级。第20页的借图认读属1级，词汇表也未把铅笔、书包及颜色词指定给预备级。"
+      "reason": "第10、11页将1级列入初中，第64页未列小学预备级的读词要求。第98页词表说明也未把红铅笔、蓝书包所用词汇分配给六年级。"
     },
     "es.use-spanish-greeting-and-self-introduction": {
       "category": "依据不足",
-      "reason": "第10页将五、六年级列为预备级。第14页的问候、自我介绍属于初中必修Ⅰ，不能据此登记五年级的姓名介绍和应答。"
+      "reason": "Ana 自我介绍和 Luis 应答都可对照初中口语条目。第10、11页区分小学预备级和初中1级，第64页预备级没有列出五年级相应要求。"
     },
     "labor.distinguish-participation-from-mastery-in-a-home-work-log": {
       "category": "缺课标原件",
       "reason": "未取得可核对的2025年修订义务教育劳动课标原件，家庭劳动清单的参与与技能记录待查。"
     },
-    "pe.distinguish-a-sports-history-illustration-from-a-documented-object": {
-      "category": "依据不足",
-      "reason": "教材第30页用插图呈现武术起源，课标的教材编写建议没有把现代插画与出土实物的证据区分、图录溯源列为水平二要求。"
-    },
     "pe.read-the-labels-of-a-traditional-wushu-exhibition": {
       "category": "依据不足",
-      "reason": "教材第42页确有武术传承说明。第129页是选材建议，第11页表2又将专项运动技能安排在水平二起。两者均未给出水平一展签辨读要求。"
+      "reason": "二年级基础题从第42页辨认武术长期形成，迁移题判断展板内容是否属于传承。第11页表2把专项运动技能安排在水平二起，第74页的起源与发展要求不能前移。第101页虽有跨学科传承主题，未列水平一展签辨读要求。"
     },
     "arts.change-block-chords-to-a-broken-accompaniment": {
       "category": "缺课标原件",
@@ -132,29 +133,21 @@
       "category": "缺课标原件",
       "reason": "未取得义教艺术2025年修订本原页核对四乐句的转折与收束，暂不按教材题材对应。"
     },
-    "science.climate-weather-and-hazard-defense": {
-      "category": "依据不足",
-      "reason": "第79页三至四年级要求测记气象数据并理解预报。基础题的天气与气候之别在七至九年级，迁移题涉及灾害防御，第85页11.2从五至六年级起列自然灾害。"
-    },
     "science.eclipse-sun-earth-moon-alignment": {
       "category": "依据不足",
-      "reason": "两题都须依据影区判断日食或月食能否发生。第75页五至六年级可模拟三球关系，第77页用模拟解释日食和月食仍列七至九年级。"
+      "reason": "六下第35页把日食和月食列为拓展。2017年版第46–47页13.4及活动建议（3）只涉及三球的相对运动与模拟。2025年修订版第75页允许六年级借助模型解释现象，第77页将模拟日食、月食的成因列在七至九年级。两题都须判断遮光和影区。"
     },
     "science.food-nutrients-and-balanced-meals": {
       "category": "依据不足",
-      "reason": "三年级基础题辨别食物成分，迁移题从不同食物提供的营养解释合理搭配的必要性。仅为体育与健康同年级旁证，科学第57页把人体所需主要营养物质列在五至六年级。"
+      "reason": "科学第64页三至四年级建议依据包装标签选食品，第66页建议从饮食等角度评价家庭生活。两题要求说出主要营养成分、解释偏食的后果。第57页主要营养物质和第66页均衡膳食菜单均属五至六年级。保留体育与健康水平二旁证。"
     },
     "science.gear-drive-speed-count-mesh": {
       "category": "依据不足",
-      "reason": "两题分别要求由链轮和直接啮合齿轮的齿数换算圈数。第45页学业要求同样列出四类简单机械及其应用，未见齿数与转数关系的要求。"
-    },
-    "science.lunar-calendar-and-phase-cycle": {
-      "category": "依据不足",
-      "reason": "四年级基础题要说出月相变化周期，迁移题要把农历初一对应到朔。第75页一至二年级在一个月内观察月亮形状也未要求推定周期和历法。"
+      "reason": "六上第44页用链轮齿数比较转数，迁移题换成直接啮合。第45页仅要求了解四类简单机械及应用，第103页13.2、13.3要求说明设计和改进模型，都未要求按齿数推算转数。"
     },
     "science.shadow-blocking-path-start": {
       "category": "依据不足",
-      "reason": "一年级两题都要用挡光解释暗形的出现或消失。第38页亦将解释影子成因列在三至四年级。第41页小学观察光路的教学建议未把解释成因提前到一年级。"
+      "reason": "两题分别解释遮挡产生暗形和移走遮挡物后暗形消失。2017年版第26页和2025年修订版第36、38页均把挡光成影放在三至四年级。教材原页属四下，仅对该教材入口核对两题，一年级主任务暂缓。四下第50页用光源、阻挡物和屏解释成影。"
     }
   },
   "ru-junior": [
@@ -5691,6 +5684,21 @@
       "reasons": {
         "pe.choose-spectator-behavior-for-the-event-and-venue": "观众区助威和不入场打断比赛，分别考查观众怎样按现场规则文明参与。"
       }
+    },
+    {
+      "section": "六（四）5 信息资源的开发与利用 · 课程实施",
+      "printed_pages": "131",
+      "pdf_pages": "134",
+      "outcome": "指导学生利用图书馆、阅览室和多种媒体，从不同渠道获取体育文化信息。",
+      "topics": [
+        "pe.distinguish-a-sports-history-illustration-from-a-documented-object"
+      ],
+      "questions": [
+        "pe.distinguish-a-sports-history-illustration-from-a-documented-object.sj4-30-transfer"
+      ],
+      "reasons": {
+        "pe.distinguish-a-sports-history-illustration-from-a-documented-object": "第74页水平二涉及所学传统项目的起源与发展。迁移题由教材第30页插图追查器物资料，选用有出处的馆藏图录，仅对应另选信息来源的学习活动。基础题辨别插画与实物照片，不属于信息渠道选择。此处依据课程实施建议，不推定四年级须掌握文物鉴定。"
+      }
     }
   ],
   "moe-information-technology-2025": [
@@ -6670,6 +6678,53 @@
       "questions": [],
       "reasons": {
         "arts.senior-test-a-continuous-deformation-in-object-design": "教材第28–29页用橡皮泥示范外形变化中保持的性质，可对应任务中的连续造型。两题要求据剖面验证孔是否贯通，课标未细化到这个判据。"
+      }
+    }
+  ],
+  "science-2017": [
+    {
+      "section": "地球与宇宙科学领域 · 14.1 · 三至四年级（续表）",
+      "printed_pages": "48",
+      "pdf_pages": "51",
+      "outcome": "知道天气和气候的概念有别。",
+      "topics": [
+        "science.climate-weather-and-hazard-defense"
+      ],
+      "questions": [
+        "science.climate-weather-and-hazard-defense.z-pep-4b-climate-01"
+      ],
+      "reasons": {
+        "science.climate-weather-and-hazard-defense": "四下教材对应2017年版课标。14.1续表要求三至四年级区分气候与天气，对应基础题。迁移题另见15.3及活动建议（3），印刷第51–52页，PDF第54–55页。"
+      }
+    },
+    {
+      "section": "地球与宇宙科学领域 · 15.3 · 三至四年级及活动建议（3）",
+      "printed_pages": "51–52",
+      "pdf_pages": "54–55",
+      "outcome": "了解气象灾害的影响，通过图片或视频了解灾害防御措施。",
+      "topics": [
+        "science.climate-weather-and-hazard-defense"
+      ],
+      "questions": [
+        "science.climate-weather-and-hazard-defense.z-pep-4b-climate-03"
+      ],
+      "reasons": {
+        "science.climate-weather-and-hazard-defense": "第51页把气象灾害影响列在三至四年级，第52页活动建议（3）标明对应15.3，明确提出了解防御措施。迁移题考查选择防御做法，具体灾种取自四下第12页。"
+      }
+    },
+    {
+      "section": "地球与宇宙科学领域 · 13.3 · 三至四年级",
+      "printed_pages": "46",
+      "pdf_pages": "49",
+      "outcome": "月球绕地球运动，月相每月有规律地变化，三至四年级能描述该规律。",
+      "topics": [
+        "science.lunar-calendar-and-phase-cycle"
+      ],
+      "questions": [
+        "science.lunar-calendar-and-phase-cycle.z-pep-4b-lunar-01"
+      ],
+      "reasons": {
+        "science.lunar-calendar-and-phase-cycle": "四下教材依据2017年版课标。13.3明示月相每月有规律地变化，可回答基础题的周期。第88–91页案例4用农历日期组织观察，未要求将初一对应到朔，迁移题暂缓。现行课标第75页的一至二年级观察活动未要求推定周期。"
       }
     }
   ]

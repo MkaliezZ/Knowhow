@@ -114,7 +114,10 @@ def references(records, shown, topics, labels):
     ids, clauses, evidence, notes = {}, [], {}, {}
     # Append each review cohort separately so older numeric references stay valid.
     review = read(HERE.parent / 'R825/review.json')
-    for tid in sorted(shown, key=lambda t: (t in review, records[t][10].startswith('r824/'), t)):
+    def cohort(t):
+        return (review.get(t, {}).get('revision', 0), t in review, records[t][10].startswith('r824/'), t)
+
+    for tid in sorted(shown, key=cohort):
         row = records[tid]
         if row[1] not in SUBJECTS or not row[7]:
             continue

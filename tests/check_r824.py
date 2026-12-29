@@ -2,6 +2,7 @@
 from collections import Counter
 import csv
 from hashlib import sha256
+from io import TextIOWrapper
 import json
 from pathlib import Path
 import re
@@ -12,6 +13,9 @@ ROOT = Path(__file__).resolve().parents[1]
 HERE = ROOT / 'handoff/R824'
 CONTENT = ROOT / 'content'
 BASELINE = 'e2d3005f128e6b0aaad0307df4d933eaa1d99e32b3c4b0cedee16182f5584408'
+WEATHER = 'science.climate-weather-and-hazard-defense'
+TRANSFER_REF = 'r824/science-2017/1'
+REF_COLUMN = '登记文件/来源/从零起条号'
 # Task family, minimum/maximum grade, one-based PDF page minus printed page.
 BOOKS = {
     'ja-junior': ('ja', 7, 9, 7), 'ja-senior': ('ja', 10, 12, 8),
@@ -21,6 +25,7 @@ BOOKS = {
     'moe-senior-politics-2025': ('politics', 10, 12, 3), 'stm-science': ('science', 1, 9, 3),
     'stm-music': ('arts', 10, 12, 8), 'stm-visual': ('arts', 10, 12, 8),
     'stm-senior': ('arts', 10, 12, 8),
+    'science-2017': ('science', 1, 6, 3),
 }
 
 
@@ -52,12 +57,17 @@ def main():
     require(db.keys() == sources.keys() == BOOKS.keys() and sources == delta['originals'], 'Sources')
     require(pending.keys() == deferred.keys() and pending == delta['pending'], 'Deferrals')
     require(matches.keys() == delta['notes'].keys() and matches.keys().isdisjoint(pending), 'Matches')
-    require((len(matches), len(pending)) == (645, 21), 'Review scope')
-    require(Counter(r['类型'] for r in deferred.values()) == {'缺课标原件': 9, '依据不足': 12}, 'Deferral types')
+    require((len(matches), len(pending)) == (648, 18), 'Review scope')
+    require(Counter(r['类型'] for r in deferred.values()) == {'缺课标原件': 9, '依据不足': 9}, 'Deferral types')
+    require(len(delta['clauses']) == 1560 and
+            {k for k, r in delta['review'].items() if 'transfer' in r} == {WEATHER}, 'Split registration')
+    require(sources['science-2017']['sha256'] ==
+            '4c9ad9c14ac23cc82c57456497c01150f97fdc9f8da142650ab27042f4b48aa1', '2017 original')
     for tid, row in deferred.items():
         require(pending[tid] == dict(category=row['类型'], reason=row['暂缓原因']) and
                 row['暂缓原因'].strip() and delta['evidence'][tid][1] is None, tid)
     reviewed, cited, pages, modes = set(), set(), set(), Counter()
+    primary_refs = set()
     for key, entries in db.items():
         source = sources[key]
         family, low, high, offset = BOOKS[key]
@@ -73,22 +83,36 @@ def main():
                     c['section'].strip() and c['outcome'].strip(), ref)
             qids = []
             for tid in c['topics']:
+                r = matches[tid]
+                a, b = r['登记基础题号'], r['登记迁移题号']
+                # Only the weather task has two source clauses. The second is stored
+                # separately from the stable primary index and must cite only its transfer.
+                if ref == TRANSFER_REF:
+                    require(tid == WEATHER and c['topics'] == [WEATHER] and a and b and
+                            delta['review'][tid]['transfer'] ==
+                            [ref, c['section'], c['outcome'], c['reasons'][tid],
+                             c['printed_pages'], c['pdf_pages'], key], ref)
+                    qids.append(b)
+                    continue
                 require(tid not in reviewed and tid.startswith(family + '.'), tid)
                 reviewed.add(tid)
-                r = matches[tid]
+                primary_refs.add(ref)
                 status, i = delta['evidence'][tid][:2]
                 require(low <= int(r['主年级']) <= high and i >= 1208, tid)
                 require(delta['clauses'][i] == [ref, c['section'], c['outcome']], tid)
                 require(delta['notes'][tid] == [c['reasons'][tid], c['printed_pages'], c['pdf_pages'], key], tid)
+                refs = ref + ' ' + TRANSFER_REF if tid == WEATHER else ref
+                require(r[REF_COLUMN] == refs and r['条目'] == c['section'] and r['要求概述'] == c['outcome']
+                        and r['印刷页'] == c['printed_pages'] and r['PDF页'] == c['pdf_pages'], tid)
                 require(r['对应理由'].strip() == c['reasons'][tid] and r['原题登记情况'] == status and
                         r['课标原件'] == source['url'] + '#page=' + str(pdf.start), tid)
-                a, b = r['登记基础题号'], r['登记迁移题号']
                 modes[bool(a), bool(b)] += 1
-                qids.extend(q for q in (a, b) if q)
+                qids.extend(q for q in (a, b) if q and not (tid == WEATHER and q == b))
             require(qids == c['questions'] and not cited.intersection(qids) and len(set(qids)) == len(qids), ref)
             cited.update(qids)
-    require(reviewed == matches.keys() and len(cited) == 1039 and len(pages) == 139, 'Coverage')
-    require(modes == {(True, True): 442, (True, False): 100, (False, True): 55, (False, False): 48}, modes)
+    require(primary_refs == {c[0] for c in delta['clauses'][1208:]} and len(primary_refs) == 352, 'Clause index')
+    require(reviewed == matches.keys() and len(cited) == 1043 and len(pages) == 144, 'Coverage')
+    require(modes == {(True, True): 443, (True, False): 101, (False, True): 56, (False, False): 48}, modes)
     # Undo only the new references. Every existing index and all practice/graph content
     # must reconstruct the complete pre-update supplement, even outside a Git checkout.
     previous = {k: delta[k] for k in ('cards', 'linked', 'links', 'practice', 'evidence', 'clauses')}
@@ -100,7 +124,12 @@ def main():
     with ZipFile(HERE / 'Knowhow-R824.zip') as z:
         require(z.testzip() is None and len(z.namelist()) == 13, 'Package')
         require((CONTENT / 'practice/concept-supplement.json').read_bytes() in z.read('index.html'), 'Reader')
-    print('R824 with R825 verified 666 decisions, 645 references, 1039 questions, 21 deferrals, 14 PDFs, 139 pages')
+        with TextIOWrapper(z.open('核验/条目.csv'), encoding='utf-8-sig') as stream:
+            tasks = {r['原编号']: r for r in csv.DictReader(stream, strict=True)}
+        for tid, row in matches.items():
+            for field, original in [('登记基础题号', '基础题'), ('登记迁移题号', '迁移题')]:
+                require(not row[field] or row[field] == tasks[tid][original], (tid, field))
+    print('R824 through R826 verified 666 decisions, 648 tasks, 1043 questions, 18 deferrals, 15 PDFs, 144 pages')
 
 
 if __name__ == '__main__':

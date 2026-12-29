@@ -43,14 +43,28 @@ def reports(rows, patch):
             deferred.append([*fields, p['category'], p['reason']])
             counts[subject, p['category']] += 1
             continue
-        file, key, n = ref.split('/')
+        primary = patch['clauses'][i][0]
+        file, key, n = primary.split('/')
         c = registry[key][int(n)]
         check(file == 'r824' and tid in c['topics'] and patch['clauses'][i] ==
-              [ref, c['section'], c['outcome']], tid)
+              [primary, c['section'], c['outcome']], tid)
         why, printed, pages, code = notes[tid]
         check([why, printed, pages, code] ==
               [c['reasons'][tid], c['printed_pages'], c['pdf_pages'], key], tid)
-        qa, qb = (q if q in c['questions'] else '' for q in (a, b))
+        questions = set(c['questions'])
+        transfer = patch['review'].get(tid, {}).get('transfer')
+        if transfer:
+            extra = transfer[0]
+            file2, key2, n2 = extra.split('/')
+            other = registry[key2][int(n2)]
+            check(file2 == 'r824' and ref.split() == [primary, extra] and kind == '分条直引'
+                  and questions == {a} and other['topics'] == [tid] and other['questions'] == [b]
+                  and transfer[1:] == [other['section'], other['outcome'], other['reasons'][tid],
+                                       other['printed_pages'], other['pdf_pages'], key2], tid)
+            questions.add(b)
+        else:
+            check(primary == ref, tid)
+        qa, qb = (q if q in questions else '' for q in (a, b))
         mode = '两题' if qa and qb else '仅基础题' if qa else '仅迁移题' if qb else '仅任务'
         counts[subject, mode] += 1
         link = sources[key]['url'] + '#page=' + pages.split('–')[0]

@@ -153,10 +153,10 @@ function mountConcepts({cards, links, linked = {}}, hosted = false, supplement =
       }
       if (evidence[id]) {
         const [kind, clause, label, location] = evidence[id];
-        const {book, comparison, scope} = supplement.review?.[id] || {};
+        const {book, comparison, scope, transfer, edition_grade} = supplement.review?.[id] || {};
         const proof = create('details', '', 'concept-proof');
         proof.append(create('summary', '原任务来源与课标'), create('p', label), create('p', location, 'meta'),
-          create('p', '原题登记情况 · ' + kind));
+          create('p', '原题登记情况 · ' + (transfer ? '两题分条，先列基础题' : kind)));
         if (clause !== null) {
           const [source, section, outcome] = clauses[clause];
           proof.append(create('p', section), create('p', '条目概述 · ' + outcome), create('p', source, 'meta'));
@@ -167,11 +167,20 @@ function mountConcepts({cards, links, linked = {}}, hosted = false, supplement =
               url + '#page=' + pages.split('–')[0]);
             proof.append(create('p', '对应理由 · ' + why), link);
           }
+          if (transfer) {
+            const [code, title, goal, why, printed, pages, key] = transfer;
+            const {label, url} = originals[key];
+            proof.append(create('p', '迁移题 · ' + title), create('p', '条目概述 · ' + goal),
+              create('p', code, 'meta'), create('p', '对应理由 · ' + why),
+              reference(label + ' · 印刷第 ' + printed + ' 页 · PDF 第 ' + pages + ' 页',
+                url + '#page=' + pages.split('–')[0]));
+          }
         } else if (pending[id]) {
           proof.append(create('p', '暂缓原因 · ' + pending[id].reason));
           if (comparison) {
             const [key, section, printed, pages] = comparison;
-            const prefix = scope === 'XBT' ? '跨科旁证' : '核对原页';
+            const prefix = edition_grade ? '仅供' + edition_grade + '年级教材对照' :
+              scope === 'XBT' ? '跨科旁证' : '核对原页';
             proof.append(reference(prefix + '（未登记） · ' + section + ' · 印刷第 ' + printed + ' 页',
               originals[key].url + '#page=' + pages.split('–')[0]));
           }
