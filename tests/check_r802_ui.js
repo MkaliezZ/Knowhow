@@ -175,9 +175,9 @@ async function check() {
   assert.equal(codes.size, 76);
   assert.deepEqual(supplements.sort(), [
     'V016', 'V020', 'V021', 'V022', 'V023', 'V024', 'V025', 'V026', 'V027', 'V028', 'V029',
-    'V030', 'V031', 'V032', 'V033', 'V041', 'V042',
+    'V030', 'V031', 'V032', 'V033', 'V037', 'V041', 'V042',
     'V044', 'V048', 'V049', 'V052', 'V053', 'V054', 'V056', 'V059', 'V060', 'V206']);
-  assert.equal(locators, 69);
+  assert.equal(locators, 73);
   assert.equal(posted.length, 151);
   assert.equal(new Set(posted.map(({ reading: r }) => r.topic + '/' + r.index)).size, 145);
   assert.equal(new Set(posted.map(p => p.reading.diagnostic_questions.join(','))).size, 144);

@@ -113,6 +113,13 @@ class ITReader(unittest.TestCase):
         self.assertEqual(Counter(len(g['places']) for g in self.teacher), {1: 526, 2: 7})
         self.assertEqual(sum(bool(g['alias']) for g in self.teacher), 28)
 
+    def test_key_constraint_feedback_distinguishes_writes_from_options(self):
+        rows = table(self.files['teacher/answers.csv'])
+        answer, = (r for r in rows if r['题组'] == 'IT452' and r['题型'] == '迁移')
+        self.assertEqual(answer['题号'], 'it.senior-check-created-relational-tables-by-enforced-key-constraints.q2')
+        self.assertRegex(answer['解析'], r'第一次写入.*主键.*重置.*第二次写入.*外键')
+        self.assertNotRegex(answer['解析'], r'第[一二]项')
+
     def test_answers_and_standards(self):
         standards = defaultdict(list)
         for row in table(self.files['standards.csv']):

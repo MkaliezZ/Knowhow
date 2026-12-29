@@ -75,6 +75,19 @@ def add_to(items):
                link('原刊第 209 页 · B7', 'rhinog.pdf', 18)])
     require(set(out) - set(items) == set(TOPICS) | {'V052','V053','V054','V059','V060'}, '重复登记')
     require(len(out) == 27 and sum(len(v['links']) for v in out.values()) == 69, '补充定位数')
+    # R818 adds other volumes to V020 and the publisher's diagram to V037.
+    extra = json.loads((HERE.parent / 'R818/readings.json').read_bytes())
+    a, b = extra['V020']
+    out['V020']['title'] = '比较次数和存储量 · 课标与另册例子'
+    out['V020']['note'] += '另读两册《数据与数据结构》。选择排序逐轮缩小范围。比较数组和累加器时，先查第一项是直接填入还是从零开始累加。'
+    for item, name in [(a, '沪科教版'), (b, '人教中图版')]:
+        for printed, pdf in zip(item['printed'], item['pdf']):
+            out['V020']['links'].append(dict(label=f'另册 · {name}第 {printed} 页',
+                                               url=item['url'].split('#')[0] + f'#page={pdf}'))
+    out['V037'] = dict(title='同为 43°，先看从哪里量起',
+        note='凉水约在北纬 47°，文中 43° 指天赤道在正南方的高度。第 7 图没有仰角刻度。迁移题另设北天极高出山脊 43°，再加山脊高出水平地平线的 5°，得到 48°。',
+        links=[dict(label='《星河绕林海》第 7 图', url=extra['V037']['figure']['url'])])
+    require(len(out) == 28 and sum(len(v['links']) for v in out.values()) == 73, 'R818 补充定位数')
     return out
 
 
@@ -101,7 +114,7 @@ def verify(folder):
                 require(all(entry[k] == row[media][k] for k in ('sha256','url')), row['id'])
     registered = {r['id']:r['supplement'] for group in read('../content/textbooks/source-pairs.json').values()
                   for r in group if 'supplement' in r}
-    new = {**TOPICS, **dict.fromkeys(['V052','V053','V054','V056','V059','V060'])}
+    new = {**TOPICS, **dict.fromkeys(['V037','V052','V053','V054','V056','V059','V060'])}
     before = {k:v for k,v in registered.items() if k not in new}
     before['V056'] = read('R813/observations.json')['supplements']['V056']
     require(add_to(before) == registered, '原件入口')

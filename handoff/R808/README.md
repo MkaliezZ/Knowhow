@@ -69,7 +69,9 @@ python3 -B tests/check_r808_sessions.py target/release/jenny-knowledge
 
 运行 `build.py --write` 可从库内记录重建表格和两个压缩包。复验本地科学原件时，按 `books/<文件键>.pdf` 和 `records/<平台编号>.json` 存放，用 `python3 -B handoff/R808/science.py --sources <原件根目录>`，加 `--book <文件键>` 可只重放一册。逐页像素复验使用 macOS x86-64、pypdfium2 5.13.0 和 Pillow。更换渲染版本时像素摘要可能变化，请同时核对原文件摘要。其他三科脚本同样支持 `--sources`，见各科说明。
 
+**R818 教师解析勘误**　[R708 历史补充包](../R708/README.md)里 `teacher/科学.csv` 的 `science.scale-resolution-can-observe-change.r708-p62-transfer` 答案 C 正确，解析中的“第一张”有误。量程 20 至 40℃、每格 0.5℃ 的仪表能覆盖 28.0℃ 和 28.5℃，两次读数相差一格。本页完整包已订正，搜索 `D1233` 可查看同题。学生包不含解析，文件和校验值均未变。
+
 | 文件 | SHA-256 |
 | --- | --- |
 | Knowhow-R808-student.zip | `04146849642c6b28ca8c7c62dc44a7ac68354f3622074e5215b7012e1f2c25c7` |
-| Knowhow-R808-handoff.zip | `229c5ffb3aa970e41edf4a2a09482c0e34da7222e0b79601ec9d14aedd60056c` |
+| Knowhow-R808-handoff.zip | `045a55745a7e78a41c32b2e7bee5860ec3b4cb285d5c8bdb9a13e63298924f12` |

@@ -6,7 +6,7 @@
 >
 > Workbook · [Offline audio](https://github.com/MkaliezZ/Knowhow/releases/download/R744/Knowhow-R744-handoff-offline.zip) · [Online audio](https://github.com/MkaliezZ/Knowhow/releases/download/R744/Knowhow-R744-handoff.zip)　|　Grade worksheets · [Offline audio](https://github.com/MkaliezZ/Knowhow/releases/download/R744/Knowhow-R744-grades-1-9-offline.zip) · [Online audio](https://github.com/MkaliezZ/Knowhow/releases/download/R744/Knowhow-R744-grades-1-9.zip)　|　[SHA-256 checksums](https://github.com/MkaliezZ/Knowhow/releases/download/R744/SHA256SUMS.txt) · [Grade 9 math correction for Q21216](handoff/R744/README.md#q21216)
 
-> **Concise edition · R817** · [Download the nine-subject guide](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R812/Knowhow-R812.zip) · [Scope and checks](handoff/R817/README.md)
+> **Concise edition · R818** · [Download the nine-subject guide](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R812/Knowhow-R812.zip) · [Scope and checks](handoff/R818/README.md)
 
 Knowhow links K–12 topics to textbook references and diagnostic questions. Teachers can choose a grade and volume, check basic understanding, then use transfer questions to see how learners apply an idea in a new setting.
 
@@ -21,7 +21,13 @@ cargo run --release --locked -- serve knowhow.sqlite 8799
 
 Open the [local learning interface](http://127.0.0.1:8799/). Sessions are stored locally in `knowhow.sqlite`. See the [API and setup guide in Chinese](docs/usage.md).
 
-## Current status · R817 (development)
+## Current status · R818 (development)
+
+**R818 Review of practice pairs across nine subjects** · [Guide](handoff/R818/README.md) · [272 newly reviewed pairs](handoff/R818/review.csv) · [214 earlier pairs](handoff/R816/review.csv) · [Textbook pages](handoff/R811/pages.csv)
+
+The concise guide keeps **215 concepts, 486 tasks and 972 questions**. Of the 486 pairs, 407 share a curriculum clause, 47 need separate clauses and 15 have direct support for one question. For 17 pairs, neither question has a confirmed match. For example, calculating displaced volume alone does not establish whether a learner can apply Archimedes’ principle.
+
+We checked 287 textbook or teaching guide files and 17 curriculum standards, revised five chemistry transfer questions and corrected one explanation each in science and information technology. [V020 and V037](handoff/R818/readings.json) now link to additional pages and a sky chart. [The original 21 items](handoff/R818/README.md) still lack verified page numbers covering each complete activity.
 
 **R817 Textbook pages and prerequisites** · [Guide](handoff/R817/README.md) · [Link decisions](handoff/R817/relations.csv) · [Physics and science](handoff/R817/pages.csv) · [Geography scans](handoff/R817/geography.csv) · [English edition check](handoff/R817/english.csv)
 
@@ -750,6 +756,7 @@ R686 added **60 topics and 120 questions** for 20 senior biology textbooks, 15 g
 
 ## Development and handoff
 
+- [R818 Nine-subject practice review](handoff/R818/README.md) · [Question-level review](handoff/R818/review.csv)
 - [R817 Textbook pages and prerequisites](handoff/R817/README.md) · [Link decisions](handoff/R817/relations.csv)
 - [R816 Exercise and link review](handoff/R816/README.md) · [Question-level review](handoff/R816/review.csv) · [Original standards](handoff/R816/standards.json)
 - [R815 Source checks and curriculum editions](handoff/R815/README.md) · [Evidence](handoff/R815/references.json) · [Link review](handoff/R815/relations.csv)

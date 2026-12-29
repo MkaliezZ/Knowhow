@@ -28,11 +28,20 @@ assert.equal(Object.keys(tasks).length, 486);
 assert.deepEqual(Object.values(concepts).flat().sort(), Object.keys(tasks).sort());
 assert.equal(new Set(Object.values(tasks).flatMap(t => [t.basic, t.transfer])).size, 972);
 const reviewed = Object.values(tasks).filter(t => t.refs);
-assert.equal(reviewed.length, 214);
+assert.equal(reviewed.length, 486);
 assert.equal(reviewed.filter(t => t.subject === '英语').length, 59);
 assert.equal(reviewed.filter(t => t.subject === '数学').length, 105);
-assert.equal(reviewed.flatMap(t => t.refs).length, 263);
-assert.equal(reviewed.filter(t => t.status === '复核 · 暂不认定对应').length, 11);
+assert.equal(reviewed.flatMap(t => t.refs).length, 839);
+assert.equal(reviewed.filter(t => t.status === '复核 · 暂不认定对应').length, 17);
+for (const [label, count] of [['两题涉及同一条款', 407], ['两题分条对照', 47],
+    ['仅基础题有对应', 6], ['仅迁移题有对应', 9]]) {
+  assert.equal(reviewed.filter(t => t.status === '复核 · ' + label).length, count, label);
+}
+const loop = tasks['tech.locate-the-feedback-sensor-and-disturbance-in-a-control-loop'];
+assert.deepEqual(loop.refs.slice(0, 3).map(([label]) => label.match(/第 (\d+) 页/)[1]), ['99','100','101']);
+assert.match(loop.refs[1][0], /闭环控制/);
+assert.match(tasks['chemistry.pep-organic-isomer-grid'].note, /碳架/);
+assert.equal(tasks['physics.displaced-volume'].section, '');
 for (const t of reviewed) {
   assert.ok(t.note && t.refs.length && t.status.startsWith('复核 · '), t.title);
   if (!t.section) {

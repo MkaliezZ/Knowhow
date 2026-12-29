@@ -6,7 +6,7 @@
 >
 > 网页选练　[含离线录音](https://github.com/MkaliezZ/Knowhow/releases/download/R744/Knowhow-R744-handoff-offline.zip) · [在线录音](https://github.com/MkaliezZ/Knowhow/releases/download/R744/Knowhow-R744-handoff.zip)　｜　分年级题包　[含离线录音](https://github.com/MkaliezZ/Knowhow/releases/download/R744/Knowhow-R744-grades-1-9-offline.zip) · [在线录音](https://github.com/MkaliezZ/Knowhow/releases/download/R744/Knowhow-R744-grades-1-9.zip)　｜　[SHA-256 校验值](https://github.com/MkaliezZ/Knowhow/releases/download/R744/SHA256SUMS.txt) · [九年级数学 Q21216 勘误](handoff/R744/README.md#q21216)
 
-> **九科精简版 · R817**　[下载九科知识提要](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R812/Knowhow-R812.zip) · [使用与核验](handoff/R817/README.md)
+> **九科精简版 · R818**　[下载九科知识提要](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R812/Knowhow-R812.zip) · [使用与核验](handoff/R818/README.md)
 
 Knowhow 把中小学知识点、教材页码和诊断题连成一张图。教师可以按年级和册次选题，用基础题检查理解，再用迁移题观察学生能否把方法用到新情境。
 
@@ -21,7 +21,13 @@ cargo run --release --locked -- serve knowhow.sqlite 8799
 
 打开 [本地学习页](http://127.0.0.1:8799/)。诊断记录保存在本机的 `knowhow.sqlite`。详见[运行与接口参考](docs/usage.md)。
 
-## 当前进度 · R817（开发版）
+## 当前进度 · R818（开发版）
+
+**R818 九科代表题复核**　[核验说明](handoff/R818/README.md) · [新增 272 组](handoff/R818/review.csv) · [此前 214 组](handoff/R816/review.csv) · [教材原页](handoff/R811/pages.csv)
+
+九科保留 **215 条提要、486 项任务、972 道代表题**。每组都能查到两道题各自的教学依据。407 组两题对应同一条款，47 组分条说明，15 组仅一题有直接依据，17 组暂不认定。例如只根据量筒读数算出排水体积，还不能证明学生会用阿基米德原理。
+
+核对 287 份教材或教学指南文件和 17 份课标，改写 5 道化学迁移题，订正科学和信息科技各一处解析。学习页新增 [V020、V037 的教材与原图](handoff/R818/readings.json)。[原 21 处](handoff/R818/README.md)仍未新增可确认的整项印刷页。
 
 **R817 教材页与先修关系复核**　[核验说明](handoff/R817/README.md) · [逐条判断](handoff/R817/relations.csv) · [物理与科学](handoff/R817/pages.csv) · [地理书影](handoff/R817/geography.csv) · [英语版本比对](handoff/R817/english.csv)
 
@@ -750,6 +756,7 @@ R686 为高中生物学 20 条、地理 15 条和地理图册 25 条记录新增
 
 ## 开发与交接
 
+- [R818 九科代表题复核](handoff/R818/README.md) · [逐题复核表](handoff/R818/review.csv)
 - [R817 教材页与先修关系复核](handoff/R817/README.md) · [关联复核表](handoff/R817/relations.csv)
 - [R816 代表题与关联复核](handoff/R816/README.md) · [逐题复核表](handoff/R816/review.csv) · [课标原件](handoff/R816/standards.json)
 - [R815 原件查证与两版课标](handoff/R815/README.md) · [查证清单](handoff/R815/references.json) · [关联复核](handoff/R815/relations.csv)

@@ -113584,7 +113584,7 @@
     {
       "id": "chemistry.assign-galvanic-anode-cathode-and-external-electron-direction-from-half-processes.q3",
       "topic": "chemistry.assign-galvanic-anode-cathode-and-external-electron-direction-from-half-processes",
-      "prompt": "外电路图上的电子由 L 流到 R，常规电流方向怎样？",
+      "prompt": "原电池放电时，L 极发生氧化，R 极发生还原。有人在图上画了 L 到 R 的箭头。外电路中约定电流的方向怎样？",
       "transfer": true,
       "type": "choice",
       "options": [
@@ -113593,8 +113593,8 @@
         "电流一定没有方向，因为有两只电极"
       ],
       "correct": 1,
-      "hint": "负电荷漂移和约定方向如何对应？",
-      "feedback": "外电路中电子负电，常规电流方向与电子移动相反。"
+      "hint": "先找出哪一极放出电子，再比较电子流向和约定电流方向。",
+      "feedback": "L 极发生氧化，向外电路提供电子。电子沿导线从 L 移向 R，约定电流从 R 指向 L。"
     },
     {
       "id": "chemistry.assign-galvanic-anode-cathode-and-external-electron-direction-from-half-processes.q4",
@@ -154627,7 +154627,7 @@
     {
       "id": "chemistry.external-electron-direction.sujiao-principles-r314-p16-transfer",
       "topic": "chemistry.external-electron-direction",
-      "prompt": "模型电池通过金属导线放电，电子沿外电路从左端移向右端。导线中的约定电流朝哪边？",
+      "prompt": "锌铜原电池正在放电。左边的锌片上锌原子失去电子，右边的铜片上铜离子得到电子。两极间的金属导线中，约定电流朝哪边？",
       "type": "choice",
       "options": [
         "无方向",
@@ -154635,8 +154635,8 @@
         "向左"
       ],
       "correct": 2,
-      "hint": "带负电的电子与约定电流方向相反。",
-      "feedback": "电子向右定向移动对应向左的约定电流。",
+      "hint": "从失电子的一极出发，先画电子移动的箭头。",
+      "feedback": "电子从左边的锌片经导线移向右边的铜片，约定电流方向与之相反，向左。",
       "transfer": true
     },
     {
@@ -174339,13 +174339,13 @@
       "id": "chemistry.pep-organic-isomer-grid.pep-organic-page-guide-p24-transfer",
       "topic": "chemistry.pep-organic-isomer-grid",
       "transfer": true,
-      "hint": "同一栏的两组记录应加到该栏总数。",
+      "hint": "先核对碳架，再看官能团的种类和位置。",
       "type": "number",
-      "prompt": "分类表将20对样例分给甲乙两组各10对，每对只登记一次。甲组按碳架、位置、类型分别登记3、5、2对，两组合计有8对位置异构。乙组有几对位置异构？",
+      "prompt": "核对四对异构体。① 1-丙醇和2-丙醇，② 1-氯丁烷和2-氯丁烷，③ 1-丁烯和2-丁烯，④ 正丁烷和异丁烷。只按构造差异分类，有几对应填入位置异构栏？",
       "value": 3,
       "tolerance": 0,
       "unit": "",
-      "feedback": "位置异构栏共有8对，甲组占5对，故乙组有3对。"
+      "feedback": "前三对碳架相同，分别改变了羟基、氯原子和碳碳双键的位置。第四对的碳架不同，所以有3对属于位置异构。"
     },
     {
       "id": "chemistry.intersect-molecular-formula-infrared-and-nmr-constraints-to-reject-incompatible-structures.pep-organic-page-guide-p25-basic",
@@ -185832,9 +185832,9 @@
     {
       "id": "chemistry.beijing9-lower-read-grid.beijing9-lower-page-47-transfer",
       "topic": "chemistry.beijing9-lower-read-grid",
-      "prompt": "表中甲在两相邻温度下溶解度分别为32和38克，两值相差多少克？",
-      "hint": "比较同一行数据。",
-      "feedback": "以较大值减较小值。",
+      "prompt": "模拟溶解度表的两列依次为20℃、30℃，单位为克。甲行是32、41，乙行是38、49。20℃时，乙的溶解度比甲大多少克？",
+      "hint": "先选定温度所在的列，再读两种物质各自的行。",
+      "feedback": "20℃对应第一列。乙为38克，甲为32克，差为6克。41和49属于30℃。",
       "transfer": true,
       "type": "number",
       "value": 6.0,
@@ -188820,9 +188820,9 @@
     {
       "id": "chemistry.sstp-structure-folio-31.sstp-structure-page-31-transfer",
       "topic": "chemistry.sstp-structure-folio-31",
-      "prompt": "结构图有四对电子，其中两对在原子之间，其余均为孤对，孤对电子共有几个电子？",
-      "hint": "用同一图例分别清点共用和未共用符号。",
-      "feedback": "剩余两对各含两个电子。",
+      "prompt": "水分子的电子式中，氧周围有四对价电子。每个氢与氧之间各有一对，余下的电子只画在氧的一侧或另一侧。氧的孤电子对中共有几个电子？",
+      "hint": "先找出两个原子之间的共用电子对。",
+      "feedback": "两个氢与氧各共用一对电子。氧周围余下两对孤电子，每对两个，共4个。",
       "transfer": true,
       "type": "number",
       "value": 4.0,

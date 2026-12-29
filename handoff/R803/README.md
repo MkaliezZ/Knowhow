@@ -37,6 +37,8 @@
 
 R817 重建时同步了[高中化学第 54 页的课标对应](../R813/standards.csv)。选修系列 1《实验化学》学业要求 1 现在直引 15 题，含材料性能验收的迁移题。该题此前已收录，去重后的题目数不变。离线包也同步了汽车速率题的题干和解析，以及物理 30 处、科学 3 处教材定位说明。
 
+R818 更新了 5 道化学题的题干、提示和解析，涉及原电池的电流方向、位置异构、溶解度表和孤电子对。科学温度计迁移题的教师解析改用量程和分度值说明选择依据。题号、答案和课标索引均未变。
+
 | 原登记 | 本次核到哪里 | 未能确认的内容 |
 | --- | --- | --- |
 | [V016 · Mobile CSP](mobile.md) | 2025 年网页存档与学生源稿中对应的 75 行，另对照两个版本的模拟器与排障段 | 网页构建提交和纸页 |
@@ -74,4 +76,4 @@ R803_EVIDENCE=target/R803 python3 -B -m unittest discover -s tests -p 'test_r803
 
 Windows PowerShell 可将 `python3` 换成 `python`，可执行文件用 `target/release/jenny-knowledge.exe`。测界面前设置 `$env:PYTHON="python"`、`$env:PYTHONUTF8="1"`。若按上述位置安装 jsdom，设置 `$env:NODE_PATH=(Resolve-Path target/R803/js/node_modules).Path`。重放全部原件时，先设置 `$env:R803_EVIDENCE="target/R803"`，再运行单元测试。
 
-离线包 SHA-256 为 `d62adb709e46094a4a4f78dd0bb823fce918da15a1fc3c704b891781788ebf14`。
+离线包 SHA-256 为 `6651cfaafa4916ba1bad289d6ce267adfad4a0a84de203fafedc315baeeb6a5e`。

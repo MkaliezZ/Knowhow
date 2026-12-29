@@ -137,7 +137,7 @@ def outputs():
     tasks, concepts, table = practice(topics, questions)
     links = connections(tasks, edges)
     # Keep the original registration report separate from the reviewed teaching scope.
-    run_path(str(HERE.parent / 'R816/review.py'))['apply_review'](tasks)
+    run_path(str(HERE.parent / 'R818/review.py'))['apply_review'](tasks)
     data = dict(concepts=concepts, tasks=tasks, links=links)
     payload = json.dumps(data, ensure_ascii=False, separators=(',', ':')).replace('<', r'\u003c')
     with ZipFile(PRIOR / 'Knowhow-R811.zip') as z:

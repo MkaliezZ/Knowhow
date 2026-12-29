@@ -1,0 +1,56 @@
+{
+  "V020": [
+    {
+      "id": "V020",
+      "topic": "it.senior-bound-time-and-auxiliary-space",
+      "book": "沪科教版普通高中信息技术 选择性必修1《数据与数据结构》",
+      "grade": 11,
+      "printed": [
+        102
+      ],
+      "pdf": [
+        109
+      ],
+      "url": "https://jks-ai.bdfz.net/pdf/a9b4af5a-f005-479b-a5b2-ab2524954488#page=109",
+      "sha256": "06ae554cce7b5c4c4eab0de1dc63a9525adead42660f741d263ee1e0980546ac",
+      "questions": [
+        "it.senior-bound-time-and-auxiliary-space.r772-v020-basic"
+      ],
+      "note": "第 102 页的直接选择排序每轮在剩下的记录中选出最小项，只剩一项就停。按题设剩 m 条比较 m−1 次，5 条共 10 次，10 条共 45 次。书上另列六个数的例子。",
+      "counts_as_original_page": false
+    },
+    {
+      "id": "V020",
+      "topic": "it.senior-bound-time-and-auxiliary-space",
+      "book": "人教中图版普通高中信息技术 选择性必修1《数据与数据结构》",
+      "grade": 11,
+      "printed": [
+        117,
+        118
+      ],
+      "pdf": [
+        124,
+        125
+      ],
+      "url": "https://jks-ai.bdfz.net/pdf/8cac5778-82b9-4e9d-b6ed-c488da9d230b#page=124",
+      "sha256": "4da97302091c77bb9bde73e4de550c0afeec9e1a3d687eb35b4c9b5c433caa38",
+      "questions": [
+        "it.senior-bound-time-and-auxiliary-space.r790-v020-transfer"
+      ],
+      "note": "第 117 页对照先存数组再求和与只用变量累加，第 118 页解释存储开销。题中表格存的是部分和，首项直接填入，不能套用书里从零累加的次数。",
+      "counts_as_original_page": false
+    }
+  ],
+  "V037": {
+    "topic": "geography.polaris-direction-and-latitude-with-horizon-correction",
+    "article": {
+      "url": "https://ls.nefu.edu.cn/info/1051/8892.htm#vsb_content_2",
+      "sha256": "e95c2e32914809635ccd74068cdfce30aa76fb40011de1c1a7c31556b1af3a1e"
+    },
+    "figure": {
+      "url": "https://ls.nefu.edu.cn/virtual_attach_file.vsb?afc=HnmLgYoz-sUm62LLR6RMzA2olUPMlCMinRUiU4-Yol7PMmG0gihFp2hmCIa0U1ysoSyZLYyYnzUsM46RU8rknzNiLRvPU87bUNL8MlLDU8QFLmNZnz7bnNWFLz-DM7LagjfJQ4Oeo4xOvsMbgDTJQty0LzGiLSyZoRNYgtA8pUocc&oid=2132400480&tid=1051&nid=8892&e=.png",
+      "sha256": "9a8b91327554997edc15215ea639158cabc664ca13c4971605b2c4eb98fdc637"
+    },
+    "counts_as_original_page": false
+  }
+}

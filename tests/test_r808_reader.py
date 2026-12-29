@@ -68,6 +68,19 @@ class Reader(unittest.TestCase):
                          [('D1742',[169])])
         self.assertIn('未印页码',self.items['D1742']['note'])
 
+    def test_thermometer_feedback_matches_the_selected_instrument(self):
+        qid = 'science.scale-resolution-can-observe-change.r708-p62-transfer'
+        self.assertIn(qid, self.items['D1233']['questions'])
+        with ZipFile(HERE/'Knowhow-R808-handoff.zip') as z:
+            script = z.read('keys.js').decode().strip()
+        key = json.loads(script.removeprefix('const answers=').removesuffix(';'))[qid]
+        selected = self.tasks[qid]['options'][key['correct']]
+        self.assertEqual(selected, '20至40℃，每格0.5℃')
+        for value in selected.split('，'):
+            self.assertIn(value, key['feedback'])
+        self.assertNotIn('第一张', key['feedback'])
+        self.assertNotIn('feedback', self.tasks[qid])
+
     def test_document_identity_and_task_scope(self):
         books = {r['文件地址']:r for r in table('books')}
         records = table('pages')

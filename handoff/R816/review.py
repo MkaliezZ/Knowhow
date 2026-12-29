@@ -45,14 +45,26 @@ def books():
 
 
 def apply_review(tasks):
-    sources = books()
-    rules = {k: read(CONTENT / 'standards' / (v + '.json')) for k, v in SUBJECTS.items()}
-    mapped = read(CONTENT / 'textbooks/standard-pages.json')
     required = {k for k, t in tasks.items()
                 if t['subject'] in ('数学', '英语') or t['status'] != '同条列出两题'}
-    pages = {r['题库入口']: r for r in rows(HERE.parent / 'R811/pages.csv')}
+    sources = books()
+    counts, used = review_entries(tasks, required, sources, HERE / 'review.csv', SUBJECTS)
+    check(counts == {'同条': 192, '分条': 6, '仅基础': 1, '仅迁移': 4, '不认定': 11}, counts)
+    check(len(used) == 87 and {s for s, _ in used} == sources.keys(), used)
+    print('R816', counts, len(used), 'standard pages')
+    return used
+
+
+def review_entries(tasks, required, sources, table, subjects):
+    rules = {k: read(CONTENT / 'standards' / (v + '.json')) for k, v in subjects.items()}
+    if '信息科技' in subjects:
+        rules['信息科技'].update(read(CONTENT / 'standards/information-technology-senior.json'))
+    mapped = read(CONTENT / 'textbooks/standard-pages.json')
+    pages = {}
+    for r in rows(HERE.parent / 'R811/pages.csv'):
+        pages.setdefault(r['题库入口'], []).append(r)
     counts, used = Counter(), set()
-    for row in rows(HERE / 'review.csv'):
+    for row in rows(table):
         tid, source = row['题库入口'], row['课标来源']
         check(tid in required, tid)
         required.remove(tid)
@@ -89,12 +101,14 @@ def apply_review(tasks):
         else:
             section = sections(basic or transfer)
         refs = []
-        if tid in pages:
-            page = pages[tid]
+        for page in sorted(pages.get(tid, []), key=lambda p: int(p['印刷页'])):
             scan = page['核对文件'] == 'scan'
             url = page['书影'] if scan else page['整册']
             check(url.startswith('https://') and page['主年级'] == str(task['grade']), tid)
-            refs.append([page['版本及册次'] + ' 第 ' + page['印刷页'] + ' 页', url])
+            label = page['版本及册次'] + ' 第 ' + page['印刷页'] + ' 页'
+            if page['定位'] != '登记页':
+                label += ' · ' + page['定位']
+            refs.append([label, url])
         for number in printed:
             pdf = number + book['offset']
             check(0 < number and pdf <= book['leaves'], tid)
@@ -102,9 +116,7 @@ def apply_review(tasks):
             refs.append([book['label'] + f' 第 {number} 页', book['url'] + f'#page={pdf}'])
         task.update(status='复核 · ' + LABEL[kind], section=section, note=row['说明'], refs=refs)
     check(not required, required)
-    check(counts == {'同条': 192, '分条': 6, '仅基础': 1, '仅迁移': 4, '不认定': 11}, counts)
-    check(len(used) == 87 and {s for s, _ in used} == sources.keys(), used)
-    print('R816', counts, len(used), 'standard pages')
+    return counts, used
 
 
 def originals(directory):
