@@ -66,6 +66,7 @@ class ClassroomReader(unittest.TestCase):
         self.assertEqual(Counter(r['定位依据'] for r in self.rows),
                          {'印刷': 1568, '目录与邻页定位': 75, '附图序号': 2, '相邻定位': 9})
         groups, codes = defaultdict(list), {}
+        inferred = 0
         for r in self.rows:
             key = r['知识点编号'], int(r['登记索引'])
             t, e = self.topics[key[0]], expected.pop(key)
@@ -76,16 +77,22 @@ class ClassroomReader(unittest.TestCase):
             self.assertEqual((r['学科'], int(r['知识点主年级']), int(r['用书年级'])),
                              ('地理', t['grade'], e.get('grade', t['grade'])))
             for col, field in [('教材', 'name'), ('册次', 'volume'), ('章节', 'chapter'), ('单元', 'unit'),
-                               ('原页说明', 'location'), ('配题原件', 'reference')]:
+                               ('配题原件', 'reference')]:
                 self.assertEqual(r[col], e[field])
             ref = r['配题原件']
             p = pages[ref]
+            loc = e['location']
+            if '未印页码' in p.get('note', '') and loc.startswith('印刷第'):
+                loc = '书中页序第' + loc.removeprefix('印刷第')
+                inferred += 1
+            self.assertEqual(r['原页说明'], loc)
             scan = ref if ref.endswith('.jpg') else p['scan']
             self.assertEqual((r['书影'], r['国家平台图号']), (scan, Path(scan).stem))
             self.assertEqual(r['更新书影'], p.get('scan', '') if ref.endswith('.jpg') else '')
             self.assertEqual((r['书中页序'], r['PDF 页'], r['整册对应页'], r['核对说明']),
                              (str(p['printed']), str(p['pdf'] or ''), p['url'] or '', p.get('note', '')))
         self.assertFalse(expected)
+        self.assertEqual(inferred, 13)
         self.assertEqual(len(codes), 1595)
         self.assertEqual(list(groups), [f'G{n:04}' for n in range(1, 1596)])
         self.assertEqual(list(groups), [g['id'] for g in self.teacher])

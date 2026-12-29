@@ -56,6 +56,9 @@ const key = ({from, to}) => from + '>' + to;
 const directed = new Map(links.map(link => [key(link), link]));
 assert.equal(directed.size, links.length);
 assert.equal(directed.get('physics.work-aligned-force>physics.power-work-rate').use, '辅助理解');
+const mapChoice = directed.get('geography.map-scale>geography.choose-map-layer-scale-for-task');
+assert.equal(mapChoice.use, '辅助理解');
+assert.match(mapChoice.reason, /饮水点.*无需先换算实地距离/);
 assert.match(directed.get('math.principal-square-root>math.bnu-eight-upper-pair').reason, /81/);
 assert.match(directed.get('english.object-pronoun-after-verb>english.inferring-pronoun-reference').reason,
   /介词 with .*动词 hung/);
@@ -66,9 +69,11 @@ for (const link of links) {
   const uses = same ? ['必要先修', '辅助理解'] : ['必要先修', '方法迁移', '情境拓展'];
   assert.ok(uses.includes(link.use), key(link));
 }
-assert.equal(links.filter(l => l.scope === '同科').length, 289);
+const within = links.filter(l => l.scope === '同科');
+assert.equal(within.length, 289);
+assert.equal(within.filter(l => l.use === '必要先修').length, 99);
+assert.equal(within.filter(l => l.use === '辅助理解').length, 190);
 assert.equal(links.filter(l => l.scope === '跨科').length, 34);
-for (const use of ['必要先修', '辅助理解']) assert.ok(links.some(l => l.use === use));
 
 const all = (root, selector) => Array.from(root.querySelectorAll(selector));
 function verifyList(list, ids) {

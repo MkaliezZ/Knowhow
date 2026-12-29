@@ -91701,8 +91701,8 @@
     {
       "prerequisite": "geography.map-scale",
       "unlocks": "geography.choose-map-layer-scale-for-task",
-      "strength": "required",
-      "reason": "从同宽的城市图与校园图中选择能标饮水点的一幅，须理解同样图距所代表的实地范围越小，可呈现的细节通常越多。"
+      "strength": "helpful",
+      "reason": "同样图幅下，范围越小，常能表示越多细节。校内找饮水点时，按图上覆盖范围和标注就能选图，无需先换算实地距离。"
     },
     {
       "prerequisite": "geography.map-orientation-arrow",
@@ -91737,8 +91737,8 @@
     {
       "prerequisite": "geography.continent-ocean-distribution-relative-positions",
       "unlocks": "geography.plate-boundaries-earthquake-volcano-patterns-evidence",
-      "strength": "required",
-      "reason": "先用海陆位置校准两张全球分布图，再进行板块叠读。"
+      "strength": "helpful",
+      "reason": "大洲和大洋可帮助对齐两幅世界图。若边界和震中已在同一张图上，直接比较震中到边界的距离。"
     },
     {
       "prerequisite": "geography.continent-ocean-distribution-relative-positions",
@@ -91755,8 +91755,8 @@
     {
       "prerequisite": "geography.weather-climate",
       "unlocks": "geography.weather-forecast-window-symbols-and-wind-direction",
-      "strength": "required",
-      "reason": "先把短时预报与长期气候统计区分，再读取预报适用窗口。"
+      "strength": "helpful",
+      "reason": "天气和气候的时间尺度有助于解释预报的用途。查哪一时段有雨，只需对上时段和符号。"
     },
     {
       "prerequisite": "science.weather-symbol-forecast-actual",
@@ -91768,7 +91768,7 @@
       "prerequisite": "geography.weather-climate",
       "unlocks": "geography.temperature-variation-daily-annual-ranges",
       "strength": "required",
-      "reason": "理解天气和气候所用的时间窗口，区分日较差和年较差的统计对象。"
+      "reason": "仅求温差时可直接相减。解释两地经历同一次寒潮后年较差仍不同，要区分短时天气和多年同期的气候统计。"
     },
     {
       "prerequisite": "math.line-chart-change-rate",
@@ -91869,8 +91869,8 @@
     {
       "prerequisite": "geography.landform-form-relative-relief-elevation-evidence",
       "unlocks": "geography.ocean-floor-profile-shelf-slope-basin",
-      "strength": "required",
-      "reason": "用陆地地形剖面的起伏读取方法分析海底形态。"
+      "strength": "helpful",
+      "reason": "可把陆地剖面上比较起伏的方法用于海底。读图时根据离岸位置、水深和坡度就能辨认大陆架。"
     },
     {
       "prerequisite": "geography.coastal-use-depth-distance-and-shelter",
@@ -92637,8 +92637,8 @@
     {
       "prerequisite": "geography.landform-form-relative-relief-elevation-evidence",
       "unlocks": "geography.china-three-elevation-steps-profile-and-river-direction",
-      "strength": "required",
-      "reason": "用剖面及统一标高识别陆地从高到低的变化。"
+      "strength": "helpful",
+      "reason": "辨认高原和平原有助于描述各级阶梯。判断西高东低的总体趋势，只要沿剖面比较各段的平均海拔。"
     },
     {
       "prerequisite": "geography.asia-highlands-river-flow-outflow-and-inland-basins",
@@ -92661,8 +92661,8 @@
     {
       "prerequisite": "geography.world-temperature-field-latitude-and-mountain-exception",
       "unlocks": "geography.china-winter-summer-temperature-and-altitude-zones",
-      "strength": "required",
-      "reason": "将低纬至高纬及海拔例外的读图办法应用于中国。"
+      "strength": "helpful",
+      "reason": "世界气温图提供纬度和海拔的比较实例。解读中国气温图时可直接对照同月、相近纬度各站的气温和海拔。"
     },
     {
       "prerequisite": "geography.monsoon-seasonal-rain",
@@ -93525,8 +93525,8 @@
     {
       "prerequisite": "geography.celestial-systems-scale-and-orbital-evidence",
       "unlocks": "geography.planet-habitability-evidence-and-limits",
-      "strength": "required",
-      "reason": "先区分行星与所属恒星系统，再比较可用观测资料。"
+      "strength": "helpful",
+      "reason": "天体系统能交代行星和恒星的关系。题中给出表面温度和气压后，可直接与液态水存在的条件比较。"
     },
     {
       "prerequisite": "science.venus-mercury-atmosphere-temperature-evidence",
@@ -93567,8 +93567,8 @@
     {
       "prerequisite": "geography.planet-habitability-evidence-and-limits",
       "unlocks": "geography.mars-habitat-constraints-and-measurement",
-      "strength": "required",
-      "reason": "用同样的条件判断方法区分室外环境与工程可提供条件。"
+      "strength": "helpful",
+      "reason": "判断液态水能帮助讨论水源。若基地设计只问保温和供能，可直接根据低温及弱光持续时间提出约束。"
     },
     {
       "prerequisite": "geography.solar-irradiance-local-energy-budget",
@@ -93831,8 +93831,8 @@
     {
       "prerequisite": "geography.choose-map-layer-scale-for-task",
       "unlocks": "geography.geospatial-tools-rs-gnss-gis-roles-and-limits",
-      "strength": "required",
-      "reason": "先根据任务选图层和比例尺，再决定获取数据或做空间分析的手段。"
+      "strength": "helpful",
+      "reason": "地图的范围和图层有助于规划调查。判断工具用途时，先分清是获取影像、测定坐标还是叠加分析。"
     },
     {
       "prerequisite": "geography.disaster-mitigation-hazard-exposure-and-redundancy",
@@ -94503,8 +94503,8 @@
     {
       "prerequisite": "geography.plate-boundaries-earthquake-volcano-patterns-evidence",
       "unlocks": "geography.fault-displacement-and-tectonic-geomorphic-evidence",
-      "strength": "required",
-      "reason": "从区域板块背景进阶到用实际标志层量局部位移。"
+      "strength": "helpful",
+      "reason": "板块分布有助于了解区域背景。计算局部断层的垂直错距，只需对照同一基准下同一标志层两侧的高程。"
     },
     {
       "prerequisite": "geography.fold-structures-rock-age-and-inverted-relief",
@@ -94839,8 +94839,8 @@
     {
       "prerequisite": "geography.plate-boundaries-earthquake-volcano-patterns-evidence",
       "unlocks": "geography.plate-motion-from-seafloor-age-trench-and-gnss",
-      "strength": "required",
-      "reason": "从地震和火山带的平面分布进阶到定量及剖面证据。"
+      "strength": "helpful",
+      "reason": "全球分布图可帮助定位板块交界。判断相对运动时，直接比较海底年龄的对称性、震源深度或两侧位移。"
     },
     {
       "prerequisite": "geography.fault-displacement-and-tectonic-geomorphic-evidence",
@@ -95163,8 +95163,8 @@
     {
       "prerequisite": "geography.basin-allocation-upstream-downstream-seasonal-water-account",
       "unlocks": "geography.xinan-river-ecological-compensation-and-shared-monitoring",
-      "strength": "required",
-      "reason": "理解上下游水量与水质联系后，研究怎样共同承担保护成本。"
+      "strength": "helpful",
+      "reason": "上下游水量账有助于了解流域用水。比较水质考核结果时，要核对监测断面、季度和指标是否一致。"
     },
     {
       "prerequisite": "politics.public-deliberation-feedback-cycle",
@@ -97989,8 +97989,8 @@
     {
       "prerequisite": "geography.geospatial-information-chain-data-position-analysis-and-validation",
       "unlocks": "geography.geographic-data-lineage-with-source-time-location-and-coverage",
-      "strength": "required",
-      "reason": "按采集、定位、处理各阶段追踪资料，建立能复查的数据交接记录。"
+      "strength": "helpful",
+      "reason": "遥感、定位和空间分析可以产生待交接的资料。审读现成数据时，按来源、采集日期和边界版本核对即可。"
     },
     {
       "prerequisite": "science.weather-time-location-record",
@@ -98025,8 +98025,8 @@
     {
       "prerequisite": "geography.choose-map-layer-scale-for-task",
       "unlocks": "geography.digital-map-vector-raster-feature-and-cell-selection",
-      "strength": "required",
-      "reason": "从为不同地图任务选图层过渡到选择合适的数据结构。"
+      "strength": "helpful",
+      "reason": "地图图层能提供例子。选数据结构时，先看任务需要逐个记录对象、表示连通关系，还是按像元覆盖区域。"
     },
     {
       "prerequisite": "geography.tourism-resource-distribution-points-corridors-areas-and-scale",
@@ -98307,8 +98307,8 @@
     {
       "prerequisite": "geography.map-orientation-arrow",
       "unlocks": "geography.field-azimuth-true-magnetic-grid-north-and-back-bearing",
-      "strength": "required",
-      "reason": "能按地图北向读方向后，再辨认不同北向基准和换算。"
+      "strength": "helpful",
+      "reason": "旋转地图时要先确认北向。把磁方位换成真方位时，题中已给磁偏角和偏转方向，可直接按同一基准换算。"
     },
     {
       "prerequisite": "physics.map-a-magnetic-field-with-a-compass-and-distinguish-a-diagram-from-physical-lines",

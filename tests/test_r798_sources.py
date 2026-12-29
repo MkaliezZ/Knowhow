@@ -97,7 +97,10 @@ class BiologySources(unittest.TestCase):
         self.assertEqual(len(items), 11)
         entries = [entry for book in items.values() for entry in book.values()]
         self.assertEqual(Counter(row['scope'] for row in entries), {'direct': 12, 'context': 1})
-        self.assertEqual(sum(len(row['supplements']) for row in entries), 3)
+        self.assertEqual(sum(len(row['supplements']) for row in entries), 4)
+        science = items['science.control-variables']['0']
+        self.assertEqual([(p['printed'], p['pdf']) for p in [science, *science['supplements']]],
+                         [(60, 62), (59, 61), (61, 63)])
         self.assertTrue(all(not row['previous'].get('diagnostic_questions') for row in entries))
 
     @unittest.skipUnless(EVIDENCE, 'Optional local source comparison')

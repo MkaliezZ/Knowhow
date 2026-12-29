@@ -33,13 +33,15 @@ const greedy = at('it.senior-check-a-greedy-choice-against-an-optimum',1);
 assert.deepEqual(clock.pages,[[107,114],[108,115]]);
 assert.deepEqual(fish.pages,[[7,12],[9,14]]);
 assert.deepEqual(opener.unprinted,[169]);
+assert.deepEqual(opener.pages.slice(-3),[[170,177],[173,180],[174,181]]);
 assert.deepEqual(greedy.pages,[[109,120],[110,121],[117,128]]);
 assert.deepEqual(subjects.map(s => items.filter(r => r.subject === s).length), [1856,71,12,27]);
 assert.deepEqual([items.length, unique(ids(items)).length, unique(items.map(r=>r.topic)).length], [1966,1966,703]);
-assert.equal(unique(items.flatMap(pageLinks)).length,1592);
+assert.equal(unique(items.flatMap(pageLinks)).length,1596);
 assert.equal(items.filter(r=>r.questions.length===2).length,1341);
 assert.equal(items.filter(r=>!r.questions.length).length,625);
-assert.equal(items.filter(r=>r.pages.length>1).length,677);
+assert.equal(items.filter(r=>r.pages.length>1).length,680);
+assert.equal(items.filter(r=>r.pages.some(([,n],i)=>i && n!==r.pages[i-1][1]+1)).length,13);
 assert.equal(items.filter(r=>r.pages.some(([p])=>p==null)).length,3);
 assert.equal(items.filter(r=>r.book_grade).length,12);
 assert.deepEqual(unique(items.flatMap(r=>r.questions)).sort(), Object.keys(tasks).sort());
@@ -220,6 +222,12 @@ function check(teacher) {
   inspect(opener);
   assert.match($('reference').textContent,/页序 162（未印码） · PDF 169/);
   assert.match($('reference').textContent,/第 163 页 · PDF 170/);
+  assert.match($('reference').textContent,/第 174 页 · PDF 181/);
+  set('page',172);
+  expect([]);
+  set('page',174);
+  inspect(opener);
+  set('page','');
   set('search',greedy.id+' PDF128');
   set('page',117);
   inspect(greedy);
@@ -297,4 +305,4 @@ function check(teacher) {
 }
 check(false);
 check(true);
-console.log('R808 师生版已核对 1966 处登记、1592 个原页链接、1613 道题，含 17 道图题和 14 道数值题。');
+console.log('R808 师生版已核对 1966 处登记、1596 个原页链接、1613 道题，含 17 道图题和 14 道数值题。');

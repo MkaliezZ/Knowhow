@@ -112,6 +112,12 @@ try {
     items.filter(r => r.subject === '数学').length], [107, 20, 1]);
   const priority = items.filter(r => r.id.startsWith('V'));
   assert.equal(priority.length, 21);
+  const bearing = items.find(r => r.title === '换算磁方位与真方位并用往返观测复核');
+  const map = bearing.links.filter(link => link.from === '用指向标解读旋转后的地图');
+  assert.equal(map.length, 1);
+  assert.equal(map[0].strength, 'helpful');
+  assert.match(map[0].prompt, /真方位 25 度/);
+  assert.match(map[0].reason, /25° 加 180° 得 205°/);
   for (const r of priority) {
     assert.equal(r.links.length, 1);
     assert.equal(r.links[0].to, r.title);

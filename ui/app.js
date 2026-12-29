@@ -200,6 +200,10 @@ const seniorBooks = new Set(['物理', '化学', '地理', '生物', '技术与�
 // Keep the registered wording for the API. Some original captions called an
 // unnumbered unit opener a printed page, even when only the scan shows a digit.
 function pageLocation(topic, entry, page) {
+  if (topic.subject === '地理' && /未印页码|图面上不可辨/.test(page?.note)) {
+    // Only the opening folio is inferred. The explanation can cite printed neighbours.
+    return entry.location.replace(/^(学生书|教材)?印刷第/, '$1书中页序第');
+  }
   if (topic.subject === '科学' && page?.note?.includes('未印页码'))
     return entry.location.replace(/^印刷第/, '书中页序第');
   if (!socialBooks.has(topic.subject) || !page?.note?.includes('未印页码')) return entry.location;
@@ -288,15 +292,15 @@ function seniorExercises(parent, topic, reading, indices, pages) {
     const key = JSON.stringify([entry.reference, [...entry.diagnostic_questions].sort()]);
     if (seen.has(key)) continue;
     seen.add(key);
-    choices.push({ entry, page: bookFolio(pages[index]) });
+    choices.push({ entry, page: pages[index] });
   }
   choices.forEach(({entry, page}, i) => {
     const caption = choices.length === 1 ? '同册练习' : '同册练习 ' + (i + 1);
-    const open = button(caption + ' · ' + page, async () => {
+    const open = button(caption + ' · ' + bookFolio(page), async () => {
       await select(topic.id, true, practiceKey('page', entry, grade));
       byId('detail').querySelector('.page-picker button.primary')?.focus();
     }, 'source-practice');
-    open.title = entry.location;
+    open.title = pageLocation(topic, entry, page);
     parent.append(' ', open);
   });
 }

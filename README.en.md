@@ -6,7 +6,7 @@
 >
 > Workbook · [Offline audio](https://github.com/MkaliezZ/Knowhow/releases/download/R744/Knowhow-R744-handoff-offline.zip) · [Online audio](https://github.com/MkaliezZ/Knowhow/releases/download/R744/Knowhow-R744-handoff.zip)　|　Grade worksheets · [Offline audio](https://github.com/MkaliezZ/Knowhow/releases/download/R744/Knowhow-R744-grades-1-9-offline.zip) · [Online audio](https://github.com/MkaliezZ/Knowhow/releases/download/R744/Knowhow-R744-grades-1-9.zip)　|　[SHA-256 checksums](https://github.com/MkaliezZ/Knowhow/releases/download/R744/SHA256SUMS.txt) · [Grade 9 math correction for Q21216](handoff/R744/README.md#q21216)
 
-> **Concise edition · R816 review** · [Download the nine-subject guide](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R812/Knowhow-R812.zip) · [Scope and checks](handoff/R816/README.md)
+> **Concise edition · R817** · [Download the nine-subject guide](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R812/Knowhow-R812.zip) · [Scope and checks](handoff/R817/README.md)
 
 Knowhow links K–12 topics to textbook references and diagnostic questions. Teachers can choose a grade and volume, check basic understanding, then use transfer questions to see how learners apply an idea in a new setting.
 
@@ -21,7 +21,13 @@ cargo run --release --locked -- serve knowhow.sqlite 8799
 
 Open the [local learning interface](http://127.0.0.1:8799/). Sessions are stored locally in `knowhow.sqlite`. See the [API and setup guide in Chinese](docs/usage.md).
 
-## Current status · R816 (development)
+## Current status · R817 (development)
+
+**R817 Textbook pages and prerequisites** · [Guide](handoff/R817/README.md) · [Link decisions](handoff/R817/relations.csv) · [Physics and science](handoff/R817/pages.csv) · [Geography scans](handoff/R817/geography.csv) · [English edition check](handoff/R817/english.csv)
+
+To find a drinking fountain, choose a map that shows the campus in enough detail. Scale conversion comes in when estimating the walking distance. We reviewed **82 prerequisites** linked to 39 topics, kept 65 and moved 15 within-subject links and two cross-subject links to supporting material. The nine-subject guide still contains **215 concepts**.
+
+We corrected ten entries each in physics and science, added nine physics reading pages and distinguished book positions from printed numbers in 29 geography entries. [The original 21 items](handoff/R817/README.md) gained no verified whole-activity page references. Twenty Grade 6 English activities still need matching pages. Math V109 is available by web section.
 
 **R816 Exercise and link review** · [Guide](handoff/R816/README.md) · [Question-level review](handoff/R816/review.csv) · [Original standards](handoff/R816/standards.json) · [Within-subject links](handoff/R812/same-subject.csv) · [Cross-subject links](handoff/R811/cross-practice.csv)
 
@@ -51,7 +57,7 @@ In `teacher.html`, expand **查先修与应用** to see the reasoning behind **6
 
 **R812 Practice links and standards** · [Download the concise guide](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R812/Knowhow-R812.zip) · [Practice pairs](handoff/R812/practice.csv) · [Within-subject review](handoff/R812/same-subject.csv) · [Cross-subject review](handoff/R811/cross-practice.csv)
 
-Open `index.html` after unzipping. The Chinese-language guide keeps **215 concepts across nine subjects**. Search for `勾股定理` (the Pythagorean theorem), expand the card and select **查课标与关联** to see which skills each exercise needs. The review covers all **289 within-subject and 34 cross-subject links** between the 486 selected tasks. We promoted 14 links to prerequisites and moved 30 to supporting material.
+Open `index.html` after unzipping. The Chinese-language guide keeps **215 concepts across nine subjects**. Search for `勾股定理` (the Pythagorean theorem), expand the card and select **查课标与关联** to see which skills each exercise needs. The review covers all **289 within-subject and 34 cross-subject links** between the 486 selected tasks. Through R817, 14 within-subject links became prerequisites and 32 became supporting material.
 
 We changed three mathematics pairs and five English pairs. The catalog listed both questions under a shared clause for all 164 pairs. See the [R816 review](handoff/R816/review.csv) for what each question assesses. Across all nine subjects, 436 of 486 pairs meet that test. [The guide](handoff/R812/README.md) distinguishes the other 50 by the evidence available. [All 21 original page references](handoff/R812/priority.md) still await matching editions. Separate links to reports and a lecture appear in the local app.
 
@@ -84,7 +90,7 @@ The seven historical PEP geography electives link **258 scans** to [191 existing
 
 Unzip the pack and open `index.html` at **D1630**. Start with the Grade 6 water clock design on [page 107](https://jks-ai.bdfz.net/pdf/89bce7a4-35e0-48a0-a29a-f9b97f14354d#page=114), then read how to mark and test the scale on [page 108](https://jks-ai.bdfz.net/pdf/89bce7a4-35e0-48a0-a29a-f9b97f14354d#page=115). If a bottle widens toward the top, how will the spacing between marks change as you add equal volumes of water? Exercises work offline. Source links need a connection. Teachers can open `teacher.html` in the full pack for explanations.
 
-The four subjects cover **1,576 distinct pages in 97 files** after removing duplicate copies. Of 1,966 entries, 1,341 include practice and 625 are for reading only. They cover 703 topics and 1,613 existing questions. All 677 multi-page entries link to each cited page. Unnumbered chapter openers and handouts are labeled. Additional notes cover [Mobile CSP](handoff/R808/it.md), [three web sources](handoff/R808/locator.md), and [a deep-sea coral survey](handoff/R808/geo.md). [Sources awaiting verification](handoff/R792/remaining.csv) remain separate. English and mathematics are unchanged.
+The four subjects cover **1,580 distinct pages in 97 files** after removing duplicate copies. Of 1,966 entries, 1,341 include practice and 625 are for reading only. They cover 703 topics and 1,613 existing questions. All 680 multi-page entries link to each cited page. Unnumbered chapter openers and handouts are labeled. Additional notes cover [Mobile CSP](handoff/R808/it.md), [three web sources](handoff/R808/locator.md), and [a deep-sea coral survey](handoff/R808/geo.md). [Sources awaiting verification](handoff/R792/remaining.csv) remain separate. English and mathematics are unchanged.
 
 **R807 Page practice for History, Morality and the Rule of Law, and Ideology and Politics** · [Student download](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R807/Knowhow-R807-student.zip) · [Full practice pack](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R807/Knowhow-R807-handoff.zip) · [Guide](handoff/R807/README.md) · [Page register](handoff/R807/pages.csv) · [Questions and standards](handoff/R807/standards.csv)
 
@@ -744,6 +750,7 @@ R686 added **60 topics and 120 questions** for 20 senior biology textbooks, 15 g
 
 ## Development and handoff
 
+- [R817 Textbook pages and prerequisites](handoff/R817/README.md) · [Link decisions](handoff/R817/relations.csv)
 - [R816 Exercise and link review](handoff/R816/README.md) · [Question-level review](handoff/R816/review.csv) · [Original standards](handoff/R816/standards.json)
 - [R815 Source checks and curriculum editions](handoff/R815/README.md) · [Evidence](handoff/R815/references.json) · [Link review](handoff/R815/relations.csv)
 - [R814 Source pages and teaching notes](handoff/R814/README.md) · [PDF and printed pages](handoff/R814/pages.csv) · [Science links](handoff/R814/relations.csv) · [English excerpts](handoff/R814/english.md)

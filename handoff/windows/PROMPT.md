@@ -1,6 +1,8 @@
 # 复制给 Windows Codex
 
-> 先读 [R816 代表题与关联复核](../R816/README.md)。运行 `python -B handoff/R812/guide.py` 核对原题号登记、逐题教学范围、关联、离线包和应用数据。两种统计分开保留。
+> R817 请先读[教材页与先修关系复核](../R817/README.md)。运行 `python -B handoff/R817/verify.py` 和 `python -B tests/check_r817_links.py target/release/jenny-knowledge.exe`，核对校园选图的辅助知识和物理补读页。
+
+> 此前参阅 [R816 代表题与关联复核](../R816/README.md)。运行 `python -B handoff/R812/guide.py` 核对原题号登记、逐题教学范围、关联、离线包和应用数据。两种统计分开保留。
 
 > 再读 [R815 在学习页查原件](../R815/README.md)。运行 `python -B handoff/R815/verify_notes.py`、`python -B handoff/R815/supplements.py` 和 `python -B handoff/R815/relations.py`。查证说明只读。查证编号绑定原登记，资料页和课标页各自标明来源。
 

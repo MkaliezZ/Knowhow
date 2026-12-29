@@ -35,15 +35,20 @@ class Reader(unittest.TestCase):
         books = {r['url']: r for r in proof.values()}
         self.assertEqual(len(books),78)
         pages = {(url,int(n)):p for url,b in books.items() for n,(p,digest) in b['pages'].items()}
-        self.assertEqual(len(pages),1537)
+        self.assertEqual(len(pages),1541)
         seen = set()
         for r in self.items.values():
             if r['subject'] != '科学':
                 continue
-            location = re.search(r'印刷第\s*([\d\s、–\-]+)页', r['location'])[1]
-            numbers = list(map(int,re.findall(r'\d+',location)))
-            if re.search('[-–]',location):
-                numbers = list(range(numbers[0],numbers[-1]+1))
+            if r['unprinted']:
+                self.assertTrue(r['location'].startswith('书中页序第162-170页，另读印刷第173–174页'))
+                self.assertNotIn('印刷第162',r['location'])
+                numbers = [*range(162,171),173,174]
+            else:
+                location = re.search(r'印刷第\s*([\d\s、–\-]+)页', r['location'])[1]
+                numbers = list(map(int,re.findall(r'\d+',location)))
+                if re.search('[-–]',location):
+                    numbers = list(range(numbers[0],numbers[-1]+1))
             self.assertEqual([p for p,n in r['pages']],numbers)
             self.assertIn(r['reference'],[r['base']+'#page='+str(n) for _,n in r['pages']])
             for p,n in r['pages']:
@@ -53,6 +58,12 @@ class Reader(unittest.TestCase):
         self.assertEqual(seen,pages.keys())
         self.assertEqual(self.items['D1187']['pages'],[[7,12],[9,14]])
         self.assertEqual(self.items['D1630']['pages'],[[107,114],[108,115]])
+        self.assertEqual(self.items['D1734']['pages'],[[12,19],[13,20]])
+        self.assertTrue(self.items['D1734']['reference'].endswith('#page=20'))
+        self.assertEqual(self.items['D1735']['pages'],[[18,25],[26,33]])
+        self.assertEqual(self.items['D1737']['pages'],[[42,49],[44,51]])
+        self.assertTrue(self.items['D1737']['reference'].endswith('#page=51'))
+        self.assertEqual(self.items['D1742']['pages'][-2:],[[173,180],[174,181]])
         self.assertEqual([(r['id'],r['unprinted']) for r in self.items.values() if r['unprinted']],
                          [('D1742',[169])])
         self.assertIn('未印页码',self.items['D1742']['note'])
@@ -84,7 +95,7 @@ class Reader(unittest.TestCase):
                 self.assertLessEqual(n,int(b['文件总页数']))
                 leaves.add((b['文件SHA-256'],n))
         self.assertEqual(ids,{(t,j) for t,entries in self.spans.items() for j in entries})
-        self.assertEqual((len({digest for digest,n in leaves}),len(leaves)),(97,1576))
+        self.assertEqual((len({digest for digest,n in leaves}),len(leaves)),(97,1580))
         self.assertEqual(counts,{('科学',True):1258,('科学',False):598,('化学',True):57,
                                  ('化学',False):14,('生物',True):6,('生物',False):6,
                                  ('信息科技',True):20,('信息科技',False):7})

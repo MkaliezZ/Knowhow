@@ -161,7 +161,8 @@ async function checkSubject(subject, stem, stats, outsideBook) {
         const button = sources()[i].querySelectorAll('.source-practice')[j];
         const caption = candidates.length === 1 ? '同册练习' : '同册练习 ' + (j + 1);
         assert.equal(button.textContent, caption + ' · ' + folio(senior[e.reference]));
-        assert.equal(button.title, e.location);
+        const inferred = subject === '地理' && /图面上不可辨/.test(senior[e.reference].note);
+        assert.equal(button.title, inferred ? e.location.replace('印刷第', '书中页序第') : e.location);
         submitted = null;
         button.click();
         await tick();

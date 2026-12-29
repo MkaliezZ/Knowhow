@@ -36,7 +36,7 @@ CHECKS = {
     "P1655": ("aec6de38", "第2节 液体的压强", (45, 50), (47, 52), []),
     "P1656": ("aec6de38", "第2节 阿基米德原理", (68, 73), (68, 73), []),
     "P1658": ("aec6de38", "第3节 物体的浮沉条件及应用", (73, 78), (76, 81), [(71, 76)]),
-    "S0001": ("science-3l", "第19课 测试与改进", (59, 61), (60, 62), [(61, 63)]),
+    "S0001": ("science-3l", "第19课 测试与改进", (59, 61), (60, 62), [(59, 61), (61, 63)]),
 }
 PEP = {
     "1250823": ("9787107245008", "f5ea31322b5fc925ed0d357e2d8b8551b14c664bd166ff5ca8fe7396649b332b"),
@@ -109,8 +109,14 @@ class LegacyTest(unittest.TestCase):
                     self.assertEqual((r["scope"], r["grade"], r["topic_grade"]), ("context", 3, 4))
                     self.assertEqual(e["reference"], catalog["url"] + "#page=33")
                     self.assertIn("未明示", r["note"])
-                    self.assertEqual(e["location"], "第六单元 · 第19课")
+                    self.assertTrue(e["location"].startswith("第六单元 · 第19课 测试与改进。"))
+                    self.assertIn("传课目录第33页", e["location"])
+                    self.assertIn("学生用书印刷第59–61页（PDF第61–63页）", e["location"])
+                    self.assertEqual(r["start"]["url"], r["supplements"][0]["url"])
+                    self.assertIn("测试与改进", r["supplements"][0]["note"])
+                    self.assertIn("未给出", r["supplements"][1]["note"])
                     self.assertIn("第5课", r["practice"]["chapter"])
+                    self.assertEqual(position(r["practice"]), (17, 19))
                 else:
                     self.assertEqual((r["scope"], r["grade"], r["topic_grade"]), ("direct", 8, 8))
                     b = self.books[r["book"]]

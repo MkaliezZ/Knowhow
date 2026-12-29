@@ -46,6 +46,9 @@ def select():
         scan = ref if '/image/' in ref else page['scan']
         slide = int(VERIFY['IMAGE'].fullmatch(scan)[4])
         p, pdf, note = page['printed'], page['pdf'], page.get('note', '')
+        if '未印页码' in note or '图面上不可辨' in note:
+            # Preserve mentions of actual printed neighbours after the opening locator.
+            e = dict(e, location=re.sub(r'^(学生书|教材)?印刷第', r'\1书中页序第', e['location']))
         pairs[tuple(ids)].append(dict(e, index=i, topic=t['id'], title=t['title'], topic_grade=t['grade'],
             grade=grade, printed=p, pdf=pdf, image=slide, url=page['url'], scan=scan,
             extra_scan=page.get('scan'), page=locator(p, pdf, slide, note), comparison=note))

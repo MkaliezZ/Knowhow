@@ -83,9 +83,9 @@ async function check() {
     }
     assert.ok(w.document.querySelector('#notice').hidden);
   }
-  assert.deepEqual(counters, { 同版正文: 12, 情境阅读: 1, 补读: 3 });
+  assert.deepEqual(counters, { 同版正文: 12, 情境阅读: 1, 补读: 4 });
 }
 
-check().then(() => console.log('R798 reading links OK · 11 topics, 13 original entries, 3 supplements, unchanged practice'))
+check().then(() => console.log('R798 reading links OK · 11 topics, 13 original entries, 4 supplements, unchanged practice'))
   .catch(error => { console.error(error); process.exitCode = 1; })
   .finally(() => w.close());

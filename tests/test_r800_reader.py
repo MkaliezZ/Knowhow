@@ -81,14 +81,19 @@ class Reader(unittest.TestCase):
         self.assertEqual(Counter(p['学科'] for p in self.rows), {'化学': 1438, '地理': 896})
         self.assertEqual(Counter(p['学科'] for p in self.routes), {'化学': 449, '地理': 231})
         seen = Counter()
+        inferred = Counter()
         for r in self.rows + self.routes:
             loc = r['知识点编号'], int(r['登记索引'])
             t, e, grade = self.positions[loc]
             self.assertEqual(key(r), (t['subject'], t['id'], e['name'], e['volume'], str(grade)))
-            self.assertEqual((r['知识点'], r['知识点主年级'], r['单元'], r['章节'], r['原页说明']),
-                             (t['title'], str(t['grade']), e['unit'], e['chapter'], e['location']))
             ref = e['reference']
             p = pages[t['subject']][ref]
+            text = e['location']
+            if t['subject'] == '地理' and '图面上不可辨' in p.get('note', '') and '印刷第' in text:
+                text = text.replace('印刷第', '书中页序第', 1)
+                inferred[bool(e.get('diagnostic_questions'))] += 1
+            self.assertEqual((r['知识点'], r['知识点主年级'], r['单元'], r['章节'], r['原页说明']),
+                             (t['title'], str(t['grade']), e['unit'], e['chapter'], text))
             scan = ref if '/image/' in ref else p.get('scan') or ''
             self.assertEqual((r['书中页序'], r['PDF 页'], r['国家平台图号'], r['整册对应页'], r['核对说明']),
                              (str(p['printed'] or ''), str(p['pdf'] or ''), Path(scan).stem,
@@ -104,6 +109,7 @@ class Reader(unittest.TestCase):
                                  (ref, scan, (p.get('scan') or '') if p.get('scan') != scan else ''))
             else:
                 self.assertEqual((part, r['原登记'], r['补充书影']), (0, ref, p.get('scan') or ''))
+        self.assertEqual(inferred, {True: 14, False: 2})
         self.assertEqual(seen, Counter((loc, part) for loc, (_, e, _) in self.positions.items()
                                       for part in ({2: [1], 4: [1, 2], 0: [0]}[len(e.get('diagnostic_questions', []))])))
         self.assertEqual([r['题组'] for r in self.rows if r['登记内题对序号'] == '2'], ['C0797'])

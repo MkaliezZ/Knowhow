@@ -37,7 +37,7 @@ def records():
         groups[key][i] = row
     if (len(groups) != 11 or len(doc['rows']) != 13
             or sorted(map(len, refs.values())) != [1, 1, 1, 2, 2, 6]
-            or sum(len(r['supplements']) for r in doc['rows']) != 3
+            or sum(len(r['supplements']) for r in doc['rows']) != 4
             or Counter(r['scope'] for r in doc['rows']) != {'direct': 12, 'context': 1}):
         raise ValueError('Wrong reading coverage or a shared landing page collapsed distinct readings')
     return topics, groups
@@ -76,7 +76,12 @@ def run(executable):
                 forged = dict(choice, diagnostic_questions=row['practice']['questions'])
                 reject(api, base, key, page=forged)
                 reject(api, base, key, section=forged)
-    print('R798 readings OK · 11 topics · 12 direct, 1 context, 3 supplements · 39 invalid requests rejected')
+                if row['scope'] == 'context':
+                    # The lesson 5 practice must not accept any of the lesson 19 PDF links.
+                    practice = selection(key, row['grade'], topic['editions'][row['practice']['index']])
+                    for page in [row, *row['supplements']]:
+                        reject(api, base, key, page=dict(practice, reference=page['url']))
+    print('R798 readings OK · 11 topics · 12 direct, 1 context, 4 supplements · 42 invalid requests rejected')
 
 
 if __name__ == '__main__':

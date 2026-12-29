@@ -58,14 +58,45 @@ pub(crate) fn lookup(topic: &Topic, index: usize) -> Option<&'static Span> {
 }
 
 pub(crate) fn readings(topic: &Topic) -> BTreeMap<usize, &'static Span> {
-    (0..topic.editions.len())
+    // Companion pages explain a method used by an existing exercise. Keep them
+    // out of lookup(), which is also used to decide eligibility for practice.
+    static COMPANIONS: LazyLock<BTreeMap<String, BTreeMap<usize, Span>>> = LazyLock::new(|| {
+        serde_json::from_str(include_str!("../../content/textbooks/lesson-readings.json"))
+            .expect("读取实验与方法补读页失败")
+    });
+    let mut result: BTreeMap<_, _> = (0..topic.editions.len())
         .filter_map(|index| Some((index, lookup(topic, index)?)))
-        .collect()
+        .collect();
+    if let Some(entries) = COMPANIONS.get(&topic.id) {
+        for (&index, span) in entries {
+            if topic.subject == span.subject && topic.editions.get(index) == Some(&span.previous) {
+                assert!(result.insert(index, span).is_none(), "补读页与原登记冲突");
+            }
+        }
+    }
+    result
 }
 
 #[cfg(test)]
 mod tests {
     use super::*;
+
+    #[test]
+    fn companion_is_tied_to_the_original_exercise_and_cannot_grant_practice() {
+        let bank: crate::catalog::Content =
+            serde_json::from_str(include_str!("../../content/subjects/physics.json")).unwrap();
+        let mut topic = bank
+            .topics
+            .into_iter()
+            .find(|t| t.id == "physics.estimate-cart-acceleration-from-second-differences-of-equal-time-positions")
+            .unwrap();
+        assert_eq!(readings(&topic)[&2].pages, vec![(Some(54), 59)]);
+        assert!(lookup(&topic, 2).is_none());
+        assert!(lookup(&topic, 0).is_none());
+        topic.editions[2].diagnostic_questions.clear();
+        assert!(!readings(&topic).contains_key(&2));
+        assert!(readings(&topic).contains_key(&0));
+    }
 
     #[test]
     fn stale_book_or_task_is_not_a_valid_span() {

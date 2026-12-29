@@ -71,4 +71,4 @@ python3 -B tests/check_r800_sessions.py target/release/jenny-knowledge
 
 原件复验需要 Python 3.11 或更高版本、pypdfium2、Pillow 和 NumPy。按学科准备资料目录。平台记录存为 `metadata/教材编号.json`，整册存为 `sources/教材编号.pdf`，化学三份不同印次文件存为 `sources/教材编号.prior.pdf`。书影放入 `sources`，文件名按 [化学](../R799/verify.py)和[地理](geography.py)的 `scan_path` 生成，化学另含 [17 张定位用图](support.json)。运行 `python3 -B handoff/R800/verify.py --sources 化学资料目录` 和 `python3 -B handoff/R800/geography.py --sources 地理资料目录`。脚本校验文件、页序和整页比对结果。目读判断可按表中原件链接复查。
 
-ZIP 的 SHA-256 为 `ddbc79bd05cd4527840c207bdcd4c6254b9a5a9911f80f67acaaa08054b65722`。
+ZIP 的 SHA-256 为 `23be52fbb7547d5c4eefadb9776696c9b3e84c186da79033a84d6c063c505186`。

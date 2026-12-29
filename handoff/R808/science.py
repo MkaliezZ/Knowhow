@@ -25,13 +25,18 @@ def record_url(uid):
 
 
 def span(location):
-    label = re.search(r'印刷第\s*([\d\s、–\-]+)页', location)
+    # Only the locator names the assigned pages. Page mentions in teaching notes
+    # may describe a different example or a previous lesson.
+    label = re.search(r'(印刷|书中页序)第\s*([\d\s、–\-]+)页(?:，另读印刷第([\d\s、–\-]+)页)?', location)
     require(label, location)
-    nums = [int(n) for n in re.findall(r'\d+', label[1])]
-    if re.search('[-–]', label[1]):
-        require(len(nums) == 2 and nums[0] < nums[1], location)
-        return list(range(nums[0],nums[1]+1))
-    return nums
+    pages = []
+    for part in filter(None, label.group(2, 3)):
+        for segment in part.split('、'):
+            bounds = [int(n) for n in re.split('[-–]', segment)]
+            require(len(bounds) == 1 or len(bounds) == 2 and bounds[0] < bounds[1], location)
+            pages.extend(range(bounds[0], bounds[-1] + 1))
+    require(pages == sorted(set(pages)), location)
+    return pages
 
 
 def register():
@@ -141,9 +146,13 @@ def audit(books, proof):
         for n,note in notes.get(uid,{}).items():
             require(n in doc['pages'] and '未印页码' in note
                     and f'第 {doc["pages"][n][0]} 页' in note, (uid,n))
-    require(sum(totals.values()) == 64 and sum(len(b['leaves']) for b in books.values()) == 1537,
+            for row in book['rows']:
+                if doc['pages'][n][0] in row['pages']:
+                    require('书中页序第' in row['entry']['location'] and '未印页码' in row['entry']['location'],
+                            (uid, n, row['topic']))
+    require(sum(totals.values()) == 64 and sum(len(b['leaves']) for b in books.values()) == 1541,
             '平台册数或页数不符')
-    require(len({doc['sha256'] for doc in proof.values()}) == 76 and len(leaves) == 1521,
+    require(len({doc['sha256'] for doc in proof.values()}) == 76 and len(leaves) == 1525,
             '同一整册或页的去重结果改变')
     return totals
 
@@ -162,7 +171,7 @@ def main():
         for uid in ([args.book] if args.book else books):
             require(measure(args.sources,uid,books[uid]) == proof[uid],uid)
         print('原件和逐页渲染摘要一致。')
-    print(f'科学 78 个地址，去重 76 份 1,521 页。平台文件标识核对 {dict(totals)}')
+    print(f'科学 78 个地址，去重 76 份 1,525 页。平台文件标识核对 {dict(totals)}')
 
 
 if __name__ == '__main__':

@@ -103,7 +103,7 @@ def check_review(topics, links):
         if new == 'required':
             kept.add(key)
     check(kept == required, kept ^ required)
-    check(changes == {('required','required'):170, ('required','helpful'):10,
+    check(changes == {('required','required'):168, ('required','helpful'):12,
                       ('helpful','required'):1}, changes)
 
 

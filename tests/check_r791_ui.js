@@ -89,14 +89,19 @@ async function check() {
   assert.deepEqual(links(await show([unmatched], table)), [first.reader, unmatched.reference]);
   assert.deepEqual(links(note()), [unmatched.reference]);
   // These subjects merge aliases in their own pickers. None can inherit a science PDF.
-  for (const subject of ['物理', '化学', '地理', '生物']) {
+  for (const subject of ['物理', '化学', '地理', '生物', '历史']) {
     assert.deepEqual(links(await show(pair, table, subject)), [first.reader, first.reference]);
     assert.deepEqual(links(note()), [first.reference]);
     assert.equal(options().length, 1);
   }
-  assert.deepEqual(links(await show(pair, table, '历史')), [first.reader, first.reference]);
+  assert.deepEqual(links(await show(pair, table, '语文')), [first.reader, first.reference]);
   assert.deepEqual(links(note()), []);
   assert.equal(options().length, 3);
+  const web = topics.find(t => t.id === 'science.junior-food-web-alternatives').editions[3];
+  const diagram = await show([web], pages);
+  assert.deepEqual(links(diagram), [web.reader, web.reference, pages[web.reference].url]);
+  assert.match(diagram.textContent, /图6\.19.*箭头指向捕食者.*取食关系由题目另给/);
+  assert.match(note().textContent, /整册 PDF 第 182 页/);
   assert.ok(find('#notice').hidden);
 }
 

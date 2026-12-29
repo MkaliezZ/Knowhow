@@ -1,4 +1,4 @@
-"""Tie each catalog prerequisite touching the checked tasks to a question on the target."""
+"""Check catalog prerequisites and the retained map-reading example against target questions."""
 from collections import Counter, defaultdict
 from field import CONTENT, HERE, read, rows, require, validate
 
@@ -59,10 +59,19 @@ def reviewed(index):
             needed.add((a,b))
         else:
             require(edge['strength'] == 'helpful', (a,b))
+    # R817 reclassified the map-reading link. Keep the original d23 return-bearing exercise.
+    bearing = ('geography.map-orientation-arrow',
+               'geography.field-azimuth-true-magnetic-grid-north-and-back-bearing')
+    require(edges[bearing]['strength'] == 'helpful', bearing)
+    pending = needed | {bearing}
+    catalog = Counter()
     for r in review:
         a,b,key = r['起点'],r['终点'],r['目标题号']
-        require((a,b) in needed and questions[key]['topic'] == b, key)
-        needed.remove((a,b))
+        require((a,b) in pending and questions[key]['topic'] == b, key)
+        pending.remove((a,b))
+        catalog[edges[a,b]['strength']] += 1
+        if (a,b) == bearing:
+            require(key == b + '.q4' and r['本题用途'] == 'helpful', key)
         require(not placements.get(b) or key in placements[b], key)
         category = r['本题用途']
         require(category in ('required','helpful') and r['复核依据'].endswith('。'), r)
@@ -73,8 +82,9 @@ def reviewed(index):
         for tid in (a,b):
             if tid in scope:
                 checks[tid].append(link)
-    require(not needed and counts == {'同科':425, '跨科':262, 'required':42, 'helpful':32,
-                                      '本批题':49, '延伸题':25}, (needed, counts))
+    require(not pending and catalog == {'required':73, 'helpful':1}, (pending, catalog))
+    require(counts == {'同科':425, '跨科':262, 'required':42, 'helpful':32,
+                       '本批题':49, '延伸题':25}, counts)
     require(detail == {'同科':147, '跨科':81}, detail)
     seen, pairs = set(), set()
     across = 0
@@ -92,7 +102,8 @@ def reviewed(index):
                               'strength':'helpful', 'reason':row['复核依据'],
                               'prompt':questions[key]['prompt']})
     require(seen == scope21 and across == 12, '原 21 项例题覆盖')
-    print(dict(counts), len(edges), 'links, including', dict(detail), 'for the original 21')
+    print('理科主库关联', dict(catalog), '逐题复核', dict(counts),
+          len(edges), 'links, including', dict(detail), 'for the original 21')
     for code, topic in priority.items():
         checks[code] = checks.pop(topic)
     return {key:topics[key] for key in scope}, checks

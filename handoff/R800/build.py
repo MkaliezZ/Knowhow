@@ -34,6 +34,8 @@ def locate(t, i, e, grade, page):
         kind = '卷末独立图版'
     elif '未印页码' in note or '图面上不可辨' in note:
         kind = '目录与邻页定位' if '目录' in note else '相邻定位'
+        if t['subject'] == '地理':
+            e = dict(e, location=re.sub(r'^(学生书|教材)?印刷第', r'\1书中页序第', e['location']))
     label = LOC['locator'](printed, pdf, image, None)
     label = label.replace('印刷第', kind + '第', 1) if printed else kind + ' · 未印页码 · ' + label
     return dict(e, subject=t['subject'], topic=t['id'], title=t['title'], topic_grade=t['grade'],

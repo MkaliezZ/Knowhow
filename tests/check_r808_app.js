@@ -29,11 +29,22 @@ const ids = [
   'science.adolescent-varied-changes-and-care',
   'science.distinguish-animal-contact-from-detection-evidence',
   'science.population-community-and-ecosystem-boundaries',
+  ...Object.keys(read('textbooks/lesson-readings')),
 ];
 
 function expected() {
-  const spans = read('textbooks/book-spans'), rows = [], bank = new Map(), books = new Set();
-  for (const stem of ['biology', 'chemistry', 'information-technology-senior', 'science']) {
+  const spans = {}, rows = [], bank = new Map(), books = new Set();
+  for (const name of ['book-spans', 'open-readings', 'field-readings', 'lesson-readings']) {
+    for (const [id, entries] of Object.entries(read('textbooks/' + name))) {
+      if (!ids.includes(id)) continue;
+      spans[id] ??= {};
+      for (const [i, span] of Object.entries(entries)) {
+        assert.ok(!Object.hasOwn(spans[id], i), id + ':' + i);
+        spans[id][i] = span;
+      }
+    }
+  }
+  for (const stem of ['biology', 'chemistry', 'information-technology-senior', 'science', 'physics']) {
     const pack = read('subjects/' + stem);
     for (const q of pack.questions) if (ids.includes(q.topic)) bank.set(q.id, q);
     for (const t of pack.topics.filter(t => ids.includes(t.id))) {
@@ -47,7 +58,7 @@ function expected() {
       rows.push({t, entries});
     }
   }
-  assert.deepEqual([rows.length, books.size], [9, 12]);
+  assert.deepEqual([rows.length, books.size], [14, 15]);
   return {rows, bank};
 }
 
@@ -65,7 +76,8 @@ function links(parent, e, span, picker = false) {
   span.pages.forEach(([printed, pdf], j) => {
     const label = labels[j], url = span.base + '#page=' + pdf;
     const text = printed == null ? '未印页码' : '书中第 ' + printed + ' 页';
-    assert.equal(label.textContent, text + '（PDF ' + pdf + '）');
+    const prefix = span.labels?.[j] ? span.labels[j] + ' · ' : '';
+    assert.equal(label.textContent, prefix + text + '（PDF ' + pdf + '）');
     if (url === e.reference || (!picker && url === e.reader)) {
       assert.equal(label.tagName, 'STRONG');
     } else {
@@ -149,13 +161,13 @@ async function check(base, data) {
           if (other) invalid.push({...choice, reference:other});
           if (span.book_grade) invalid.push({...choice, grade:span.book_grade});
           if (e.grade_range) invalid.push({...choice, grade:e.grade_range[1] + 1});
-          trials.set(span.base + ':' + g, choice);
+          trials.set(t.id + ':' + i + ':' + g, choice);
         }
       }
     }
     assert.ok(invalid.length);
     const count = await submit(base, data.bank, trials, invalid);
-    console.log('R808 OK:', data.rows.length, 'topics,', trials.size, 'book/grade selections,', count, 'answers');
+    console.log('R808 OK:', data.rows.length, 'topics,', trials.size, 'page/grade selections,', count, 'answers');
   } finally { w.close(); }
 }
 

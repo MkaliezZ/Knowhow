@@ -131,7 +131,7 @@ science.control-variables,chemistry.infer-a-burning-condition-from-paired-classr
 science.control-variables,chemistry.isolate-water-and-oxygen-effects-in-matched-iron-corrosion-records,required,required,选出检验水作用的两份记录，要排除氧条件或铁片尺寸也改变的组合。
 science.control-variables,chemistry.separate-concentration-temperature-and-surface-area-effects-in-rate-data,required,required,检验浓度效应要配对相同温度和检测终点的记录，否则达到某一进度所需时间不可直接比较。
 science.control-variables,chemistry.use-paired-diffusion-observations-to-infer-motion-without-confounding-flow,required,required,比较不同温度的扩散记录，须辨别搅动等其他条件是否也造成传播差异。
-science.control-variables,chemistry.verify-an-observed-sulfur-state-change-by-comparing-product-identity-and-controls,required,required,不含氯的同组成参比也出现沉淀，须借助这组单因素对照才能发现仅凭沉淀认定含氯的漏洞。
+science.control-variables,chemistry.verify-an-observed-sulfur-state-change-by-comparing-product-identity-and-controls,required,helpful,不含氯的参比也出现沉淀，足以否定沉淀能唯一指认氯。判断硫的价态仍需前后物种证据。单因素对照可用于后续排查干扰。
 science.control-variables,chemistry.verify-periodic-trends-with-matched-series-and-multiple-independent-observations,required,required,判断趋势沿周期还是沿族变化，配对时先要固定另一个方向并排除测量条件变化。
 science.control-variables,physics.build-two-fair-experiments-to-separate-voltage-and-resistance-from-current,required,required,研究电流与电阻的关系须保持待测电阻端电压相同，仅让全电路电压相同未必满足条件。
 science.control-variables,physics.compare-conductor-resistance-by-isolating-length-area-and-material,required,required,要把电阻差归给长度，选线时就得排除材料、粗细等因素同时改变。
@@ -153,7 +153,7 @@ science.control-variables,physics.reconstruct-galileos-idealization-using-reduce
 science.control-variables,physics.select-material-tests-by-intended-function-and-identify-tradeoffs,required,required,样品厚度与材料同时变化会混淆隔热效果，题目要求先识别并排除几何差异。
 science.control-variables,physics.test-ampere-force-using-baseline-subtracted-balance-deflections,required,required,用反向读数差分离磁力，须保证除了电流方向以外，电流大小、磁场和天平背景都相同。
 science.control-variables,physics.test-centripetal-force-dependence-with-independent-radius-rate-and-mass-controls,required,required,换砝码后转速也变了，要判断质量影响就需先找出角速度可比的条件。
-science.control-variables,physics.use-two-polarizers-and-rotation-controls-to-evidence-a-transverse-light-property,required,required,将透光强度变化归于两片透振轴的相对转角，须能排除光源、位置和曝光变化。
+science.control-variables,physics.use-two-polarizers-and-rotation-controls-to-evidence-a-transverse-light-property,required,helpful,透射强弱取决于两透振轴的相对角度。两片同时同向转过相同角度，夹角不变。排查漏光时再逐项控制光源和曝光条件。
 science.control-variables,physics.verify-horizontal-and-vertical-components-with-a-synchronized-drop-control,required,required,两球相差两帧释放时，同帧不再代表下落时间相同，直接影响竖直运动比较。
 science.control-variables,physics.verify-transformer-turn-ratio-by-pairing-measured-ac-terminal-voltages,required,required,副线圈匝数和原电压同时变化时，只比副电压不能看出匝数作用，须先核对原侧激励。
 science.data-zero-missing-record-meaning,biology.microbes-distribution-detection-limits,required,required,题表同时出现未检出和未采样，必须先区分已有观察与缺失记录。
