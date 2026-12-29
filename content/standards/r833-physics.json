@@ -1,0 +1,1867 @@
+[
+  {
+    "title": "水循环中的物态变化",
+    "tasks": [
+      "physics.jiaoke8-upper-source-table",
+      "physics.jiaoke8-upper-cloud",
+      "physics.separate-a-moving-water-arrow-from-a-changing-state-in-a-water-cycle-diagram"
+    ]
+  },
+  {
+    "title": "读数与刻度",
+    "tasks": [
+      "physics.sk8u-fridge-map",
+      "physics.keep-temperature-estimates-and-sensor-results-in-distinct-table-cells",
+      "physics.resolve-a-mechanical-stopwatch-reading-from-both-dials",
+      "physics.compare-duration-scales-before-choosing-a-timing-resolution",
+      "physics.suke8-lower-scale",
+      "physics.jiaoke8-upper-kit",
+      "physics.select-a-labelled-reading-range-without-extending-the-calibration",
+      "physics.screw-halfmark",
+      "physics.select-a-length-tool-and-correct-a-signed-zero-offset-before-using-dimensions",
+      "physics.derive-the-vernier-reading-step-from-two-scale-spacings",
+      "physics.identify-which-reporting-convention-matches-the-last-place-and-recorded-grid",
+      "physics.match-one-archived-pointer-position-to-a-labelled-linear-range-before-conversion",
+      "physics.separate-an-ordinal-meter-comparison-from-a-calibrated-potential-difference",
+      "physics.sk8u-cooling-table",
+      "physics.suke9-upper-index-meter"
+    ]
+  },
+  {
+    "title": "液体温度计测温",
+    "tasks": [
+      "physics.sk8u-instrument-choice",
+      "physics.jiaoke8-upper-thermometer",
+      "physics.thermometer-response-scale",
+      "physics.sk8u-line-of-sight",
+      "physics.jiaoke8-upper-eye-level"
+    ]
+  },
+  {
+    "title": "公平比较",
+    "tasks": [
+      "physics.suke8-lower-spoon",
+      "physics.sk8u-ruler-contrast",
+      "physics.compare-apparent-length",
+      "physics.suke8-lower-streamline",
+      "physics.eight-upper-sound-pick-a-ruler-test-to-isolate-the-vibrating-length",
+      "physics.check-the-validity-of-a-friction-area-comparison",
+      "physics.normalize-writing-material-mass-by-equal-information-capacity",
+      "physics.jiaoke8-upper-trial",
+      "physics.suke8-lower-insulate",
+      "physics.interpret-the-distance-at-which-a-model-sound-is-no-longer-detected",
+      "physics.jiaoke8-upper-iterate",
+      "physics.telescope-retest-evidence",
+      "physics.control-a-hand-crank-speed-and-lamp-comparison",
+      "physics.suke9-upper-kinetic-control",
+      "physics.design-an-energy-saving-trial-against-an-equivalent-service-baseline",
+      "physics.suke9-upper-battery-evaluation",
+      "physics.suke9-lower-house",
+      "physics.compare-motor-model-performance-by-repeatable-motion",
+      "physics.yue-required-one-gravity-table",
+      "physics.yue-required-one-falling-controls",
+      "physics.group-cart-data-by-which-variable-is-fixed",
+      "physics.sh2-vary",
+      "physics.yue-required-one-model-boundary",
+      "physics.battery-state-question",
+      "physics.light-resistance-controls",
+      "physics.evaluate-material-claims-by-controlling-length-scale-and-distinguishing-structure-from-cleanliness",
+      "physics.compare-ai-hardware-for-a-fixed-task-using-latency-energy-and-memory-traffic",
+      "physics.application-performance-claim",
+      "physics.eight-upper-sound-check-source-and-listener-positions-in-an-acoustic-reflection-diagram",
+      "physics.suke9-upper-machine-history",
+      "physics.suke9-upper-machine-purpose",
+      "physics.compare-average-cooling-rates-across-unequal-observation-intervals",
+      "physics.jiaoke8-upper-discussion",
+      "physics.jiaoke8-upper-exchange"
+    ]
+  },
+  {
+    "title": "物理观察与模型检验",
+    "rule": "观察记录直接给出现象和读数，模型给出解释和预测。用独立测量检验预测，结论只适用于证据支持的条件。",
+    "primary": "physics.distinguish-building-and-testing-a-physical-law",
+    "related": [
+      "测量误差与重复记录",
+      "比较预测与测量值时，要考虑读数的不确定性和重复测量的波动。"
+    ],
+    "tasks": [
+      "physics.sk8u-frost-evidence",
+      "physics.separate-a-historical-frost-description-from-its-physical-explanation",
+      "physics.suke8-lower-evidence",
+      "physics.separate-a-predicted-position-from-a-telescope-observation",
+      "physics.jiaoke8-upper-world",
+      "physics.suke8-lower-analogy",
+      "physics.sk8u-hypothesis-talk",
+      "physics.observation-inference-pair",
+      "physics.model-flash-limit",
+      "physics.jiaoke8-upper-balloon",
+      "physics.suke9-lower-warning",
+      "physics.report-a-saving-estimate-separately-from-follow-up-measurement",
+      "physics.separate-physics-support-and-tool-feedback",
+      "physics.distinguish-building-and-testing-a-physical-law",
+      "physics.link-observation-and-mechanical-prediction",
+      "physics.instruments-and-theory",
+      "physics.yue-required-two-model-proof",
+      "physics.separate-computer-simulation-and-measurements",
+      "physics.test-rival-motion-claims-with-timed-comparisons",
+      "physics.bound-a-drag-speed-fit-by-the-object-and-observed-speed-range",
+      "physics.biomimetic-evidence",
+      "physics.separate-galileo-historical-context-and-evidence",
+      "physics.compare-controls-and-idealization-in-evidence-about-falling-bodies",
+      "physics.test-a-gravitational-perturbation-explanation-with-new-orbit-observations",
+      "physics.comet-check",
+      "physics.sky-evidence",
+      "physics.test-a-planetary-model-with-residuals-relative-to-observational-precision",
+      "physics.set-the-purpose-specific-eccentricity-threshold-for-a-circular-orbit-summary",
+      "physics.sh2-comet",
+      "physics.tell-a-recorded-forecast-apart-from-a-match-made-after-the-observation",
+      "physics.record-a-moon-ground-model-comparison-within-an-explicit-agreement-band",
+      "physics.sh2-orbit-fit",
+      "physics.orbital-fit",
+      "physics.choose-an-observation-where-two-historical-sky-models-disagree",
+      "physics.starlight-observation-baseline",
+      "physics.compare-a-directional-prediction-with-the-resolution-of-an-archived-null-result",
+      "physics.yue-required-two-wave-evidence",
+      "physics.sh2-stars",
+      "physics.sh2-indirect",
+      "physics.sh2-card",
+      "physics.compare-same-target-band-masks-without-treating-missing-cells-as-zero",
+      "physics.sh2-map",
+      "physics.separate-used-to-fit-cosmology-evidence-from-an-independently-timed-prediction-check",
+      "physics.write-a-bounded-comparison-of-a-spacetime-model-and-its-evidence",
+      "physics.sh-lamp-evidence",
+      "physics.use-timed-pairs-to-check-whether-a-display-change-and-an-event-coincided",
+      "physics.quantum-evidence-scope",
+      "physics.combine-failed-perpetual-motion-trials-with-measured-energy-transfers",
+      "physics.distinguish-a-recorded-natural-radiation-effect-from-its-inferred-origin",
+      "physics.discovery-date-versus-cause",
+      "physics.read-cathode-ray-evidence-by-separating-glow-and-path",
+      "physics.compare-historical-sky-models-by-predictions-of-phases-and-retrograde-motion",
+      "physics.reconstruct-galileos-idealization-using-reduced-resistance-and-conditional-extrapolation",
+      "physics.distinguish-revisions-to-atomic-structure-and-energy-exchange-from-different-early-evidence",
+      "physics.evaluate-cosmology-parameter-disagreements-by-matching-probes-calibrations-and-uncertainties",
+      "physics.distinguish-tested-unification-from-an-open-unified-theory-by-new-predictions",
+      "physics.conservation-independent-evidence",
+      "physics.label-a-between-hour-air-temperature-from-a-line-segment-as-an-estimate",
+      "physics.sh2-history"
+    ]
+  },
+  {
+    "title": "物态变化与吸放热",
+    "rule": "熔化、汽化、升华需要吸热，凝固、液化、凝华放热。判断时先找初态和终态，再看变化方向。",
+    "primary": "physics.jiaoke8-upper-arrows",
+    "related": [
+      "熔化与凝固",
+      "同是固体受热，熔化经过液态，升华直接成为气态。"
+    ],
+    "tasks": [
+      "physics.locate-heat-intake-and-release-on-separate-arrows-of-a-phase-change-diagram",
+      "physics.jiaoke8-upper-arrows",
+      "physics.audit-a-phase-change-review-map-by-checking-paired-arrows-and-their-heat-labels",
+      "physics.sk8u-reverse-thermal"
+    ]
+  },
+  {
+    "title": "熔化与凝固",
+    "tasks": [
+      "physics.align-observation-and-temperature-entries-by-time-before-transcribing-a-phase-change-curve"
+    ]
+  },
+  {
+    "title": "弹性形变与弹力",
+    "tasks": [
+      "physics.distinguish-material-recovery-permanent-change-and-brittle-failure-in-matched-records",
+      "physics.distinguish-force-indication-from-elastic-return-in-spring-devices",
+      "physics.match-the-endpoint-and-direction-in-a-force-equivalence-trial",
+      "physics.read-a-small-container-deformation-through-a-narrow-liquid-column-and-a-matched-control",
+      "physics.compare-loading-and-unloading-at-matched-rubber-band-extensions"
+    ]
+  },
+  {
+    "title": "材料的物理性质与用途",
+    "rule": "选材要把使用条件变成能检验的指标。密度、硬度、导热性和耐高温能力描述不同性质，不能相互替代。",
+    "primary": "physics.match-material-performance-with-a-product-test",
+    "related": [
+      "质量与密度",
+      "要求同体积下减轻质量时，比较候选材料的密度。"
+    ],
+    "tasks": [
+      "physics.choose-a-light-insulating-material-using-two-independent-tests",
+      "physics.match-material-performance-with-a-product-test",
+      "physics.suke8-lower-object",
+      "physics.suke8-lower-thermal",
+      "physics.sort-material-examples-by-composition-and-use",
+      "physics.suke8-lower-bike",
+      "physics.suke8-lower-property",
+      "physics.choose-low-density-material-under-a-second-performance-limit",
+      "physics.suke8-lower-select",
+      "physics.select-material-tests-by-intended-function-and-identify-tradeoffs",
+      "physics.choose-a-functional-material-by-identifying-the-stimulus-and-response-pair",
+      "physics.suke8-lower-box"
+    ]
+  },
+  {
+    "title": "单位与数量级",
+    "rule": "同一物理量换单位时，数值与单位大小成反比。面积、体积的换算因子分别是长度换算因子的平方、立方。",
+    "primary": "physics.jiaoke8-upper-kg",
+    "related": [
+      "尺度比较与比例模型",
+      "比较不同尺度的量之前，要把长度换成相同单位。"
+    ],
+    "tasks": [
+      "physics.normalize-mixed-mass-units-before-checking-an-estimate",
+      "physics.jiaoke8-upper-kg",
+      "physics.mass-unit-plausibility",
+      "physics.jiaoke8-upper-unit-table",
+      "physics.sk8u-desk-standard",
+      "physics.jiaoke8-upper-standard",
+      "physics.jiaoke8-upper-metre",
+      "physics.choose-a-length-unit-for-the-scale-and-convert-before-comparing",
+      "physics.use-table-headings-to-separate-a-physics-quantity-symbol-from-its-unit",
+      "physics.compare-reported-rates-only-after-matching-the-counting-unit-and-time-unit",
+      "physics.sk8u-unit-columns",
+      "physics.suke8-lower-metric",
+      "physics.suke9-upper-symbol-index",
+      "physics.compare-current-magnitude-ranges-after-aligning-unit-prefixes",
+      "physics.suke9-upper-current-range",
+      "physics.read-mass-standard-with-historical-date",
+      "physics.convert-mixed-units-to-a-consistent-mechanical-system-before-calculation",
+      "physics.yue-it-systems-input-units",
+      "physics.normalize-a-center-distance-label-before-comparing-orbit-figures",
+      "physics.capacitance-scale-prefix",
+      "physics.field-scale-table",
+      "physics.diameter-unit-scale",
+      "physics.convert-resistance-prefixes-before-comparing-samples",
+      "physics.decode-a-resistance-label-and-preserve-the-unit-before-comparing-values"
+    ]
+  },
+  {
+    "title": "质量与密度",
+    "tasks": [
+      "physics.suke8-lower-portion",
+      "physics.select-indirect-mass-evidence-for-objects-outside-a-balance-range",
+      "physics.suke8-lower-wire",
+      "physics.choose-the-binding-mass-or-volume-limit-before-rounding-load-count-up",
+      "physics.jiaoke8-upper-iron",
+      "physics.jiaoke8-upper-refill",
+      "physics.suke8-lower-rise"
+    ]
+  },
+  {
+    "title": "微粒模型与物态",
+    "rule": "物质由大量微粒构成，微粒间有间隙。气体的微粒间距通常远大于液体和固体的，所以更易压缩。",
+    "primary": "physics.suke8-lower-states",
+    "related": [
+      "扩散与分子热运动",
+      "微粒模型既能解释可压缩性，也能解释不同物质的微粒如何相互扩散。"
+    ],
+    "tasks": [
+      "physics.suke8-lower-grain",
+      "physics.suke8-lower-spaces",
+      "physics.suke8-lower-states",
+      "physics.object-particle-scale"
+    ]
+  },
+  {
+    "title": "晶体与非晶体",
+    "tasks": [
+      "physics.jiaoke8-upper-crystal"
+    ]
+  },
+  {
+    "title": "天体位置与观测时序",
+    "rule": "比较天体的视位置，要标明观测地点、时间和参照方向。相对于地平线的运动与相对于背景恒星的运动需要分别判断。",
+    "primary": "physics.yue-required-two-chart-time",
+    "related": [
+      "参照物与相对运动",
+      "相同天体在不同参照系中可以呈现不同轨迹。"
+    ],
+    "tasks": [
+      "physics.sk8u-telescope-comparison",
+      "physics.sk8u-astronomy-dates",
+      "physics.keep-a-lunar-phase-record-separate-from-instrument-revealed-surface-detail",
+      "physics.suke8-lower-starchart",
+      "physics.retain-date-direction-and-description-when-comparing-two-old-sky-records",
+      "physics.yue-required-two-chart-time",
+      "physics.distinguish-a-common-astronomy-event-from-chance-coincidence-with-given-time-and-id-fields",
+      "physics.compare-observation-site-records-by-air-disturbance-and-length-of-darkness"
+    ]
+  },
+  {
+    "title": "参照物与相对运动",
+    "tasks": [
+      "physics.suke8-lower-sun",
+      "physics.choose-which-part-of-an-everyday-device-a-physics-observation-needs-to-follow",
+      "physics.platform-camera-frame",
+      "physics.arm-model",
+      "physics.sh2-sky",
+      "physics.yue-required-two-sky-view",
+      "physics.apparent-motion",
+      "physics.label-the-reference-frame-before-using-classical-velocity-addition",
+      "physics.sh2-cabin",
+      "physics.sk8u-snapshot-gap"
+    ]
+  },
+  {
+    "title": "热宇宙模型的观测证据",
+    "rule": "星系红移、宇宙微波背景和轻元素丰度从不同方面支持早期宇宙高温高密、后来膨胀冷却的模型。",
+    "primary": "physics.compare-expansion-microwave-background-and-light-element-evidence-for-a-hot-early-universe",
+    "related": [
+      "哈勃定律",
+      "近邻星系退行速度与距离的关系，是研究宇宙膨胀的一项观测证据。"
+    ],
+    "tasks": [
+      "physics.suke8-lower-evolution",
+      "physics.yue-required-two-cosmic-model-evidence",
+      "physics.sh2-afterglow",
+      "physics.compare-expansion-microwave-background-and-light-element-evidence-for-a-hot-early-universe",
+      "physics.distinguish-gravitating-mass-evidence-from-accelerated-expansion-evidence"
+    ]
+  },
+  {
+    "title": "显微镜与望远镜",
+    "tasks": [
+      "physics.separate-lens-colour-fringing-and-atmospheric-blur-in-telescope-comparisons",
+      "physics.jiaoke8-upper-distant",
+      "physics.sk8u-optics-overview",
+      "physics.optics-task-class"
+    ]
+  },
+  {
+    "title": "太阳系与天体层次",
+    "rule": "地球是绕太阳公转的行星，月球是地球的天然卫星。太阳系属于银河系，太阳是银河系中的一颗恒星。",
+    "primary": "physics.cosmic-scale-order",
+    "related": [
+      "引力与轨道",
+      "判断天体绕谁运行，才能选择相应的中心天体分析引力。"
+    ],
+    "tasks": [
+      "physics.suke8-lower-orbit",
+      "physics.cosmic-scale-order",
+      "physics.suke8-lower-probe",
+      "physics.suke8-lower-hierarchy"
+    ]
+  },
+  {
+    "title": "尺度比较与比例模型",
+    "tasks": [
+      "physics.suke8-lower-axes",
+      "physics.suke8-lower-levels",
+      "physics.suke8-lower-jumps",
+      "physics.suke8-lower-cube",
+      "physics.suke8-lower-model",
+      "physics.estimate-spatial-scale-from-powers-of-ten",
+      "physics.calibrate-a-photo-distance-with-a-coplanar-length-reference",
+      "physics.energy-orders-of-magnitude",
+      "physics.surface-atom-scale"
+    ]
+  },
+  {
+    "title": "运动图像",
+    "tasks": [
+      "physics.read-vertical-energy-cycle-at-turning-point",
+      "physics.sk8u-apple-trace",
+      "physics.yue-required-one-diagram-span",
+      "physics.bound-displacement-with-endpoint-rectangles",
+      "physics.yue-it-systems-route-plot",
+      "physics.yue-required-one-trapezoid-list",
+      "physics.check-terminal-motion-from-video-frame-spacing"
+    ]
+  },
+  {
+    "title": "分子间的作用力",
+    "tasks": [
+      "physics.suke8-lower-cohesion",
+      "physics.use-intermolecular-potential-curves-to-read-equilibrium-and-energy-change-during-separation"
+    ]
+  },
+  {
+    "title": "探究问题与可测量的变量",
+    "rule": "把猜想写成能检验的问题，说明改变什么、记录什么、其他哪些条件保持相同。选取的测量结果应能区分不同预测。",
+    "primary": "physics.jiaoke8-upper-inquiry",
+    "related": [
+      "公平比较",
+      "确定自变量和观察量后，才知道比较时要保持哪些条件相同。"
+    ],
+    "tasks": [
+      "physics.sk8u-machine-observation",
+      "physics.sk8u-colour-record",
+      "physics.sk8u-sunlight",
+      "physics.sk8u-sky-question",
+      "physics.jiaoke8-upper-parachute",
+      "physics.turn-a-natural-phenomenon-caption-into-one-answerable-observation-question",
+      "physics.telescope-evaluation-target",
+      "physics.jiaoke8-upper-criteria",
+      "physics.jiaoke8-upper-wonder",
+      "physics.jiaoke8-upper-inquiry",
+      "physics.observable-variable",
+      "physics.jiaoke8-upper-motion",
+      "physics.jiaoke8-upper-lab",
+      "physics.suke9-upper-chapter-electricity",
+      "physics.suke9-upper-model-evaluation",
+      "physics.define-an-observable-performance-test-for-a-heat-engine-model",
+      "physics.lk54-9a-water-evidence",
+      "physics.turn-mechanics-project-into-a-checkable-prediction",
+      "physics.test-claims-about-technology-using-indicators",
+      "physics.turn-regular-sky-observations-into-a-question"
+    ]
+  },
+  {
+    "title": "路程与位移",
+    "tasks": [
+      "physics.classify-a-motion-route-from-intermediate-points-instead-of-just-its-endpoints",
+      "physics.jiaoke8-upper-mechanical",
+      "physics.suke8-lower-distance",
+      "physics.distinguish-sensor-range-change-from-path-length-after-a-turn",
+      "physics.yue-it-systems-round-trip",
+      "physics.yue-required-one-origin-distance",
+      "physics.sh2-trace",
+      "physics.locate-a-point-with-a-declared-axis-origin-direction-and-unit"
+    ]
+  },
+  {
+    "title": "时刻与时间间隔",
+    "rule": "时刻标记事件发生的时间点，时间间隔等于终止时刻减起始时刻。比较先后要用同一个计时基准。",
+    "primary": "physics.select-a-clock-or-video-timebase-and-compute-the-interval-between-the-same-events",
+    "related": [
+      "平均速度",
+      "计算一个过程的平均速度，需要使用该过程经历的时间间隔。"
+    ],
+    "tasks": [
+      "physics.sk8u-same-clock",
+      "physics.select-a-clock-or-video-timebase-and-compute-the-interval-between-the-same-events",
+      "physics.yue-required-one-length-bias",
+      "physics.yue-it-systems-timetable-delay",
+      "physics.sh2-sequence",
+      "physics.yue-required-one-timeline-window",
+      "physics.yue-it-systems-parcel-update",
+      "physics.yue-required-one-timetable-span",
+      "physics.yue-it-systems-video-clock",
+      "physics.yue-required-two-cosmic-time-origin",
+      "physics.sh2-timeline",
+      "physics.align-time-origin-and-reference-events-before-comparing-two-motion-records",
+      "physics.jiaoke8-upper-stopwatch",
+      "physics.sk8u-watch-display"
+    ]
+  },
+  {
+    "title": "测量误差与重复记录",
+    "tasks": [
+      "physics.sk8u-tunnel-offset",
+      "physics.repeat-check-claim",
+      "physics.preserve-original-observations-when-recomputing-derived-results",
+      "physics.compare-independent-observations-of-a-weak-signal",
+      "physics.state-the-reference-denominator-when-reporting-relative-measurement-error",
+      "physics.sh2-lantern",
+      "physics.audit-an-energy-row-by-aligning-the-observation-id-before-checking-tolerance",
+      "physics.yue-it-systems-weak-signal",
+      "physics.yue-it-systems-rounded-output",
+      "physics.separate-a-rounded-gravitational-constant-from-a-full-uncertainty-record",
+      "physics.yue-required-one-clock-drift",
+      "physics.decide-whether-effective-surface-gravity-is-a-fair-proxy-in-a-stated-comparison",
+      "physics.yue-it-systems-poster-evidence",
+      "physics.yue-it-systems-sensor-location",
+      "physics.report-anomalies-without-erasing-original-data",
+      "physics.test-an-ignored-line-resistance-against-a-declared-paper-error-budget",
+      "physics.separate-high-and-low-ratio-bias-by-the-field-that-was-counted-extra",
+      "physics.separate-digital-display-resolution-from-an-independently-reported-uncertainty",
+      "physics.resistance-deviation-limit",
+      "physics.compare-stated-relative-permittivity-ranges-without-forcing-an-order-in-overlap",
+      "physics.compare-two-given-force-magnitudes-against-the-stated-modeling-threshold",
+      "physics.compare-resistor-reading-errors-only-after-matching-the-stated-reference-and-unit",
+      "physics.align-the-spring-axis-with-the-force-being-measured",
+      "physics.bracket-a-reverberation-threshold-crossing-with-sparse-time-samples"
+    ]
+  },
+  {
+    "title": "累积测量",
+    "tasks": [
+      "physics.estimate-unmeasured-lengths-and-times-with-a-calibrated-everyday-reference",
+      "physics.measure-coin-diameter-and-circumference-with-contact-or-rolling",
+      "physics.jiaoke8-upper-stride",
+      "physics.infer-an-individual-width-from-a-counted-total-and-check-which-span-was-recorded"
+    ]
+  },
+  {
+    "title": "回声测距",
+    "tasks": [
+      "physics.take-half-the-total-propagation-length-when-a-return-time-covers-two-legs",
+      "physics.jiaoke8-upper-return",
+      "physics.distinguish-echo-frequency-change-from-two-way-sound-travel-times",
+      "physics.test-echo-separation-using-round-trip-travel-time",
+      "physics.distinguish-the-presence-of-a-reflection-from-a-separately-heard-echo",
+      "physics.interpret-b-mode-ultrasound-by-round-trip-echo-time-and-interface-response"
+    ]
+  },
+  {
+    "title": "平均速度",
+    "tasks": [
+      "physics.compare-shutter-durations-with-aperture-fixed-to-interpret-motion-blur",
+      "physics.jiaoke8-upper-race",
+      "physics.sk8u-railway",
+      "physics.compare-runners-speeds-when-their-starting-positions-differ",
+      "physics.compare-light-travel-times-across-equal-paths-with-different-media",
+      "physics.infer-what-a-two-station-travel-time-can-and-cannot-measure",
+      "physics.normalize-unequal-circular-arc-sampling-intervals-before-testing-steady-speed",
+      "physics.sk8u-cone-race"
+    ]
+  },
+  {
+    "title": "加速度与速度变化",
+    "tasks": [
+      "physics.sk8u-straight-criteria",
+      "physics.suke8-lower-change",
+      "physics.suke8-lower-track",
+      "physics.check-concept-map-quantity-and-rate",
+      "physics.distinguish-rail-peak-speed-and-acceleration-data",
+      "physics.check-equal-increments-after-unit-conversion"
+    ]
+  },
+  {
+    "title": "力的作用与相互作用",
+    "tasks": [
+      "physics.suke8-lower-cars",
+      "physics.stationary-contact-effect",
+      "physics.trace-wall-contacts-in-pause",
+      "physics.suke8-lower-types",
+      "physics.match-paired-forces-without-touching",
+      "physics.suke8-lower-size"
+    ]
+  },
+  {
+    "title": "引力与轨道",
+    "tasks": [
+      "physics.distinguish-orbit-and-no-attraction",
+      "physics.interpret-a-geostationary-satellite-coverage-footprint",
+      "physics.yue-required-two-mission-stage",
+      "physics.earth-circle",
+      "physics.sh2-concept",
+      "physics.sh2-cube",
+      "physics.sh2-focus",
+      "physics.identify-which-mass-radius-combination-a-surface-reading-can-constrain",
+      "physics.sh2-surface",
+      "physics.solar-orbit-period-contrast",
+      "physics.mass-distance-offset",
+      "physics.orbital-mass-period-ratio",
+      "physics.justify-leaving-a-secondary-attraction-out-of-a-stated-error-budget",
+      "physics.sh2-unify",
+      "physics.reciprocal-radius",
+      "physics.infer-gravity-constant-from-a-torsion-balance-deflection-with-controls",
+      "physics.tiny-attraction",
+      "physics.sh2-tiny",
+      "physics.moon-again",
+      "physics.orbit-body-reference",
+      "physics.complete-a-gravity-evidence-map-by-labeling-relationships-and-model-conditions",
+      "physics.yue-required-two-orbit-map",
+      "physics.sh2-orbit-radius",
+      "physics.orbital-altitude-conversion",
+      "physics.sh2-height",
+      "physics.read-closest-and-farthest-orbital-points-from-the-focus-not-the-ellipse-center",
+      "physics.link-an-observed-motion-pattern-to-a-conditional-force-explanation"
+    ]
+  },
+  {
+    "title": "质量与重力",
+    "tasks": [
+      "physics.separate-gravity-from-descent",
+      "physics.yue-it-systems-shelf-balance",
+      "physics.suke8-lower-limits",
+      "physics.suke8-lower-glossary"
+    ]
+  },
+  {
+    "title": "重心与悬挂法",
+    "tasks": [
+      "physics.locate-the-center-of-gravity-of-a-uniform-symmetric-body"
+    ]
+  },
+  {
+    "title": "合力与分力",
+    "tasks": [
+      "physics.suke8-lower-equivalent",
+      "physics.separate-combined-drive-from-net-horizontal-force",
+      "physics.suke8-lower-joint",
+      "physics.bound-resultants-two-collinear",
+      "physics.suke8-lower-shape",
+      "physics.eight-lower-intersect-two-counterweight-effort-limits-in-a-two-phase-model",
+      "physics.yue-required-one-brush-balance",
+      "physics.audit-separate-inward-contributors-against-a-given-cap-without-collecting-a-new-one",
+      "physics.yue-required-one-weight-components",
+      "physics.reject-a-negative-one-sided-contact-reading-in-an-inward-force-ledger"
+    ]
+  },
+  {
+    "title": "惯性与受力平衡",
+    "tasks": [
+      "physics.suke8-lower-descent",
+      "physics.yue-required-one-coasting-distance",
+      "physics.yue-required-one-air-track",
+      "physics.maglev-force-scale"
+    ]
+  },
+  {
+    "title": "圆周运动",
+    "tasks": [
+      "physics.eight-lower-track-equal-turns-but-different-rim-travel-with-a-wheel-and-axle",
+      "physics.sh2-wheel",
+      "physics.reconcile-opposite-inward-directions-before-comparing-two-contact-readings",
+      "physics.sh2-umbrella",
+      "physics.compare-the-inward-components-of-two-equal-oblique-resultants-in-a-drawn-cross-section",
+      "physics.wheel-cabin-reference",
+      "physics.yue-required-two-crest-hollow",
+      "physics.use-a-shared-linear-speed-and-an-independent-angular-comparison-to-fill-a-third-value",
+      "physics.audit-constant-speed-and-vector-direction-separately-on-two-circle-snapshots",
+      "physics.use-an-instantaneous-speed-at-the-matching-frame-to-check-radial-acceleration",
+      "physics.space-records",
+      "physics.radial-acceleration-sensor-position-and-axis",
+      "physics.unwrap-a-sequence-of-angles-with-a-fixed-positive-direction-and-a-turn-bound",
+      "physics.sh2-radius",
+      "physics.prevent-identical-markers-from-halving-the-recorded-period-of-one-object",
+      "physics.calculate-the-time-between-planetary-oppositions-from-relative-orbital-turns",
+      "physics.contrast-two-radius-changes-by-holding-speed-in-one-row-and-angular-speed-in-the-other",
+      "physics.eccentric-disk",
+      "physics.sh2-counter",
+      "physics.check-whether-a-star-trail-arc-needs-a-chosen-center-and-reference-frame",
+      "physics.friction-budget"
+    ]
+  },
+  {
+    "title": "滑轮与机械功",
+    "tasks": [
+      "physics.compare-pulley-force-direction-and-travel-with-a-direct-pull-baseline",
+      "physics.compare-how-simple-machines-change-a-repeated-work-process"
+    ]
+  },
+  {
+    "title": "杠杆平衡",
+    "tasks": [
+      "physics.calibrate-a-steelyard-with-zero-and-known-loads",
+      "physics.suke9-upper-balance-relic"
+    ]
+  },
+  {
+    "title": "液体压强",
+    "tasks": [
+      "physics.distinguish-fluid-bottom-pressure-from-the-container-load-on-its-support",
+      "physics.bound-a-hydrostatic-force-from-depth-and-panel-area-ranges",
+      "physics.compare-liquid-head-with-a-fixed-side-outlet-and-landing-height"
+    ]
+  },
+  {
+    "title": "压力与受力面积",
+    "tasks": [
+      "physics.suke8-lower-speed-ratio",
+      "physics.sum-signed-pressure-loads-on-different-horizontal-model-panels",
+      "physics.compute-an-air-pressure-separation-force-from-a-projected-opening"
+    ]
+  },
+  {
+    "title": "连通器与液面高度",
+    "tasks": [
+      "physics.find-and-chain-ground-elevation-differences-from-a-common-horizontal-sight-line"
+    ]
+  },
+  {
+    "title": "气压与液面",
+    "tasks": [
+      "physics.suke8-lower-altitude"
+    ]
+  },
+  {
+    "title": "声音的产生与传播",
+    "tasks": [
+      "physics.sk8u-sound-tree",
+      "physics.sk8u-listening",
+      "physics.jiaoke8-upper-relic",
+      "physics.eight-upper-sound-use-the-medium-and-temperature-columns-before-comparing-travel-time"
+    ]
+  },
+  {
+    "title": "噪声控制",
+    "tasks": [
+      "physics.distinguish-reduced-sound-transmission-from-reduced-reverberation",
+      "physics.sk8u-campus-noise-map"
+    ]
+  },
+  {
+    "title": "信号的编码与传输",
+    "rule": "发送端把信息转换成约定的信号，经信道传输，接收端再还原信息。载波和信息本身可以有不同的频率。",
+    "primary": "physics.trace-a-signal-from-encoding-through-a-carrier-to-a-receiver",
+    "related": [
+      "电磁波与信息传播",
+      "无线通信把信息加载到电磁波上，接收端还要从载波中取回信息。"
+    ],
+    "tasks": [
+      "physics.jiaoke8-upper-speech",
+      "physics.separate-magnetic-write-retention-and-inductive-readout",
+      "physics.suke9-lower-gesture",
+      "physics.suke9-lower-code",
+      "physics.trace-a-signal-from-encoding-through-a-carrier-to-a-receiver",
+      "physics.bound-a-binary-indicator-claim-by-the-information-it-shows",
+      "physics.suke9-lower-space-link",
+      "physics.separate-the-audio-frequency-from-the-radio-carrier-frequency",
+      "physics.suke9-lower-handset",
+      "physics.suke9-lower-sensor",
+      "physics.suke9-lower-remote",
+      "physics.suke9-lower-comm-map",
+      "physics.distinguish-receiving-astronomical-radio-waves-from-sending-a-message",
+      "physics.suke9-lower-convert",
+      "physics.suke9-lower-network",
+      "physics.suke9-lower-wired",
+      "physics.suke9-lower-barcode",
+      "physics.radio-frequency-evidence",
+      "physics.speaker-conversion-direction",
+      "physics.evaluate-an-information-network-claim-by-separating-throughput-latency-and-coverage",
+      "physics.compare-one-to-many-radio-broadcast-and-two-way-personal-communication-by-signal-paths",
+      "physics.trace-earth-observation-from-orbit-and-sensor-choice-to-ground-verified-products",
+      "physics.check-whether-a-fiber-bundle-preserves-the-order-of-image-points",
+      "physics.suke9-upper-numbered-display"
+    ]
+  },
+  {
+    "title": "音调、响度与音色",
+    "tasks": [
+      "physics.keep-the-bell-fixed-when-comparing-the-pitches-of-two-recorded-notes",
+      "physics.distinguish-a-transcript-from-a-claim-about-the-speaker",
+      "physics.recover-a-musical-frequency-ratio-from-equal-duration-cycle-counts",
+      "physics.jiaoke8-upper-index",
+      "physics.sk8u-index-sound"
+    ]
+  },
+  {
+    "title": "双耳听觉与声源定位",
+    "rule": "同一声音到达两耳的时间和强弱可能不同。比较这些差异可帮助判断声源方位，不能只凭一侧响度确定距离。",
+    "primary": "physics.compare-two-channel-records-before-inferring-a-perceived-sound-direction",
+    "related": [
+      "声音的产生与传播",
+      "两条传播路径长度不同，声音到达两耳的时间也可能不同。"
+    ],
+    "tasks": [
+      "physics.compare-two-channel-records-before-inferring-a-perceived-sound-direction"
+    ]
+  },
+  {
+    "title": "光的折射",
+    "tasks": [
+      "physics.trace-two-viewing-routes-for-one-point-on-a-submerged-object",
+      "physics.distinguish-surface-reflection-from-refraction-of-submerged-object-in-one-view",
+      "physics.separate-a-multiple-sunlight-path-explanation-from-counting-light-sources"
+    ]
+  },
+  {
+    "title": "光源与反射光",
+    "rule": "自身正在发光的物体才是光源。月亮或反光片看起来明亮，主要是因为它们反射了别处射来的光。",
+    "primary": "physics.self-light-test",
+    "related": [
+      "光的反射",
+      "找到入射光从哪里来，才能解释反光物体在哪些方向上可见。"
+    ],
+    "tasks": [
+      "physics.jiaoke8-upper-reflector",
+      "physics.trace-light-from-a-source-via-a-nonluminous-object-to-the-eye-and-locate-an-obstruction",
+      "physics.sk8u-bright-surfaces",
+      "physics.jiaoke8-upper-luminous",
+      "physics.self-light-test"
+    ]
+  },
+  {
+    "title": "曲面镜对光的作用",
+    "rule": "近轴平行光经凹面镜反射后会聚，经凸面镜反射后发散。凸面镜能扩大观察范围，凹面镜可集中光能。",
+    "primary": "physics.sk8u-curved-mirror",
+    "related": [
+      "光的反射",
+      "曲面各点的法线方向不同，每次反射仍满足反射定律。"
+    ],
+    "tasks": [
+      "physics.choose-convex-or-concave-mirror-by-viewing-field-or-outgoing-beam",
+      "physics.sk8u-curved-mirror"
+    ]
+  },
+  {
+    "title": "光的反射",
+    "tasks": [
+      "physics.sk8u-divider-path",
+      "physics.jiaoke8-upper-idiom",
+      "physics.jiaoke8-upper-ray-map"
+    ]
+  },
+  {
+    "title": "透镜成像",
+    "tasks": [
+      "physics.jiaoke8-upper-focus-change",
+      "physics.trace-a-camera-sensor-image-separately-from-the-screen-display-signal",
+      "physics.hold-the-screen-fixed-and-vary-lens-convergence-to-refocus-near-objects",
+      "physics.jiaoke8-upper-accommodation",
+      "physics.jiaoke8-upper-retina",
+      "physics.map-the-aperture-imaging-and-screen-roles-between-camera-and-eye-models",
+      "physics.sk8u-cup-comparison",
+      "physics.jiaoke8-upper-profile",
+      "physics.classify-lens-profiles-by-central-and-edge-thickness",
+      "physics.sk8u-fixed-retina",
+      "physics.compare-equal-object-steps-with-unequal-increments-in-real-image-distance",
+      "physics.trace-a-ray-through-the-optical-center-of-a-thin-lens",
+      "physics.sk8u-section-thickness",
+      "physics.technology-observation-cycle",
+      "physics.separate-optical-zoom-from-enlarging-a-digital-crop",
+      "physics.sk8u-index-focus"
+    ]
+  },
+  {
+    "title": "色光的混合",
+    "tasks": [
+      "physics.compare-the-same-coloured-spinning-top-when-still-and-when-rotating",
+      "physics.match-a-colour-perception-card-to-the-response-pattern-not-to-a-surface-label"
+    ]
+  },
+  {
+    "title": "电荷与静电",
+    "tasks": [
+      "physics.suke8-lower-amber",
+      "physics.decide-whether-to-retain-or-dissipate-static-charge-for-a-purpose",
+      "physics.induction-separate-order",
+      "physics.compare-paper-static-attraction-records-by-separating-contact-and-airflow",
+      "physics.particle-force-rank",
+      "physics.compare-two-inverse-square-force-laws-with-separate-source-and-sign-conditions"
+    ]
+  },
+  {
+    "title": "能量转化与守恒",
+    "tasks": [
+      "physics.jiaoke8-upper-technology",
+      "physics.sk8u-wind-energy",
+      "physics.jiaoke8-upper-chain",
+      "physics.infer-energy-by-ability-to-transfer-work",
+      "physics.suke9-lower-plants",
+      "physics.suke9-upper-toy-source",
+      "physics.suke9-lower-bridge",
+      "physics.suke9-lower-sunlight",
+      "physics.distinguish-generator-and-motor-records-by-causal-order",
+      "physics.separate-photosynthesis-energy-arrows-from-material-arrows",
+      "physics.suke9-lower-rays",
+      "physics.suke9-lower-scarcity",
+      "physics.suke9-lower-grid",
+      "physics.energy-balance-hypothesis",
+      "physics.relate-steam-driven-machinery-to-factory-organization-with-multiple-historical-factors",
+      "physics.suke9-lower-sun-index"
+    ]
+  },
+  {
+    "title": "动能与势能",
+    "tasks": [
+      "physics.eight-lower-use-a-motion-reversal-to-infer-a-hidden-elastic-store",
+      "physics.avoid-using-a-proxy-depth-as-a-calibrated-energy-scale-without-evidence",
+      "physics.keep-interaction-potential-energy-as-one-system-entry-in-a-pair-ledger",
+      "physics.sh2-sync",
+      "physics.test-whether-an-energy-derived-plot-offset-is-a-reference-choice-with-two-paired-points"
+    ]
+  },
+  {
+    "title": "机械效率",
+    "tasks": [
+      "physics.compare-effort-travel-and-efficiency-as-separate-design-outcomes",
+      "physics.separate-useful-output-power-from-conversion-fraction-in-a-fixed-model",
+      "physics.distinguish-a-stage-power-efficiency-from-whole-vehicle-fuel-to-wheel-efficiency",
+      "physics.heating-input-efficiency",
+      "physics.compare-water-heater-efficiency-using-useful-heat-per-fuel-volume",
+      "physics.suke9-upper-index-mechanical"
+    ]
+  },
+  {
+    "title": "光年与光的传播时间",
+    "tasks": [
+      "physics.jiaoke8-upper-travel-time",
+      "physics.compare-light-and-sound-transit-only-after-matching-emission-time-and-path",
+      "physics.yue-it-systems-cable-delay",
+      "physics.light-echo-time-scale"
+    ]
+  },
+  {
+    "title": "直线传播与影子",
+    "tasks": [
+      "physics.sk8u-light-branches",
+      "physics.sk8u-shadow-minimum",
+      "physics.pinhole-map-ray-endpoints-to-the-limited-receiving-screen",
+      "physics.sk8u-model-ray"
+    ]
+  },
+  {
+    "title": "匀速直线运动",
+    "tasks": [
+      "physics.label-an-unobserved-distance-on-a-motion-graph-as-a-model-estimate",
+      "physics.interpret-a-speed-unit-without-assuming-an-hour-of-travel",
+      "physics.yue-it-systems-stale-position"
+    ]
+  },
+  {
+    "title": "体积流量",
+    "rule": "一段时间内通过截面的净体积除以时间，得到平均体积流量。匀速且垂直流过截面时，流量等于截面积乘流速。",
+    "primary": "physics.compare-model-pump-output-per-complete-cycle-and-per-time",
+    "related": [
+      "平均速度",
+      "从累计量求平均速率时，统计区间和分母时间必须对应。"
+    ],
+    "tasks": [
+      "physics.judge-net-water-transfer-by-cycle",
+      "physics.compare-model-pump-output-per-complete-cycle-and-per-time"
+    ]
+  },
+  {
+    "title": "材料的减量与再利用",
+    "rule": "减量从源头减少材料用量，再利用延长物品的使用次数，回收把废弃材料重新用于生产。比较时按完成同一功能所需的总用量计算。",
+    "primary": "physics.bound-a-material-waste-claim-by-its-disposal-evidence",
+    "related": [
+      "能源利用与等效比较",
+      "把不同方案折算到同一服务量后，才能比较材料或能量的投入。"
+    ],
+    "tasks": [
+      "physics.bound-a-material-waste-claim-by-its-disposal-evidence",
+      "physics.reuse-material-path"
+    ]
+  },
+  {
+    "title": "红外线与热效应",
+    "tasks": [
+      "physics.sk8u-infrared-trend"
+    ]
+  },
+  {
+    "title": "温标与温差",
+    "rule": "温差等于末温减初温。温标零点相差一个常量时，这个常量在作差时抵消，温差的换算只看刻度间隔的比值。",
+    "primary": "physics.lk54-9a-scale-origin",
+    "related": [
+      "液体温度计测温",
+      "用已知温度确定液柱刻度，相当于建立温度与液柱高度的换算关系。"
+    ],
+    "tasks": [
+      "physics.lk54-9a-scale-origin",
+      "physics.celsius-zero-crossing",
+      "physics.suke9-upper-critical-temperature",
+      "physics.convert-between-celsius-and-kelvin-without-shifting-temperature-differences",
+      "physics.thermometer-axis-offset",
+      "physics.jiaoke8-upper-zones",
+      "physics.sk8u-fridge-layers",
+      "physics.sk8u-probe-slopes"
+    ]
+  },
+  {
+    "title": "导体、绝缘体与半导体",
+    "rule": "在一定条件下，导体中可自由移动的电荷较多，绝缘体中很少。半导体的导电能力可随温度、光照等条件显著变化。",
+    "primary": "physics.suke9-upper-conductivity-materials",
+    "related": [
+      "导体的电阻",
+      "材料导电能力不同，即使尺寸相同，电阻也可能相差很大。"
+    ],
+    "tasks": [
+      "physics.suke9-upper-conductivity-materials",
+      "physics.select-a-temperature-sensitive-resistor-from-the-direction-of-a-fixed-voltage-current-reading"
+    ]
+  },
+  {
+    "title": "热传递与内能",
+    "tasks": [
+      "physics.separate-average-particle-motion-from-total-internal-energy"
+    ]
+  },
+  {
+    "title": "振动的周期与振幅",
+    "tasks": [
+      "physics.suke9-lower-reciprocate",
+      "physics.compare-complete-swing-times-before-extending-a-pendulum-observation"
+    ]
+  },
+  {
+    "title": "交变电流的有效值",
+    "tasks": [
+      "physics.suke9-lower-frequency",
+      "physics.count-current-direction-changes-from-complete-ac-cycles",
+      "physics.piecewise-alternating-current-effective-value-by-duration",
+      "physics.read-alternating-versus-unidirectional-current-from-the-sign-of-a-time-trace"
+    ]
+  },
+  {
+    "title": "电动机的转动原理",
+    "tasks": [
+      "physics.suke9-lower-mini-motor",
+      "physics.distinguish-a-rotating-component-from-a-fixed-frame-of-reference",
+      "physics.diagnose-coil-motor-starting-by-separating-contact-balance-and-field",
+      "physics.suke9-lower-speaker"
+    ]
+  },
+  {
+    "title": "电磁波与信息传播",
+    "tasks": [
+      "physics.suke9-lower-telescope",
+      "physics.yue-required-one-relay-or-location",
+      "physics.solar-band-comparison",
+      "physics.match-chinese-telescope-survey-records-to-optical-or-radio-signals"
+    ]
+  },
+  {
+    "title": "波速、波长与频率",
+    "tasks": [
+      "physics.suke9-lower-wavelength",
+      "physics.jk-wave-ribbon",
+      "physics.reduce-an-established-travel-delay-to-a-fractional-period-for-phase",
+      "physics.recover-a-common-event-origin-from-two-idealized-wave-arrival-times",
+      "physics.distinguish-a-reflected-water-wave-from-a-transmitted-refracted-wave-at-a-boundary",
+      "physics.physics-index-first-appearance"
+    ]
+  },
+  {
+    "title": "热力学第一定律",
+    "tasks": [
+      "physics.add-opposite-work-transfers-for-one-thermal-system",
+      "physics.cooling-balance-estimate"
+    ]
+  },
+  {
+    "title": "功与功率",
+    "tasks": [
+      "physics.suke9-lower-symbols",
+      "physics.sh2-shelf",
+      "physics.decide-which-time-window-an-instantaneous-or-average-power-label-supports",
+      "physics.sh2-still",
+      "physics.yue-required-two-signed-sum",
+      "physics.sh2-window",
+      "physics.sh2-pump",
+      "physics.sh2-sign",
+      "physics.sh2-bag",
+      "physics.yue-it-systems-irrigation-work",
+      "physics.sh2-instant",
+      "physics.yue-it-systems-time-average",
+      "physics.sh2-project",
+      "physics.slow-pull",
+      "physics.separate-the-signed-works-on-two-charges-before-adding-their-total",
+      "physics.sk8u-water-lift",
+      "physics.yue-it-systems-field-meter"
+    ]
+  },
+  {
+    "title": "简单电路",
+    "tasks": [
+      "physics.suke9-upper-supply-load",
+      "physics.trace-the-conducting-path-in-a-cutaway-diagram",
+      "physics.suke9-upper-torch-function",
+      "physics.check-that-both-mobile-carriers-and-persistent-driving-conditions-appear-in-a-current-record"
+    ]
+  },
+  {
+    "title": "电阻与欧姆定律",
+    "tasks": [
+      "physics.suke9-upper-controlled-variable",
+      "physics.suke9-upper-opposition",
+      "physics.suke9-upper-lamp-resistance"
+    ]
+  },
+  {
+    "title": "滑动变阻器",
+    "tasks": [
+      "physics.distinguish-an-adjustment-range-from-rated-current",
+      "physics.suke9-upper-nameplate-quantities",
+      "physics.design-and-evaluate-a-low-voltage-dimming-circuit-with-rated-limits"
+    ]
+  },
+  {
+    "title": "电流方向与电子移动",
+    "tasks": [
+      "physics.bound-current-direction-evidence-from-a-single-led-indicator",
+      "physics.distinguish-mobile-electrons-from-positive-ions-in-a-solid-metal",
+      "physics.distinguish-steady-charge-distribution-from-carrier-motion-in-a-dc-circuit"
+    ]
+  },
+  {
+    "title": "导体的电阻",
+    "tasks": [
+      "physics.infer-a-uniform-loop-length-from-a-given-round-trip-resistance"
+    ]
+  },
+  {
+    "title": "电流表与电压表",
+    "tasks": [
+      "physics.suke9-upper-voltage-analogy",
+      "physics.match-a-digital-meter-range-to-the-reported-quantity",
+      "physics.interpret-voltage-with-the-specified-terminal-pair"
+    ]
+  },
+  {
+    "title": "串联与并联",
+    "tasks": [
+      "physics.evaluate-an-electricity-plan-against-two-stated-needs",
+      "physics.test-dual-condition-control-with-a-complete-state-table",
+      "physics.suke9-upper-branch-test-cases",
+      "physics.update-the-voltage-share-after-a-change-in-the-paper-series-total",
+      "physics.corridor-light-conjunction"
+    ]
+  },
+  {
+    "title": "电池容量与储能",
+    "tasks": [
+      "physics.size-a-storage-energy-window-separately-from-output-power",
+      "physics.suke9-lower-battery",
+      "physics.distinguish-regulated-pack-output-from-cell-voltage-and-state-of-charge"
+    ]
+  },
+  {
+    "title": "电功与电功率",
+    "tasks": [
+      "physics.distinguish-voltage-labels-from-consumption-evidence",
+      "physics.budget-the-simultaneous-load-in-a-rated-low-voltage-supply-model",
+      "physics.audit-a-room-inventory-for-duplicate-appliance-counts",
+      "physics.distinguish-appliance-count-from-simultaneous-load",
+      "physics.suke9-lower-aggregate",
+      "physics.suke9-lower-bills",
+      "physics.suke9-lower-reduce",
+      "physics.yue-it-systems-standby-plan",
+      "physics.yue-it-systems-terminal-boundary",
+      "physics.separate-electrical-input-from-several-reported-output-energy-forms",
+      "physics.split-current-fixed",
+      "physics.hydro-capacity-window",
+      "physics.suke9-lower-electricity-index",
+      "physics.use-the-physics-index-to-locate-definitions-and-compare-units"
+    ]
+  },
+  {
+    "title": "能源利用与等效比较",
+    "rule": "比较能源方案要统一有用产出、统计时段和系统边界。单位产出消耗的能源越少，完成同一任务所需的能量越少。",
+    "primary": "physics.compare-energy-supply-options-for-the-same-service-and-boundary",
+    "related": [
+      "机械效率",
+      "把有用产出和总输入都换成能量后，两者的比值就是效率。"
+    ],
+    "tasks": [
+      "physics.compare-energy-supply-options-for-the-same-service-and-boundary",
+      "physics.suke9-lower-criteria",
+      "physics.normalize-energy-ledger-entries-by-conversion-coefficients",
+      "physics.suke9-lower-equivalent",
+      "physics.suke9-upper-fuel-comparison",
+      "physics.compare-emissions-after-normalizing-energy-service",
+      "physics.suke9-lower-curve",
+      "physics.separate-an-energy-project-timeline-from-performance-data",
+      "physics.suke9-lower-age",
+      "physics.suke9-lower-debate",
+      "physics.suke9-lower-interval",
+      "physics.separate-converter-history-from-efficiency-evidence",
+      "physics.sun-input-versus-output",
+      "physics.accumulate-solar-thermal-energy-from-irradiance-area-effective-hours-and-efficiency",
+      "physics.rebound-total-energy",
+      "physics.development-evidence-energy",
+      "physics.evaluate-emission-or-waste-claims-per-equal-delivered-energy-and-over-a-stated-boundary",
+      "physics.saving-factor-interpretation",
+      "physics.saving-audit-control",
+      "physics.energy-share-denominator",
+      "physics.grid-criteria-comparison",
+      "physics.compare-renewable-supply-by-delivered-service-and-timing",
+      "physics.evaluate-solar-production-over-time-with-shading-efficiency-and-demand-alignment"
+    ]
+  },
+  {
+    "title": "传感器与信号转换",
+    "tasks": [
+      "physics.suke9-lower-greenhouse",
+      "physics.suke9-lower-relay",
+      "physics.suke9-upper-sensor-input",
+      "physics.suke9-upper-float-indicator",
+      "physics.suke9-lower-control",
+      "physics.yue-it-systems-summary-chain",
+      "physics.yue-it-systems-calibration",
+      "physics.yue-it-systems-robot-lift",
+      "physics.interpolate-platinum-thermometer-calibration-with-lead-resistance-bias",
+      "physics.keep-each-mapping-and-tested-domain-visible-in-a-chained-sensor-record",
+      "physics.light-table-nonlinearity",
+      "physics.include-preload-and-compare-local-sensitivity-on-a-pressure-sensor-curve",
+      "physics.robot-feedback-test",
+      "physics.rover-perception-action",
+      "physics.distinguish-raw-accelerometer-readings-from-orientation-inferences-and-dynamic-motion",
+      "physics.isolate-a-sensor-control-fault-by-injecting-checked-inputs-and-observing-intermediate-states",
+      "physics.match-sensor-response-time-and-sampling-to-the-event-and-check-missed-peaks",
+      "physics.read-an-infrared-image-colour-as-a-code-for-a-reported-temperature",
+      "physics.match-a-thermometer-card-to-its-temperature-sensitive-quantity"
+    ]
+  },
+  {
+    "title": "安全用电与绝缘保护",
+    "tasks": [
+      "physics.suke9-lower-scope"
+    ]
+  },
+  {
+    "title": "托盘天平的调平与称量",
+    "tasks": [
+      "physics.check-a-balance-load-limit-including-the-container"
+    ]
+  },
+  {
+    "title": "半导体开关与集成电路",
+    "rule": "晶体管能用较小的输入信号控制导通状态。把大量器件和连线集成在同一芯片上，可以缩短互连距离、提高单位面积的功能密度。",
+    "primary": "physics.connect-transistor-switches-on-a-shared-chip-and-check-integration-tradeoffs",
+    "related": [
+      "导体、绝缘体与半导体",
+      "利用半导体导电状态可控的特性，可以实现开关功能。"
+    ],
+    "tasks": [
+      "physics.suke9-upper-integrated-circuit",
+      "physics.yue-it-systems-chip-density",
+      "physics.connect-transistor-switches-on-a-shared-chip-and-check-integration-tradeoffs",
+      "physics.compare-computer-and-phone-development-by-integration-mobility-and-service-tradeoffs"
+    ]
+  },
+  {
+    "title": "匀变速直线运动的速度与位移",
+    "tasks": [
+      "physics.select-a-physical-time-root-from-a-quadratic-position-equation",
+      "physics.end-a-uniform-deceleration-model-at-rest",
+      "physics.yue-required-one-stop-domain",
+      "physics.separate-response-distance-and-braking-distance-in-a-two-stage-safety-model",
+      "physics.yue-required-one-inverse-stop",
+      "physics.join-stone-motion-across-changing-ice-friction"
+    ]
+  },
+  {
+    "title": "矢量与标量",
+    "rule": "标量按代数规则相加。矢量同时有大小和方向，合成时可先按选定正方向求各轴分量的代数和，再求合矢量。",
+    "primary": "physics.choose-arithmetic-or-vector-addition-by-the-physical-quantity",
+    "related": [
+      "合力与分力",
+      "力是矢量，只有共线时才可以用带符号的一维加法合成。"
+    ],
+    "tasks": [
+      "physics.recover-signed-one-axis-velocity-from-speed-and-an-independent-direction",
+      "physics.choose-arithmetic-or-vector-addition-by-the-physical-quantity",
+      "physics.state-which-component-is-held-fixed-before-generalizing-a-resultant-change",
+      "physics.keep-the-angle-reference-axis-and-the-signs-when-reading-an-orthogonal-resultant",
+      "physics.check-which-force-components-cancel-when-mirror-charge-magnitudes-change"
+    ]
+  },
+  {
+    "title": "摩擦力",
+    "tasks": [
+      "physics.infer-drag-direction-in-moving-fluid",
+      "physics.infer-sliding-coefficient-from-stopping-distance"
+    ]
+  },
+  {
+    "title": "牛顿第二定律",
+    "tasks": [
+      "physics.distinguish-a-kinematic-description-from-a-dynamical-explanation",
+      "physics.yue-required-one-law-table"
+    ]
+  },
+  {
+    "title": "完全失重与视重",
+    "tasks": [
+      "physics.yue-required-one-suspended-load",
+      "physics.space-class-freefall"
+    ]
+  },
+  {
+    "title": "曲线运动的速度与合力",
+    "tasks": [
+      "physics.sh2-bend",
+      "physics.compare-successive-component-ratios-before-calling-a-sampled-track-straight",
+      "physics.bend-tangent-order",
+      "physics.read-a-first-tangent-segment-without-claiming-a-complete-post-release-path",
+      "physics.tie-a-local-straight-line-approximation-to-an-explicit-window-and-deviation-limit"
+    ]
+  },
+  {
+    "title": "运动合成与平抛",
+    "tasks": [
+      "physics.sh2-speed",
+      "physics.verify-the-middle-reference-label-before-adding-two-relative-velocity-vectors",
+      "physics.yue-required-two-moving-tube",
+      "physics.sh2-launch",
+      "physics.compose-a-joint-displacement-with-the-motion-of-its-pivot",
+      "physics.sports-motion-conditions",
+      "physics.yue-required-two-history-model"
+    ]
+  },
+  {
+    "title": "引力与时空弯曲",
+    "rule": "广义相对论用时空几何描述引力。大质量天体附近的光路偏折、钟速差和轨道偏差可以提供彼此独立的检验。",
+    "primary": "physics.match-curved-spacetime-predictions-to-clock-lensing-or-orbital-evidence",
+    "related": [
+      "牛顿力学的适用范围",
+      "当引力很强或精度很高时，牛顿模型的近似可能不够用。"
+    ],
+    "tasks": [
+      "physics.sh2-bend-light",
+      "physics.yue-required-two-lens-apparent-source",
+      "physics.sh2-residual",
+      "physics.distinguish-motion-induced-and-gravitational-clock-rate-effects-in-controlled-comparisons",
+      "physics.match-curved-spacetime-predictions-to-clock-lensing-or-orbital-evidence",
+      "physics.compare-black-hole-evidence-from-orbits-surrounding-light-and-merger-waves"
+    ]
+  },
+  {
+    "title": "结合能与质量亏损",
+    "tasks": [
+      "physics.mass-energy-change-scale",
+      "physics.read-binding-energy-from-reversed-endpoint-diagrams",
+      "physics.use-system-rest-energy-to-balance-retained-and-emitted-energy-with-a-defined-boundary"
+    ]
+  },
+  {
+    "title": "运动方向的长度收缩",
+    "rule": "固有长度是物体在自身静止系中的长度。其他惯性系须同时测两端的位置，沿相对运动方向的长度变短，垂直方向不变。",
+    "primary": "physics.yue-required-two-contraction-ratio",
+    "related": [
+      "固有时间与时间延缓",
+      "比较不同参考系的长度和时间，都要先确定测量所用的参考系和事件。"
+    ],
+    "tasks": [
+      "physics.sh2-bridge",
+      "physics.sh2-parallel",
+      "physics.apply-longitudinal-scale-to-both-ends-of-a-coordinate-rectangle-without-changing-the-transverse-axis",
+      "physics.yue-required-two-contraction-ratio",
+      "physics.sh2-ruler",
+      "physics.compare-length-contraction-using-fractions-with-the-correct-rest-lengths",
+      "physics.calculate-length-contraction-and-time-dilation-from-proper-quantities-and-gamma"
+    ]
+  },
+  {
+    "title": "同时性的相对性",
+    "rule": "在一个惯性系中同时发生在两地的事件，在相对运动的另一惯性系中未必同时发生。要扣除信号传播时间，再比较事件时刻。",
+    "primary": "physics.relativity-simultaneous-separated-events-clock-records",
+    "related": [
+      "真空光速不变",
+      "用光信号校准分处两地的时钟时，要用到真空光速不变。"
+    ],
+    "tasks": [
+      "physics.sh2-events",
+      "physics.tie-a-comparison-of-spacetime-models-to-the-stated-observer-assumptions",
+      "physics.relativity-simultaneous-separated-events-clock-records"
+    ]
+  },
+  {
+    "title": "比热容",
+    "tasks": [
+      "physics.yue-it-systems-dispenser-heat",
+      "physics.suke9-upper-heating-record"
+    ]
+  },
+  {
+    "title": "瞬时速度",
+    "tasks": [
+      "physics.yue-required-two-middle-speed",
+      "physics.collision-interval-straddle"
+    ]
+  },
+  {
+    "title": "电场强度与电场力",
+    "tasks": [
+      "physics.infer-electric-and-magnetic-fields-from-forces-between-separated-objects",
+      "physics.recompute-force-and-field-separately-when-a-paper-test-record-changes",
+      "physics.explain-the-residual-on-an-opposite-source-axis-from-unequal-distances"
+    ]
+  },
+  {
+    "title": "带电粒子在匀强电场中的偏转",
+    "tasks": [
+      "physics.trace-screen-axes",
+      "physics.deflection-component-ratio"
+    ]
+  },
+  {
+    "title": "电势差与电场功",
+    "tasks": [
+      "physics.height-contour-voltage",
+      "physics.field-gain-per-charge",
+      "physics.request-the-missing-orientation-information-needed-to-evaluate-electric-work"
+    ]
+  },
+  {
+    "title": "电容与电荷量",
+    "tasks": [
+      "physics.distinguish-nameplate-parameters-from-a-reported-capacitor-state",
+      "physics.discharge-curve-window"
+    ]
+  },
+  {
+    "title": "指针式多用电表的欧姆挡",
+    "tasks": [
+      "physics.estimate-diode-or-device-polarity-from-two-safe-low-voltage-meter-readings"
+    ]
+  },
+  {
+    "title": "电流的微观表达式",
+    "rule": "载流子均匀定向移动时，电流大小 I＝nqSv。n 是单位体积载流子数，q 为单个载流子的电荷量大小，S 是截面积，v 是漂移速率。",
+    "primary": "physics.relate-current-to-carrier-density-cross-section-and-drift-speed",
+    "related": [
+      "电流与电荷量",
+      "一段时间内通过截面的电荷量等于通过的载流子数乘以单个载流子的电荷量大小。"
+    ],
+    "tasks": [
+      "physics.relate-current-to-carrier-density-cross-section-and-drift-speed"
+    ]
+  },
+  {
+    "title": "含内阻的电路",
+    "tasks": [
+      "physics.explain-source-maintenance-of-potential-difference-by-energy-conversion",
+      "physics.source-loop-account",
+      "physics.compare-source-models-by-intercept-and-slope-even-when-one-terminal-reading-matches",
+      "physics.distinguish-a-source-reference-value-from-a-terminal-reading-in-a-stated-state",
+      "physics.test-a-common-source-parameter-pair-against-two-recorded-operating-states"
+    ]
+  },
+  {
+    "title": "家庭电路中的计量与保护",
+    "tasks": [
+      "physics.separate-power-load-screening-from-energy-use-and-overload-protection"
+    ]
+  },
+  {
+    "title": "磁极与磁场",
+    "tasks": [
+      "physics.choose-soft-or-hard-magnetic-material-by-required-retention"
+    ]
+  },
+  {
+    "title": "电流的磁效应",
+    "tasks": [
+      "physics.wire-distance-field-ratio",
+      "physics.compass-vector-cancel"
+    ]
+  },
+  {
+    "title": "电磁场的相互激发",
+    "rule": "变化的磁场产生电场，变化的电场产生磁场。随时间和空间变化的电磁场可以向外传播，在真空中也能传递能量。",
+    "primary": "physics.distinguish-time-varying-field-coupling-from-static-electric-and-magnetic-fields",
+    "related": [
+      "电磁波与信息传播",
+      "传播的电磁场形成电磁波，携带能量和信息。"
+    ],
+    "tasks": [
+      "physics.relate-changing-electric-and-magnetic-fields-with-and-without-a-conducting-loop",
+      "physics.distinguish-time-varying-field-coupling-from-static-electric-and-magnetic-fields"
+    ]
+  },
+  {
+    "title": "光的波粒二象性",
+    "rule": "光在传播中能产生干涉和衍射，在吸收和发射时以光子为单位交换能量。单次探测可以是局部事件，多次事件能呈现干涉分布。",
+    "primary": "physics.reconcile-localized-quantum-detections-with-a-reproducible-interference-pattern",
+    "related": [
+      "光子与光电效应",
+      "光电效应中单个光子的能量取决于频率，解释了为什么存在截止频率。"
+    ],
+    "tasks": [
+      "physics.wave-photon-evidence",
+      "physics.reconcile-localized-quantum-detections-with-a-reproducible-interference-pattern"
+    ]
+  },
+  {
+    "title": "一次能源与可再生性",
+    "tasks": [
+      "physics.wind-chapter-goal",
+      "physics.conservation-savings-purpose",
+      "physics.classify-energy-by-renewal-time-and-test-withdrawal-against-replenishment",
+      "physics.campus-renewable-share",
+      "physics.compare-wind-tidal-and-geothermal-energy-conversion-and-local-resource-constraints",
+      "physics.suke9-lower-engines"
+    ]
+  },
+  {
+    "title": "动量与冲量",
+    "tasks": [
+      "physics.coasting-distance-after-separation",
+      "physics.modular-mass-accounting",
+      "physics.carriages-successive-attachment",
+      "physics.compare-microscopic-collision-models-using-observed-recoils-as-evidence"
+    ]
+  },
+  {
+    "title": "单摆周期",
+    "tasks": [
+      "physics.convert-the-tilted-pendulum-reference-angle-to-effective-gravity",
+      "physics.incline-effective-gravity-sine"
+    ]
+  },
+  {
+    "title": "波形图与振动图",
+    "tasks": [
+      "physics.jk-wave-snapshot",
+      "physics.distinguish-a-rescaled-wave-diagram-from-a-same-scale-image",
+      "physics.check-sample-consistency-between-a-time-trace-and-a-later-position-profile",
+      "physics.match-a-particle-time-trace-to-its-position-and-direction-on-a-wave-snapshot",
+      "physics.bound-displacement-candidates-when-comparing-two-periodic-wave-snapshots"
+    ]
+  },
+  {
+    "title": "绳波在端点的反射",
+    "rule": "理想绳波在固定端反射时，反射脉冲相对入射脉冲上下颠倒，在自由端反射时不颠倒。两种情形的传播方向都反转。",
+    "primary": "physics.predict-string-pulse-reflection-sign-by-fixed-and-free-boundary-conditions",
+    "related": [
+      "横波与纵波",
+      "绳上的横波中，质点振动方向与波的传播方向垂直，翻转和返回是两个不同的判断。"
+    ],
+    "tasks": [
+      "physics.jk-fixed-return",
+      "physics.predict-string-pulse-reflection-sign-by-fixed-and-free-boundary-conditions"
+    ]
+  },
+  {
+    "title": "波的干涉与衍射",
+    "tasks": [
+      "physics.interpret-thin-film-fringes-with-thickness-and-reflection-phase-conditions",
+      "physics.optics-model-ray-wave-scope",
+      "physics.compare-interference-peaks-only-after-converting-sensor-channel-counts-to-distance",
+      "physics.recognize-when-a-shrinking-apertures-screen-pattern-no-longer-copies-its-outline"
+    ]
+  },
+  {
+    "title": "电荷量与比荷",
+    "rule": "比荷取电荷量与质量之比 q/m。元电荷 e 表示一个基本电荷量的大小，单位是库仑，比荷的单位是库仑每千克。",
+    "primary": "physics.distinguish-elementary-charge-from-the-electron-charge-to-mass-ratio",
+    "related": [
+      "带电粒子在磁场中的圆周运动",
+      "在同一匀强磁场中垂直入射，速率相同时，比荷绝对值越大，轨道半径越小。"
+    ],
+    "tasks": [
+      "physics.distinguish-elementary-charge-from-the-electron-charge-to-mass-ratio",
+      "physics.compare-normalized-charge-to-mass-logs-across-source-materials"
+    ]
+  },
+  {
+    "title": "黑体辐射与温度",
+    "rule": "按单位波长表示的黑体辐射谱随温度升高向短波方向移峰，单位面积的总辐射功率增大。峰值位置与曲线下的面积表示不同物理量。",
+    "primary": "physics.compare-blackbody-spectra-by-peak-shift-and-total-radiated-power-at-different-temperatures",
+    "related": [
+      "红外线与热效应",
+      "物体即使没有明显可见光，也可能通过红外辐射传递能量。"
+    ],
+    "tasks": [
+      "physics.thermal-glow-evidence",
+      "physics.blackbody-peak-axis",
+      "physics.compare-blackbody-spectra-by-peak-shift-and-total-radiated-power-at-different-temperatures"
+    ]
+  },
+  {
+    "title": "原子能级与光谱",
+    "tasks": [
+      "physics.distinguish-quantum-mechanics-as-a-theory-from-its-early-models-and-applications",
+      "physics.classify-bound-stationary-states-by-energy-without-equating-stationary-and-ground",
+      "physics.spectrum-discrete-model",
+      "physics.distinguish-discrete-energy-exchange-in-plancks-model-from-a-continuous-temperature-scale"
+    ]
+  },
+  {
+    "title": "磁场对电流和电荷的力",
+    "tasks": [
+      "physics.perpendicular-field-part",
+      "physics.coil-action-evidence",
+      "physics.explain-a-raster-field-by-tracing-a-moving-spot-through-successive-lines"
+    ]
+  },
+  {
+    "title": "法拉第电磁感应定律",
+    "tasks": [
+      "physics.moving-rod-end-charge",
+      "physics.loop-entry-heat"
+    ]
+  },
+  {
+    "title": "带电粒子在磁场中的圆周运动",
+    "tasks": [
+      "physics.distinguish-bending-field-and-energy-gain-gaps-in-a-cyclotron-model"
+    ]
+  },
+  {
+    "title": "电磁感应",
+    "tasks": [
+      "physics.rotating-field-slip",
+      "physics.calibrate-the-sign-and-response-window-of-an-induction-direction-measurement"
+    ]
+  },
+  {
+    "title": "变压器与输电",
+    "tasks": [
+      "physics.power-grid-roles",
+      "physics.compare-ac-transformer-routing-and-long-distance-dc-conversion-as-energy-paths",
+      "physics.grid-voltage-stage",
+      "physics.connect-generators-grids-and-individual-motors-to-changes-in-factory-layout"
+    ]
+  },
+  {
+    "title": "电磁继电器",
+    "tasks": [
+      "physics.relay-state-table"
+    ]
+  },
+  {
+    "title": "双阈值控制",
+    "tasks": [
+      "physics.design-a-low-voltage-sensor-control-chain-with-a-tested-threshold-and-output-state"
+    ]
+  },
+  {
+    "title": "微观粒子数与物质的量",
+    "rule": "粒子数 N＝nNₐ。已知样品质量 m 和摩尔质量 M 时，物质的量 n＝m/M。用体积估算还需知道粒子数密度或平均占据体积。",
+    "primary": "physics.relate-molar-mass-and-avogadro-counts-in-a-sample-with-explicit-units",
+    "related": [
+      "油膜法估测分子大小",
+      "用总量估算单个分子的尺度，需要确定每个分子分到的体积或面积。"
+    ],
+    "tasks": [
+      "physics.breath-volume-count",
+      "physics.relate-molar-mass-and-avogadro-counts-in-a-sample-with-explicit-units",
+      "physics.molecular-cell-estimate"
+    ]
+  },
+  {
+    "title": "扩散与分子热运动",
+    "tasks": [
+      "physics.test-molecular-kinetic-assumptions-against-particle-observations",
+      "physics.scent-motion-evidence",
+      "physics.compare-two-way-molecular-exchange-with-net-diffusion",
+      "physics.molecular-index-search"
+    ]
+  },
+  {
+    "title": "随机事件的频率与分布",
+    "rule": "一次随机事件的结果未必能预测。相同条件下反复观察，某类结果的次数除以总次数是频率，次数足够多时可估计概率。",
+    "primary": "physics.distinguish-single-random-outcomes-from-reproducible-ensemble-distributions",
+    "related": [
+      "气体分子速率分布",
+      "大量分子在不同速率区间内的占比可用统计分布描述。"
+    ],
+    "tasks": [
+      "physics.distinguish-single-random-outcomes-from-reproducible-ensemble-distributions",
+      "physics.coin-count-pooling"
+    ]
+  },
+  {
+    "title": "热平衡与温度测量",
+    "rule": "热接触的物体达到热平衡时温度相同，彼此不再有净热传递。测温要等温度计与被测物充分接触且示数稳定。",
+    "primary": "physics.thermal-equilibrium-thermometer-contact-and-reading",
+    "related": [
+      "热传递与内能",
+      "温差决定自发热传递的方向，达到热平衡时温差消失。"
+    ],
+    "tasks": [
+      "physics.test-thermodynamic-equilibrium-against-multiple-state-readings-over-time",
+      "physics.thermal-equilibrium-thermometer-contact-and-reading"
+    ]
+  },
+  {
+    "title": "气体状态变化",
+    "tasks": [
+      "physics.pick-absolute-gas-pressure-and-test-an-isothermal-inverse-relation",
+      "physics.select-a-thermodynamic-system-and-its-macroscopic-state-variables"
+    ]
+  },
+  {
+    "title": "热值与燃料放热",
+    "tasks": [
+      "physics.coal-equivalent-conversion"
+    ]
+  },
+  {
+    "title": "原子结构与摩擦起电",
+    "tasks": [
+      "physics.separate-neutral-model-charge-count-from-spatial-arrangement",
+      "physics.nucleus-chemical-form"
+    ]
+  },
+  {
+    "title": "α粒子散射与核式结构",
+    "tasks": [
+      "physics.compare-atom-and-nucleus-lengths-on-the-same-scale",
+      "physics.normalize-scattering-counts-before-comparing-the-rare-angle-bin"
+    ]
+  },
+  {
+    "title": "基本粒子与相互作用",
+    "rule": "质子、中子由夸克组成，电子属于轻子。不同粒子能参与的相互作用不同，分析反应要同时检查电荷、能量和动量守恒。",
+    "primary": "physics.distinguish-composite-nucleons-and-elementary-leptons-by-level-of-structure-and-evidence",
+    "related": [
+      "核子数与同位素",
+      "原子核的质子数和中子数描述核的组成，核子内部还存在更小的结构。"
+    ],
+    "tasks": [
+      "physics.match-beta-decay-to-a-particle-conversion-rather-than-binding",
+      "physics.distinguish-composite-nucleons-and-elementary-leptons-by-level-of-structure-and-evidence",
+      "physics.separate-particle-accelerator-and-detector-roles-and-check-complementary-evidence",
+      "physics.reason-about-mirror-symmetry-tests-in-weak-interactions-and-separate-theory-from-measurement",
+      "physics.use-antiparticle-quantum-numbers-and-conservation-to-interpret-annihilation"
+    ]
+  },
+  {
+    "title": "半衰期与衰变",
+    "tasks": [
+      "physics.evaluate-civil-radioactive-waste-claims-by-waste-kind-monitoring-duration-and-evidence"
+    ]
+  },
+  {
+    "title": "核子数与同位素",
+    "tasks": [
+      "physics.distinguish-nuclear-change-from-ionization-in-before-after-cards"
+    ]
+  },
+  {
+    "title": "核技术的用途与评价",
+    "rule": "核电站利用核反应释放的能量，示踪技术利用可识别的信号追踪物质去向。评价时分别检查产出、监测范围和对应证据。",
+    "primary": "physics.compare-civil-nuclear-energy-applications-by-useful-output-monitoring-and-system-boundaries",
+    "related": [
+      "核裂变与核聚变",
+      "核裂变可以释放能量，电站交付的电能只是释放能量的一部分。"
+    ],
+    "tasks": [
+      "physics.compare-civil-nuclear-energy-applications-by-useful-output-monitoring-and-system-boundaries",
+      "physics.distinguish-radiation-exposure-and-contamination-and-evaluate-tracer-evidence-conceptually"
+    ]
+  },
+  {
+    "title": "核裂变与核聚变",
+    "tasks": [
+      "physics.distinguish-causal-generations-from-an-ordered-event-list"
+    ]
+  },
+  {
+    "title": "光子与光电效应",
+    "tasks": [
+      "physics.infer-electron-emission-from-the-sign-and-change-of-a-light-exposed-metal-charge"
+    ]
+  },
+  {
+    "title": "多普勒效应",
+    "tasks": [
+      "physics.separate-doppler-colour-overlay-from-b-mode-and-check-beam-direction"
+    ]
+  },
+  {
+    "title": "投影成像与断层成像",
+    "rule": "射线沿途穿过的物质都会影响接收强度，单方向投影可能重叠。综合多个方向的投影，可估计某一层内不同位置的衰减情况。",
+    "primary": "physics.explain-ct-reconstruction-using-multiple-projections-and-distinguish-a-slice-from-a-photograph",
+    "related": [
+      "直线传播与影子",
+      "近似沿直线传播的射线把不同深度的物体叠加到同一投影方向。"
+    ],
+    "tasks": [
+      "physics.interpret-x-ray-projection-contrast-as-transmitted-intensity-through-overlapping-materials",
+      "physics.explain-ct-reconstruction-using-multiple-projections-and-distinguish-a-slice-from-a-photograph",
+      "physics.distinguish-ionizing-radiation-imaging-from-therapy-by-purpose-and-evidence"
+    ]
+  },
+  {
+    "title": "超导现象",
+    "rule": "材料处于超导态时直流电阻为零，并表现出迈斯纳效应。温度、外磁场或电流超过相应临界条件都可能破坏超导态。",
+    "primary": "physics.distinguish-low-resistance-from-superconductivity-using-transition-and-magnetic-evidence",
+    "related": [
+      "导体的电阻",
+      "普通金属降温时电阻减小，是否出现超导态还要看临界条件和磁响应。"
+    ],
+    "tasks": [
+      "physics.distinguish-low-resistance-from-superconductivity-using-transition-and-magnetic-evidence"
+    ]
+  },
+  {
+    "title": "计算机中的信息流",
+    "rule": "输入和输出接口连接设备，处理器执行指令，内存暂存运行中的数据，持久存储保留已写入的文件。顺次完成各阶段所需时间相加。",
+    "primary": "physics.compare-computer-data-paths-across-processor-memory-storage-and-interface",
+    "related": [
+      "信号的编码与传输",
+      "接口间传输的是按约定编码的数据，接收端按同一约定读取。"
+    ],
+    "tasks": [
+      "physics.compare-computer-data-paths-across-processor-memory-storage-and-interface"
+    ]
+  },
+  {
+    "title": "卫星定位与传播时差",
+    "rule": "用信号传播时间乘以传播速率估计距离。接收机时钟有偏差时，三维定位通常至少要四颗卫星的独立观测来同时解算位置和钟差。",
+    "primary": "physics.infer-satellite-positioning-from-signal-travel-time-geometry-and-clock-offset",
+    "related": [
+      "光年与光的传播时间",
+      "光和无线电信号在真空中传播速率相同，都可由传播时长估算距离。"
+    ],
+    "tasks": [
+      "physics.infer-satellite-positioning-from-signal-travel-time-geometry-and-clock-offset"
+    ]
+  },
+  {
+    "title": "位置与动量的不确定关系",
+    "rule": "同一量子态下，沿同一方向的位置和动量标准差满足 ΔxΔp≥ℏ/2。位置分布越窄，动量分布的宽度下限越大。",
+    "primary": "physics.explain-position-and-momentum-spreads-through-wave-localization-and-repeated-preparation",
+    "related": [
+      "德布罗意波长",
+      "波包越局域，叠加它所需的波数范围越宽，对应的动量分布也受到约束。"
+    ],
+    "tasks": [
+      "physics.explain-position-and-momentum-spreads-through-wave-localization-and-repeated-preparation"
+    ]
+  },
+  {
+    "title": "真空光速不变",
+    "tasks": [
+      "physics.combine-the-relativity-principle-and-invariant-light-speed-when-comparing-inertial-frames"
+    ]
+  },
+  {
+    "title": "固有时间与时间延缓",
+    "tasks": [
+      "physics.evaluate-tests-of-relativistic-time-by-clock-transport-and-modern-precision"
+    ]
+  },
+  {
+    "title": "水资源的数量与比例",
+    "rule": "水域面积占比以地表总面积为基准，淡水占比以总储水量为基准。比较节水效果时，还应分清减少的用量和重复利用的水量。",
+    "primary": "physics.sk8u-water-shares",
+    "related": [
+      "水循环中的物态变化",
+      "水在循环中不断改变状态和分布，地表水域的大小不能直接说明可用淡水有多少。"
+    ],
+    "tasks": [
+      "physics.jiaoke8-upper-blue",
+      "physics.sk8u-water-shares",
+      "physics.jiaoke8-upper-saving"
+    ]
+  },
+  {
+    "title": "排水法测体积",
+    "rule": "完全浸入且不溶于水、不吸水的物体，排开水的体积等于物体体积。量筒中水面前后读数之差就是排水体积。",
+    "primary": "physics.jiaoke8-upper-displace",
+    "related": [
+      "排液与浮力",
+      "物体浸入的体积决定排开的液体体积，也影响受到的浮力。"
+    ],
+    "tasks": [
+      "physics.jiaoke8-upper-displace"
+    ]
+  },
+  {
+    "title": "近视与远视的矫正",
+    "tasks": [
+      "physics.jiaoke8-upper-survey-rate"
+    ]
+  },
+  {
+    "title": "整体法与隔离法",
+    "tasks": [
+      "physics.test-contact-force-sign-for-two-carts"
+    ]
+  },
+  {
+    "title": "电流与电荷量",
+    "tasks": [
+      "physics.capacitor-record-current"
+    ]
+  },
+  {
+    "title": "磁通量",
+    "tasks": [
+      "physics.index-electric-terms"
+    ]
+  },
+  {
+    "title": "动能定理",
+    "tasks": [
+      "physics.sh2-terms"
+    ]
+  },
+  {
+    "title": "排液与浮力",
+    "tasks": [
+      "physics.suke8-lower-index"
+    ]
+  }
+]

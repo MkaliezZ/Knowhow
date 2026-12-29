@@ -11,20 +11,26 @@ function startStudy(newCards, previous, core, hosted, supplement, grades, audit)
 }
 
 function studyModel(core, supplement, grades) {
-  const key = c => c.subject + '/' + c.title;
+  const key = c => c.material || c.subject + '/' + c.title;
   const byKey = new Map(core.cards.map(c=>[key(c), c]));
   for (const c of [...supplement.cards, ...grades.cards]) byKey.set(key(c), c);
   for (const k of grades.retired) byKey.delete(k);
+  // Keep the identity of older exercises when a card gains two new steps.
+  const previous=new Map();
+  for(const c of byKey.values()) for(const e of c.examples) previous.set(e[0],exercises(e));
+  for(const e of Object.values({...core.linked,...supplement.linked})) previous.set(e[0],exercises(e));
+  const {materials,owners,standards}=academy.attach(byKey,grades,supplement);
   const examples = new Map();
   const cards = [...byKey.values()];
+  for(const c of materials) byKey.set(key(c),c);
   const relations = new Map();
-  for (const c of cards) {
+  for (const c of byKey.values()) {
     relations.set(key(c), []);
     for (const e of c.examples) examples.set(e[0], e);
   }
-  for (const e of Object.values({...core.linked,...supplement.linked})) examples.set(e[0],e);
+  for (const e of Object.values({...core.linked,...supplement.linked})) if(!examples.has(e[0])) examples.set(e[0],e);
   for (const [from,to,why,a,b,scope] of [...core.links,...supplement.links,...grades.links]) {
-    const left = grades.moves[a] || from, right = grades.moves[b] || to;
+    const left = owners.get(a) || grades.moves[a] || from, right = owners.get(b) || grades.moves[b] || to;
     relations.get(left).push({to:right, why, example:b, start:a, scope, forward:true});
     relations.get(right).push({to:left, why, example:a, start:b, scope, forward:false});
   }
@@ -46,21 +52,45 @@ function studyModel(core, supplement, grades) {
     const [qid,prompt,options,answer,feedback] = item;
     return [{id:qid,prompt,options,answer,feedback,label:'例题'}];
   }
-  return {cards,key,byKey,examples,relations,exercises};
+  function migrate(old) {
+    const retry={}, last={};
+    const remap=({example,step})=>{
+      const item=previous.get(example)?.[step];
+      const e=examples.get(example);
+      if(!item||!e) return;
+      const index=exercises(e).findIndex(q=>item.id?q.id===item.id:q.prompt===item.prompt);
+      if(index>=0) return {example,step:index};
+    };
+    for(const [k,items] of Object.entries(old.retry||{})) for(const item of items) {
+      const ptr=remap(item);
+      if(ptr) (retry[owners.get(ptr.example)||k]??=[]).push(ptr);
+    }
+    for(const [k,item] of Object.entries(old.last||{})) {
+      const ptr=remap(item);
+      if(ptr) last[owners.get(ptr.example)||k]=ptr;
+    }
+    return {...old,retry,last};
+  }
+  return {cards,key,byKey,examples,relations,exercises,owners,standards,migrate};
 }
 
 function mountConcepts(core, hosted, supplement, grades) {
   const model = studyModel(core,supplement,grades);
-  const {byKey, cards, key, exercises, examples, relations} = model;
-  const {icon,badge,sky,logo} = studyArt;
+  const {byKey, cards, key, exercises, examples, relations,owners,standards} = model;
+  const {icon,sky,logo} = studyArt;
+  const {badge}=academy;
   const $ = id => document.getElementById(id);
   const root = $('concepts');
   const surface = document.querySelector('header.masthead');
-  const storageKey = 'knowhow.study.v1';
+  const storageKey = 'knowhow.study.v2';
   let stored = true;
   let saved = {bookmarks:[], recent:[], retry:{}, last:{}, done:{}};
   try {
-    const prior = JSON.parse(localStorage.getItem(storageKey));
+    let prior = JSON.parse(localStorage.getItem(storageKey));
+    if(!prior) {
+      const old=JSON.parse(localStorage.getItem('knowhow.study.v1'));
+      if(old) prior=model.migrate(old);
+    }
     if (prior && Array.isArray(prior.bookmarks) && Array.isArray(prior.recent)) saved = {...saved,...prior};
   } catch { stored = false; }
   const remember = () => {
@@ -68,12 +98,14 @@ function mountConcepts(core, hosted, supplement, grades) {
     catch { stored=false; }
   };
   const state = {tab:'home', q:'', subject:'', band:'', grade:'', page:0, course:'', example:'', step:0};
-  const sections = {home:'学习首页',catalog:'知识库',saved:'我的收藏',review:'复习清单',recent:'最近学习'};
+  const sections = {home:'学习首页',catalog:'知识库',reference:'课标与原题',saved:'我的收藏',review:'复习清单',recent:'最近学习'};
   const gradeText = n => n ? n+' 年级' : '学前';
   const norm = s => s.normalize('NFKC').toLowerCase().replace(/\s+/g,'');
-  const allSubjects = [...new Set(['物理','化学','生物','地理', ...cards.map(c=>c.subject)])];
-  const searchData = new Map(cards.map(c=>[key(c),norm([c.subject,c.title,c.rule].join(' '))]));
+  const allSubjects = [...new Set([...academy.subjects, ...cards.map(c=>c.subject)])];
+  const searchData = new Map([...byKey.values()].map(c=>[key(c),norm([c.subject,c.title,c.rule].join(' '))]));
   const exampleText = new Map([...examples].map(([id,e])=>[id,norm(e[3]+' '+(grades.lessons[id]?.focus||''))]));
+  for(const c of cards) for(const {topic,title,rule} of c.details||[])
+    exampleText.set(topic,exampleText.get(topic)+' '+norm(title+' '+rule));
   const node = (tag,cls='',text='') => {
     const n=document.createElement(tag);
     if(cls) n.className=cls;
@@ -130,7 +162,7 @@ function mountConcepts(core, hosted, supplement, grades) {
   const brandRow=node('div','brand-row');
   brandRow.append(brand,menu);
   const navButtons = new Map();
-  for(const [tab,glyph] of Object.entries({home:'home',catalog:'shelf',saved:'bookmark',review:'repeat',recent:'calendar'})) {
+  for(const [tab,glyph] of Object.entries({home:'home',catalog:'shelf',saved:'bookmark',review:'repeat',recent:'calendar',reference:'cap'})) {
     const b=btn(sections[tab],()=>navigate(tab),'rail-item',glyph);
     b.dataset.tab=tab;
     if(tab==='home') b.dataset.view='concepts';
@@ -168,7 +200,7 @@ function mountConcepts(core, hosted, supplement, grades) {
   }
   const help=btn('使用帮助',showHelp,'rail-item','info');
   const foot=node('div','rail-foot');
-  foot.append(help,node('small','',hosted?'本地服务 · R832':'离线版 · R832'));
+  foot.append(help,node('small','',hosted?'本地服务 · R833':'离线版 · R833'));
   rail.append(foot);
   surface.replaceChildren(brandRow,rail);
   document.body.append(shade);
@@ -182,7 +214,7 @@ function mountConcepts(core, hosted, supplement, grades) {
   const searchWrap=node('label','search-wrap');
   searchWrap.append(art(icon('search')), search, node('kbd','','/'));
   const year=field('例题年级',[['全部年级',''],...Array.from({length:13},(_,i)=>[gradeText(i),String(i)])],
-    '',g=>filter({grade:g,band:''}));
+    '',g=>filter({grade:g,band:state.tab==='reference'||['新增','互动'].includes(state.band)?state.band:''}));
   toolbar.append(title,searchWrap,year);
   const body=node('div','study-body');
   root.replaceChildren(toolbar,body);
@@ -202,7 +234,8 @@ function mountConcepts(core, hosted, supplement, grades) {
     const dialog=node('dialog','study-help');
     dialog.append(tool('关闭',()=>dialog.close(),'close'),node('h2','','怎样使用 Knowhow'),
       node('p','','按 / 搜索，或在知识库里选学科和年级。点卡片读规律，先自己答题，再核对解析。'),
-      node('p','','选择题答错后会进入复习清单。下次答对自动移出。其他题可对照参考答案自行判断。'),
+      node('p','','在知识库筛选互动演示，动手调参数或换词。答错的选择题和数值题进入复习清单，下次答对自动移出。其他题可对照参考答案自行判断。'),
+      node('p','','课标与原题可查六科的任务、题号、课标条款和来源。年级筛选依据例题，跨年级资料另有说明。'),
       node('p','','收藏、最近学习和复习清单只保存在当前浏览器中。这里的练习独立于本地服务的诊断档案。查看外部教材与课标原页需要联网。'),
       btn('知道了',()=>dialog.close(),'study-primary'));
     dialog.onclose=()=>dialog.remove();
@@ -242,7 +275,7 @@ function mountConcepts(core, hosted, supplement, grades) {
     show();
   }
   function filter(changes) {
-    if (state.course || state.tab==='home') state.tab='catalog';
+    if (state.course && state.tab!=='reference' || state.tab==='home') state.tab='catalog';
     Object.assign(state,{course:'',example:'',step:0,page:0},changes);
     show(true,true);
   }
@@ -291,7 +324,24 @@ function mountConcepts(core, hosted, supplement, grades) {
     return b;
   }
   function matchesGrade(e) {
-    return (!state.grade||+state.grade===e[1])&&(!state.band||state.band==='新增'||state.band===e[2]);
+    return (!state.grade||+state.grade===e[1])&&(!state.band||['新增','互动'].includes(state.band)||state.band===e[2]);
+  }
+  function reviewItems(k) {
+    const query=norm(state.q);
+    return (saved.retry[k]||[]).filter(({example})=>{
+      const row=examples.get(example);
+      return row && matchesGrade(row) && (searchData.get(k).includes(query)||exampleText.get(example).includes(query));
+    });
+  }
+  function selection(c) {
+    const k=key(c);
+    const detail=state.q&&c.details?.find(x=>norm(x.title).includes(norm(state.q))&&matchesGrade(examples.get(x.topic)));
+    const match=detail?examples.get(detail.topic):c.examples.find(e=>matchesGrade(e)&&state.q&&exampleText.get(e[0]).includes(norm(state.q)));
+    const last=state.tab==='review'?reviewItems(k)[0]:saved.last[k];
+    const current=(state.tab==='review' && examples.get(last?.example))||match||
+      c.examples.find(e=>matchesGrade(e)&&e[0]===last?.example)||c.examples.find(matchesGrade)||c.examples[0];
+    const step=current[0]===last?.example?last.step:0;
+    return {detail,match,last,current,step};
   }
   function cardGrid(items) {
     const grid=node('div','study-grid');
@@ -299,17 +349,16 @@ function mountConcepts(core, hosted, supplement, grades) {
       const card=node('article','study-card');
       const k=key(c);
       card.dataset.key=k;
-      const match=c.examples.find(e=>matchesGrade(e)&&state.q&&exampleText.get(e[0]).includes(norm(state.q)));
-      const last=state.tab==='review'?saved.retry[k]?.[0]:saved.last[k];
-      const current=(state.tab==='review' && examples.get(last?.example))||match||
-        c.examples.find(e=>matchesGrade(e)&&e[0]===last?.example)||c.examples.find(matchesGrade)||c.examples[0];
-      const open=btn('',()=>openCard(c,current[0],current[0]===last?.example?last.step:0),'open-card');
+      const {detail,match,last,current,step}=selection(c);
+      const open=btn('',()=>openCard(c,current[0],step),'open-card');
       const bar=node('span','tag-line');
       const tag=node('span','study-tag',c.subject);
       tag.dataset.subject=c.subject;
       bar.append(tag,node('span','',gradeText(current[1])));
+      if(studyLabs.has(k)||c.material) bar.append(node('span','demo-mark',c.material?'资料':'互动'));
       const hit=match && grades.lessons[match[0]];
-      const rule=node('span','study-summary',hit?.focus?hit.focus+' · '+hit.subrule:c.rule);
+      const rule=node('span','study-summary',detail?detail.title+' · '+detail.rule:
+        hit?.focus?hit.focus+' · '+(hit.subrule||c.rule):c.rule);
       const status=node('span','card-action',saved.done[k]?'已练习':last?'继续学习':'开始学习');
       status.append(art(icon('next')));
       open.append(bar,node('strong','',c.title),rule,status);
@@ -328,7 +377,7 @@ function mountConcepts(core, hosted, supplement, grades) {
     }
     return bar;
   }
-  const picks=['物理/透镜成像','化学/酸碱指示剂的变色','生物/鸟的肺与气囊','物理/白光的色散','生物/生态金字塔','化学/金刚石与石墨'];
+  const picks=['物理/透镜成像',...academy.sample];
   function home() {
     const resume=saved.recent.find(k=>byKey.has(k));
     const pool=[...new Set([resume,...picks].filter(k=>byKey.has(k)))];
@@ -348,7 +397,7 @@ function mountConcepts(core, hosted, supplement, grades) {
     hero.append(art(sky(),'sky-frame'),intro);
     body.append(hero,sectionHead('按学科学习',()=>navigate('catalog'),'全部 '+allSubjects.length+' 科'));
     const subjects=node('div','subject-tiles');
-    for(const s of allSubjects.slice(0,4)) {
+    for(const s of academy.subjects) {
       const b=btn('',()=>navigate('catalog',{subject:s}),'subject-tile');
       b.dataset.subject=s;
       const copy=node('span');
@@ -357,6 +406,15 @@ function mountConcepts(core, hosted, supplement, grades) {
       subjects.append(b);
     }
     body.append(subjects);
+    const demos=node('div','quick-demo');
+    for(const k of academy.sample) {
+      const c=byKey.get(k);
+      const demo=btn('',()=>openCard(c));
+      demo.dataset.subject=c.subject;
+      demo.append(node('span','study-tag',c.subject),node('span','',c.title),art(icon('next')));
+      demos.append(demo);
+    }
+    body.append(sectionHead('互动课堂',()=>navigate('catalog',{band:'互动'}),'全部演示'),demos);
     const recent=saved.recent.map(k=>byKey.get(k)).filter(Boolean);
     const choices=(grades.updates||[]).map(k=>byKey.get(k)).filter(Boolean);
     const recentCards=recent.length?recent:choices.length?choices:picks.slice(1).map(k=>byKey.get(k));
@@ -371,7 +429,9 @@ function mountConcepts(core, hosted, supplement, grades) {
     const seen=new Set();
     return pool.filter(c=>{
       if(!c||state.subject&&state.subject!==c.subject) return false;
+      if(state.tab==='review') return reviewItems(key(c)).length>0;
       if(state.band==='新增'&&!grades.updates.includes(key(c))) return false;
+      if(state.band==='互动'&&!studyLabs.has(key(c))) return false;
       const general=searchData.get(key(c)).includes(q);
       if(!c.examples.some(e=>matchesGrade(e)&&(general||exampleText.get(e[0]).includes(q)))) return false;
       if(!state.subject&&state.tab==='catalog'&&seen.has(c.rule)) return false;
@@ -383,7 +443,7 @@ function mountConcepts(core, hosted, supplement, grades) {
     const filters=node('div','study-filters');
     const items=candidates();
     const select=field('学科',[['全部学科',''],...allSubjects],state.subject,s=>filter({subject:s}));
-    const bands=field('学段',[['全部学段',''],'小学','初中','高中','学前', ...(state.tab==='catalog'?[['本次新增','新增']]:[])],
+    const bands=field('学段',[['全部学段',''],'小学','初中','高中','学前', ...(state.tab==='catalog'?[['互动演示','互动'],['本次新增','新增']]:[])],
       state.band,b=>filter({band:b,grade:''}));
     filters.append(select,bands,btn('清除筛选',()=>filter({grade:'',band:'',subject:'',q:''}),'subtle','refresh'));
     const count=node('span','match-count',items.length+' 个知识点');
@@ -396,9 +456,12 @@ function mountConcepts(core, hosted, supplement, grades) {
       box.append(art(icon('book')),node('h2','',reason),btn('浏览知识库',()=>navigate('catalog'),'study-primary'));
       body.append(box);return;
     }
-    const pages=Math.ceil(items.length/12);
+    paginate(items,rows=>body.append(cardGrid(rows)));
+  }
+  function paginate(items,draw) {
+    const pages=Math.max(1,Math.ceil(items.length/12));
     state.page=Math.min(pages-1,state.page);
-    body.append(cardGrid(items.slice(state.page*12,state.page*12+12)));
+    draw(items.slice(state.page*12,state.page*12+12));
     if(pages>1) {
       const bar=node('div','study-pager');
       const move=delta=>{state.page+=delta;show(true);};
@@ -410,14 +473,89 @@ function mountConcepts(core, hosted, supplement, grades) {
       body.append(bar);
     }
   }
+  // A standard can cite just one question, or only the task. Never infer
+  // a full pair from a neighbouring entry or an example in another grade.
+  function reference() {
+    const mode=state.band;
+    const controls=node('div','study-filters');
+    const filters=[['全部六科',''],...academy.subjects];
+    const types=[['课标条目',''],['非双题登记','部分'],['全部原任务','任务'],['补充题组','补充'],['仅留资料','资料']];
+    controls.append(field('学科',filters,state.subject,s=>filter({subject:s})),
+      field('资料类型',types,mode,band=>filter({band})),
+      btn('清除筛选',()=>filter({grade:'',band:'',subject:'',q:''}),'subtle','refresh'));
+    const found=[], q=norm(state.q);
+    const lookup=!mode&&/^[a-z]+\./.test(q);
+    const gradeOK=(id,t)=>!state.grade||academy.grade(id,t)===+state.grade;
+    for(const d of academy.data) {
+      if(state.subject&&state.subject!==d.subject) continue;
+      if(lookup||['资料','任务','补充'].includes(mode)) {
+        const groups=lookup?[d.tasks,d.more]:[mode==='补充'?d.more:d.tasks];
+        for(const group of groups) for(const [id,t] of Object.entries(group)) {
+          if(mode==='资料'&&t.card||!gradeOK(id,t)) continue;
+          const hit=q?t.pair.findIndex(x=>norm(x.id).includes(q)||(!lookup&&norm(x.prompt).includes(q))):-1;
+          if(q&&hit<0&&!norm(lookup?id:[id,t.title,t.goal,t.card,t.focus].join(' ')).includes(q)) continue;
+          found.push({d,id,t,hit});
+        }
+      } else {
+        for(const [code,[section,url,goal,ids,selected]] of Object.entries(d.standards)) {
+          if(mode==='部分'&&selected) continue;
+          if(q&&!norm([code,section,goal].join(' ')).includes(q)) continue;
+          const choices=Array.from(new Set([selected,...ids].filter(Boolean))).filter(id=>gradeOK(id,d.tasks[id]||d.more[id]));
+          if(choices.length) found.push({d,code,section,url,goal,choices});
+        }
+      }
+    }
+    const count=node('span','match-count',found.length+' 条');
+    count.setAttribute('role','status');
+    controls.append(count);
+    body.append(controls,node('p','source-intro',lookup?'已按编号在原任务和补充题组中查找。':'按例题年级筛选。课标登记到任务、单题或两题的范围各有不同，打开练习可查看教材版本和出处。'));
+    if(!found.length) body.append(node('p','empty-state','没有找到匹配的条目，试试其他关键词或年级。'));
+    paginate(found,rows=>{
+      const list=node('div','source-list');
+      for(const {d,t,id,code,section,url,goal,choices,hit} of rows) {
+        const row=node('article','source-row');
+        const tag=node('span','study-tag',d.subject);
+        tag.dataset.subject=d.subject;
+        const actions=node('div','source-actions');
+        const task=i=>d.tasks[i]||d.more[i];
+        let chosen=id||choices[0];
+        const scope=i=>code?(task(i).refs.find(([k])=>k===code)?.[1]||'仅任务'):t.status;
+        const label=i=>gradeText(academy.grade(i,task(i)))+' · '+scope(i)+' · '+(task(i).origin?'补充 · ':'')+task(i).title;
+        row.append(tag,node('small','',code||gradeText(academy.grade(id,t))+' · '+t.status+' · '+t.scope),
+          node('h3','',section||t.title),node('p','',goal||t.goal));
+        if(code) {
+          if(choices.length>1) row.append(field('选取登记任务',choices.map(i=>[label(i),i]),chosen,i=>{chosen=i;refresh();}));
+          else row.append(node('p','',label(chosen)));
+          actions.append(ref('查看课标原件',url));
+        } else {
+          row.append(node('small','',t.pair.map(q=>q.id).join(' / ')));
+        }
+        const go=btn('',()=>{
+          const c=byKey.get(owners.get(chosen));
+          openCard(c,chosen,hit===1||scope(chosen)==='迁移题'?1:0);
+        },'study-primary');
+        function refresh() {
+          const owner=byKey.get(owners.get(chosen));
+          go.textContent=owner.material?'打开资料练习':'学习 '+owner.title;
+        }
+        refresh();
+        actions.prepend(go);
+        row.append(actions);
+        list.append(row);
+      }
+      body.append(list);
+    });
+  }
   function render() {
     body.replaceChildren();
     search.value=state.q;
+    search.placeholder=state.tab==='reference'?'查课标、任务、题号…':'搜索知识点、例题…';
     year.value=state.grade;
-    title.textContent=state.course?'知识点学习':sections[state.tab];
+    title.textContent=state.course?(byKey.get(state.course).material?'资料练习':'知识点学习'):sections[state.tab];
     track();
     if(state.course) study(byKey.get(state.course));
     else if(state.tab==='home') home();
+    else if(state.tab==='reference') reference();
     else browse();
   }
   function evidencePanel(e) {
@@ -428,7 +566,22 @@ function mountConcepts(core, hosted, supplement, grades) {
     function paragraph(text) {
       if(text) proof.append(node('p','',text));
     }
-    if(lesson) {
+    if(lesson?.refs) {
+      paragraph(lesson.book[0]);
+      proof.append(ref(lesson.book[1]||'查看教材来源',lesson.book[2]));
+      paragraph(lesson.scope+' · '+lesson.status);
+      paragraph(lesson.note);
+      paragraph(lesson.goal);
+      if(supplement.pending[id]) paragraph('暂缓原因 · '+supplement.pending[id].reason);
+      for(const [code,scope] of lesson.refs) {
+        const [section,url,outcome]=standards.get(code);
+        proof.append(ref(scope+' · '+section,url));
+        paragraph(outcome);
+        paragraph(code);
+      }
+      paragraph(lesson.pair.map(q=>q.id).join(' / '));
+      if(lesson.quiz) paragraph('独立自测另编，教材与课标登记对应前两题。');
+    } else if(lesson) {
       const {book,standard,system,usage,guidance,pair}=lesson;
       // A rechecked lesson can also have the original task's separate registration.
       if(evidence) {
@@ -494,7 +647,7 @@ function mountConcepts(core, hosted, supplement, grades) {
   function study(c) {
     const k=key(c), variants=[...c.examples].sort((a,b)=>a[1]-b[1]);
     const target=examples.get(state.example);
-    if(target && !variants.includes(target) && relations.get(k).some(r=>r.start===state.example)) variants.push(target);
+    if(target && !variants.some(row=>row[0]===state.example) && relations.get(k).some(r=>r.start===state.example)) variants.push(target);
     const e=variants.find(row=>row[0]===state.example)||variants[0];
     const tasks=exercises(e);
     state.example=e[0];
@@ -513,11 +666,31 @@ function mountConcepts(core, hosted, supplement, grades) {
     const layout=node('div','lesson-layout');
     const left=node('div','lesson-left');
     const summary=node('section','lesson-rule');
-    const flag=node('span','study-tag',c.subject+' · '+e[2]+' '+gradeText(e[1]));
+    const flag=node('span','study-tag',c.subject+' · '+e[2]+' '+gradeText(e[1])+(c.material?' · 资料任务':''));
     flag.dataset.subject=c.subject;
     summary.append(flag,node('h2','',c.title),node('p','',c.rule));
-    if(k==='物理/透镜成像') summary.append(lensDemo());
-    const versions=cards.filter(x=>x.rule===c.rule);
+    if(c.details?.length) {
+      const group=node('div','action-list');
+      group.setAttribute('role','group');
+      group.setAttribute('aria-label','卡内要点');
+      for(const item of c.details) {
+        const select=btn(item.title,()=>{
+          state.example=item.topic;
+          state.step=0;
+          show(true,true);
+        });
+        select.setAttribute('aria-pressed',String(item.topic===e[0]));
+        group.append(select);
+      }
+      summary.append(group);
+      for(const item of c.details) if(item.topic===e[0]) {
+        const text=node('p','detail-rule',item.rule);
+        text.prepend(node('strong','',item.title+'　'));
+        summary.append(text);
+      }
+    }
+    if(studyLabs.has(k)) summary.append(studyLabs.create(k));
+    const versions=c.material?[]:cards.filter(x=>x.rule===c.rule);
     if(versions.length>1) {
       const pick=node('label','switch-subject','同一规律的学科示例');
       pick.append(field('同一规律的其他学科',versions.map(x=>[x.subject,key(x)]),k,
@@ -527,9 +700,37 @@ function mountConcepts(core, hosted, supplement, grades) {
     const work=node('section','lesson-task');
     const heading=node('div','lesson-heading');
     heading.append(node('h3','','动手练习'));
-    if(variants.length>1) heading.append(field('选择例题',variants.map(row=>[gradeText(row[1])+' · '+(grades.lessons[row[0]]?.focus||row[3]),row[0]]),
-      e[0],v=>{state.example=v;state.step=0;show(true,true);}));
-    work.append(heading,node('p','task-title',e[3]));
+    work.append(heading);
+    if(variants.length>1) {
+      const label=r=>gradeText(r[1])+' · '+(grades.lessons[r[0]]?.focus||r[3]);
+      const picker=field('选择例题',variants.map(row=>[label(row),row[0]]),
+        e[0],v=>{state.example=v;state.step=0;show(true,true);});
+      heading.append(picker);
+      if(variants.length>12) {
+        const row=node('div','task-picker');
+        const input=node('input','study-select');
+        input.type='search';
+        input.placeholder='在 '+variants.length+' 组题中查找…';
+        input.setAttribute('aria-label','查找本卡例题');
+        const years=field('本卡年级',[['全部年级',''],...Array.from(new Set(variants.map(r=>r[1])),g=>[gradeText(g),String(g)])],
+          '',refresh);
+        const go=btn('打开首组',()=>picker.onchange(),'subtle');
+        function refresh() {
+          const text=norm(input.value);
+          const list=variants.filter(r=>(!years.value||+years.value===r[1])&&
+            (!text||exampleText.get(r[0]).includes(text)));
+          picker.replaceChildren(...list.map(r=>new Option(label(r),r[0])));
+          go.disabled=picker.disabled=!list.length;
+          go.textContent=list.length?'打开首组':'无匹配';
+          if(!list.length) picker.append(new Option('无匹配题组',''));
+        }
+        input.oninput=refresh;
+        input.onkeydown=event=>{if(event.key==='Enter') go.click();};
+        row.append(years,input,go);
+        work.append(row);
+      }
+    }
+    work.append(node('p','task-title',e[3]));
     if(grades.lessons[e[0]]?.subrule) work.append(node('p','',grades.lessons[e[0]].subrule));
     if(e[6]&&!grades.lessons[e[0]]) work.append(node('p','task-title',e[6]));
     if(!tasks.length) work.append(node('p','','此处仅列学习目标。切换上方例题可继续练习。'));
@@ -557,7 +758,10 @@ function mountConcepts(core, hosted, supplement, grades) {
     }
     function changeQueue(add,silent=false) {
       const arr=(saved.retry[k]||[]).filter(x=>x.example!==e[0]||x.step!==state.step);
-      if(add) arr.unshift(pointer);
+      if(add) {
+        if(state.tab==='review') arr.push(pointer);
+        else arr.unshift(pointer);
+      }
       if(arr.length) saved.retry[k]=arr;
       else delete saved.retry[k];
       queueLabel();track();remember();
@@ -572,7 +776,8 @@ function mountConcepts(core, hosted, supplement, grades) {
       if(task.audio) {
         const player=node('audio');
         player.controls=true;player.preload='none';
-        player.src=(hosted?'/audio/':'audio/')+encodeURIComponent(task.audio);
+        const file=!hosted&&offlineClips.has(task.audio)?task.audio.replace(/\.wav$/i,'.mp3'):task.audio;
+        player.src=(hosted?'/audio/':'audio/')+encodeURIComponent(file);
         player.setAttribute('aria-label','播放题目录音');
         quiz.append(player);
       }
@@ -595,8 +800,26 @@ function mountConcepts(core, hosted, supplement, grades) {
       output.hidden=true;
       let choice=-1;
       const optionButtons=[];
-      const submit=btn(right<0?'查看参考答案':'核对答案',reveal,'study-primary');
-      if(right>=0) submit.disabled=true;
+      const numeric=!observed && Number.isFinite(task.value);
+      const submit=btn(right<0&&!numeric?'查看参考答案':'核对答案',reveal,'study-primary');
+      if(right>=0||numeric) submit.disabled=true;
+      const value=node('input');
+      if(numeric) {
+        const entry=node('label','number-entry','我的答案');
+        value.type='text';
+        value.inputMode='decimal';
+        value.placeholder='填写数值';
+        value.setAttribute('aria-label','填写数值');
+        value.oninput=()=>{submit.disabled=!Number.isFinite(numberAnswer());};
+        value.onkeydown=event=>{if(event.key==='Enter') submit.click();};
+        entry.append(value,node('span','',task.unit||''));
+        quiz.append(entry);
+        if(task.tolerance) quiz.append(node('small','','允许误差 ±'+task.tolerance));
+      }
+      function numberAnswer() {
+        const text=value.value.normalize('NFKC').trim().replace(/−/g,'-');
+        return /^[+-]?(?:\d+\.?\d*|\.\d+)(?:[eE][+-]?\d+)?$/.test(text)?Number(text):NaN;
+      }
       options.forEach((text,i)=>{
         const b=btn(text,()=>{
           choice=i;
@@ -607,31 +830,41 @@ function mountConcepts(core, hosted, supplement, grades) {
         b.prepend(node('b','',String.fromCharCode(65+i)));
         optionButtons.push(b);quiz.append(b);
       });
+      if(task.hint) {
+        const hint=node('details','hint');
+        hint.append(node('summary','','给我一点提示'),node('p','',task.hint));
+        quiz.append(hint);
+      }
       function record(correct) {
         saved.done[k]=true;
         changeQueue(!correct,true);
       }
       function advance() {
-        const remaining=saved.retry[k]?.find(x=>x.step!==state.step||x.example!==e[0]);
-        if(state.tab==='review' && remaining) {
-          state.example=remaining.example; choose(remaining.step); return;
-        }
         if(state.tab!=='review'&&tasks[state.step+1]) { choose(state.step+1); return; }
+        if(state.tab==='reference'||state.tab==='recent'||(c.material&&state.tab!=='review')) {
+          state.course='';state.example='';state.step=0;show(true);return;
+        }
         const items=candidates();
         const position=items.indexOf(c);
         const next=items[(position+1)%items.length];
+        if(state.tab==='review'&&next===c) {
+          const remaining=reviewItems(k).find(x=>x.step!==state.step||x.example!==e[0]);
+          if(remaining) { state.example=remaining.example; choose(remaining.step); return; }
+        }
         if(!next||next===c) navigate(state.tab);
         else {
-          const retry=state.tab==='review' && saved.retry[key(next)]?.[0];
-          openCard(next,retry?.example,retry?.step);
+          const {current,step}=selection(next);
+          openCard(next,current[0],step);
         }
       }
       function reveal() {
-        if(right>=0 && choice<0) return;
+        if(output.hidden===false||right>=0 && choice<0||numeric&&!Number.isFinite(numberAnswer())) return;
         output.hidden=false;
-        const correct=choice===right;
+        const delta=Math.abs(numberAnswer()-task.value);
+        const correct=numeric?delta<=task.tolerance+Number.EPSILON*Math.abs(task.value):choice===right;
         actions.replaceChildren();
-        if(right>=0) {
+        if(right>=0||numeric) {
+          if(numeric) value.disabled=true;
           record(correct);
           optionButtons.forEach((b,i)=>{
             b.disabled=true;
@@ -652,7 +885,8 @@ function mountConcepts(core, hosted, supplement, grades) {
         }
         output.append(node('p','',task.answer));
         if(task.feedback) output.append(node('p','',task.feedback));
-        const nextLabel=state.tab==='review'?'继续复习':tasks[state.step+1]?.label||'下一个知识点';
+        const nextLabel=state.tab==='review'?'继续复习':tasks[state.step+1]?.label||
+          (state.tab==='reference'||state.tab==='recent'||c.material?'返回列表':'下一个知识点');
         const next=btn(nextLabel,advance,'study-primary');
         next.append(art(icon('next')));
         actions.append(next,btn('重试',()=>choose(state.step),'subtle','refresh'),queue);
@@ -665,8 +899,9 @@ function mountConcepts(core, hosted, supplement, grades) {
     const proof=evidencePanel(e);
     if(proof) work.append(proof);
     if(hosted) work.append(btn('查看原任务与诊断练习',()=>run(async()=>{
-      history.pushState(null,'','#topic='+encodeURIComponent(e[0]));
-      await select(e[0],false);
+      const tid=grades.lessons[e[0]]?.origin||e[0];
+      history.pushState(null,'','#topic='+encodeURIComponent(tid));
+      await select(tid,false);
       for(const item of navButtons.values()) item.removeAttribute('aria-current');
     }),'subtle','book'));
     left.append(summary,work);

@@ -1,0 +1,5377 @@
+[
+  {
+    "title": "计数与顺序",
+    "tasks": [
+      "math.pep1a-count-beads",
+      "math.pep1a-group-recount",
+      "math.pep1a-marks",
+      "math.zero-as-none-and-origin",
+      "math.numeric-label-quantity-distinction",
+      "math.bnu-four-upper-tally-record",
+      "math.pep1a-countdown",
+      "math.pep1a-dot-trail",
+      "math.sh54-1b-adjacent-integers",
+      "math.pep2b-neighbors"
+    ]
+  },
+  {
+    "title": "整数的十进位值",
+    "tasks": [
+      "math.pep1a-next-ten",
+      "math.sh54-1b-hundred-grid-count",
+      "math.pep2b-four-beads",
+      "math.bnu-two-lower-block-exchange",
+      "math.pep2b-group-stars",
+      "math.pep2b-pack-count",
+      "math.sh54-2b-rebuild-four-digits-from-values",
+      "math.pep1b-roll-hundred",
+      "math.pep2b-round-sum",
+      "math.pep2b-bridge-ten",
+      "math.decide-which-zero-blocks-are-spoken-in-a-large-integer",
+      "math.regroup-international-thousands-into-wan-and-yi-without-changing-digits",
+      "math.jj4a-bn-placeholders",
+      "math.compare-identical-leading-digits-in-different-number-groups",
+      "math.pep4a-digit-weight",
+      "math.sh54-2a-reverse-two-digit-cards"
+    ]
+  },
+  {
+    "title": "算盘的记数方法",
+    "rule": "算盘每档代表一个数位。只数靠梁的珠子，一颗上珠表示5，一颗下珠表示1，再按数位合成整个数。",
+    "primary": "math.sh54-2b-read-one-abacus-rod",
+    "related": [
+      "整数的十进位值",
+      "先读出各档的数字，再按十进位值还原总数。"
+    ],
+    "tasks": [
+      "math.sh54-2b-read-adjacent-abacus-rods",
+      "math.sh54-2b-read-one-abacus-rod"
+    ]
+  },
+  {
+    "title": "近似数与估算",
+    "tasks": [
+      "math.choose-estimation-nearby-tens-vs-exact-count-for-a-small-set",
+      "math.qualify-a-quantity-gap-by-using-the-same-reference",
+      "math.check-the-reasonableness-of-a-large-integer-difference-with-nearby-landmarks",
+      "math.bnu-two-lower-line-estimate",
+      "math.pep2b-hundred-band",
+      "math.pep2b-seat-estimate",
+      "math.pep2b-bounds",
+      "math.distinguish-poetic-ten-thousand-from-count",
+      "math.bnu-three-upper-donate-round",
+      "math.bnu-three-lower-crowd-sample",
+      "math.rounded-seat-upper-check",
+      "math.group-large-counts-by-familiar-benchmarks",
+      "math.scale-average-quantity-to-many-trees",
+      "math.pep4a-check-calc",
+      "math.bnu-three-upper-pole-base",
+      "math.bnu-three-upper-pole-scale",
+      "math.single-day-mass-projection",
+      "math.separate-a-class-donation-projection-from-the-measured-two-class-total",
+      "math.jj4a-pa-book-scale",
+      "math.estimate-large-count-by-representative-units",
+      "math.bnu-seven-upper-mountain",
+      "math.bnu-seven-upper-rounding",
+      "math.round-the-final-value-of-a-radical-expression-after-exact-evaluation",
+      "math.bnu-eight-upper-rounding",
+      "math.pep2b-close-hundred",
+      "math.seq-check-a-decimal-root-approximation-by-squaring-its-two-rounding-boundaries"
+    ]
+  },
+  {
+    "title": "和差关系与逆推",
+    "tasks": [
+      "math.compare-two-sums-with-a-shared-addend-by-matching-the-rest",
+      "math.pep1a-chase-leftover",
+      "math.write-related-additions-and-subtractions-from-one-part-whole-picture",
+      "math.pep1b-add-back",
+      "math.pep1b-backtrack",
+      "math.pep1a-chain-reverse",
+      "math.pep1a-match-story",
+      "math.pep1a-model-five",
+      "math.pep1a-picture-sign",
+      "math.pep1a-reverse-check",
+      "math.pep1a-sports-groups",
+      "math.pep1a-take-twice",
+      "math.check-subtraction-using-inverse-addition",
+      "math.addition-once-per-object",
+      "math.choose-the-least-available-score-that-strictly-overtakes-a-leader",
+      "math.reconstruct-queue-size-by-including-the-reporter-once",
+      "math.read-the-brace-and-question-mark-to-identify-whole-or-part",
+      "math.integer-parts-conserve-total",
+      "math.additive-comparison-reference-unknown",
+      "math.balance-team-counts-before-comparing-a-tug-game",
+      "math.compare-gaps-on-both-sides-of-a-round-number",
+      "math.opposite-homes-distance",
+      "math.pole-exposed-parts",
+      "math.bnu-three-upper-growth-gap",
+      "math.sum-gap-equalize",
+      "math.chained-more-less-net",
+      "math.repeated-column-change",
+      "math.mass-container-difference-net",
+      "math.shelf-clearance-gap",
+      "math.regroup-after-duty-change",
+      "math.pep1b-check-work",
+      "math.pep1b-steps",
+      "math.pep1a-card-order",
+      "math.pep1b-compare-add",
+      "math.pep1b-fewer",
+      "math.pep1b-used",
+      "math.pep1a-missing-start",
+      "math.pep1a-watering-log",
+      "math.bnu-two-upper-two-props",
+      "math.bnu-two-lower-route-gap",
+      "math.pep2b-inverse-check",
+      "math.sh54-2a-combine-vehicles-then-subtract-category",
+      "math.sh54-2a-complete-a-comparison-diagram",
+      "math.sh54-2a-follow-changing-references",
+      "math.sh54-2a-reuse-a-reference-not-an-intermediate",
+      "math.sh54-2a-two-offsets-from-a-known-base",
+      "math.pep1b-compare-gap",
+      "math.sh54-2a-reverse-more-and-less",
+      "math.tell-missing-part-and-removal-stories-with-one-subtraction",
+      "math.sh54-3a-restore-total-from-three-parts",
+      "math.reconstruct-a-starting-balance-from-later-deposits-and-spending",
+      "math.pep3a-known-stages",
+      "math.find-the-two-facing-page-numbers-from-their-odd-sum"
+    ]
+  },
+  {
+    "title": "整数大小比较",
+    "tasks": [
+      "math.pep1a-bounded-card",
+      "math.integer-between-two-known-bounds",
+      "math.arrange-given-digits-to-make-the-largest-or-smallest-legal-whole-number",
+      "math.pep2b-comparison-box",
+      "math.bnu-two-lower-height-order",
+      "math.zero-card-smallest-leading"
+    ]
+  },
+  {
+    "title": "等号与大小关系",
+    "rule": "等号两边可以写不同的算式，只要算出的数相同。比较不等的两个数时，尖端指向较小的数。",
+    "primary": "math.equality-balance-both-expressions",
+    "related": [
+      "整数大小比较",
+      "判定数的大小后再选择连接两边的符号。"
+    ],
+    "tasks": [
+      "math.pep1a-compare-total",
+      "math.comparison-symbol-smaller-side",
+      "math.equality-balance-both-expressions"
+    ]
+  },
+  {
+    "title": "有序列举",
+    "tasks": [
+      "math.enumerate-all-two-part-splits-of-a-fixed-small-total-by-moving-one-item-at-a-time",
+      "math.build-each-two-part-choice-by-matching-every-item-of-one-list-with-every-item-of-the-other",
+      "math.list-possible-totals-when-choosing-two-of-three-distinct-boxes",
+      "math.combine-two-whole-container-sizes-for-an-exact-total",
+      "math.list-two-type-combinations-with-a-fixed-total-and-one-change-per-row",
+      "math.bound-the-shorter-enumeration-by-reserving-one-of-the-other-kind",
+      "math.unlabeled-box-allocations",
+      "math.bnu-seven-upper-artwork",
+      "math.count-distinct-line-crossings-by-checking-parallelism-and-concurrence",
+      "math.triangle-shared-apex-count",
+      "math.noncollinear-triangle-from-row",
+      "math.bnu-three-upper-route-product",
+      "math.pep3a-either",
+      "math.pep3a-pair-list",
+      "math.count-triangles-from-two-point-rows-by-excluding-collinear-triples",
+      "math.pep3a-join-dots"
+    ]
+  },
+  {
+    "title": "运算律与简算",
+    "tasks": [
+      "math.pep1a-parts-order",
+      "math.multiplication-array-rows-columns",
+      "math.pep1b-nine",
+      "math.pep1a-nine-near",
+      "math.count-a-partly-filled-last-group-by-adding-occupants-or-removing-empty-places",
+      "math.build-four-fact-by-doubling-pairs",
+      "math.multiplication-fact-from-neighboring-group",
+      "math.nearly-hundred-shortfall",
+      "math.split-two-digit-divisor",
+      "math.combine-successive-subtractions-by-tracking-the-removed-total",
+      "math.bnu-four-upper-swap-array",
+      "math.repair-a-rounded-factor-product-by-adjusting-every-copy-exactly-once",
+      "math.pep4b-batch",
+      "math.pep4b-explain",
+      "math.associate-and-reorder-with-one-operation",
+      "math.quantify-an-omitted-distributive-copy",
+      "math.bnu-seven-upper-table",
+      "math.bnu-two-upper-split-square",
+      "math.identify-square-product-duplicate",
+      "math.recover-missing-factor-swap",
+      "math.bnu-three-upper-equal-packets",
+      "math.pep3b-choose-division",
+      "math.pep4a-evidence",
+      "math.pep3a-two-days",
+      "math.pep3b-row-count",
+      "math.subtract-fraction-bracket"
+    ]
+  },
+  {
+    "title": "乘除法的意义",
+    "tasks": [
+      "math.choose-operation-by-question",
+      "math.decide-total-by-row-meaning",
+      "math.sh54-2a-compare-zero-and-ten-groups",
+      "math.bnu-two-upper-other-array",
+      "math.bnu-two-upper-pair-chopsticks",
+      "math.bnu-two-upper-poem-grid",
+      "math.bnu-two-lower-page-stack",
+      "math.compare-two-arrays-same-total",
+      "math.grow-seven-table-by-a-row",
+      "math.pair-row-and-column-divisions",
+      "math.same-total-compare-group-size",
+      "math.pep2b-jump-size",
+      "math.use-an-unchanged-number-of-groups-to-derive-how-total-changes",
+      "math.sh54-2b-pose-two-division-questions",
+      "math.pep1b-pieces",
+      "math.bnu-two-upper-equal-product",
+      "math.bnu-two-upper-seat-limit",
+      "math.organize-division-cards-fixed-divisor",
+      "math.pep2b-match-word",
+      "math.quotient-share-or-scale",
+      "math.included-team-role",
+      "math.product-target-partly-made",
+      "math.zero-per-group-or-no-group",
+      "math.album-reserved-page",
+      "math.row-versus-group-growth",
+      "math.replace-two-successive-equal-partitions-with-one-combined-group-count",
+      "math.division-sharing-vs-grouping",
+      "math.regroup-an-unchanged-total",
+      "math.bnu-four-upper-tile-product",
+      "math.jj4a-table-rate",
+      "math.regroup-riders-same-number",
+      "math.split-key-colours-by-group",
+      "math.sh54-2b-convert-pieces-to-packs-before-combining",
+      "math.bnu-two-upper-quotient-unit",
+      "math.choose-question-before-sharing",
+      "math.distinguish-terms-by-story",
+      "math.repeated-subtraction-round-share",
+      "math.pep3a-factor-table",
+      "math.pep3a-zero-groups",
+      "math.jj4a-reflect",
+      "math.bnu-three-lower-shelf-split",
+      "math.bnu-three-upper-wheel-spares"
+    ]
+  },
+  {
+    "title": "加减法的进退位",
+    "tasks": [
+      "math.pep1b-break-ten",
+      "math.pep1b-related-fact",
+      "math.pep1a-ten-part"
+    ]
+  },
+  {
+    "title": "条件推理",
+    "tasks": [
+      "math.select-an-equal-group-plan-by-testing-two-limits-on-table-fact-candidates",
+      "math.use-nearby-allowed-sums-to-spot-an-impossible-teen-addition-record",
+      "math.check-a-game-instruction-by-walking-through-a-legal-sequence-instead-of-looking-only-at-the-final-score",
+      "math.track-alternating-turns-and-stop-when-a-counting-game-reaches-its-goal",
+      "math.locate-the-only-cell-available-for-a-particular-digit",
+      "math.bnu-two-upper-board-rule",
+      "math.bnu-two-upper-clue-box",
+      "math.bnu-two-upper-split-guess",
+      "math.sh54-2b-use-each-number-card-once",
+      "math.detect-missing-count-information-by-comparing-two-possible-stories",
+      "math.meal-plan-check-multiple-given-constraints",
+      "math.bnu-eight-upper-crossed-labels",
+      "math.pep6b-finish-order",
+      "math.bnu-eight-upper-reversible-cards",
+      "math.bnu-two-lower-eliminate-pair"
+    ]
+  },
+  {
+    "title": "有余数的除法",
+    "tasks": [
+      "math.bnu-two-upper-leftover",
+      "math.count-a-final-partial-trip-when-every-item-must-be-moved",
+      "math.stop-repeated-equal-packing-when-too-few-items-remain",
+      "math.bnu-two-upper-full-nests",
+      "math.bnu-two-lower-extra-boat",
+      "math.pep2b-gift-groups",
+      "math.pep2b-cash-notes",
+      "math.strict-fit-equality",
+      "math.remaining-puzzle-shifts",
+      "math.fixed-block-product-meaning-with-capacity-limit",
+      "math.voucher-complete-thresholds",
+      "math.bundle-shared-portions-before-checking-person-and-item-totals",
+      "math.infer-a-required-fleet-size-from-a-fixed-load-per-vehicle",
+      "math.bottleneck-mixed-kits",
+      "math.round-up-coach-count-with-passengers",
+      "math.pages-remaining-reading-days",
+      "math.bnu-two-upper-last-group",
+      "math.bnu-two-lower-trial-fit",
+      "math.count-complete-nine-petal-flowers",
+      "math.jj4a-adjust-up",
+      "math.regroup-spare-sticks",
+      "math.floor-first-ceil-next",
+      "math.pep2b-sort-method",
+      "math.bnu-eight-upper-remainder"
+    ]
+  },
+  {
+    "title": "统计表的行与列",
+    "rule": "先找出问题指明的行和列，交叉处就是要读的数。合计或比较前要对准对象、日期和单位，防止把合计栏再加一次。",
+    "primary": "math.bnu-two-upper-paired-ticket",
+    "related": [
+      "统计图的读法和选择",
+      "作图前先从表中提取同一指标的各项数据。"
+    ],
+    "tasks": [
+      "math.pep1b-category-total",
+      "math.bnu-two-upper-paired-ticket",
+      "math.bnu-two-lower-round-score",
+      "math.pep2b-table-sum",
+      "math.fill-inverse-multiplication-table",
+      "math.pep4a-population",
+      "math.pep4a-row-order",
+      "math.jj4a-pa-study-card",
+      "math.bnu-three-upper-growth-peak",
+      "math.pep3b-sample-limit",
+      "math.rank-round-by-round-decimal-scores-using-running-totals",
+      "math.distinguish-a-shared-peak-day-from-household-maxima",
+      "math.bnu-two-lower-joined-birds",
+      "math.fill-second-bin-from-total",
+      "math.pep4b-menu",
+      "math.bnu-three-lower-trip-quote",
+      "math.pep3b-combine-table",
+      "math.elective-recalculate-a-year-to-year-difference-after-a-statistical-release-revises-one-year"
+    ]
+  },
+  {
+    "title": "列式时的条件与问题",
+    "rule": "从最后要算的量倒推，先找缺少的条件，再用已知数求出它。每一步都要能说清算出的是什么及其单位。",
+    "primary": "math.two-step-intermediate-quantity",
+    "related": [
+      "四则运算顺序",
+      "合成综合算式时用括号保留需要先算的中间量。"
+    ],
+    "tasks": [
+      "math.pep1b-choose-unit",
+      "math.two-step-intermediate-quantity",
+      "math.pep1b-order",
+      "math.pep1a-tell-ten",
+      "math.revise-a-math-comic-so-another-reader-can-recover-the-operation",
+      "math.picture-story-math-information-panels",
+      "math.sh54-3a-compare-pooled-demand-and-capacity",
+      "math.pep2b-missing-tie",
+      "math.choose-linked-conditions-before-division"
+    ]
+  },
+  {
+    "title": "数表中的横移与竖移",
+    "rule": "先看横、竖相邻两格分别相差多少。按固定步长填表时，向前走加上这一步的变化，反向走就扣回去。",
+    "primary": "math.complete-a-number-grid-that-increases-by-one-in-two-directions",
+    "related": [
+      "位置与方向",
+      "用行和列的变化记录走了几格，再计算格中数字。"
+    ],
+    "tasks": [
+      "math.use-fixed-ten-column-grid-to-find-adjacent-number-patterns",
+      "math.complete-a-number-grid-that-increases-by-one-in-two-directions"
+    ]
+  },
+  {
+    "title": "奇数与偶数",
+    "rule": "把物品两两配对，恰好配完是偶数，单出一个是奇数。添一个会改变奇偶性，添一对不会。",
+    "primary": "math.pair-small-collections-to-explain-the-alternation-of-odd-and-even",
+    "related": [
+      "倍数与整除",
+      "配对后是否剩下一个，正好检验能否被2整除。"
+    ],
+    "tasks": [
+      "math.pair-small-collections-to-explain-the-alternation-of-odd-and-even"
+    ]
+  },
+  {
+    "title": "周期规律",
+    "tasks": [
+      "math.repeating-pattern-smallest-whole-block",
+      "math.express-a-wrapping-letter-shift-with-a-piecewise-rule",
+      "math.bnu-eight-upper-cyclic-letters",
+      "math.seq-recover-a-periodic-sequence-term-from-a-remainder-with-the-zero-case-aligned-to-index-one"
+    ]
+  },
+  {
+    "title": "等步长计数",
+    "rule": "依次比较相邻两数的差。按固定步长往后数，每走一步加上同样的数，走几步就增加几个步长。",
+    "primary": "math.additive-growth-constant-increment",
+    "related": [
+      "计数与顺序",
+      "从第一个数走到第几个数，所走步数比序号少一。"
+    ],
+    "tasks": [
+      "math.bnu-two-upper-equal-hops",
+      "math.bnu-two-upper-four-dots",
+      "math.bnu-two-upper-two-five",
+      "math.additive-growth-constant-increment",
+      "math.pep4b-sequence"
+    ]
+  },
+  {
+    "title": "圆与定点距离",
+    "tasks": [
+      "math.circle-rotation-template-outline",
+      "math.choose-a-circle-center-from-three-points-by-testing-two-distances",
+      "math.bnu-six-upper-match-disc",
+      "math.bnu-six-upper-mirror-fit",
+      "math.bnu-six-upper-wheel-height",
+      "math.reconstruct-a-snug-rectangular-frame-from-equal-circles-in-straight-rows",
+      "math.equal-radius-transfer-auxiliary-circle",
+      "math.circle-reach-range"
+    ]
+  },
+  {
+    "title": "立体图形及其表面",
+    "rule": "立体占有空间，表面可以是平面或曲面。辨认实物时要看各面的形状和连接方式，只描一个平面得到的是这个面的轮廓。",
+    "primary": "math.solid-flat-face-outline-trace",
+    "related": [
+      "长方体与正方体",
+      "分别描出盒子的面，能检查哪些是相同的长方形。"
+    ],
+    "tasks": [
+      "math.cylinder-sphere-flat-surface-test",
+      "math.solid-flat-face-outline-trace",
+      "math.choose-a-block-face-to-stamp-a-shape",
+      "math.bnu-four-lower-flat-solid",
+      "math.pep6a-circular-face",
+      "math.pep6b-surface-family",
+      "math.test-whether-unit-cubes-form-one-connected-model-by-following-shared-faces",
+      "math.pep1a-object-shape",
+      "math.bnu-two-lower-flat-to-form"
+    ]
+  },
+  {
+    "title": "图形的分割与拼补",
+    "tasks": [
+      "math.shape-tile-cover-no-overlap-gap"
+    ]
+  },
+  {
+    "title": "分数的意义",
+    "tasks": [
+      "math.check-two-equal-paper-parts-by-folding-or-rearranging",
+      "math.occupied-tray-fraction",
+      "math.preserve-a-fraction-when-moving-coloured-parts",
+      "math.pep3a-compare-count",
+      "math.pep3a-fraction-team",
+      "math.pep3a-panel-grid",
+      "math.fraction-same-label-different-whole",
+      "math.name-a-fraction-of-a-collection-by-counting-equal-groups",
+      "math.update-both-counts-of-a-fraction-after-adding-an-item",
+      "math.pep4a-scale-talk",
+      "math.compare-survey-sizes",
+      "math.daily-reading-share-of-book",
+      "math.second-cut-inside-strip"
+    ]
+  },
+  {
+    "title": "拼图的外轮廓",
+    "rule": "沿图形外边界连续描一圈，内部接缝不算边。相连且同一直线上的小段合成一条边，改变方向才开始新的一条。",
+    "primary": "math.bnu-three-upper-joined-outline",
+    "related": [
+      "周长与面积",
+      "先辨清外轮廓，求周长时才不会多算接缝。"
+    ],
+    "tasks": [
+      "math.compose-flat-shapes-by-matching-a-full-shared-edge",
+      "math.bnu-three-upper-joined-outline",
+      "math.pep3b-fold-corner",
+      "math.pep1b-outline",
+      "math.bnu-two-lower-split-outline"
+    ]
+  },
+  {
+    "title": "四边形的分类",
+    "tasks": [
+      "math.bnu-two-lower-frame-change",
+      "math.jj4a-poly-overlap",
+      "math.bnu-three-upper-angle-sort",
+      "math.jj4a-poly-channel"
+    ]
+  },
+  {
+    "title": "长度测量与换算",
+    "tasks": [
+      "math.compare-bent-cords-with-aligned-ends",
+      "math.bnu-two-upper-broken-ruler",
+      "math.bnu-two-upper-ruler-origin",
+      "math.bnu-two-upper-ruler-reset",
+      "math.bnu-two-upper-stick-check",
+      "math.bnu-two-upper-team-measure",
+      "math.length-compare-varying-informal-units",
+      "math.add-adjacent-segments",
+      "math.calibrate-a-body-based-length-unit-before-estimating-another-object",
+      "math.select-body-span-for-purpose",
+      "math.translate-between-single-foot-advances-and-paired-steps-in-a-labeled-diagram",
+      "math.bnu-three-upper-ruler-count",
+      "math.recover-a-road-segment-length-from-two-mileage-markers-on-the-same-chain",
+      "math.bnu-three-lower-hat-check",
+      "math.bnu-three-lower-height-near",
+      "math.extend-a-short-ruler-measurement-by-marking-each-contiguous-segment",
+      "math.convert-historical-length-with-a-specified-shi-to-metric-standard",
+      "math.campus-plan-recheck",
+      "math.test-visual-length-illusions-by-endpoint-readings",
+      "math.bnu-seven-upper-comparelines",
+      "math.bnu-two-upper-metre-extra",
+      "math.length-unit-same-place-different-object",
+      "math.bnu-three-upper-hundred-pace",
+      "math.compare-distance-table-in-ten-thousand-km"
+    ]
+  },
+  {
+    "title": "分类统计与核对",
+    "tasks": [
+      "math.pep1a-school-gate",
+      "math.audit-category-labels-against-each-object-when-all-totals-match",
+      "math.count-kinds-that-can-supply-a-matching-pair",
+      "math.classify-shapes-specific-and-broad-group",
+      "math.sort-by-retrieval-purpose",
+      "math.category-switch-criterion-same-set",
+      "math.classification-two-level-count-check",
+      "math.tally-every-item-write-once",
+      "math.classify-integer-measurements-on-the-boundaries-of-bands",
+      "math.frequency-table-category",
+      "math.pep3b-vote-color",
+      "math.allocate-boundary-scores-to-exclusive-bar-chart-intervals",
+      "math.use-response-identifiers-to-find-an-omission-hidden-by-a-repeat",
+      "math.bnu-six-upper-nested-age",
+      "math.bnu-six-upper-plate-check",
+      "math.bnu-six-upper-plate-record",
+      "math.bnu-two-lower-shape-count",
+      "math.pep1b-missing-card",
+      "math.classify-by-independent-tests",
+      "math.jj4a-review-sort",
+      "math.pep1a-sort-review"
+    ]
+  },
+  {
+    "title": "位置与方向",
+    "tasks": [
+      "math.bnu-two-upper-grid-mouth",
+      "math.pep1a-desk-corner",
+      "math.pep1a-hand-check",
+      "math.pep1a-intro-position",
+      "math.orientation-relative-to-facing-person",
+      "math.bnu-two-upper-orient-map",
+      "math.bnu-two-upper-rail-match",
+      "math.primary-route-follow-reverse-directions",
+      "math.bnu-three-upper-between-cardinals",
+      "math.locate-a-map-point-by-cross-checking-two-location-clues",
+      "math.read-a-clock-direction-from-the-observers-current-heading",
+      "math.pep4a-map-origin",
+      "math.pep4a-route-replay",
+      "math.bearing-dual-description",
+      "math.pep6a-locate-data",
+      "math.pep6a-move-origin",
+      "math.bnu-six-upper-replay-board",
+      "math.convert-a-bearing-to-an-angle-from-east",
+      "math.reverse-a-park-bearing-when-the-observation-point-and-target-switch",
+      "math.bnu-seven-upper-bearing",
+      "math.bnu-eight-upper-polar"
+    ]
+  },
+  {
+    "title": "人民币与购物计算",
+    "tasks": [
+      "math.bnu-two-upper-coin-tens",
+      "math.sh54-2a-check-shopping-list-against-limit",
+      "math.sh54-2a-read-denomination-with-unit",
+      "math.read-jiao-as-tenths-of-a-yuan",
+      "math.person-vehicle-bill",
+      "math.compare-the-piece-count-of-two-exact-payments",
+      "math.sh54-3a-add-personal-cost-and-shared-fee",
+      "math.jj4a-return-cost",
+      "math.pep3b-box-cost",
+      "math.pep3a-ticket-rate",
+      "math.pep3a-ticket-rule",
+      "math.distinguish-person-ticket-from-room-night",
+      "math.match-price-label-unit-to-purchase",
+      "math.audit-trip-plan-for-return-and-transfer"
+    ]
+  },
+  {
+    "title": "钟表与经过时间",
+    "tasks": [
+      "math.sh54-1b-order-hours-and-halves",
+      "math.pep2b-duration-unit",
+      "math.pep2b-progress-check",
+      "math.bnu-three-lower-reschedule",
+      "math.fixed-break-schedule-repair",
+      "math.daylight-compare-duration-using-rise-set-changes-together",
+      "math.night-duration-use-adjacent-dates-across-midnight",
+      "math.reconcile-segment-running-times-and-station-dwells-in-a-timetable",
+      "math.bnu-four-upper-span-timing"
+    ]
+  },
+  {
+    "title": "归一法与归总法",
+    "rule": "每份数量固定时，把总量除以份数先求一份，再乘新份数。若新份数是原来的几倍，也可以把原总量乘几。",
+    "primary": "math.pep3b-unit-load",
+    "related": [
+      "乘除法的意义",
+      "归一和归总分别用到等分除法和相同份数的乘法。"
+    ],
+    "tasks": [
+      "math.pep2b-timer-check",
+      "math.estimate-large-stack-by-block-thickness",
+      "math.pep4a-stack",
+      "math.jj4a-bn-hundred-million",
+      "math.pep3b-unit-load",
+      "math.extend-fixed-rate-table",
+      "math.scale-a-fleet-output-through-one-vehicle-in-the-same-time",
+      "math.bnu-four-lower-water-lot",
+      "math.convert-amounts-by-checking-which-currency-and-batch-size-a-rate-quotes",
+      "math.pep6b-lighting-days",
+      "math.pep6b-remaining-paper",
+      "math.check-file-fit-and-estimate-remaining-copy-time-from-reported-progress",
+      "math.aggregate-meal-log-by-category-and-measured-portion",
+      "math.meal-mass-and-nutrient-percentage-denominator",
+      "math.serving-order-reversal",
+      "math.stop-idle-flow",
+      "math.carbon-footprint-convert-activity-with-matching-factor-units",
+      "math.combine-field-production-by-multiplying-each-area-by-its-own-yield-rate",
+      "math.rescale-beat-axis-to-seconds-with-a-specified-tempo",
+      "math.bnu-two-lower-stack-ratio",
+      "math.scale-between-unmatched-groups"
+    ]
+  },
+  {
+    "title": "线段的中点与和差",
+    "tasks": [
+      "math.locate-room-relative-to-hall",
+      "math.construct-segment-sum-difference-with-compass",
+      "math.midpoint-both-between-and-equal-segments",
+      "math.segment-length-addition-difference-requires-point-order",
+      "math.recover-the-near-corner-radius-from-the-midpoint-radius-and-width"
+    ]
+  },
+  {
+    "title": "自然数没有最大数",
+    "rule": "任一个自然数加1，都会得到一个更大的自然数。固定位数能写出的最大数加1，只是多了一位。",
+    "primary": "math.distinguish-a-digit-limit-from-the-absence-of-a-largest-natural-number",
+    "related": [
+      "加减法的进退位",
+      "各位全为9的数再加1时，连续进位会产生一个更高的数位。"
+    ],
+    "tasks": [
+      "math.distinguish-a-digit-limit-from-the-absence-of-a-largest-natural-number"
+    ]
+  },
+  {
+    "title": "不同进位制的位值",
+    "rule": "满几进一，相邻两位的进率就是几。在整数部分从个位往左，依次按进率扩大每一位的单位，把各位表示的量相加。",
+    "primary": "math.convert-an-octal-string-by-positional-expansion",
+    "related": [
+      "整数的十进位值",
+      "十进制与二进制都按位置计数，区别在每次进位要凑满几个。"
+    ],
+    "tasks": [
+      "math.two-symbol-carry-groups",
+      "math.convert-an-octal-string-by-positional-expansion",
+      "math.document-and-cross-check-a-base-conversion",
+      "math.interpret-the-same-digit-string-in-two-positional-bases",
+      "math.normalize-a-place-value-record-with-successive-equal-rate-exchanges"
+    ]
+  },
+  {
+    "title": "小数的数位和大小",
+    "tasks": [
+      "math.bnu-three-upper-note-zero",
+      "math.find-which-tenths-mark-is-permitted-between-two-measured-decimals",
+      "math.pep3b-decimal-limit",
+      "math.hundred-grid-intersection",
+      "math.decimal-price-comparison-pair",
+      "math.pep4b-fixed",
+      "math.pep4b-interval",
+      "math.pep4b-line",
+      "math.pep4b-units",
+      "math.decimal-caption-target",
+      "math.bnu-five-upper-scale-reading",
+      "math.bnu-five-upper-rain-delta",
+      "math.bnu-three-upper-decimal-wallet",
+      "math.bnu-three-upper-growing-height",
+      "math.decimal-missing-window",
+      "math.decimal-second-sheet",
+      "math.pep4b-compare-dec",
+      "math.pep4b-path"
+    ]
+  },
+  {
+    "title": "分数加减与比较",
+    "tasks": [
+      "math.emptied-cup-top-ups",
+      "math.compare-the-share-of-a-fixed-selection-in-different-collections",
+      "math.bnu-five-lower-rain-change",
+      "math.bnu-five-lower-split-free",
+      "math.fraction-plan-excess",
+      "math.fraction-table-residual-column",
+      "math.mixed-operations-one-benchmark",
+      "math.track-each-ingredient-through-refilling-and-pouring-a-uniform-mixture",
+      "math.explain-correction-evidence",
+      "math.regroup-fraction-addends",
+      "math.remaining-after-categories",
+      "math.subtract-from-combined-shares"
+    ]
+  },
+  {
+    "title": "分数乘除法",
+    "tasks": [
+      "math.trace-a-half-of-the-remainder-back-to-the-starting-strip",
+      "math.reset-the-whole-after-removing-the-first-fraction-of-a-collection",
+      "math.bnu-five-lower-portion-table",
+      "math.strip-rebuild-units",
+      "math.pep6a-integer-bridge",
+      "math.different-cuts-same-share",
+      "math.equal-share-two-units",
+      "math.bnu-five-lower-scale-one",
+      "math.bnu-six-upper-rhythm-block",
+      "math.find-the-first-bounce-below-a-threshold-with-a-fixed-retained-fraction",
+      "math.pep6a-cut-ribbon",
+      "math.pep6a-join-fractions",
+      "math.fraction-known-part-recover-referent-whole",
+      "math.fraction-operation-estimate-by-size",
+      "math.bnu-five-lower-whole-route",
+      "math.remaining-capacity-parts",
+      "math.pep6a-after-saving",
+      "math.pep6a-larger-reference"
+    ]
+  },
+  {
+    "title": "周长与面积",
+    "tasks": [
+      "math.frame-perimeter-shortage",
+      "math.bnu-three-lower-folded-boundary",
+      "math.bnu-three-lower-measure-plan",
+      "math.pep3b-square-grid",
+      "math.measure-curved-outline-with-thread",
+      "math.preserve-wire-length-when-reshaping",
+      "math.bnu-three-lower-outline-delta",
+      "math.bnu-three-lower-rectangle-record",
+      "math.bnu-three-lower-wall-fence",
+      "math.pep3b-trace-route",
+      "math.jj4a-pa-copy-start",
+      "math.jj4a-pa-grid-edge",
+      "math.jj4a-wire",
+      "math.pep3b-surface-area",
+      "math.compare-corner-cut-and-edge-notch",
+      "math.distinguish-centimetre-and-square-centimetre",
+      "math.bnu-two-lower-shaped-loop"
+    ]
+  },
+  {
+    "title": "小数点移动与数的大小",
+    "rule": "小数点向右移一位，原数乘10，向左移一位，原数除以10。移动几位就连续做几次，位数不够时用0补齐。",
+    "primary": "math.pep4b-roundtrip",
+    "related": [
+      "小数的数位和大小",
+      "观察同一个数字移到了哪一位，就能解释原数怎样变化。"
+    ],
+    "tasks": [
+      "math.pep4b-inverse",
+      "math.pep4b-roundtrip"
+    ]
+  },
+  {
+    "title": "间隔与端点",
+    "tasks": [
+      "math.queue-rank-span",
+      "math.divide-several-strips",
+      "math.count-equal-gaps-on-a-closed-loop-without-repeating-the-start",
+      "math.chain-join-difference",
+      "math.pep1a-between",
+      "math.count-gaps-in-step-markers"
+    ]
+  },
+  {
+    "title": "多位数乘法",
+    "tasks": [
+      "math.sh54-3a-place-one-digit-under-ones",
+      "math.text-row-empty-slots",
+      "math.pep3b-feedback-step",
+      "math.pep3a-split-mouth",
+      "math.sh54-3a-hold-one-factor-and-scale-the-other",
+      "math.sh54-3a-sum-three-partial-products",
+      "math.predict-product-change-with-one-factor-fixed",
+      "math.pep4a-scale-product"
+    ]
+  },
+  {
+    "title": "首尾配对求和",
+    "rule": "一串数按相同的数逐次增加时，首尾、第二个与倒数第二个的和都相同。两头向中间配对，项数是奇数时别漏掉中间一项。",
+    "primary": "math.pep4b-endpairs",
+    "related": [
+      "运算律与简算",
+      "交换和结合加数，把相同的小计归到一起。"
+    ],
+    "tasks": [
+      "math.pep4b-endpairs",
+      "math.translate-an-increasing-row-stack-into-a-triangular-total-model"
+    ]
+  },
+  {
+    "title": "数字编码与字段",
+    "rule": "按约定的位置和位数拆读编号，开头的0也可能占一位。要让编号唯一，所有对象都得有足够的可用号码，且完整编号不能重合。",
+    "primary": "math.design-fixed-width-record-identifiers-that-distinguish-all-items-within-a-room",
+    "related": [
+      "计数与顺序",
+      "编号用于区分对象，不能把编号大小直接当成物品多少。"
+    ],
+    "tasks": [
+      "math.pep3a-code-slots",
+      "math.design-fixed-width-record-identifiers-that-distinguish-all-items-within-a-room",
+      "math.keep-an-assigned-student-id-stable-when-grade-level-changes",
+      "math.verify-a-code-against-field-ranges-and-the-original-item-record",
+      "math.structured-code-read-fields-preserve-width",
+      "math.bnu-four-upper-code-padding",
+      "math.bnu-four-upper-code-prefix",
+      "math.jj4a-bn-code-capacity",
+      "math.jj4a-bn-code-read",
+      "math.event-id-collision"
+    ]
+  },
+  {
+    "title": "限制条件下的方案比较",
+    "rule": "先逐项检查容量、时间、费用等限制。只在符合全部要求的方案中按同一目标比较，整箱、整车等数量要取整数。",
+    "primary": "math.minimize-boat-hire-cost-with-spare-seats-and-whole-boats",
+    "related": [
+      "有序列举",
+      "有序列全可用组合，才能检验所选方案是否确实最省。"
+    ],
+    "tasks": [
+      "math.bnu-three-lower-pack-swap",
+      "math.sh54-3a-list-pairs-within-a-budget",
+      "math.whole-bus-price-comparison",
+      "math.minimize-boat-hire-cost-with-spare-seats-and-whole-boats",
+      "math.jj4a-album-select",
+      "math.jj4a-choose-load",
+      "math.compare-feasible-lesson-menus-by-a-stated-objective-and-report-ties",
+      "math.select-least-cost-transport-under-time-limit",
+      "math.term-deadline-screen",
+      "math.check-room-upgrades-by-preserving-beds-and-room-count",
+      "math.bnu-eight-lower-network",
+      "math.pep4a-affordable",
+      "math.lunch-response-bases",
+      "math.infer-rider-count-from-two-fleet-plans-only-when-the-full-seat-condition-is-known",
+      "math.test-itinerary-deadline-and-spending-per-person"
+    ]
+  },
+  {
+    "title": "计算器的输入与纠错",
+    "rule": "按键含义以机身说明为准。若CE只清除当前输入，输错第二个数时可保留前面的数和运算符，清除并重输第二个数。",
+    "primary": "math.correct-a-single-calculator-entry",
+    "related": [
+      "近似数与估算",
+      "先估计结果的大致范围，能帮助发现漏输和错位。"
+    ],
+    "tasks": [
+      "math.correct-a-single-calculator-entry"
+    ]
+  },
+  {
+    "title": "命题与反例",
+    "tasks": [
+      "math.calculator-pattern-test-more-than-examples",
+      "math.geometry-direct-proof-chain-check-known-and-conclusion",
+      "math.distinguish-a-recorded-pythagorean-example-from-a-general-proposition-and-proof",
+      "math.bnu-eight-lower-proof",
+      "math.bnu-eight-upper-evidence-scope",
+      "math.bnu-eight-upper-proof-review",
+      "math.bnu-eight-upper-text-history",
+      "math.bnu-eight-upper-visual-illusion",
+      "math.test-general-claim-with-special-shape",
+      "math.bnu-eight-upper-negate-logic",
+      "math.bnu-eight-upper-polynomial-check",
+      "math.bnu-eight-upper-single-failure",
+      "math.bnu-eight-upper-counter",
+      "math.organize-methods-by-applicability-and-counterexample",
+      "math.pepa-s3-pattern",
+      "math.elective-distinguish-a-finite-pattern-conjecture-from-a-deductive-argument",
+      "math.elective-use-small-models-to-test-whether-a-candidate-axiom-follows-from-the-other-axioms"
+    ],
+    "note": "涉及历史选修教材的例题供方法对照，学习范围以相应课标条目为准。"
+  },
+  {
+    "title": "倍数关系",
+    "tasks": [
+      "math.combine-multiple-and-one-set",
+      "math.compare-two-variable-unit-yields-by-dividing-normalized-quantities",
+      "math.pep2b-copies",
+      "math.pep2b-drawing-check"
+    ]
+  },
+  {
+    "title": "工作效率与总量",
+    "tasks": [
+      "math.fill-time-count-table-by-machine-rate",
+      "math.hold-total-work-fixed-when-the-completion-time-changes",
+      "math.two-team-pauses",
+      "math.pep6a-joint-trip",
+      "math.linear-work-total-with-rate-change-and-time-split",
+      "math.bnu-seven-upper-teamwork",
+      "math.bnu-seven-upper-work",
+      "math.match-a-robot-cycle-to-a-complete-output-count",
+      "math.jj4a-fixed-total"
+    ]
+  },
+  {
+    "title": "路程、速度与时间",
+    "tasks": [
+      "math.delayed-start-gap",
+      "math.identify-when-shortest-distance-is-not-least-travel-time",
+      "math.count-opposite-direction-meetings-on-a-loop",
+      "math.infer-distance-to-a-landmark-from-timetable",
+      "math.subtract-travel-times-before-and-after-a-speed-increase-on-one-route",
+      "math.separating-motion-initial-gap",
+      "math.bnu-seven-upper-catch",
+      "math.bnu-seven-upper-circuit",
+      "math.bnu-eight-upper-tunnel",
+      "math.model-a-fixed-trip-after-a-speed-change-at-a-known-time",
+      "math.uniform-speed-table-step",
+      "math.linear-model-meeting-and-catching-up-same-clock",
+      "math.keep-outbound-distance-fixed-when-inferring-a-return-speed-from-shorter-time",
+      "math.convert-an-opposing-cabin-meeting-interval-to-a-fixed-point-headway",
+      "math.count-cleared-units-at-a-deadline-from-ordered-signed-boundary-positions"
+    ]
+  },
+  {
+    "title": "等量替换与分次称量",
+    "rule": "在已知同一读数对应相同质量时，可用等重物品替换待测物。再把替代物分成不重叠的几批称量，把各批质量相加。",
+    "primary": "math.equal-quantity-replacement-weigh-in-parts",
+    "related": [
+      "质量单位",
+      "分批称量后要统一质量单位再求和。"
+    ],
+    "tasks": [
+      "math.match-groups-of-middle-objects-on-balances",
+      "math.check-that-a-shared-displacement-mark-justifies-equal-replacement",
+      "math.equal-quantity-replacement-weigh-in-parts",
+      "math.same-boat-extra-load"
+    ]
+  },
+  {
+    "title": "假设与替换法",
+    "rule": "两类对象的总个数不变，先假设全是第一类。实际总量与假设总量的差，除以每换一个造成的非零变化量，得到第二类的个数。",
+    "primary": "math.derive-the-number-of-replacements-from-an-all-one-type-baseline",
+    "related": [
+      "用方程解题",
+      "把第二类的个数设为未知数，就能把总量差写成等式。"
+    ],
+    "tasks": [
+      "math.derive-the-number-of-replacements-from-an-all-one-type-baseline",
+      "math.start-from-a-mixed-trial-and-choose-which-kind-to-replace",
+      "math.account-for-both-gained-and-avoided-lost-points-in-a-score-swap",
+      "math.check-integer-feasibility-in-a-two-type-total-with-endpoint-and-step",
+      "math.solve-two-type-counts-by-unit-difference-from-a-common-baseline",
+      "math.bnu-five-upper-ancient-count",
+      "math.impossible-leg-count"
+    ]
+  },
+  {
+    "title": "商的变化规律",
+    "tasks": [
+      "math.bnu-three-upper-shift-divide",
+      "math.jj4a-missing-factor"
+    ]
+  },
+  {
+    "title": "并行任务与总用时",
+    "rule": "可同时开始、互不影响的两件事，全部完成要等较慢的一件。必须依次完成的环节要把用时相加。",
+    "primary": "math.waiting-overflow-tail",
+    "related": [
+      "钟表与经过时间",
+      "先在时间轴标出起止时刻，重叠的时段只计一次。"
+    ],
+    "tasks": [
+      "math.waiting-overflow-tail",
+      "math.bnu-four-lower-task-overlap",
+      "math.bnu-minimize-parallel-time"
+    ]
+  },
+  {
+    "title": "直线、射线与线段",
+    "tasks": [
+      "math.compare-direct-and-bent-paths",
+      "math.read-a-ray-name-with-its-endpoint-first",
+      "math.remove-repeated-lines-through-collinear-points",
+      "math.bnu-seven-upper-ray",
+      "math.fix-a-line-with-two-distinct-points",
+      "math.two-distinct-points-determine-one-line-incidence",
+      "math.bnu-seven-upper-fixed",
+      "math.bnu-seven-upper-name",
+      "math.bnu-seven-upper-shortest",
+      "math.shortest-single-boundary-contact-from-opposite-half-planes",
+      "math.bnu-eight-lower-underpass"
+    ]
+  },
+  {
+    "title": "角的大小与度量",
+    "tasks": [
+      "math.pep3a-angle-def",
+      "math.joint-origin-angle-check",
+      "math.bnu-three-upper-overlay-angle",
+      "math.bnu-three-upper-pivot-turn",
+      "math.protractor-check-other-ray",
+      "math.bnu-four-upper-angle-repeat",
+      "math.pep4a-restore-angle",
+      "math.angle-name-middle-letter-and-context-for-single-vertex",
+      "math.bnu-seven-upper-measure",
+      "math.bnu-seven-upper-overlap",
+      "math.bnu-seven-upper-vertex",
+      "math.distinguish-an-attained-straight-view-angle-from-a-limit-when-a-route-crosses-the-goal-interior",
+      "math.pep4a-angle-tools",
+      "math.jj4a-poly-fold"
+    ]
+  },
+  {
+    "title": "点到线段的最短距离",
+    "rule": "先向线段所在直线作垂线。垂足在线段上时取垂线段长，垂足在线段外时取该点到两个端点距离中较小的一个。",
+    "primary": "math.test-whether-the-perpendicular-foot-lies-on-a-finite-segment-before-measuring",
+    "related": [
+      "平行与垂直",
+      "点到直线的垂距能否直接使用，取决于垂足是否落在允许范围内。"
+    ],
+    "tasks": [
+      "math.nearest-permitted-point",
+      "math.bnu-r2-vec-near",
+      "math.test-whether-the-perpendicular-foot-lies-on-a-finite-segment-before-measuring"
+    ]
+  },
+  {
+    "title": "莫比乌斯带的面与边界",
+    "rule": "把纸条一端扭半圈再与另一端粘合，得到只有一个面、一条边界的纸带。沿中线剪开，仍连成一个更长的环。",
+    "primary": "math.bnu-six-lower-ribbon-side",
+    "related": [
+      "几何体的展开图",
+      "把纸带摊开标出接缝两端的对应点，可追踪粘合后哪些边相连。"
+    ],
+    "tasks": [
+      "math.trace-the-face-and-boundary-of-a-half-twisted-paper-loop",
+      "math.bnu-six-lower-ribbon-side",
+      "math.bnu-six-lower-ring-split"
+    ]
+  },
+  {
+    "title": "面积单位与换算",
+    "tasks": [
+      "math.compare-counts-with-different-unit-tiles"
+    ]
+  },
+  {
+    "title": "三角形的稳定性",
+    "rule": "三条边长固定，三角形的形状就确定了。四边形边长固定时角度还可能变化，加一条固定长度的对角撑可把框架分成两个稳定的三角形。",
+    "primary": "math.jj4a-poly-brace",
+    "related": [
+      "三角形的边和角",
+      "三根棒能围成三角形后，保持三边长就能保持各角大小。"
+    ],
+    "tasks": [
+      "math.jj4a-poly-brace",
+      "math.triangle-rigidity-under-fixed-side-lengths-and-diagonal-bracing",
+      "math.jj4a-poly-hinge"
+    ]
+  },
+  {
+    "title": "从不同方向观察",
+    "tasks": [
+      "math.bnu-three-upper-camera-order",
+      "math.bnu-three-upper-corner-photo",
+      "math.bnu-three-upper-desk-block",
+      "math.bnu-three-upper-height-order",
+      "math.bnu-three-upper-opposite-seats",
+      "math.bnu-three-upper-window-frame",
+      "math.match-opposite-observer-views-by-reversing-left-and-right",
+      "math.bnu-four-upper-binary-view",
+      "math.bnu-four-upper-camera-path",
+      "math.bnu-four-upper-photo-order",
+      "math.hidden-extra-cube",
+      "math.infer-view-ambiguity-request-second-view",
+      "math.bnu-two-lower-hidden-side",
+      "math.bnu-four-upper-layer-plan",
+      "math.bnu-four-lower-hidden-depth",
+      "math.bnu-four-lower-layered-rebuild",
+      "math.find-a-minimum-and-test-hidden-depth-from-one-cube-silhouette"
+    ]
+  },
+  {
+    "title": "几何体的展开图",
+    "tasks": [
+      "math.bnu-three-lower-net-mix",
+      "math.bnu-three-lower-net-sort",
+      "math.track-face-adjacency-when-opening-and-refolding-a-box",
+      "math.bnu-five-lower-net-cut",
+      "math.bnu-five-lower-house-fold",
+      "math.bnu-seven-upper-close",
+      "math.bnu-seven-upper-cuts",
+      "math.bnu-seven-upper-hidden"
+    ]
+  },
+  {
+    "title": "轴对称",
+    "tasks": [
+      "math.bnu-three-lower-fold-orient",
+      "math.bnu-three-lower-mirror-test",
+      "math.bnu-three-lower-motif-fit",
+      "math.bnu-three-lower-crease-join",
+      "math.bnu-three-lower-motif-grid",
+      "math.pep4b-cuts",
+      "math.explain-the-thirty-degree-rectangle-fold-using-a-half-height-image-and-an-angle-bisector",
+      "math.count-reflected-paper-cut-marks-on-and-off-the-fold",
+      "math.bnu-eight-lower-folds",
+      "math.complete-a-symmetric-letter-by-matching-stroke-endpoints",
+      "math.construct-reflected-point-by-foot-and-equal-extension",
+      "math.reflect-across-coordinate-diagonals-by-coordinate-swap",
+      "math.distinguish-pattern-scale-from-symmetry"
+    ]
+  },
+  {
+    "title": "平移与旋转",
+    "tasks": [
+      "math.motion-parts-separate",
+      "math.bnu-three-lower-patch-net",
+      "math.bnu-five-upper-tile-audit",
+      "math.perpendicular-grid-step",
+      "math.quarter-square-overlap-by-rotation",
+      "math.bnu-eight-lower-trace",
+      "math.bnu-eight-lower-wheel",
+      "math.construct-a-rotated-polygon-with-one-ray-and-radius-for-each-vertex",
+      "math.bnu-eight-lower-pattern",
+      "math.bnu-three-lower-motion-sort",
+      "math.track-a-coloured-vane-through-successive-turns-about-one-centre"
+    ]
+  },
+  {
+    "title": "调查问题与记录方法",
+    "rule": "先明确向谁调查、调查什么以及时间范围。问卷每题只问一件事，避免诱导，单选题要让每个有效回答恰好落在一个选项中。",
+    "primary": "math.survey-neutral-question-and-specified-reference-window",
+    "related": [
+      "分类统计与核对",
+      "从单选答案汇总各类人数，可核查选项是否漏掉某类回答。"
+    ],
+    "tasks": [
+      "math.collect-data-select-method-match-question",
+      "math.survey-response-interval-options-no-overlap-no-gaps",
+      "math.bnu-seven-upper-f-data-route",
+      "math.bnu-seven-upper-f-method",
+      "math.bnu-seven-upper-f-one-choice",
+      "math.bnu-seven-upper-f-question-design",
+      "math.design-separate-comparable-measures-for-reading-preference-and-quantity",
+      "math.survey-neutral-question-and-specified-reference-window",
+      "math.normalize-repeat-attempts-to-a-common-observation-rule",
+      "math.design-repeat-measurements-of-one-object-with-comparable-trial-conditions",
+      "math.pep6a-sport-query",
+      "math.pepa2-survey-brackets",
+      "math.stat-select-a-data-source-by-matching-its-unit-scope-and-observation-window",
+      "math.elective-match-survey-collection-methods-to-observable-behavior-stated-reasons-and-records",
+      "math.elective-pilot-a-questionnaire-to-detect-double-barrels-and-response-bias"
+    ]
+  },
+  {
+    "title": "统计图的读法和选择",
+    "tasks": [
+      "math.scaled-pictograph-use-key-interval",
+      "math.compare-long-bar-labels",
+      "math.choose-a-grid-step-that-fits-the-largest-bar-with-exact-grid-tops",
+      "math.count-all-highest-bars-when-the-maximum-is-shared",
+      "math.draw-bar-chart-axes-scale-and-width",
+      "math.multiple-bar-chart-legend-group-compare",
+      "math.choose-between-a-category-with-the-largest-total-and-the-largest-group-gap",
+      "math.distinguish-a-peak-sales-day-from-the-larger-total-in-a-fixed-pair-of-days",
+      "math.find-when-a-series-first-leads-in-the-running-total",
+      "math.bnu-four-lower-compare-trend",
+      "math.bnu-four-lower-plot-order",
+      "math.line-drop-year-end",
+      "math.parallel-lines-gap-trend",
+      "math.compare-lines-same-time",
+      "math.temperature-window-overlap",
+      "math.draw-line-chart-by-time-and-point-value",
+      "math.two-time-series-common-axes-comparison",
+      "math.bnu-seven-upper-f-stopwatch",
+      "math.bnu-seven-upper-f-chart-match",
+      "math.find-the-first-observed-lead-change-in-paired-annual-series-and-bound-the-date",
+      "math.bnu-seven-upper-f-increase",
+      "math.bnu-seven-upper-f-season-total",
+      "math.align-different-unit-time-series-by-year-and-compare-only-within-series-changes",
+      "math.estimate-between-neighboring-samples-on-a-time-line-chart"
+    ]
+  },
+  {
+    "title": "分组数据能确定的范围",
+    "rule": "汇总后，确定符合条件的人数是下限，再加上尚不能确定的人数得到上限。还要检查汇总能否反推出个体记录，例如单人组的均值就是这个人的原值。",
+    "primary": "math.bound-a-count-when-a-threshold-falls-inside-a-reported-bar-group",
+    "related": [
+      "频数与频率",
+      "判断分组频数能否回答问题，要看门槛是否落在组内。"
+    ],
+    "tasks": [
+      "math.other-category-boundary",
+      "math.pep3b-group-limits",
+      "math.test-which-vote-outcomes-remain-possible-with-unsubmitted-ballots",
+      "math.bound-a-count-when-a-threshold-falls-inside-a-reported-bar-group",
+      "math.survey-nonresponse-bound-full-group-share",
+      "math.hypothetical-return-threshold",
+      "math.test-if-two-separate-counts-determine-a-joint-category",
+      "math.bnu-seven-upper-f-dot-loss",
+      "math.stats-bound-a-threshold-share-when-a-bin-is-split",
+      "math.stats-choose-a-plot-by-which-raw-records-remain-readable",
+      "math.stat-share-aggregated-statistics-without-exposing-identifiable-single-records"
+    ]
+  },
+  {
+    "title": "平均数",
+    "tasks": [
+      "math.jj4a-pa-mean-change",
+      "math.jj4a-pa-rope-groups",
+      "math.jj4a-pa-stock",
+      "math.compare-waste-amounts-on-an-equal-per-hundred-residents-basis",
+      "math.mean-per-person-per-group",
+      "math.weigh-a-counted-batch-before-estimating-one-light-object",
+      "math.mean-over-date-boundary",
+      "math.pep5a-average-jump",
+      "math.compare-unit-rate-choice-by-division",
+      "math.bnu-seven-upper-f-five-day",
+      "math.bnu-seven-upper-roll",
+      "math.jj4a-pa-drop-extremes",
+      "math.scale-a-per-order-waste-estimate-by-matched-order-counts"
+    ]
+  },
+  {
+    "title": "年月日与周期",
+    "tasks": [
+      "math.bnu-three-upper-cross-month-week",
+      "math.calendar-extra-row"
+    ]
+  },
+  {
+    "title": "周期现象的观测记录",
+    "rule": "比较周期变化，要在同一地点按相同方法定时记录，观察时间至少覆盖待研究的一轮。比较周年日影时，固定直杆并在当地正午测量。",
+    "primary": "math.infer-a-solstice-from-comparable-noon-shadow-records",
+    "related": [
+      "年月日与周期",
+      "昼夜和四季的周期不同，按日或按年安排记录才能作出比较。"
+    ],
+    "tasks": [
+      "math.infer-a-solstice-from-comparable-noon-shadow-records",
+      "math.pep3b-calendar-scale",
+      "math.gnomon-marker-ruler"
+    ]
+  },
+  {
+    "title": "质量单位",
+    "tasks": [
+      "math.bnu-three-lower-mass-caption",
+      "math.pep3a-close-weight",
+      "math.pep3a-scale-label",
+      "math.pep3a-weight-anchor",
+      "math.jin-liang-label-in-grams",
+      "math.pep3a-idiom-weight"
+    ]
+  },
+  {
+    "title": "计量单位与进率",
+    "rule": "先辨认所量的是长度、质量还是容量。同类量按给定进率换成相同单位再比较，同名单位若沿用不同标准，也要先查明实际大小。",
+    "primary": "math.compare-historical-measures-by-the-standard-behind-the-unit",
+    "related": [
+      "长度测量与换算",
+      "量长度时，单位有多长和数了几个单位共同决定总长度。"
+    ],
+    "tasks": [
+      "math.historical-unit-chain",
+      "math.classify-a-historical-unit-by-the-quantity-measured",
+      "math.compare-historical-measures-by-the-standard-behind-the-unit",
+      "math.pair-an-instrument-and-unit-with-a-display-measurement",
+      "math.separate-a-literal-quantity-in-an-idiom-from-a-measurement",
+      "math.spot-a-missing-rate-in-a-historical-measure-conversion",
+      "math.normalize-storage-units-before-estimating-large-data-volumes"
+    ]
+  },
+  {
+    "title": "倍数与整除",
+    "tasks": [
+      "math.mystery-number-cross-clues",
+      "math.multiple-fill-digit"
+    ]
+  },
+  {
+    "title": "小数乘除法",
+    "tasks": [
+      "math.bnu-four-lower-leading-nulls",
+      "math.decimal-multiply-scale"
+    ]
+  },
+  {
+    "title": "乘数和除数变化的影响",
+    "rule": "正数相乘，两个因数分别扩大到原来的几倍，积就乘这两个倍数的积。正数相除，商就乘被除数的扩大倍数再除以除数的扩大倍数。",
+    "primary": "math.pep5a-scale-contrast",
+    "related": [
+      "商的变化规律",
+      "被除数和除数同倍变化时，两次作用刚好抵消。"
+    ],
+    "tasks": [
+      "math.pep5a-divisor-impact",
+      "math.pep5a-scale-contrast"
+    ]
+  },
+  {
+    "title": "用方程解题",
+    "tasks": [
+      "math.undo-equal-scaling",
+      "math.bnu-five-upper-pans-strip",
+      "math.pep6b-substitute-blocks",
+      "math.bnu-four-lower-both-sides"
+    ]
+  },
+  {
+    "title": "抽样与总体",
+    "tasks": [
+      "math.bnu-five-upper-leaf-sample",
+      "math.audit-equal-draw-chances-when-list-rows-repeat-a-person",
+      "math.bnu-seven-upper-f-cost",
+      "math.bnu-seven-upper-f-full-count",
+      "math.simple-random-sample-draw-distinct-ids-from-full-frame",
+      "math.survey-track-response-rates-and-follow-up-undercovered-groups",
+      "math.estimate-batch-from-sample-yield",
+      "math.bnu-seven-upper-f-classes",
+      "math.bnu-seven-upper-f-coverage",
+      "math.bnu-seven-upper-f-poll-base",
+      "math.require-an-eligible-comparison-record-before-asking-a-relative-survey-item",
+      "math.bnu-weight-survey-discrepancy"
+    ]
+  },
+  {
+    "title": "图形中的数量规律",
+    "tasks": [
+      "math.nesting-stack-first-height",
+      "math.pep5a-row-rule",
+      "math.pep5a-table-seats",
+      "math.bnu-six-upper-seat-count",
+      "math.count-sticks-in-a-triangle-chain-by-tracking-the-first-piece-and-shared-edges",
+      "math.bnu-seven-upper-bars",
+      "math.bnu-seven-upper-growth",
+      "math.bnu-seven-upper-replace",
+      "math.bnu-seven-upper-row",
+      "math.bnu-seven-upper-seating",
+      "math.bnu-seven-upper-steps",
+      "math.bnu-seven-upper-tables",
+      "math.bnu-seven-upper-trim",
+      "math.subtract-both-copies-of-each-shared-side-from-a-chain-perimeter",
+      "math.pep9b-old-repeat",
+      "math.bnu-seven-upper-induction",
+      "math.bnu-four-lower-border-repeat",
+      "math.solve-a-linked-table-seating-model-and-check-whole-table-counts"
+    ]
+  },
+  {
+    "title": "相邻两项求下一项",
+    "rule": "若从第三项起每项是前两项之和，已知相邻两项可向后相加、向前相减。补出缺项后，用两侧其余已知项复核。",
+    "primary": "math.spiral-neighbor-check",
+    "related": [
+      "和差关系与逆推",
+      "把连续三项看成两部分与和，缺哪一项就选相应的逆运算。"
+    ],
+    "tasks": [
+      "math.spiral-neighbor-check"
+    ]
+  },
+  {
+    "title": "比和比例",
+    "tasks": [
+      "math.bnu-six-upper-stride-ratio",
+      "math.zero-as-ratio-term",
+      "math.ratio-value-after-unit-conversion",
+      "math.pep6b-ratio-equation",
+      "math.pep6b-share-ratio",
+      "math.golden-ratio-crop",
+      "math.rebuild-proportion-from-products",
+      "math.common-water-mix-compare",
+      "math.crop-to-aspect-ratio",
+      "math.unit-rate-pair-mismatch"
+    ]
+  },
+  {
+    "title": "按比分配",
+    "tasks": [
+      "math.ratio-batch-limiting-material-and-feasible-scale",
+      "math.ratio-total-vs-difference-recover-unit",
+      "math.separate-fixed-and-share",
+      "math.bnu-six-upper-meal-total",
+      "math.linear-pairing-model-allocate-input-to-matching-outputs"
+    ]
+  },
+  {
+    "title": "比例尺",
+    "tasks": [
+      "math.model-height-support",
+      "math.pep6a-check-scale",
+      "math.map-reference-offset",
+      "math.translate-forty-five-degree-bearings-using-grid-diagonal-distance",
+      "math.bnu-r2-vec-school"
+    ]
+  },
+  {
+    "title": "齿轮的转速与转向",
+    "rule": "两个外啮合齿轮转向相反，同一时间经过啮合处的齿数相同。齿数乘转数相等，固定在同一轴上的齿轮转数相同。",
+    "primary": "math.mesh-tooth-count-and-speed",
+    "related": [
+      "比和比例",
+      "把两个乘积相等写成比例，可反求另一齿轮的转数。"
+    ],
+    "tasks": [
+      "math.two-stage-gears-on-shared-shaft",
+      "math.mesh-tooth-count-and-speed",
+      "math.single-idler-rotation-and-final-speed",
+      "math.maximize-travel-over-allowed-chainring-sprocket-pairs"
+    ]
+  },
+  {
+    "title": "正比例与反比例",
+    "tasks": [
+      "math.pep6b-power-table",
+      "math.pep6b-shadow-height",
+      "math.pep6b-balance-product",
+      "math.pep6b-project-days",
+      "math.bnu-seven-upper-maps",
+      "math.recover-sales-count-after-a-price-change-while-holding-total-revenue-fixed",
+      "math.bnu-six-lower-ratio-unit",
+      "math.bnu-six-lower-share-pack",
+      "math.compare-count-times-arm-length-on-a-balanced-beam-with-equal-weights"
+    ]
+  },
+  {
+    "title": "分段计费与超额部分",
+    "rule": "先算各个已用完档次的费用，最后一档只按落入该档的用量计费。规定不足一个单位也按一个算时，只对需要进一的部分进一。",
+    "primary": "math.bnu-eight-upper-tier",
+    "related": [
+      "有余数的除法",
+      "不足一整个计费单位的余量是否另计，要看收费规定。"
+    ],
+    "tasks": [
+      "math.charge-only-the-excess-distance-in-whole-fare-units",
+      "math.recover-use-from-a-tiered-water-bill",
+      "math.bnu-eight-upper-tickets",
+      "math.compute-stepped-charges-by-rounding-only-the-excess",
+      "math.recover-usage-from-a-progressive-bill-by-comparing-the-charge-at-the-breakpoint",
+      "math.bnu-eight-upper-tier",
+      "math.infer-a-parcel-weight-interval-from-a-round-up-charge"
+    ]
+  },
+  {
+    "title": "逐轮翻倍的上限",
+    "rule": "每人每轮至多通知一名新人，且新人从下一轮起参与通知，知情人数每轮至多翻倍。要证明最少轮数，还须给出能达到目标的通知安排。",
+    "primary": "math.cascade-notification-capacity",
+    "related": [
+      "倍数关系",
+      "先找一轮后的倍数，再逐轮计算总人数。"
+    ],
+    "tasks": [
+      "math.prove-minimum-notification-rounds-by-doubling-and-constructing-a-schedule",
+      "math.cascade-notification-capacity"
+    ]
+  },
+  {
+    "title": "抽屉原理",
+    "rule": "先算每组都没达到指定数量时最多能放多少，再多放一个，就至少有一组达到要求。要证明这个数最小，还要给出少一个时的反例。",
+    "primary": "math.pep6a-pigeon-limit",
+    "related": [
+      "有余数的除法",
+      "平均分组仍有余数时，至少有一组要比商多放一个。"
+    ],
+    "tasks": [
+      "math.adjust-a-guaranteed-threshold-when-different-groups-have-different-limits",
+      "math.find-the-first-draw-for-a-given-count-of-one-colour",
+      "math.pep6a-pigeon-classes",
+      "math.pep6a-pigeon-limit",
+      "math.prove-a-guaranteed-occupancy-from-the-most-even-possible-allocation"
+    ]
+  },
+  {
+    "title": "三角形的边和角",
+    "tasks": [
+      "math.bnu-four-lower-third-angle",
+      "math.jj4a-poly-limit",
+      "math.bnu-five-upper-arc-span"
+    ]
+  },
+  {
+    "title": "尺规作图中的等距条件",
+    "rule": "圆规开口保持不变就能转移长度。要同时满足到两个定点的距离要求，可分别作弧取交点，再核对交点所在的一侧。",
+    "primary": "math.angle-copy-by-equal-radius-and-endpoint-gap",
+    "related": [
+      "全等三角形",
+      "复制一个角时，让两条半径和两端点间的弦分别等长，可用三边对应相等验证。"
+    ],
+    "tasks": [
+      "math.jj4a-poly-arc",
+      "math.bnu-five-upper-copy-gap",
+      "math.angle-copy-by-equal-radius-and-endpoint-gap",
+      "math.bnu-seven-upper-copyangle",
+      "math.bnu-seven-upper-doubleangle",
+      "math.equal-reaches-angle-bisector",
+      "math.bnu-eight-lower-chord"
+    ]
+  },
+  {
+    "title": "圆的周长和面积",
+    "tasks": [
+      "math.work-out-a-starting-offset-that-equalizes-track-distances-for-a-given-finish",
+      "math.bnu-six-upper-rim-increment",
+      "math.measure-a-taut-loop-around-an-array-of-equal-round-cans",
+      "math.pep6a-boundary-area",
+      "math.pep6a-cut-disks",
+      "math.pep6a-fence-opening",
+      "math.pep6a-measure-rim",
+      "math.pep6b-fence-paving",
+      "math.pep6a-lane-start",
+      "math.correct-lane-staggers-for-unequal-measurement-offsets",
+      "math.elective-equalize-a-lane-merge-using-arc-and-diagonal-distance"
+    ]
+  },
+  {
+    "title": "体积与容积",
+    "tasks": [
+      "math.select-a-calibrated-vessel-to-compare-liquid-volumes",
+      "math.bnu-five-lower-water-mark",
+      "math.bnu-seven-upper-volume",
+      "math.bnu-seven-upper-f-box-fold",
+      "math.bnu-seven-upper-f-box-report",
+      "math.convert-tight-fit-packing-dimensions-to-inner-and-outer-dimensions-with-clearance",
+      "math.dimension-conversion-audit",
+      "math.soil-volume-common-unit"
+    ]
+  },
+  {
+    "title": "长方体与正方体",
+    "tasks": [
+      "math.distinguish-carton-measures",
+      "math.bnu-five-lower-box-purpose",
+      "math.bnu-five-lower-pack-plan",
+      "math.package-grid-layout",
+      "math.tied-box-height-change"
+    ]
+  },
+  {
+    "title": "几何体的截面",
+    "rule": "平面截几何体所得的图形随位置和方向改变。截多面体时，先找截平面与各棱的交点，再沿同一面依次连接相邻交点。",
+    "primary": "math.bnu-seven-upper-section",
+    "related": [
+      "圆柱和圆锥",
+      "圆柱平行底面截得圆，过轴截得长方形，可比较两种截面的尺寸。"
+    ],
+    "tasks": [
+      "math.bnu-six-lower-slice-axis",
+      "math.bnu-seven-upper-boundary",
+      "math.bnu-seven-upper-section",
+      "math.bnu-seven-upper-sphere",
+      "math.bnu-seven-upper-slices",
+      "math.bnu-r2-solid-folded-midpoints",
+      "math.space-trace-a-plane-section-through-coplanar-face-intersections"
+    ]
+  },
+  {
+    "title": "平面图形旋转成体",
+    "rule": "图形绕所在平面内的直线旋转一周，各点到轴的垂距就是各自转出的圆的半径。沿轴比较半径的变化，可以判断立体形状。",
+    "primary": "math.bnu-six-lower-turn-face",
+    "related": [
+      "平移与旋转",
+      "每一点旋转时到轴的距离不变，这个距离决定扫过的范围。"
+    ],
+    "tasks": [
+      "math.bnu-six-lower-turn-face",
+      "math.rotating-board-gap",
+      "math.bnu-r2-solid-profile"
+    ]
+  },
+  {
+    "title": "质数与因数",
+    "tasks": [
+      "math.bnu-five-upper-factors-direction"
+    ]
+  },
+  {
+    "title": "图形的放大与缩小",
+    "tasks": [
+      "math.bnu-six-lower-reduce-pair",
+      "math.pep6b-scale-edges"
+    ]
+  },
+  {
+    "title": "图形的密铺",
+    "rule": "密铺要求不留空隙、内部不重叠。沿整边相接时，每个内部拼接点周围的角和为360°，还要核对接边长度及图案能否继续铺开。",
+    "primary": "math.screen-a-single-regular-polygon-tile-by-its-vertex-angle-and-covering-pattern",
+    "related": [
+      "多边形的角与对角线",
+      "利用多边形内角和算出正多边形的每个内角，再检查能否拼成周角。"
+    ],
+    "tasks": [
+      "math.move-a-cutout-to-a-matching-edge-for-periodic-tiling",
+      "math.screen-a-single-regular-polygon-tile-by-its-vertex-angle-and-covering-pattern",
+      "math.verify-mixed-polygon-tile-junctions-before-claiming-a-global-tiling",
+      "math.bnu-eight-lower-mosaic",
+      "math.bnu-eight-lower-bird",
+      "math.bnu-five-upper-cut-slide",
+      "math.bnu-four-lower-tile-rule"
+    ]
+  },
+  {
+    "title": "统计口径与缺失记录",
+    "rule": "比较记录前先统一对象、时段、单位和统计方法。零表示已知数量为零，漏记或没有调查到的值要另作标记。",
+    "primary": "math.missing-statistic-versus-measured-zero",
+    "related": [
+      "抽样与总体",
+      "样本与总体按相同规则计数，样本比例才有明确的推断对象。"
+    ],
+    "tasks": [
+      "math.survey-zero-unreported",
+      "math.compare-estimates-from-consistent-units-and-windows",
+      "math.missing-statistic-versus-measured-zero",
+      "math.carbon-footprint-add-only-within-boundary-avoid-double-count",
+      "math.daylight-keep-city-date-and-clock-convention-consistent",
+      "math.compare-a-live-data-summary-with-a-fixed-snapshot-cutoff",
+      "math.group-location-observations-only-with-a-comparable-time-window",
+      "math.bnu-eight-upper-summer-window",
+      "math.verify-sunset-switching-by-location-and-date",
+      "math.separate-timetable-observations-from-distance-estimates-in-a-rail-report",
+      "math.bnu-six-upper-poster-claim",
+      "math.separate-a-zero-category-from-an-unrecorded-day-before-counting-weather",
+      "math.bnu-three-lower-empty-share",
+      "math.stats-separate-yearbook-edition-from-reporting-period",
+      "math.stat-reconcile-two-public-data-reports-before-choosing-a-trend",
+      "math.stat-plan-a-follow-up-comparison-with-aligned-baselines-and-reporting-limits",
+      "math.pep4b-reflection",
+      "math.bnu-r2-vec-review"
+    ]
+  },
+  {
+    "title": "排名、并列与达标人数",
+    "rule": "先按题定指标确定排序方向和并列规则。用第几名的成绩作含等号的门槛时，所有达到门槛的人都应计入。",
+    "primary": "math.distinguish-a-rank-cutoff-from-the-share-meeting-a-tied-score",
+    "related": [
+      "百分位数与箱线图",
+      "百分位数给出一个分界值，分界处有同分时应重新数人数。"
+    ],
+    "tasks": [
+      "math.distinguish-a-rank-cutoff-from-the-share-meeting-a-tied-score",
+      "math.sports-team-points-and-tie-break-by-priority",
+      "math.bnu-eight-upper-round-recovery",
+      "math.bnu-eight-upper-rounds-total",
+      "math.decimal-rank-insertion",
+      "math.tied-cutoff-rule",
+      "math.stats-apply-a-nested-award-cap-and-review-cutoff-ties"
+    ]
+  },
+  {
+    "title": "百分率与基准量",
+    "tasks": [
+      "math.bnu-six-upper-term-total",
+      "math.reconcile-dry-mass-and-water-share-against-the-same-wet-mass",
+      "math.group-pass-rate-vs-count",
+      "math.pep6a-change-width",
+      "math.pep6a-rate-yield",
+      "math.pep6a-repeated-base",
+      "math.choose-same-month-or-previous-month-base",
+      "math.pep6b-travel-survey",
+      "math.bnu-seven-upper-price",
+      "math.bnu-seven-upper-recovercost",
+      "math.bnu-seven-upper-tag",
+      "math.compare-category-rates-using-each-group-denominator",
+      "math.survey-multiple-response-percentage-denominator-and-overlap",
+      "math.bnu-seven-upper-f-age-cut",
+      "math.recover-a-subcategory-from-two-levels-of-sales-charts",
+      "math.explain-a-rising-category-amount-with-a-falling-share-of-a-growing-total",
+      "math.bnu-eight-upper-threshold-report",
+      "math.compare-three-irrigation-amounts-with-one-baseline",
+      "math.convert-net-package-area-to-gross-stock-by-checking-the-waste-rate-denominator",
+      "math.distinguish-percent-of-baseline-from-an-increase-in-tenths",
+      "math.apply-a-given-tax-rate-to-the-specified-assessment-base",
+      "math.pep6a-matched-years",
+      "math.pep6b-self-evidence",
+      "math.bnu-six-upper-evidence-change",
+      "math.bnu-six-upper-plate-fraction",
+      "math.bnu-recover-missed-count",
+      "math.stats-check-count-chart-against-rate-claim-and-axis-origin"
+    ]
+  },
+  {
+    "title": "趋势估计与外推",
+    "rule": "以相同时间间隔比较记录，说明采用的变化规律。用它估计观测范围外的值时应写明假设，再用新记录核对预测误差。",
+    "primary": "math.line-chart-short-prediction-validate-with-new-observation",
+    "related": [
+      "统计图的读法和选择",
+      "折线上的观测点和延长趋势得到的估计值要分开标注。"
+    ],
+    "tasks": [
+      "math.line-chart-short-prediction-validate-with-new-observation",
+      "math.estimate-from-trend-line-and-mark-prediction-range",
+      "math.bnu-seven-upper-f-observed"
+    ]
+  },
+  {
+    "title": "可能性与公平",
+    "tasks": [
+      "math.update-possible-results-after-drawing-without-replacement",
+      "math.bnu-five-upper-cap-evidence",
+      "math.check-whether-a-previous-random-draw-changes-the-next-conditions",
+      "math.spinner-split-sector",
+      "math.random-likelihood-equal-items-count-not-promised",
+      "math.same-favourable-count",
+      "math.bnu-five-upper-spinner-shares",
+      "math.design-equal-size-card-counts-to-satisfy-probability-order-and-ties",
+      "math.pep5a-odds-other"
+    ]
+  },
+  {
+    "title": "正负数与基准",
+    "tasks": [
+      "math.signed-route-missing-leg",
+      "math.signed-win-loss-check",
+      "math.pep6b-freezing-reference",
+      "math.use-a-shared-zero-to-distinguish-signed-endpoint-change-from-the-total-distance-of-a-route",
+      "math.decode-colour-and-place-in-signed-counting-rods",
+      "math.signed-tolerance-around-target-and-accepted-range",
+      "math.goal-difference-sign",
+      "math.distinguish-a-signed-level-from-a-change-in-level",
+      "math.distinguish-a-zero-level-reading-from-zero-change-over-an-interval",
+      "math.infer-the-positive-direction-from-a-signed-example",
+      "math.bnu-seven-upper-levels",
+      "math.bnu-seven-upper-rate",
+      "math.bnu-seven-upper-records",
+      "math.bnu-seven-upper-sign",
+      "math.bnu-six-lower-domain-expand"
+    ]
+  },
+  {
+    "title": "温差与跨零计算",
+    "rule": "同一时段的最高温减最低温得到温差。一正一负时，到零点两侧的距离相加。",
+    "primary": "math.bnu-seven-upper-cold",
+    "related": [
+      "正负数与基准",
+      "零下温度记成负数，才可以对跨零的两次读数统一作减法。"
+    ],
+    "tasks": [
+      "math.pep6b-weather-span",
+      "math.compare-daily-ranges-without-mixing-observation-dates",
+      "math.bnu-seven-upper-cold"
+    ]
+  },
+  {
+    "title": "初值、净变化与终值",
+    "rule": "规定增加为正、减少为负。终值等于初值加上各次带符号变化量的和，倒推初值则从终值减去这个和。",
+    "primary": "math.bnu-seven-upper-recover",
+    "related": [
+      "有理数运算",
+      "把连续增减统一成有理数加法，方向相反的变化可以抵消。"
+    ],
+    "tasks": [
+      "math.track-a-water-inventory-with-sequential-uses-and-a-capacity-limit",
+      "math.distinguish-a-sequence-of-changes-from-its-final-value",
+      "math.interpret-a-negative-result-within-a-model",
+      "math.separate-cash-outflow-from-net-balance-in-a-signed-ledger",
+      "math.total-mass-from-signed-deviations-and-a-reference-load",
+      "math.bnu-seven-upper-depth",
+      "math.bnu-seven-upper-levelgraph",
+      "math.bnu-seven-upper-net",
+      "math.bnu-seven-upper-ratechange",
+      "math.bnu-seven-upper-recover",
+      "math.bnu-seven-upper-reference",
+      "math.bnu-seven-upper-scores",
+      "math.derive-an-unknown-starting-value-by-working-back-from-a-signed-final-value",
+      "math.distinguish-a-reduction-target-from-net-zero",
+      "math.bnu-bike-flow-inventory"
+    ]
+  },
+  {
+    "title": "有理数的分类",
+    "rule": "能写成两个整数之比且分母非零的数是有理数。化简后可分为整数和非整数的分数，也可按符号分为正数、零和负数。",
+    "primary": "math.bnu-seven-upper-classes",
+    "related": [
+      "实数的分类与估值",
+      "能否写成整数之比是区分有理数和无理数的依据。"
+    ],
+    "tasks": [
+      "math.share-cake-whole-and-person-count",
+      "math.bnu-seven-upper-rings",
+      "math.bnu-seven-upper-classes",
+      "math.disprove-a-least-positive-real-with-a-smaller-positive-witness"
+    ]
+  },
+  {
+    "title": "数轴与绝对值",
+    "tasks": [
+      "math.order-negative-decimals-by-aligning-place-values",
+      "math.bnu-seven-upper-sequence"
+    ]
+  },
+  {
+    "title": "乘方的底数与指数",
+    "rule": "正整数次幂表示若干个相同因数相乘。底数取决于括号范围，例如(−2)²＝4，而−2²＝−4。每次乘同一倍数时，用指数记录次数。",
+    "primary": "math.distinguish-a-square-of-a-sum-from-an-added-square",
+    "related": [
+      "幂的运算",
+      "确定底数与重复次数后，就能用同底数幂的运算法则。"
+    ],
+    "tasks": [
+      "math.positive-integer-power-repeated-factor-vs-count",
+      "math.track-area-after-successive-paper-halvings",
+      "math.distinguish-a-square-of-a-sum-from-an-added-square",
+      "math.successive-percent-growth-powers",
+      "math.bnu-seven-upper-half",
+      "math.bnu-seven-upper-powers",
+      "math.construct-a-common-multiplicative-step-for-equal-temperament",
+      "math.bundle-baseline-in-fold-model",
+      "math.compare-an-octave-as-a-frequency-ratio",
+      "math.test-closure-of-stacked-pure-fifths-against-octaves"
+    ]
+  },
+  {
+    "title": "按流程逐步求值",
+    "rule": "每一步把输入按指定运算变为输出，再把输出用作下一步的输入。遇到分支或循环，要在指定位置判断条件，分清等号是否满足。",
+    "primary": "math.bnu-seven-upper-feed",
+    "related": [
+      "字母表示数",
+      "用字母表示当前输入，能把一步运算写成可反复代入的式子。"
+    ],
+    "tasks": [
+      "math.follow-signed-calculation-loop-until-strict-cutoff",
+      "math.bnu-seven-upper-double",
+      "math.compose-two-stage-input-rule",
+      "math.bnu-seven-upper-feed",
+      "math.build-a-derived-ratio-from-two-measured-columns"
+    ]
+  },
+  {
+    "title": "有理数运算",
+    "tasks": [
+      "math.sh54-6a-distinct-reciprocals",
+      "math.keep-the-sign-when-exchanging-rational-addends",
+      "math.restore-a-signed-sum-from-a-compact-expression",
+      "math.remove-erroneous-signed-entry",
+      "math.bnu-seven-upper-calculator",
+      "math.bnu-seven-upper-cards",
+      "math.bnu-seven-upper-estimate",
+      "math.bnu-seven-upper-groups",
+      "math.bnu-seven-upper-inverse",
+      "math.bnu-seven-upper-ledger",
+      "math.bnu-seven-upper-reciprocal",
+      "math.bnu-seven-upper-reorder",
+      "math.bnu-seven-upper-split",
+      "math.bnu-seven-upper-tiles"
+    ]
+  },
+  {
+    "title": "除法中的零",
+    "tasks": [
+      "math.locate-zero-before-shortening-a-product-chain"
+    ]
+  },
+  {
+    "title": "因数与积的符号",
+    "tasks": [
+      "math.predict-sign-after-removing-a-factor-or-inserting-zero",
+      "math.bnu-seven-upper-product"
+    ]
+  },
+  {
+    "title": "四则运算顺序",
+    "tasks": [
+      "math.bnu-seven-upper-game",
+      "math.pep3a-order-compare",
+      "math.pep3a-same-level",
+      "math.sh54-3a-retain-the-uncomputed-part",
+      "math.protect-the-whole-divisor-when-merging-steps",
+      "math.replace-an-intermediate-result-with-its-producing-expression",
+      "math.pep3a-ride-order",
+      "math.combine-a-sequence-of-calculations-by-replacing-intermediate-results",
+      "math.check-a-verbal-operation-against-the-final-step"
+    ]
+  },
+  {
+    "title": "时差与跨日换算",
+    "rule": "时差按目标地时刻减出发地同一瞬间的时刻计算，日期要一起换算。加上时差后达到24时就进一天，低于0时就退一天。",
+    "primary": "math.bnu-seven-upper-timezone",
+    "related": [
+      "年月日与周期",
+      "时差换算跨过午夜时，需要同时调整日期和星期。"
+    ],
+    "tasks": [
+      "math.bnu-seven-upper-clocks",
+      "math.bnu-seven-upper-timezone"
+    ]
+  },
+  {
+    "title": "实数的分类与估值",
+    "tasks": [
+      "math.use-unbounded-digit-gaps-to-rule-out-a-repeating-decimal-tail",
+      "math.bnu-eight-upper-loop",
+      "math.bnu-eight-upper-tiles",
+      "math.order-negative-and-positive-radicals-by-sign",
+      "math.bound-a-radical-sum-or-difference-using-directed-endpoint-arithmetic",
+      "math.bnu-eight-upper-check",
+      "math.fit-two-square-blanks-side-by-side-with-length-and-width-constraints",
+      "math.bracket-positive-root-by-decimal-search"
+    ]
+  },
+  {
+    "title": "平方根和立方根",
+    "tasks": [
+      "math.test-a-rectangle-cut-against-a-square-side",
+      "math.recover-lengths-from-area-when-dimensions-share-a-ratio-factor",
+      "math.bnu-eight-upper-locker",
+      "math.bnu-eight-upper-scale"
+    ]
+  },
+  {
+    "title": "二次根式",
+    "tasks": [
+      "math.apply-the-radical-quotient-rule-with-strictly-positive-divisor",
+      "math.divide-a-sum-of-radical-terms-by-a-common-nonzero-radical",
+      "math.bnu-eight-upper-collect",
+      "math.bnu-eight-upper-combine",
+      "math.bnu-eight-upper-heron"
+    ]
+  },
+  {
+    "title": "字母表示数",
+    "tasks": [
+      "math.verbal-to-algebra-comparison-order-and-grouping",
+      "math.interpret-one-literal-product-in-two-models-by-the-meaning-of-its-factors",
+      "math.linear-transfer-between-groups-preserve-total",
+      "math.wall-area-adjust-openings",
+      "math.form-a-share-expression-after-setting-aside-a-remainder",
+      "math.represent-a-running-total-with-an-initial-visitor-count",
+      "math.solve-sum-of-three-consecutive-signed-powers",
+      "math.bnu-seven-upper-increase",
+      "math.bnu-seven-upper-panels",
+      "math.bnu-seven-upper-pattern",
+      "math.bnu-seven-upper-surround",
+      "math.bnu-seven-upper-yard",
+      "math.distinguish-one-extra-per-group",
+      "math.compare-cuboid-surface-material-by-the-two-scale-factors-of-each-face",
+      "math.compute-a-mass-over-squared-length-index-after-unit-conversion",
+      "math.derive-a-cuboid-surface-equation-from-a-fixed-height-and-base-ratio",
+      "math.bnu-seven-upper-magic",
+      "math.audit-number-box",
+      "math.pep5a-change-story",
+      "math.pep5a-letter-roles",
+      "math.pep5a-table-letter"
+    ]
+  },
+  {
+    "title": "混合中的质量与浓度",
+    "rule": "混合时若无反应和损失，总质量及指定成分的质量分别相加。混合后的质量分数等于该成分总质量除以混合物总质量。",
+    "primary": "math.system-mix-by-conserving-component-and-total-mass",
+    "related": [
+      "百分率与基准量",
+      "先确定每杯液体和混合液三个不同的基准量，再分别计算占比。"
+    ],
+    "tasks": [
+      "math.system-mix-by-conserving-component-and-total-mass",
+      "math.compare-mixture-by-sugar-water-ratio"
+    ]
+  },
+  {
+    "title": "用代数式表示多位数",
+    "rule": "百位、十位、个位分别为a、b、c的三位数可写成100a＋10b＋c。按新位置重写交换数字后的数，再作差或比较。",
+    "primary": "math.bnu-seven-upper-swap",
+    "related": [
+      "多位数乘法",
+      "笔算乘法和多位数的代数表示都要按数字所在的数位分解。"
+    ],
+    "tasks": [
+      "math.three-digit-weighted-sum-bound",
+      "math.recover-swapped-digits-from-a-difference",
+      "math.bnu-seven-upper-swap",
+      "math.compare-two-digit-reversals-by-the-sign-of-a-difference"
+    ]
+  },
+  {
+    "title": "边长变化与面积差",
+    "rule": "长方形长和宽分别增加u、v时，新增面积为原长乘v加原宽乘u再加uv。两条边同时变化时，交角处的小块要单独核算。",
+    "primary": "math.derive-square-area-change-after-a-fixed-side-increase-or-decrease",
+    "related": [
+      "乘法公式",
+      "正方形两边同时增加相同长度，就能用面积解释完全平方公式。"
+    ],
+    "tasks": [
+      "math.trim-two-strips-from-square",
+      "math.derive-square-area-change-after-a-fixed-side-increase-or-decrease",
+      "math.recover-a-length-from-decomposed-frame-area-with-a-variable-width-factor",
+      "math.decompose-two-side-strips-to-check-a-rectangle-expansion",
+      "math.bnu-seven-upper-perimeters",
+      "math.bnu-eight-lower-perimeter"
+    ]
+  },
+  {
+    "title": "从两个角度计数",
+    "rule": "对同一批对象按两种方法计数，结果相等。按端点或参与者逐个相加时，若每项都被计入两次，实际总数就是和的一半。",
+    "primary": "math.count-round-robin-games-by-removing-double-counts",
+    "related": [
+      "重复计数与容斥",
+      "一次统计中出现重复，都要先查清每个对象究竟计入了几次。"
+    ],
+    "tasks": [
+      "math.count-round-robin-games-by-removing-double-counts",
+      "math.bnu-seven-upper-digit",
+      "math.model-unordered-pair-counts-as-a-quadratic-in-the-number-of-participants",
+      "math.solve-three-pairwise-totals-by-counting-each-twice",
+      "math.bnu-eight-upper-pairs",
+      "math.bnu-r2-solid-honeycomb",
+      "math.elective-schedule-a-single-round-robin-by-rotating-team-pairs-and-handle-byes"
+    ]
+  },
+  {
+    "title": "月历方格中的日期关系",
+    "rule": "同一月历中向右邻格通常加1，向下邻格加7。关于中心格成对称的两个日期之和是中心日期的两倍，使用前先检查是否跨行或跨月。",
+    "primary": "math.calendar-nine-cell-sum-center-and-edge-conditions",
+    "related": [
+      "年月日与周期",
+      "一周七天决定了月历中同一列相邻两天的日期差。"
+    ],
+    "tasks": [
+      "math.bnu-seven-upper-calendar",
+      "math.calendar-nine-cell-sum-center-and-edge-conditions"
+    ]
+  },
+  {
+    "title": "顺流、逆流与静水速度",
+    "rule": "同一直线河段内，顺流速度等于静水速度加水速，逆流速度等于静水速度减水速。能逆流前进时，顺逆流速度的平均数是静水速度。",
+    "primary": "math.bnu-eight-lower-current",
+    "related": [
+      "工作效率与总量",
+      "把顺流和逆流速度分别看成每小时航行的路程，再按相应时间计算总量。"
+    ],
+    "tasks": [
+      "math.separate-still-water-and-current-contributions-for-two-equal-travel-times",
+      "math.infer-still-water-speed-from-unequal-travel-times",
+      "math.bnu-eight-lower-current"
+    ]
+  },
+  {
+    "title": "整体代入",
+    "rule": "已知一个式子的值，先把目标式整理成含这个整体的形式。代入时把整体连同前面的系数、括号一起核对。",
+    "primary": "math.evaluate-expression-by-substituting-known-group",
+    "related": [
+      "方程组与消元",
+      "消元时也可以把一整个代数式替换进另一条方程。"
+    ],
+    "tasks": [
+      "math.evaluate-expression-by-substituting-known-group",
+      "math.linear-combination-target-without-solving-all-variables"
+    ]
+  },
+  {
+    "title": "函数的对应与取值",
+    "tasks": [
+      "math.bnu-seven-upper-columns",
+      "math.distinguish-change-of-area-from-new-total-area",
+      "math.choose-a-constant-within-a-function-scenario",
+      "math.distinguish-a-function-from-a-written-formula-in-history",
+      "math.translate-a-calculation-process-into-a-function",
+      "math.choose-a-single-valued-pitch-encoding-for-overlapping-voices",
+      "math.express-a-linked-quantity-under-a-fixed-total",
+      "math.connect-graph-points-only-with-supported-continuity",
+      "math.distinguish-counting-inputs-from-continuous-inputs",
+      "math.intersect-algebraic-and-contextual-function-inputs",
+      "math.choose-and-combine-function-representations-for-a-task",
+      "math.separate-a-rule-from-the-recorded-input-output-pairs-in-its-history",
+      "math.compress-a-discrete-fare-table-by-equal-runs",
+      "math.bnu-eight-upper-layers",
+      "math.bnu-table-answer-map",
+      "math.bnu-two-sites-one-time",
+      "math.pepa-r1-clock",
+      "math.use-vertical-sections-to-test-a-drawn-relation-on-a-stated-domain",
+      "math.bnu-function-evidence-map",
+      "math.compare-formula-and-correspondence-criteria-in-function-history",
+      "math.bnu-function-history-evidence",
+      "math.pepa-r1-writing"
+    ]
+  },
+  {
+    "title": "幂的运算",
+    "tasks": [
+      "math.simplify-mixed-power-expression-from-innermost-structure",
+      "math.express-binary-storage-conversions-as-powers-of-two",
+      "math.derive-zero-exponent-by-retaining-the-nonzero-factor-in-cancellation"
+    ]
+  },
+  {
+    "title": "整式与同类项",
+    "tasks": [
+      "math.cancel-one-term-to-obtain-a-monomial",
+      "math.merge-shopping-lists-before-pricing",
+      "math.stock-change-by-package-size",
+      "math.bnu-seven-upper-inner",
+      "math.bnu-seven-upper-restore",
+      "math.bnu-seven-upper-simplify",
+      "math.distinguish-total-degree-two-from-having-two-separate-squared-variables"
+    ]
+  },
+  {
+    "title": "因式分解",
+    "tasks": [
+      "math.factor-monic-quadratic-by-pairing-integer-sum-and-product",
+      "math.audit-factored-result-for-remaining-common-factors-and-equivalence",
+      "math.factor-a-shared-measurement-unit-to-compare-two-quantities",
+      "math.bnu-eight-lower-adjacent",
+      "math.bnu-eight-lower-common",
+      "math.bnu-eight-lower-complete",
+      "math.bnu-eight-lower-corners",
+      "math.bnu-eight-lower-factor-form",
+      "math.bnu-eight-lower-four-parts",
+      "math.bnu-eight-lower-grouped",
+      "math.bnu-eight-lower-priority",
+      "math.bnu-eight-lower-unity"
+    ]
+  },
+  {
+    "title": "多项式乘法与指定项系数",
+    "rule": "一个多项式的每一项都要与另一个的每一项相乘。求某个次数的系数时，只把次数之和等于该次数的各组系数乘积相加。",
+    "primary": "math.find-one-product-coefficient-by-matching-degree-pairs",
+    "related": [
+      "整式与同类项",
+      "展开后合并同类项，就得到同一次幂的总系数。"
+    ],
+    "tasks": [
+      "math.expand-linear-by-quadratic-by-distributing-two-term-rows",
+      "math.find-one-product-coefficient-by-matching-degree-pairs",
+      "math.prove-calendar-block-product-difference-from-row-and-column-steps",
+      "math.collect-the-target-power-in-a-product-by-matching-exponent-pairs"
+    ]
+  },
+  {
+    "title": "乘法公式",
+    "tasks": [
+      "math.square-frame-four-tiles",
+      "math.compute-hollow-column-mass-from-difference-of-square-areas",
+      "math.complete-a-square-of-an-adjacent-integer-product-using-the-unit-gap",
+      "math.align-four-tail-digits-in-a-complementary-product"
+    ]
+  },
+  {
+    "title": "分式的性质与运算",
+    "tasks": [
+      "math.prove-signed-bounds-for-a-number-plus-its-reciprocal",
+      "math.simplify-rational-expression-before-substituting-to-avoid-redundant-calculation",
+      "math.use-parentheses-and-operations-order-in-mixed-rational-expressions",
+      "math.preserve-a-fraction-domain-when-introducing-a-variable-factor",
+      "math.bnu-eight-lower-common-den",
+      "math.bnu-eight-lower-pipeline",
+      "math.bnu-eight-lower-same-den",
+      "math.bnu-eight-lower-scale",
+      "math.bnu-eight-lower-segments",
+      "math.bnu-eight-lower-simplify",
+      "math.bnu-eight-lower-symbol-ratio",
+      "math.bnu-eight-lower-trend",
+      "math.bnu-eight-lower-trip",
+      "math.bnu-eight-lower-unit-cost",
+      "math.bnu-eight-lower-zero-test",
+      "math.recover-expansion-and-lost-input"
+    ]
+  },
+  {
+    "title": "数列求和",
+    "tasks": [
+      "math.telescope-adjacent-reciprocal-differences-and-check-finite-remainder",
+      "math.seq-rewrite-reciprocal-products-as-neighboring-differences-to-telescope-a-finite-sum",
+      "math.seq-turn-a-layered-solid-count-into-a-nested-sequence-sum-and-check-which-layer-a-formula-counts",
+      "math.seq-count-triangular-stacks-by-fitting-a-reversed-copy-into-a-rectangle"
+    ]
+  },
+  {
+    "title": "杨辉三角的相邻和",
+    "rule": "杨辉三角每行两端是1，内部每个数是上一行相邻两数的和。从第0行数起，第n行依次给出二项式n次幂的展开系数。",
+    "primary": "math.locate-copy-errors-in-neighbour-sum-rows",
+    "related": [
+      "二项式定理",
+      "逐行相加得到的数，正是二项式展开时按次数排列的组合数。"
+    ],
+    "tasks": [
+      "math.build-binomial-row-by-neighbors",
+      "math.reconstruct-missing-pascal-entry",
+      "math.locate-copy-errors-in-neighbour-sum-rows",
+      "math.read-yanghui-triangle-coefficients-for-small-binomial-powers"
+    ]
+  },
+  {
+    "title": "有限状态下的循环",
+    "rule": "每个状态都按固定规则唯一决定下一个状态。若只有有限种状态且过程一直继续，必会重返某个状态，从那一步起重复同一段过程。",
+    "primary": "math.finite-state-cycle-explained",
+    "related": [
+      "周期规律",
+      "找出第一次重复的位置，就能区分开始阶段与周期段。"
+    ],
+    "tasks": [
+      "math.finite-state-cycle-explained",
+      "math.sort-digits-subtract-iterate"
+    ]
+  },
+  {
+    "title": "方程组与消元",
+    "tasks": [
+      "math.design-second-measurement-with-different-component-proportions",
+      "math.rate-pair-from-opposite-and-same-direction-laps",
+      "math.system-internal-transfer-preserve-total-and-update-parts",
+      "math.system-shared-unit-rates-from-two-batches",
+      "math.bnu-eight-upper-identify",
+      "math.bnu-eight-upper-output",
+      "math.bnu-eight-upper-portions",
+      "math.bnu-eight-upper-postage",
+      "math.bnu-eight-upper-roads",
+      "math.infer-a-fixed-planting-area-from-increments-in-yield-and-harvest",
+      "math.substitute-entire-expression-into-other-equation",
+      "math.two-linear-measurements-with-fixed-baseline-and-unit-step",
+      "math.choose-addition-or-subtraction-from-signed-coefficients",
+      "math.equalize-two-position-usage-by-swapping-roles",
+      "math.infer-common-session-duration-by-comparing-rows-with-one-unchanged-group-count",
+      "math.account-for-each-new-chain-in-a-stick-figure-system",
+      "math.recover-tiered-unit-prices-from-two-bills-above-one-cutoff",
+      "math.bnu-eight-upper-baggage",
+      "math.bnu-eight-upper-brackets",
+      "math.bnu-eight-upper-change",
+      "math.bnu-eight-upper-density",
+      "math.bnu-eight-upper-exchange",
+      "math.bnu-eight-upper-isolate",
+      "math.bnu-eight-upper-legs",
+      "math.bnu-eight-upper-method",
+      "math.bnu-eight-upper-rates",
+      "math.bnu-eight-upper-rods",
+      "math.three-variable-system-build-three-comparable-constraints",
+      "math.bnu-eight-upper-harvest",
+      "math.bnu-eight-upper-reduce"
+    ]
+  },
+  {
+    "title": "一元一次方程",
+    "tasks": [
+      "math.equation-meaning-and-verification-by-substitution",
+      "math.equation-word-model-choose-unknown-and-translate-equality",
+      "math.solve-balance-arm-with-fixed-span",
+      "math.solve-for-base-year-in-multiple-year-total",
+      "math.solve-total-use-across-two-periods",
+      "math.uneven-removals-remainder-multiple",
+      "math.recover-a-common-threshold-from-opposite-offsets-and-a-ratio",
+      "math.bnu-seven-upper-averagebase",
+      "math.bnu-seven-upper-folded",
+      "math.bnu-seven-upper-grid",
+      "math.bnu-seven-upper-length",
+      "math.bnu-seven-upper-surplus",
+      "math.bnu-seven-upper-tickets",
+      "math.bnu-seven-upper-twoextras",
+      "math.system-common-total-equate-overlapping-groups",
+      "math.move-unknown-terms-both-sides-and-inspect-cancellation",
+      "math.normalize-decimal-denominators-locally",
+      "math.bnu-seven-upper-balance",
+      "math.bnu-seven-upper-clear",
+      "math.bnu-seven-upper-collect",
+      "math.bnu-seven-upper-divideboth",
+      "math.bnu-seven-upper-numerator",
+      "math.bnu-seven-upper-root"
+    ]
+  },
+  {
+    "title": "连续变化与平均增长率",
+    "rule": "各期增长率先加1再连乘，得到总倍率。若初值和终值都为正，求两期相同的增长率时，取总倍率的正平方根再减1。",
+    "primary": "math.compare-two-period-percentage-declines-separately-from-average-absolute-drops",
+    "related": [
+      "指数函数与增长",
+      "把多期倍率连乘得到终值，再用统一的每期倍率表示同一总变化。"
+    ],
+    "tasks": [
+      "math.distinguish-the-second-year-level-from-the-two-year-increase",
+      "math.separate-current-and-cumulative-totals-in-two-round-branching",
+      "math.compare-two-period-percentage-declines-separately-from-average-absolute-drops",
+      "math.model-two-period-multiplicative-change-with-one-constant-rate"
+    ]
+  },
+  {
+    "title": "除去含未知数的因式",
+    "rule": "方程两边有共同因式时，先把这个因式等于零的情况代回原式检查。只有在它非零的分支上才能同时除去它。",
+    "primary": "math.bnu-seven-upper-zero",
+    "related": [
+      "一元一次方程",
+      "化成ax＝b后，若系数可能为零，也要先讨论再除。"
+    ],
+    "tasks": [
+      "math.bnu-seven-upper-zero"
+    ]
+  },
+  {
+    "title": "分式方程与验根",
+    "tasks": [
+      "math.model-a-delayed-departure-with-distance-over-speed-and-time-offset",
+      "math.model-price-and-purchase-quantity-with-budget-and-nonzero-unit-price",
+      "math.model-unknown-individual-completion-time-from-shared-work-rates",
+      "math.bnu-eight-lower-growth",
+      "math.bnu-eight-lower-shopping-budget",
+      "math.bnu-eight-lower-work",
+      "math.infer-two-filling-rates-from-equal-volume-stages-and-a-cross-section-ratio",
+      "math.equal-batch-different-prices"
+    ]
+  },
+  {
+    "title": "一元二次方程的解法",
+    "rule": "先把方程整理为一边是零，能分解成乘积时令各因式分别为零。也可配成平方等于常数的形式，按常数的正、零、负判断实数解。",
+    "primary": "math.supply-missing-corner-in-geometric-completion",
+    "related": [
+      "二次方程的根与判别式",
+      "用判别式核对配方后应得到几个不同的实根。"
+    ],
+    "tasks": [
+      "math.preserve-zero-factor-roots-when-a-variable-expression-is-cancelled",
+      "math.solve-a-shifted-square-equation-by-taking-both-real-square-roots",
+      "math.supply-missing-corner-in-geometric-completion"
+    ]
+  },
+  {
+    "title": "二次方程的根与判别式",
+    "tasks": [
+      "math.recover-the-linear-coefficient-from-one-root-and-the-product",
+      "math.test-candidate-quadratic-roots-and-use-a-known-root-as-a-constraint",
+      "math.compute-a-shifted-product-of-roots-by-tracking-the-cross-term"
+    ]
+  },
+  {
+    "title": "方程解的实际取舍",
+    "rule": "把候选解逐一代回原方程，再按实际情境筛选。长度要满足几何条件，件数要取非负整数，达到门槛还要检查等号能否取到。",
+    "primary": "math.check-all-quadratic-candidate-roots-against-the-original-model-conditions",
+    "related": [
+      "用方程解题",
+      "列方程时记下未知量的含义，才能在解出后逐一检验。"
+    ],
+    "tasks": [
+      "math.equation-solution-feasibility-units-and-discrete-count",
+      "math.recover-a-positive-measure-from-a-square-law",
+      "math.check-intersections-and-width-constraints-in-path-grids",
+      "math.check-all-quadratic-candidate-roots-against-the-original-model-conditions",
+      "math.choose-higher-volume-from-equal-profit-roots",
+      "math.bnu-invert-discrete-scale",
+      "math.pepa-r1-exp-return"
+    ]
+  },
+  {
+    "title": "一次不等式与解集",
+    "tasks": [
+      "math.model-linear-threshold-with-fixed-part-and-unit-change",
+      "math.shrink-a-secret-integer-range-after-each-comparison",
+      "math.bnu-eight-lower-labels",
+      "math.bnu-eight-lower-ordered",
+      "math.bnu-eight-lower-quotient",
+      "math.bnu-eight-lower-rules",
+      "math.intersect-linear-inequality-rays-including-empty-and-singleton",
+      "math.find-minimum-green-area-with-changing-denominator",
+      "math.maximize-higher-priced-prizes-under-a-budget",
+      "math.bnu-eight-lower-budget",
+      "math.bnu-eight-lower-cargo",
+      "math.bnu-eight-lower-discount",
+      "math.bnu-eight-lower-thickness",
+      "math.bnu-eight-upper-print",
+      "math.restrict-line-circle-intersections-to-the-domain-of-a-segment-or-ray",
+      "math.find-the-forward-count-needed-for-a-random-walk-with-unequal-step-lengths"
+    ]
+  },
+  {
+    "title": "作差比较大小",
+    "rule": "在两个式子都有意义的范围内，用前式减后式。差为正、零、负时，前式分别大于、等于、小于后式。判断分式差的符号要同时检查分母。",
+    "primary": "math.compare-two-expressions-by-sign-of-a-simplified-difference",
+    "related": [
+      "不等式的性质",
+      "把两个量同时减去后一个量，就把原来的大小关系转为差与零的比较。"
+    ],
+    "tasks": [
+      "math.compare-a-number-with-its-double-by-cases",
+      "math.compare-a-ratio-before-and-after-adding-equal-positive-amounts",
+      "math.bnu-equal-addition-ratio",
+      "math.compare-a-share-before-and-after-adding-only-favourable-counts",
+      "math.compare-a-ratio-with-one-only-after-checking-the-denominator-sign",
+      "math.compare-two-expressions-by-sign-of-a-simplified-difference",
+      "math.compare-two-quadratic-rules-through-their-difference-and-check-degree-cancellation"
+    ]
+  },
+  {
+    "title": "函数图像中的变化过程",
+    "rule": "先读两轴表示的量和单位，再沿横轴递增方向逐段读纵坐标。横坐标之差表示输入间隔，纵坐标之差表示该段净变化。",
+    "primary": "math.read-elapsed-time-and-stops-from-a-time-axis",
+    "related": [
+      "函数的对应与取值",
+      "固定一个横坐标读出一个纵坐标，连续读取就能判断各段怎样变化。"
+    ],
+    "tasks": [
+      "math.construct-a-story-consistent-with-a-staged-function-graph",
+      "math.read-elapsed-time-and-stops-from-a-time-axis",
+      "math.read-threshold-crossings-and-total-time-above-level",
+      "math.distinguish-cumulative-distance-from-distance-to-start",
+      "math.label-function-axes-and-scales",
+      "math.bnu-eight-lower-travel",
+      "math.bnu-eight-upper-approach",
+      "math.bnu-eight-upper-refill",
+      "math.bnu-eight-upper-meet",
+      "math.calibrate-nonuniform-water-height-marks-against-time",
+      "math.pepa-r1-returntrip",
+      "math.pepa-r1-trend"
+    ]
+  },
+  {
+    "title": "二次函数的建模",
+    "rule": "两个随同一变量作一次变化的量相乘，展开可得二次式。选定变量后，写出两个因子并取它们都符合实际条件的范围。",
+    "primary": "math.translate-two-co-varying-lengths-into-a-quadratic-area-rule",
+    "related": [
+      "二次函数的图像",
+      "把得到的二次式配方，可用顶点和开口方向分析总量。"
+    ],
+    "tasks": [
+      "math.model-distance-before-a-stop-from-linearly-decreasing-speed",
+      "math.translate-two-co-varying-lengths-into-a-quadratic-area-rule",
+      "math.full-perimeter-area",
+      "math.launch-height-terms",
+      "math.derive-a-quadratic-model-for-a-uniform-width-border",
+      "math.model-three-sided-enclosures-with-a-wall-and-check-both-layouts",
+      "math.build-a-profit-parabola-from-unit-margin-and-linear-demand",
+      "math.test-a-quadratic-model-of-stopping-distance-against-simulated-observations",
+      "math.compare-energy-change-at-fixed-mass",
+      "math.maximize-rectangle-on-triangle-base",
+      "math.scale-parallelogram-area-with-fixed-aspect",
+      "math.verify-a-quadratic-distance-rule-with-a-later-row",
+      "math.model-total-output-using-two-changing-linear-factors-and-a-feasible-count",
+      "math.cutout-domain",
+      "math.quadratic-uniform-strip",
+      "math.bnu-revenue-versus-profit",
+      "math.build-a-changing-area-rule-by-subtracting-a-moving-corner-triangle"
+    ]
+  },
+  {
+    "title": "数学模型的假设与检验",
+    "rule": "先列出模型依赖的条件，再把预测与实测值逐项比较。若不符，检查条件、取值范围或测量误差。有限个点吻合也不能保证模型处处成立。",
+    "primary": "math.revise-a-mathematical-model-after-its-assumptions-fail",
+    "related": [
+      "命题与反例",
+      "一个满足模型假设却违背预测的确切例子，可以推翻相应的普遍断言。"
+    ],
+    "tasks": [
+      "math.separate-fit-of-finite-observations-from-proof-of-a-rule",
+      "math.evaluate-low-carbon-action-with-matched-baselines-and-followup",
+      "math.revise-a-mathematical-model-after-its-assumptions-fail",
+      "math.use-finite-table-evidence-to-rule-out-a-formula-without-identifying-it-uniquely",
+      "math.challenge-a-uniform-arrival-model-with-a-bursty-record",
+      "math.distinguish-the-best-tested-setting-from-a-continuous-optimum",
+      "math.bnu-report-respond-test",
+      "math.make-a-modelling-report-traceable-from-question-to-revision"
+    ]
+  },
+  {
+    "title": "一次函数与斜率",
+    "tasks": [
+      "math.test-constant-change-across-unequal-table-intervals",
+      "math.bnu-eight-upper-growth",
+      "math.recover-an-affine-expression-from-one-coefficient-and-a-point",
+      "math.bnu-eight-upper-displacement",
+      "math.bnu-eight-upper-initial",
+      "math.bnu-eight-upper-rate",
+      "math.bnu-eight-upper-spring",
+      "math.bnu-eight-upper-thermometer",
+      "math.vary-one-affine-parameter-at-a-time-with-a-graph-tool",
+      "math.compare-negative-proportional-lines-on-opposite-sides-of-the-origin",
+      "math.bnu-eight-upper-justify",
+      "math.account-for-a-collection-baseline-when-extrapolating-a-flow",
+      "math.test-constant-change-over-unequal-height-intervals-before-linear-interpolation",
+      "math.bnu-eight-upper-chase",
+      "math.bnu-eight-upper-clock",
+      "math.bnu-eight-upper-mileage",
+      "math.bnu-eight-upper-rail",
+      "math.bnu-eight-upper-reservoir",
+      "math.bnu-eight-upper-tap",
+      "math.bnu-eight-upper-warm"
+    ]
+  },
+  {
+    "title": "固定线段的最大视角",
+    "rule": "Q在AB的延长线上，从Q沿不与AB共线的射线移动，令t为到Q的距离。视角在t＝√(QA·QB)处最大，之前递增，之后递减。若最优点不在允许的闭区间内，应比较边界。",
+    "primary": "math.select-the-best-allowed-sight-point-on-a-bounded-ray-after-checking-the-tangent-candidate",
+    "related": [
+      "圆周角与圆心角",
+      "同一射线上看AB视角相等的两点可与A、B共圆，极限位置对应相切。"
+    ],
+    "tasks": [
+      "math.select-the-best-allowed-sight-point-on-a-bounded-ray-after-checking-the-tangent-candidate"
+    ]
+  },
+  {
+    "title": "方程组的图像解法",
+    "rule": "两条图线的交点同时满足两个方程。先联立求候选坐标，再核验两条图线的取值范围。比较两个函数的大小时，交点两侧要分别判断。",
+    "primary": "math.interpret-a-two-equation-system-as-the-intersection-of-graphs",
+    "related": [
+      "方程组与消元",
+      "用消元法解联立方程，得到的数对就是公共点的坐标。"
+    ],
+    "tasks": [
+      "math.interpret-a-two-equation-system-as-the-intersection-of-graphs",
+      "math.recover-a-missing-coefficient-from-the-intersection-of-two-lines",
+      "math.bnu-eight-upper-fitted",
+      "math.bnu-eight-upper-solutions",
+      "math.bnu-eight-lower-ordering",
+      "math.bnu-eight-upper-break",
+      "math.make-comparable-function-models-by-normalizing-the-starting-baseline",
+      "math.find-the-waiting-time-at-which-two-itineraries-change-order",
+      "math.analytic-solve-two-general-line-equations-for-their-common-point-and-verify-both-constraints",
+      "math.analytic-treat-a-zero-elimination-coefficient-as-a-separate-parameter-case-in-line-intersection",
+      "math.check-a-road-intersection-against-both-segment-extents-in-a-coordinate-plan",
+      "math.interpret-the-number-of-common-points-for-two-position-lines",
+      "math.test-concurrence-by-substituting-an-intersection-into-a-third-line"
+    ]
+  },
+  {
+    "title": "分段函数的分界点",
+    "rule": "按输入所属区间选取公式。所有分段应覆盖定义域，同一输入不能得到两个不同函数值。若每段表示累计量，切换时要带入上段已累计的量。",
+    "primary": "math.audit-piecewise-domain-coverage-and-overlap-rules-before-evaluating",
+    "related": [
+      "函数图像的平移",
+      "用x减去该段起点，可以把新一段的输入换成从零开始的局部变量。"
+    ],
+    "tasks": [
+      "math.apply-a-segment-rule-at-a-function-breakpoint",
+      "math.compare-piecewise-affine-plans-on-a-common-partition",
+      "math.end-a-depletion-model-at-the-physical-boundary",
+      "math.audit-piecewise-domain-coverage-and-overlap-rules-before-evaluating",
+      "math.bnu-triangle-boundary-area",
+      "math.pepa-r1-shift",
+      "math.pepa-r1-trip",
+      "math.assign-the-threshold-order-to-the-correct-coupon-rate-branch",
+      "math.split-the-horizontal-rain-component-at-equal-speeds",
+      "math.compare-one-continuous-charge-with-a-restarted-piecewise-tariff",
+      "math.split-a-trip-at-each-distance-threshold-before-adding-fares",
+      "math.classify-a-piecewise-minimum-by-the-sign-of-a-reciprocal-coefficient",
+      "math.determine-a-piecewise-cumulative-rule-from-rates-and-a-no-jump-boundary"
+    ]
+  },
+  {
+    "title": "一次函数与方案优化",
+    "rule": "总量固定时，用一种数量表示其他数量。总费用若为一次函数，就按斜率正负选择可行区间的一端。计件时要取满足条件的整数。",
+    "primary": "math.eliminate-fixed-totals-in-a-two-by-two-transport-cost-model",
+    "related": [
+      "一次不等式与解集",
+      "把供给、需求和预算限制分别写成不等式，取公共解后再比较费用。"
+    ],
+    "tasks": [
+      "math.eliminate-fixed-totals-in-a-two-by-two-transport-cost-model",
+      "math.model-capacity-and-cost-when-one-item-type-replaces-another",
+      "math.keep-only-intersections-that-change-the-cheapest-of-three-cost-plans",
+      "math.bnu-eight-upper-peak",
+      "math.compute-the-net-cost-of-a-balanced-swap-in-a-two-by-two-shipping-plan",
+      "math.build-a-two-origin-two-destination-cost-rule-from-one-assigned-count"
+    ]
+  },
+  {
+    "title": "二次函数的图像",
+    "tasks": [
+      "math.complete-the-square-while-preserving-a-quadratic-functions-output-scale",
+      "math.vertex-consistency",
+      "math.locate-both-axis-intercepts-of-a-quadratic-graph-with-the-correct-coordinate-zero",
+      "math.recover-a-scaled-quadratic-rule-from-two-zeros-and-one-nonzero-value",
+      "math.identify-a-return-time-separately-from-the-start-time-in-a-height-model",
+      "math.choose-fountain-radius-by-nonnegative-intercept"
+    ]
+  },
+  {
+    "title": "等距取样与二次差分",
+    "rule": "对y＝ax²＋bx＋c按非零步长h等距取值。相邻函数值作差后再作一次相邻差，结果恒为2ah²。二次差分不相等就不符合这个模型。",
+    "primary": "math.use-equal-step-second-differences-to-test-and-recover-quadratic-curvature",
+    "related": [
+      "二次函数的图像",
+      "从二次差分可反求二次项系数，判断抛物线的开口方向。"
+    ],
+    "tasks": [
+      "math.use-equal-step-second-differences-to-test-and-recover-quadratic-curvature"
+    ]
+  },
+  {
+    "title": "二次函数在限定范围内的最值",
+    "rule": "把二次式化成顶点式。比较允许的输入到对称轴的距离，开口向上时最近处最小，向下时最近处最大。若只取整数，要检查相邻可取值。",
+    "primary": "math.compare-the-vertex-and-endpoints-for-extrema-on-a-closed-domain",
+    "related": [
+      "二次函数的图像",
+      "由顶点横坐标找到对称轴，再在实际取值范围中选点。"
+    ],
+    "tasks": [
+      "math.compare-the-vertex-and-endpoints-for-extrema-on-a-closed-domain",
+      "math.optimize-a-three-sided-enclosure-with-an-additional-width-limit",
+      "math.use-the-difference-of-two-rectangle-areas-to-explain-the-midpoint-maximum",
+      "math.perpendicular-motion-minimum-separation",
+      "math.sh54-9a-feasible-peak"
+    ]
+  },
+  {
+    "title": "反比例函数",
+    "tasks": [
+      "math.pep9b-old-recover",
+      "math.pep9b-old-remaining",
+      "math.plot-positive-reciprocal-by-tabulation",
+      "math.solve-a-reciprocal-output-threshold-separately-on-each-input-side",
+      "math.state-and-justify-reciprocal-monotonicity-on-one-branch-at-a-time",
+      "math.derive-an-average-speed-interval-from-a-fixed-distance-and-arrival-window",
+      "math.compare-the-time-saved-by-equal-speed-increments-over-a-fixed-distance",
+      "math.reciprocal-ammeter",
+      "math.reserve-stop-time-under-a-speed-cap"
+    ]
+  },
+  {
+    "title": "实物的几何抽象",
+    "rule": "按问题要研究的位置、方向、面积或体积，分别保留实物中相关的点、线、面或体。忽略某个尺寸前，要检查它的变化会不会影响问题的答案。",
+    "primary": "math.abstract-point-straight-line-plane-from-measured-object",
+    "related": [
+      "从不同方向观察",
+      "同一实物从不同方向观察会保留不同的轮廓，选模型时也要看需要哪些信息。"
+    ],
+    "tasks": [
+      "math.abstract-point-straight-line-plane-from-measured-object",
+      "math.trace-geometric-dimension-by-moving-point-line-face",
+      "math.bnu-seven-upper-outline",
+      "math.bnu-seven-upper-lines"
+    ]
+  },
+  {
+    "title": "棱柱的顶点、棱和面",
+    "rule": "底面为n边形的棱柱有两个相同且平行的底面，侧棱平行且相等。共有2n个顶点、3n条棱、n＋2个面。侧棱垂直底面时是直棱柱。",
+    "primary": "math.prism-edge-count-by-base-correspondence",
+    "related": [
+      "长方体与正方体",
+      "把长方体看成底面为长方形的直棱柱，可检验顶点、棱和面的个数。"
+    ],
+    "tasks": [
+      "math.prism-edge-count-by-base-correspondence",
+      "math.identify-parallel-edges-from-a-cuboid-corner",
+      "math.bnu-seven-upper-frame",
+      "math.bnu-seven-upper-joints",
+      "math.bnu-seven-upper-upright"
+    ]
+  },
+  {
+    "title": "方格路线的最短长度",
+    "rule": "只能沿横竖格线走且没有障碍时，最少步数是横向和纵向相隔的格数之和。若必须绕行，要把沿同一方向的折返距离也算入。",
+    "primary": "math.grid-route-length-versus-net-displacement",
+    "related": [
+      "直线、射线与线段",
+      "两点之间线段最短，限制只能沿格线走时还要检查斜线能否使用。"
+    ],
+    "tasks": [
+      "math.monotone-staircase-segment-sums",
+      "math.grid-route-length-versus-net-displacement",
+      "math.check-every-segment-of-a-grid-route-against-an-obstacle",
+      "math.compare-two-grid-routes-by-counting-horizontal-and-vertical-steps"
+    ]
+  },
+  {
+    "title": "度、分、秒的换算",
+    "rule": "1度＝60角分，1角分＝60角秒。相加满60进一，相减不足时借一当60。换成度数时，分除以60，秒除以3600。",
+    "primary": "math.bnu-seven-upper-minutes",
+    "related": [
+      "角的大小与度量",
+      "先把两个角统一为相同单位，才能比较开口大小。"
+    ],
+    "tasks": [
+      "math.angle-degrees-minutes-seconds-sixty-conversion",
+      "math.degree-borrow-across-empty-minutes",
+      "math.read-a-sexagesimal-diagonal-approximation-by-place-value-before-comparing-it",
+      "math.bnu-seven-upper-minutes",
+      "math.pep9b-old-minute",
+      "math.carry-minutes-after-recovering-an-acute-angle"
+    ]
+  },
+  {
+    "title": "钟面指针的转角",
+    "rule": "分针每分钟转6°，时针每分钟转0.5°。从12点方向算出两针的实际位置，位置差超过180°时，用360°减去这个差得到较小夹角。",
+    "primary": "math.find-the-smaller-angle-between-two-continuously-moving-clock-hands",
+    "related": [
+      "钟表与经过时间",
+      "从整点算出经过几分钟，就能确定时针在两个小时刻度之间的位置。"
+    ],
+    "tasks": [
+      "math.find-the-smaller-angle-between-two-continuously-moving-clock-hands",
+      "math.bnu-seven-upper-clock",
+      "math.convert-clock-hand-time-to-an-oriented-rotation-angle"
+    ]
+  },
+  {
+    "title": "对称法求折线最短路",
+    "rule": "两点在直线同侧时，将一点关于直线对称，连接像点和另一点。连线与直线的交点给出最短折线路径的转折点，再检查它是否在允许范围内。",
+    "primary": "math.reflect-one-destination-shortest-stop",
+    "related": [
+      "轴对称",
+      "对称点到轴上任一点的距离与原点到该点的距离相等，因此折线能等长拉直。"
+    ],
+    "tasks": [
+      "math.derive-equal-boundary-angles-from-straightened-reflection-route",
+      "math.reflect-one-destination-shortest-stop",
+      "math.restrict-geometric-optimum-to-legal-segment-or-candidate-sites",
+      "math.find-a-reflection-point-by-unfolding-a-plane-mirror-path"
+    ]
+  },
+  {
+    "title": "平行与垂直",
+    "tasks": [
+      "math.unique-perpendicular-through-given-point-in-plane",
+      "math.bnu-eight-upper-straightedge-check",
+      "math.bnu-eight-upper-common-direction"
+    ]
+  },
+  {
+    "title": "平行线与角",
+    "tasks": [
+      "math.reverse-bearing-parallel-meridians",
+      "math.restore-ray-direction-after-two-reflections-between-parallel-walls",
+      "math.bnu-eight-upper-bisector-parallel",
+      "math.bnu-eight-lower-trapezoid",
+      "math.reconstruct-a-damaged-trapezoid-from-its-base-angles"
+    ]
+  },
+  {
+    "title": "三角形的重心",
+    "rule": "连接三角形顶点与对边中点得到中线，三条中线交于重心。从顶点到重心的距离是相应中线长的三分之二。均匀三角形薄板的平衡点就在这里。",
+    "primary": "math.triangle-centroid-divides-median-two-to-one-from-vertex",
+    "related": [
+      "三角形的高与面积",
+      "先找各边中点并与对顶点相连，可用中线定位重心。"
+    ],
+    "tasks": [
+      "math.triangle-median-goes-from-vertex-to-opposite-midpoint",
+      "math.triangle-median-splits-area-by-shared-perpendicular-height",
+      "math.check-if-a-sheet-can-balance-at-a-marked-point",
+      "math.judge-centroid-agreement-using-a-planned-tolerance",
+      "math.triangle-centroid-divides-median-two-to-one-from-vertex"
+    ]
+  },
+  {
+    "title": "三角形的边角关系",
+    "tasks": [
+      "math.classify-a-triangle-by-both-sides-and-angles",
+      "math.bnu-eight-lower-angles",
+      "math.bnu-eight-lower-ratio",
+      "math.compare-triangle-sides-and-opposite-angles-within-one-triangle",
+      "math.bound-a-convex-quadrilateral-diagonal-sum-using-triangle-inequalities",
+      "math.compare-detour-to-direct-edge-in-a-triangle",
+      "math.triangle-straight-boundary",
+      "math.bnu-eight-lower-converse",
+      "math.bnu-eight-lower-medians",
+      "math.bnu-eight-lower-split",
+      "math.isosceles-side-and-perimeter-case-split-with-feasibility",
+      "math.bound-a-pair-of-opposite-sides-by-the-crossing-paths"
+    ]
+  },
+  {
+    "title": "三角形的高与面积",
+    "tasks": [
+      "math.bnu-eight-lower-altitude",
+      "math.altitude-concurrence-location",
+      "math.compare-triangle-areas-by-sliding-the-apex-along-a-line-parallel-to-a-fixed-base"
+    ]
+  },
+  {
+    "title": "三角形的外角",
+    "tasks": [
+      "math.bnu-eight-lower-exterior",
+      "math.bnu-eight-lower-inside"
+    ]
+  },
+  {
+    "title": "全等三角形",
+    "tasks": [
+      "math.compare-two-indirect-span-estimates",
+      "math.restore-template-from-intact-corners",
+      "math.plan-congruence-proof-from-target-and-check-conditions-vs-results",
+      "math.bnu-eight-lower-ladder",
+      "math.copy-included-side-between-two-rays"
+    ]
+  },
+  {
+    "title": "垂直平分线",
+    "tasks": [
+      "math.bnu-eight-lower-bank"
+    ]
+  },
+  {
+    "title": "直角三角形的特殊边",
+    "tasks": [
+      "math.bnu-eight-lower-half",
+      "math.bnu-eight-lower-parts",
+      "math.bnu-eight-lower-support"
+    ]
+  },
+  {
+    "title": "勾股定理及逆定理",
+    "tasks": [
+      "math.compare-fixed-ladder-positions-by-differencing-vertical-leg-lengths",
+      "math.connect-pythagorean-side-squares-to-area-counts-on-a-grid",
+      "math.convert-a-screen-diagonal-between-centimeters-and-inches-after-calculating",
+      "math.find-a-rectangular-box-space-diagonal-by-two-perpendicular-sections",
+      "math.model-simultaneous-perpendicular-travel-separation-from-speed-and-elapsed-time",
+      "math.reconstruct-an-original-upright-length-from-a-known-break-height",
+      "math.recover-a-vertical-height-from-horizontal-and-slanted-ranging-distances",
+      "math.reuse-a-perpendicular-altitude-in-two-right-triangles-and-track-foot-position",
+      "math.distinguish-exact-perpendicularity-from-measurement-agreement-with-a-tolerance",
+      "math.infer-the-angle-between-travel-bearings-from-three-measured-distances",
+      "math.separate-invalid-side-triples-from-valid-nonright-and-right-triangles",
+      "math.verify-a-right-angle-inside-a-square-from-grid-distance-squares",
+      "math.count-intervals-between-knots-on-a-closed-right-triangle-cord",
+      "math.bnu-eight-lower-squares",
+      "math.bnu-eight-upper-arch",
+      "math.bnu-eight-upper-bypass",
+      "math.bnu-eight-upper-cord",
+      "math.bnu-eight-upper-grid",
+      "math.bnu-eight-upper-lattice",
+      "math.bnu-eight-upper-moved",
+      "math.bnu-eight-upper-reach",
+      "math.bnu-eight-upper-reed",
+      "math.bnu-eight-upper-roles",
+      "math.bnu-eight-upper-short",
+      "math.bnu-eight-upper-slide",
+      "math.bnu-eight-upper-square",
+      "math.bnu-eight-upper-switch",
+      "math.bnu-eight-upper-track",
+      "math.bnu-eight-upper-twin",
+      "math.bnu-eight-upper-window",
+      "math.outer-square-perimeters-right-angle",
+      "math.eliminate-time-in-perpendicular-travel",
+      "math.audit-an-equal-area-square-dissection-using-grid-steps-and-area-conservation",
+      "math.bnu-r2-vec-arm"
+    ]
+  },
+  {
+    "title": "多边形的角与对角线",
+    "tasks": [
+      "math.bnu-seven-upper-diagonal",
+      "math.count-all-polygon-diagonals-with-an-unordered-endpoint-double-count-check",
+      "math.derive-convex-polygon-angle-sum-from-a-vertex-fan-triangulation",
+      "math.derive-polygon-interior-angle-sum-from-an-interior-point-and-subtract-a-full-turn",
+      "math.read-polygon-vertex-order-and-distinguish-adjacent-sides-from-diagonals",
+      "math.triangulate-a-hinged-polygon-frame-with-nonintersecting-interior-braces",
+      "math.bnu-eight-lower-reverse"
+    ]
+  },
+  {
+    "title": "凸多边形的三角剖分计数",
+    "rule": "固定一条边，每种剖分在这条边上恰有一个三角形。按第三个顶点分类，两边剩余部分的剖法数相乘，各类相加。只有一条边的一侧计一种空选法。",
+    "primary": "math.count-triangulations-by-the-unique-triangle-on-a-chosen-polygon-edge",
+    "related": [
+      "多边形的角与对角线",
+      "对角线把凸多边形分成固定数量的三角形，但选取对角线的方式可以不同。"
+    ],
+    "tasks": [
+      "math.count-triangulations-by-the-unique-triangle-on-a-chosen-polygon-edge"
+    ]
+  },
+  {
+    "title": "平行四边形及特殊情形",
+    "tasks": [
+      "math.track-what-stays-fixed-in-a-folding-rhombus",
+      "math.bnu-eight-lower-diamonds",
+      "math.recover-parallelogram-adjacent-lengths-from-perimeter-and-opposite-side-pairs",
+      "math.recover-a-central-cut-from-one-half-and-the-perimeter",
+      "math.bnu-eight-lower-angle-rule",
+      "math.bnu-eight-lower-double-mid",
+      "math.bnu-eight-lower-fractions",
+      "math.bnu-eight-lower-fractions-mid",
+      "math.bnu-eight-lower-hinged",
+      "math.bnu-eight-lower-midpoint-edge",
+      "math.bnu-eight-lower-paired",
+      "math.bnu-eight-lower-rationale",
+      "math.bnu-eight-lower-transversal",
+      "math.classify-a-shape-as-a-square-by-combining-rectangle-and-rhombus-conditions",
+      "math.classify-quadrilaterals-formed-by-half-turn-gluing-two-congruent-triangles",
+      "math.bnu-r2-solid-parallel-connectors"
+    ]
+  },
+  {
+    "title": "平行四边形的第四个顶点",
+    "rule": "平行四边形两条对角线互相平分，所以每对相对顶点的横坐标和相同，纵坐标和也相同。若三个不共线的已知点顺序未定，要分别选出对角点。",
+    "primary": "math.enumerate-the-three-parallelogram-completions-for-unordered-noncollinear-points",
+    "related": [
+      "平行四边形及特殊情形",
+      "利用对角线互相平分，既可求第四点也可核验图形。"
+    ],
+    "tasks": [
+      "math.complete-an-ordered-coordinate-parallelogram-by-translating-the-same-side-vector",
+      "math.enumerate-the-three-parallelogram-completions-for-unordered-noncollinear-points",
+      "math.bnu-eight-lower-grid-fourth",
+      "math.bnu-r2-vec-common-mid",
+      "math.compare-diagonal-endpoint-sums-to-recover-a-missing-vertex"
+    ]
+  },
+  {
+    "title": "等宽曲线与圆",
+    "rule": "凸图形在任一方向上，两条平行支撑线的间距都相同，就具有等宽性。圆的宽度等于直径，其他等宽图形的固定点到支撑线的距离未必恒定。",
+    "primary": "math.distinguish-constant-axle-height-from-constant-gap-in-a-rolling-model",
+    "related": [
+      "圆与定点距离",
+      "圆的各点到圆心等距，保证了圆心到任一切线的距离等于半径。"
+    ],
+    "tasks": [
+      "math.distinguish-constant-axle-height-from-constant-gap-in-a-rolling-model"
+    ]
+  },
+  {
+    "title": "中位线定理",
+    "tasks": [
+      "math.identify-a-triangle-midsegment-by-two-side-midpoints-and-distinguish-medians",
+      "math.measure-an-inaccessible-segment-using-accessible-midpoint-targets-in-a-triangle",
+      "math.bnu-eight-lower-extend",
+      "math.recover-diagonal-length-from-midpoint-loop-perimeter",
+      "math.pepa2-skew-midpoints",
+      "math.space-classify-a-spatial-midpoint-quadrilateral-from-skew-diagonals"
+    ]
+  },
+  {
+    "title": "两圆的位置关系",
+    "tasks": [
+      "math.derive-feasible-center-distance-ranges-for-two-moving-circles"
+    ]
+  },
+  {
+    "title": "圆的弦与半径",
+    "tasks": [
+      "math.match-end-segments-where-one-line-cuts-two-concentric-circles"
+    ]
+  },
+  {
+    "title": "圆的内心与外心",
+    "tasks": [
+      "math.bnu-eight-lower-roads"
+    ]
+  },
+  {
+    "title": "圆与切线",
+    "tasks": [
+      "math.establish-tangency-by-proving-the-right-angle-at-a-known-circle-point"
+    ]
+  },
+  {
+    "title": "正多边形的中心角与边心距",
+    "rule": "正n边形可由中心分成n个全等的等腰三角形，每个中心角为360°÷n。中心到边的垂距叫边心距，总面积等于周长乘边心距的一半。",
+    "primary": "math.derive-area-of-a-regular-polygon-from-perimeter-and-apothem",
+    "related": [
+      "圆周角与圆心角",
+      "等分圆周得到相等的圆心角，所对的弦也等长。"
+    ],
+    "tasks": [
+      "math.construct-an-inscribed-square-and-justify-the-minimum-disk-radius-from-its-diagonal",
+      "math.derive-an-inscribed-equilateral-triangle-or-dodecagon-from-six-division-points",
+      "math.derive-area-of-a-regular-polygon-from-perimeter-and-apothem",
+      "math.prove-a-regular-polygon-remains-regular-when-its-side-midpoints-are-joined",
+      "math.prove-an-inscribed-polygon-regular-when-its-successive-arcs-are-equal",
+      "math.separate-center-angle-circumradius-and-apothem-in-a-regular-polygon"
+    ]
+  },
+  {
+    "title": "切线长定理",
+    "rule": "从圆外同一点引圆的两条切线，该点到两个切点的线段等长。计算边长时，先看切点在线段内还是在延长线上，再决定加减。",
+    "primary": "math.substitute-equal-tangent-segments-to-simplify-a-composite-perimeter",
+    "related": [
+      "圆与切线",
+      "连接圆心和切点，利用半径垂直切线可构造两个全等的直角三角形。"
+    ],
+    "tasks": [
+      "math.substitute-equal-tangent-segments-to-simplify-a-composite-perimeter"
+    ]
+  },
+  {
+    "title": "定义、基本事实与定理",
+    "rule": "定义约定术语的含义，基本事实是推理所采用的起点，定理需要从已知条件和已有结论推出。作图要求本身没有真假之分。",
+    "primary": "math.bnu-eight-upper-proof-foundation",
+    "related": [
+      "命题与反例",
+      "识别哪些陈述有真假，才能检验命题或寻找反例。"
+    ],
+    "tasks": [
+      "math.proposition-truth-value-distinguish-definition-and-theorem",
+      "math.definition-versus-claim",
+      "math.bnu-eight-upper-proof-foundation",
+      "math.bnu-eight-upper-proposition-kind",
+      "math.bnu-r2-solid-parallel-premise",
+      "math.bnu-r2-solid-proof-origin",
+      "math.bnu-culture-proof-source",
+      "math.space-distinguish-a-geometric-postulate-from-a-derived-theorem"
+    ]
+  },
+  {
+    "title": "原命题与逆命题",
+    "rule": "找出命题的条件和结论，交换两者得到逆命题。原命题成立时，逆命题仍需单独证明或用反例否定。",
+    "primary": "math.bnu-eight-lower-reflect",
+    "related": [
+      "充分条件与必要条件",
+      "若正反两个方向都成立，两个条件互为充要条件。"
+    ],
+    "tasks": [
+      "math.bnu-eight-lower-reflect",
+      "math.bnu-eight-upper-if-then"
+    ]
+  },
+  {
+    "title": "旋转对称与最小重合角",
+    "rule": "绕固定中心旋转时，整个图案第一次重合的正角度是最小重合角。若一圈有n个均匀重复的最小单元，这个角为360°÷n。",
+    "primary": "math.distinguish-a-rotor-pattern-period-from-a-marked-blade-period",
+    "related": [
+      "平移与旋转",
+      "先确定旋转中心和角度，再检查所有标记能否重合。"
+    ],
+    "tasks": [
+      "math.distinguish-a-rotor-pattern-period-from-a-marked-blade-period",
+      "math.bnu-eight-lower-emblem",
+      "math.bnu-six-lower-flower-turn"
+    ]
+  },
+  {
+    "title": "中心对称",
+    "rule": "旋转180°后重合的两个图形关于旋转中心对称。对应点连线的中点应为同一个点，若点恰在中心则保持不动。",
+    "primary": "math.verify-a-shared-half-turn-center-from-all-paired-midpoints",
+    "related": [
+      "线段的中点与和差",
+      "先用一对点求中点，再核对其他对应点是否共用这个中点。"
+    ],
+    "tasks": [
+      "math.bnu-eight-lower-halfturn",
+      "math.bnu-eight-lower-letters",
+      "math.bnu-eight-lower-logo",
+      "math.construct-a-centrally-symmetric-image-by-extending-through-the-center",
+      "math.determine-whether-a-line-is-fixed-or-parallel-under-a-half-turn",
+      "math.verify-a-shared-half-turn-center-from-all-paired-midpoints",
+      "math.check-half-turn-symmetry-of-a-motif-including-holes-and-oriented-marks"
+    ]
+  },
+  {
+    "title": "坐标中的平移",
+    "rule": "每点向右平移a、向上平移b，坐标由(x,y)变为(x＋a,y＋b)。向左、向下取负值，求原来点的位置时减去这两个变化量。",
+    "primary": "math.bnu-eight-lower-moved-eaves",
+    "related": [
+      "平面直角坐标系",
+      "从同一组坐标轴上读出对应点的横、纵坐标差，可反推平移量。"
+    ],
+    "tasks": [
+      "math.coordinate-translation-add-signed-components",
+      "math.bnu-eight-upper-board",
+      "math.bnu-eight-lower-combine",
+      "math.bnu-eight-lower-moved-eaves"
+    ]
+  },
+  {
+    "title": "反射与图形的绕向",
+    "rule": "按固定顺序标出三个不共线点。一次轴对称会交换顺时针与逆时针的绕向，两次轴对称恢复原绕向。平移和旋转保持绕向。",
+    "primary": "math.pair-reflections-to-track-turn",
+    "related": [
+      "图形的对称与变换",
+      "图形的长度和角度不变时，还能借绕向区分镜像与旋转。"
+    ],
+    "tasks": [
+      "math.pair-reflections-to-track-turn",
+      "math.pep-a42-span-reflect-orientation"
+    ],
+    "note": "其中人教A版选修4-2《矩阵与变换》为历史教材。涉及该册的例题用于方法对照，按所列选修条目理解。"
+  },
+  {
+    "title": "线段比与比例式",
+    "tasks": [
+      "math.derive-the-unique-aspect-ratio-preserved-under-halving-a-rectangle",
+      "math.track-paper-aspect-ratio-through-folds-that-halve-the-long-side",
+      "math.derive-equivalent-proportions-by-cross-products-and-test-new-denominators",
+      "math.transfer-a-part-to-part-ratio-to-matching-part-to-whole-fractions",
+      "math.fourth-map-segment"
+    ]
+  },
+  {
+    "title": "黄金分割",
+    "rule": "把线段分成长短两段，若长段与全长之比等于短段与长段之比，就得到黄金分割。长段约占全长的0.618，定位分点要看从哪端量。",
+    "primary": "math.derive-the-golden-section-ratio-from-equal-part-to-part-and-part-to-whole-ratios",
+    "related": [
+      "线段比与比例式",
+      "用线段和差写出两段的长度，再把相等的比改写为方程。"
+    ],
+    "tasks": [
+      "math.design-a-golden-proportion-opening-inside-a-frame-with-uniform-margins",
+      "math.locate-both-golden-section-candidates-on-a-line-segment",
+      "math.derive-the-golden-section-ratio-from-equal-part-to-part-and-part-to-whole-ratios",
+      "math.locate-the-golden-section-as-a-distance-from-the-specified-end",
+      "math.golden-probe-reflection",
+      "math.elective-test-a-designed-golden-division-against-independent-measurement-bounds"
+    ]
+  },
+  {
+    "title": "相似图形的周长比与面积比",
+    "rule": "相似图形的对应长度按同一个正数k缩放，周长乘k，面积乘k²。若同时复制多份，互不重叠的总面积还要乘份数。",
+    "primary": "math.test-simultaneous-perimeter-and-area-targets",
+    "related": [
+      "图形的放大与缩小",
+      "先从对应边找到统一倍率，再判断面积怎样变化。"
+    ],
+    "tasks": [
+      "math.pep9b-old-distort",
+      "math.compare-parallel-offset-and-uniform-enlargement",
+      "math.test-simultaneous-perimeter-and-area-targets",
+      "math.folded-sheet-even-pair",
+      "math.snowflake-wire",
+      "math.apply-and-compose-uniform-length-scale-factors-with-an-explicit-direction",
+      "math.derive-perimeter-scaling-by-summing-only-corresponding-boundary-edges",
+      "math.snowflake-added-triangle-area",
+      "math.track-the-piece-count-and-total-boundary-length-of-a-snowflake-iteration",
+      "math.elective-compare-the-effective-length-and-area-changes-across-a-self-similar-construction"
+    ]
+  },
+  {
+    "title": "相似三角形与比例",
+    "tasks": [
+      "math.pep9b-old-sliding",
+      "math.derive-hypotenuse-projection-formulas-for-the-altitude-and-legs-of-a-right-triangle",
+      "math.sas-hidden-choice",
+      "math.sss-middle",
+      "math.pep9b-old-inset",
+      "math.pep9b-old-sight",
+      "math.derive-pinhole-projection-size-and-inversion-from-two-similar-triangles",
+      "math.model-a-horizontal-mirror-height-measurement-with-matched-right-triangles",
+      "math.use-similar-triangles-to-find-a-visibility-boundary-behind-an-obstacle"
+    ]
+  },
+  {
+    "title": "位似中心与位似比",
+    "rule": "取中心O和非零有向倍率k，像点满足从O到像点的向量等于从O到原来那个点的向量的k倍。倍率为负时，像点与原来的点在中心两侧。",
+    "primary": "math.dilate-coordinates-around-a-nonorigin-center-by-scaling-relative-offsets",
+    "related": [
+      "相似三角形与比例",
+      "连接位似中心和对应顶点，能用相似三角形检验长度比。"
+    ],
+    "tasks": [
+      "math.construct-a-polygon-dilation-by-scaling-each-vertex-from-one-fixed-center",
+      "math.dilate-coordinates-around-a-nonorigin-center-by-scaling-relative-offsets",
+      "math.locate-a-homothety-center-with-two-pairs-and-verify-the-rest-of-the-correspondence",
+      "math.recover-a-dilation-center-from-one-coordinate-pair-when-the-signed-factor-is-known",
+      "math.infer-homothety-area-from-one-correspondence"
+    ]
+  },
+  {
+    "title": "三角比与解直角三角形",
+    "tasks": [
+      "math.ladder-rise-run",
+      "math.folded-gate-gap",
+      "math.pep9b-old-lean",
+      "math.lake-gap-baseline",
+      "math.check-overdetermined-right-triangle-measurements-against-an-independent-reconstructed-ratio",
+      "math.determine-whether-given-right-triangle-data-fix-the-shape-and-scale",
+      "math.locate-a-point-from-two-planar-bearings-by-splitting-a-baseline-at-its-perpendicular-foot",
+      "math.solve-two-opposite-side-elevation-readings-by-splitting-a-known-baseline",
+      "math.pepa-r1-s3-table-history",
+      "math.compute-cotangent-from-the-two-legs-relative-to-a-specified-angle",
+      "math.convert-a-right-triangle-angle-model-to-a-radius-model",
+      "math.bnu-r2-vec-level",
+      "math.bnu-r2-vec-survey"
+    ]
+  },
+  {
+    "title": "投影与三视图",
+    "tasks": [
+      "math.identify-projection-rays-plane-and-image",
+      "math.recover-depth-information-lost-in-one-orthographic-view",
+      "math.pep9b-old-light",
+      "math.bnu-seven-upper-enough",
+      "math.bnu-seven-upper-mirror",
+      "math.bnu-seven-upper-stacks",
+      "math.rectangular-solid-third-view-dimensions",
+      "math.choose-visible-hidden-or-overlapping-edge-lines",
+      "math.compose-views-of-stacked-coaxial-solids",
+      "math.find-visible-step-edges-within-an-outer-silhouette",
+      "math.recognize-a-right-prism-by-the-direction-of-its-bases",
+      "math.track-an-oriented-solid-through-a-quarter-turn",
+      "math.pep9b-old-third",
+      "math.construct-distinct-cube-solids-with-identical-three-views",
+      "math.derive-horizontal-layer-footprints-from-column-heights",
+      "math.generate-three-cube-stack-views-from-a-full-height-grid",
+      "math.minimize-equal-peak-cube-stacks-with-shared-witnesses",
+      "math.select-an-orthographic-view-that-separates-all-given-solids",
+      "math.read-facade-openings-and-plan-depth-on-a-paper-building",
+      "math.space-choose-visible-and-hidden-edges-for-an-oblique-solid-sketch",
+      "math.space-check-apparent-crossings-by-changing-the-viewpoint"
+    ]
+  },
+  {
+    "title": "组合体的表面积与体积",
+    "rule": "把组合体拆成内部不重叠的基本立体，体积相加，空洞扣除。求外表面积时，只计实际外露部分，两个立体的贴合面两侧都要剔除。",
+    "primary": "math.bnu-seven-upper-combine",
+    "related": [
+      "空间几何体的度量",
+      "分解后逐个选用柱、锥等立体的体积和面积公式。"
+    ],
+    "tasks": [
+      "math.count-exposed-surfaces-for-a-conical-roof-and-cylindrical-wall-model",
+      "math.bnu-seven-upper-combine",
+      "math.write-the-material-volume-of-a-hollow-cylinder-from-its-inner-and-outer-radii",
+      "math.bnu-seven-upper-corner",
+      "math.compare-grid-and-staggered-boxes-using-both-footprint-dimensions-and-enclosed-height",
+      "math.enumerate-cylinder-packing-layers-and-keep-the-vertical-factor-distinct",
+      "math.test-allowed-rectangular-product-orientations-before-optimizing-a-packing-grid",
+      "math.compare-packaging-material-mass-by-area-thickness-and-material-density",
+      "math.space-decompose-a-composite-solid-at-interfaces-and-voids",
+      "math.bnu-r2-solid-footprint",
+      "math.space-calculate-exposed-area-of-joined-solids-without-counting-covered-interfaces",
+      "math.bnu-r2-solid-model-path",
+      "math.space-choose-solid-model-detail-to-match-a-building-measurement"
+    ]
+  },
+  {
+    "title": "平面直角坐标系",
+    "tasks": [
+      "math.reconstruct-part-coordinates-from-dimension-offsets-and-arc-radius",
+      "math.choose-the-missing-element-in-a-location-description",
+      "math.bnu-eight-upper-connect",
+      "math.bnu-eight-upper-order",
+      "math.bnu-eight-upper-plot",
+      "math.bnu-eight-upper-vertices",
+      "math.local-map-frame-origin-orientation-and-units",
+      "math.bnu-eight-upper-clue",
+      "math.choose-square-coordinate-frame-through-vertices",
+      "math.choose-ordered-coordinate-components-in-a-time-stamped-position-record"
+    ]
+  },
+  {
+    "title": "立体表面的最短路线",
+    "rule": "按路线经过的面展开立体，把两个端点置于同一平面。连接端点后，检查是否按规定次序通过公共边，再比较各条可行路线。",
+    "primary": "math.bnu-eight-upper-surface",
+    "related": [
+      "几何体的展开图",
+      "不同的展开方式对应不同的过面次序，要逐一检查。"
+    ],
+    "tasks": [
+      "math.bnu-eight-upper-surface",
+      "math.space-unroll-a-cone-and-use-a-chord-for-one-turn-around-it"
+    ]
+  },
+  {
+    "title": "经纬度定位",
+    "rule": "用经度和纬度共同标示地球表面的位置，核对东、西经和南、北纬。经纬度记录的是角度，不能把两个角度差直接当作平面距离。",
+    "primary": "math.bnu-eight-upper-geo",
+    "related": [
+      "平面直角坐标系",
+      "两种定位都用一对数，读数前都要核实参照系和顺序。"
+    ],
+    "tasks": [
+      "math.identify-angle-versus-distance-location-coordinates",
+      "math.bnu-eight-upper-geo"
+    ]
+  },
+  {
+    "title": "平移坐标原点",
+    "rule": "保持轴向和单位不变，把原点移到旧坐标(a,b)处，原来坐标为(x,y)的点改记为(x−a,y−b)。两点之间的坐标差不变。",
+    "primary": "math.recenter-local-coordinates-while-preserving-displacements",
+    "related": [
+      "坐标平面内的距离与中点",
+      "换原点后坐标差不变，因此距离公式得到的结果也不变。"
+    ],
+    "tasks": [
+      "math.recenter-local-coordinates-while-preserving-displacements",
+      "math.bnu-eight-upper-place",
+      "math.move-the-square-origin-to-the-midpoint-of-an-edge"
+    ]
+  },
+  {
+    "title": "坐标平面内的距离与中点",
+    "tasks": [
+      "math.combine-multiple-bearing-legs-by-adding-signed-horizontal-components",
+      "math.analytic-compute-planar-distance-from-point-differences-and-reject-incompatible-length-units"
+    ]
+  },
+  {
+    "title": "标记重捕估计总数",
+    "rule": "总量稳定且个体被抽到的机会相同时，先标记M个并充分混匀。再随机抽取n个，其中有m个带标记。若m＞0，用Mn/m估计总量。",
+    "primary": "math.mark-remix-resample-estimate-closed-population-count",
+    "related": [
+      "抽样与总体",
+      "把样本中的标记比例作为总体标记比例的估计值，才能反求总体大小。"
+    ],
+    "tasks": [
+      "math.mark-remix-resample-estimate-closed-population-count"
+    ]
+  },
+  {
+    "title": "数据的类别与数量",
+    "rule": "类别、编号和等级用于区分或排序，等级间的距离未必相等。能表示实际数量的记录才适合按单位解释差与平均值。",
+    "primary": "math.bnu-seven-upper-f-variable",
+    "related": [
+      "数据的集中趋势",
+      "选择平均数、中位数或众数之前，先确认数据能否计算或排序。"
+    ],
+    "tasks": [
+      "math.bnu-seven-upper-f-survey-review",
+      "math.bnu-seven-upper-f-table-id",
+      "math.bnu-seven-upper-f-variable",
+      "math.stats-decode-an-ordered-rating-before-comparing-levels"
+    ]
+  },
+  {
+    "title": "数据整理与逐项核验",
+    "rule": "合并记录前，先用唯一编号对应对象，检查重复、漏记、越界和错列。合计相同仍可能有一重一漏，应回查原始记录。",
+    "primary": "math.survey-audit-returned-records-duplicates-and-validity-rules",
+    "related": [
+      "统计图的读法和选择",
+      "对照统计图和原始记录，逐项核实标签、数值及计量单位。"
+    ],
+    "tasks": [
+      "math.audit-statistics-software-input-range-labels-and-counts",
+      "math.survey-audit-returned-records-duplicates-and-validity-rules",
+      "math.detect-identifier-collisions-before-combining-anonymous-class-measurements",
+      "math.match-physical-measurement-records-by-id-before-analyzing-two-variables"
+    ]
+  },
+  {
+    "title": "成对数据与散点图",
+    "rule": "同一对象同一次观测的两个量配成一个点，不能把两列各自排序后再配对。从点的分布判断相关方向，相关本身不能证明因果。",
+    "primary": "math.draw-two-variable-points-while-preserving-each-observed-pair",
+    "related": [
+      "回归与相关",
+      "检查点云的大致形状和异常点，有助于判断能否采用线性回归。"
+    ],
+    "tasks": [
+      "math.draw-two-variable-points-while-preserving-each-observed-pair",
+      "math.trend-point-pattern-describes-association-not-cause",
+      "math.read-a-paired-scatterplot-when-lower-time-means-faster",
+      "math.draw-trend-line-through-overall-pattern-not-every-dot",
+      "math.compare-observed-associations-within-matched-conditions",
+      "math.paired-distinguish-deterministic-function-values-from-statistical-association-under-repeated-inputs",
+      "math.paired-validate-paired-observations-by-matching-entity-time-and-units-before-filtering-or-sorting",
+      "math.paired-separate-an-observed-linear-association-from-a-causal-effect-by-checking-alternative-explanations",
+      "math.pepa-s3-rows",
+      "math.pepa-s3-sample"
+    ]
+  },
+  {
+    "title": "数据的离散程度",
+    "tasks": [
+      "math.bnu-eight-upper-team-centres",
+      "math.find-a-narrowest-observed-value-interval-covering-a-required-count",
+      "math.bnu-eight-upper-cutoff-goal",
+      "math.compare-daylight-seasonal-amplitudes-on-matched-dates",
+      "math.stats-switch-row-column-comparisons-in-year-month-tables"
+    ]
+  },
+  {
+    "title": "加权平均数与合并比率",
+    "rule": "各项乘相应权重后求和，再除以权重总和。合并比率用各组分母作权重。若组间构成不同，可改用共同权重比较。",
+    "primary": "math.bnu-eight-upper-menu-weight",
+    "related": [
+      "平均数",
+      "合并各组平均数时，权重就是每组参加统计的个数。"
+    ],
+    "tasks": [
+      "math.recover-a-baseline-period-average-from-a-combined-total-and-a-rate-change",
+      "math.choose-capacity-or-paid-attendance-as-weights-for-occupancy-and-unit-price",
+      "math.bnu-eight-upper-combined-days",
+      "math.bnu-eight-upper-combined-poll",
+      "math.bnu-eight-upper-menu-weight",
+      "math.bnu-eight-lower-waste",
+      "math.bnu-seven-upper-stairs",
+      "math.compute-route-average-speed-with-time-weights-and-zero-speed-stops",
+      "math.stat-account-for-composition-reversals-by-holding-stratum-weights-fixed",
+      "math.stats-score-each-event-before-weighting-and-counting-levels"
+    ]
+  },
+  {
+    "title": "数据的集中趋势",
+    "tasks": [
+      "math.remove-one-high-and-one-low-score-without-dropping-all-ties"
+    ]
+  },
+  {
+    "title": "茎叶图",
+    "rule": "按图例把茎的高位和叶的低位合成一个数，每片叶表示一次记录，重复值也要保留。背靠背茎叶图的两侧分别还原。",
+    "primary": "math.stats-read-stem-leaf-key-and-preserve-repeated-leaves",
+    "related": [
+      "数据的集中趋势",
+      "还原并排序每条记录，就能确定中位数和众数。"
+    ],
+    "tasks": [
+      "math.bnu-seven-upper-f-stem-key",
+      "math.stats-compare-two-stem-leaf-sides-with-a-common-key",
+      "math.stats-read-stem-leaf-key-and-preserve-repeated-leaves"
+    ]
+  },
+  {
+    "title": "频数与频率",
+    "tasks": [
+      "math.enumerate-eligible-cut-points-in-sorted-numeric-data",
+      "math.histogram-bin-assign-boundaries-exactly-once",
+      "math.test-for-consistent-randomizer-bias-by-comparing-independent-batches",
+      "math.prob-count-complete-simulation-replicates-rather-than-internal-draws-when-trials-stop"
+    ]
+  },
+  {
+    "title": "百分位数与箱线图",
+    "tasks": [
+      "math.compute-and-interpret-the-interquartile-range-beside-the-full-range",
+      "math.choose-the-smallest-inclusive-usage-limit-covering-a-target-sample-share-and-check-ties"
+    ]
+  },
+  {
+    "title": "等可能事件的概率",
+    "tasks": [
+      "math.grid-landing-by-area",
+      "math.tell-exactly-one-property-apart-from-at-least-one-property",
+      "math.complete-and-audit-a-two-stage-outcome-grid",
+      "math.count-first-success-at-a-fixed-step-while-allowing-later-outcomes",
+      "math.give-each-stage-in-an-ordered-random-result-a-fixed-role",
+      "math.distinguish-any-match-from-designated-pair",
+      "math.repeated-label-tie-allocation"
+    ]
+  },
+  {
+    "title": "平局重赛的胜率",
+    "rule": "若每一局相互独立且胜、负、平的概率不变，平局就重赛。单局胜负概率分别为p、q且p＋q＞0时，最终获胜概率是p/(p＋q)。",
+    "primary": "math.compare-win-shares-when-a-tied-round-is-replayed",
+    "related": [
+      "等可能事件的概率",
+      "单局基本结果等可能时，可只在能分出胜负的结果中计算胜者占比。"
+    ],
+    "tasks": [
+      "math.compare-win-shares-when-a-tied-round-is-replayed"
+    ]
+  },
+  {
+    "title": "控制变量与对照测量",
+    "rule": "比较一个因素的影响时，保持其他有关条件不变，记录这一因素变化前后的结果。若同时改变几项因素，就不能把差别只归给其中一项。",
+    "primary": "math.fix-other-inputs-to-study-one-variable",
+    "related": [
+      "平均变化率",
+      "只改变一个输入量，才能解释每单位输入变化所对应的输出变化。"
+    ],
+    "tasks": [
+      "math.fix-other-inputs-to-study-one-variable",
+      "math.compare-average-fall-distance-as-an-inverse-indicator-of-reaction-speed",
+      "math.water-plan-matched-window",
+      "math.isolate-one-geometric-parameter-and-normalize-the-drawing-scale"
+    ]
+  },
+  {
+    "title": "重复计数与容斥",
+    "tasks": [
+      "math.geometry-field-roles-overlap",
+      "math.pep3b-overlap-poles",
+      "math.jj4a-corner-lights",
+      "math.pepa-r1-card",
+      "math.reconstruct-all-four-venn-region-counts-from-marginal-totals"
+    ]
+  },
+  {
+    "title": "平均变化率",
+    "tasks": [
+      "math.compute-an-average-daily-shift-in-a-clock-time-without-inferring-every-day",
+      "math.seq-recover-elapsed-time-before-comparing-unequally-spaced-records"
+    ]
+  },
+  {
+    "title": "悬挂法定位重心",
+    "rule": "自由悬挂的薄板静止时，重心在过悬点的铅垂线上。换一个悬点再作一条线，两条线相交于一点才能唯一确定重心。",
+    "primary": "math.locate-thin-plate-center-by-two-plumb-lines-and-check",
+    "related": [
+      "直线、射线与线段",
+      "两条直线若重合就没有唯一交点，需要更换悬点。"
+    ],
+    "tasks": [
+      "math.redundant-plumb-lines-on-plate",
+      "math.locate-thin-plate-center-by-two-plumb-lines-and-check"
+    ]
+  },
+  {
+    "title": "均匀薄板的组合重心",
+    "rule": "厚度和密度均匀时，各部分重心坐标按面积加权平均。处理缺口时，从完整板的面积乘重心坐标中减去缺块的对应量，再除以剩余面积。",
+    "primary": "math.recover-a-perforated-uniform-plate-centroid-by-restoring-the-cutout",
+    "related": [
+      "图形的分割与拼补",
+      "补回缺块能确定整板的面积和重心，再反求剩余部分。"
+    ],
+    "tasks": [
+      "math.recover-a-perforated-uniform-plate-centroid-by-restoring-the-cutout"
+    ]
+  },
+  {
+    "title": "单位量与合并平均速率",
+    "rule": "先把各段的总量相加，再除以对应的总份数。全程平均速率等于总路程除以总时间，停留是否计入要按问题确定。",
+    "primary": "math.bnu-eight-lower-routes",
+    "related": [
+      "工作效率与总量",
+      "多段任务求平均效率时，分母用各段实际计入的总时间。"
+    ],
+    "tasks": [
+      "math.pulse-window-before-recovery",
+      "math.compare-emissions-intensity-with-total-under-changing-activity",
+      "math.pep6a-water-share",
+      "math.compute-an-overall-daily-rate-from-two-unequal-periods",
+      "math.bnu-eight-lower-equal-money",
+      "math.bnu-eight-lower-routes",
+      "math.audit-a-train-report-for-whether-stops-are-in-the-time-denominator",
+      "math.model-average-cost-with-a-fixed-overhead-and-distinguish-it-from-total-cost",
+      "math.elective-choose-harmonic-averaging-for-equal-distance-rates-and-account-for-the-total-time"
+    ]
+  },
+  {
+    "title": "阶梯图与分段记录",
+    "rule": "把相邻变化时刻之间保持不变的量画成水平段。用端点约定说明变化时刻归哪一段，瞬时跳变和缺测区间不能当作连续过渡。",
+    "primary": "math.represent-a-stopwise-box-load-as-a-discrete-table-or-a-step-graph",
+    "related": [
+      "函数的对应与取值",
+      "按横坐标定位区间后，端点归属决定该时刻唯一的函数值。"
+    ],
+    "tasks": [
+      "math.encode-a-single-melody-as-a-step-graph-with-rests",
+      "math.place-a-rhythmic-sequence-on-an-elapsed-beat-axis",
+      "math.represent-a-stopwise-box-load-as-a-discrete-table-or-a-step-graph",
+      "math.locate-a-counterexample-in-a-peer-review-of-a-rhythm-timeline",
+      "math.align-two-melody-time-axes-by-changing-origin-and-time-unit"
+    ]
+  },
+  {
+    "title": "起讫站与区间载量",
+    "rule": "一件货在起站装入，到终站卸下。某段载量只计已装而未卸的货物，离站量＝到站量−卸下量＋装入量。校验容量还应核对装卸次序。",
+    "primary": "math.sum-live-shipments-from-an-ordered-origin-and-destination-manifest",
+    "related": [
+      "和差关系与逆推",
+      "用起始量、增量和减量逐站逆推，可以查出装卸记录的缺口。"
+    ],
+    "tasks": [
+      "math.account-for-transient-capacity-when-loading-and-unloading-order-varies",
+      "math.audit-a-route-load-ledger-for-impossible-unloads-and-final-conservation",
+      "math.count-boxes-crossing-a-route-cut-by-pairing-upstream-and-downstream-stops",
+      "math.sum-live-shipments-from-an-ordered-origin-and-destination-manifest",
+      "math.update-a-truck-load-by-separating-unloaded-and-loaded-box-counts"
+    ]
+  },
+  {
+    "title": "速度图与累计路程",
+    "rule": "速度非负时，速度与时间图线下的面积表示路程。匀速段算矩形面积，速度均匀变化段算梯形或三角形面积，停站时路程不增加。",
+    "primary": "math.calculate-simulated-rail-distance-from-speed-graph-triangles-and-rectangles",
+    "related": [
+      "多边形的底、高和面积",
+      "每段以时长为高、起止速度为两底，利用梯形面积计算路程。"
+    ],
+    "tasks": [
+      "math.calculate-simulated-rail-distance-from-speed-graph-triangles-and-rectangles",
+      "math.check-a-cumulative-rail-distance-graph-against-a-speed-profile",
+      "math.read-an-idealized-rail-speed-profile-with-a-cruise-part-and-a-dwell",
+      "math.infer-a-feasible-symmetric-ramp-duration-from-an-idealized-rail-distance"
+    ]
+  },
+  {
+    "title": "和不变与差不变",
+    "rule": "一个加数增加多少，另一个加数减少同样多，和不变。被减数和减数同时增加或减少同样多，差不变。",
+    "primary": "math.pep1b-equal-diff",
+    "related": [
+      "和差关系与逆推",
+      "两人年龄每年同时增加1，因此年龄差可以用来倒推。"
+    ],
+    "tasks": [
+      "math.pep1b-equal-diff",
+      "math.bnu-two-upper-ages",
+      "math.verify-complement-pattern-in-calculator-rows"
+    ]
+  },
+  {
+    "title": "逆运算与验算",
+    "rule": "加与减互为逆运算，乘与除在乘数非零时也能互相还原。倒推多步计算时，从最后一步开始，按相反顺序逐步撤销。",
+    "primary": "math.reverse-a-two-stage-machine-in-reverse-order",
+    "related": [
+      "乘除法的意义",
+      "已知积和一个非零因数，用除法可找回另一个因数。"
+    ],
+    "tasks": [
+      "math.pep1a-chain-first",
+      "math.reverse-a-two-stage-machine-in-reverse-order",
+      "math.preserve-the-total-when-reversing-an-operation-without-recomputing",
+      "math.switch-the-given-and-unknown-count-in-a-part-whole-story",
+      "math.explain-and-check-a-math-result"
+    ]
+  },
+  {
+    "title": "图形代表的数",
+    "rule": "题目约定同一图形代表同一个数时，先从只缺一个数的算式求出它，再把其余各处相同图形都换成这个数并验算。",
+    "primary": "math.carry-symbol-value-across-equations",
+    "related": [
+      "字母表示数",
+      "图形和字母都可以代替同一个未知数，替换时各处要一致。"
+    ],
+    "tasks": [
+      "math.pep1a-fruit-symbol",
+      "math.carry-symbol-value-across-equations",
+      "math.substitute-a-recovered-value-into-a-second-operation"
+    ]
+  },
+  {
+    "title": "笔算除法",
+    "tasks": [
+      "math.bnu-three-lower-quotient-start",
+      "math.jj4a-digits-by-bound",
+      "math.jj4a-round-up"
+    ]
+  },
+  {
+    "title": "小数与分数互化",
+    "tasks": [
+      "math.bnu-five-lower-decimal-hundred"
+    ]
+  },
+  {
+    "title": "图形的对称与变换",
+    "tasks": [
+      "math.bnu-eight-lower-matching-direction"
+    ]
+  },
+  {
+    "title": "按位排序",
+    "rule": "按约定的字母顺序，从第一个位置起逐位比较。前面相同就接着比较下一位，遇到第一个不同的位置便能确定先后。",
+    "primary": "math.bnu-three-lower-alpha-break",
+    "related": [
+      "整数大小比较",
+      "位数相同的整数也按从高到低第一个不同的数字确定顺序。"
+    ],
+    "tasks": [
+      "math.bnu-three-lower-alpha-break",
+      "math.bnu-three-lower-alphabet-run",
+      "math.bnu-three-lower-book-insert"
+    ]
+  },
+  {
+    "title": "天平称量与分支判断",
+    "rule": "已知只有一件偏轻时，两边放同样多的物件。平衡就查未称的一组，否则查较轻一组。三组尽量均分，保证次数要看最难的分支。",
+    "primary": "math.choose-balanced-three-way-weighing-when-one-piece-is-known-lighter",
+    "related": [
+      "条件推理",
+      "每次结果都能排除两组候选，留下的对象还要符合之前所有称量结果。"
+    ],
+    "tasks": [
+      "math.choose-balanced-three-way-weighing-when-one-piece-is-known-lighter",
+      "math.justify-worst-case-weighing-depth-by-the-most-demanding-result-branch"
+    ]
+  },
+  {
+    "title": "圆周等分点的循环步数",
+    "rule": "圆周有n个等分点，每步沿同一方向走k格。总步长首次成为n的倍数时回到起点，步数为n除以n与k的最大公因数。",
+    "primary": "math.trace-every-other-vertex-to-see-whether-a-star-path-visits-all-vertices-before-closing",
+    "related": [
+      "周期规律",
+      "先确定回到起点的一轮步数，再用余数定位任意一步。"
+    ],
+    "tasks": [
+      "math.trace-every-other-vertex-to-see-whether-a-star-path-visits-all-vertices-before-closing"
+    ]
+  },
+  {
+    "title": "抛物线的反射性质",
+    "rule": "在理想镜面模型中，沿抛物线轴方向射入的平行光反射后经过焦点。反向使用同一光路，从焦点发出的光反射后平行于轴。",
+    "primary": "math.conic-check-a-reflector-source-offset-from-the-rim-and-its-reflection-data",
+    "related": [
+      "抛物线的焦点与准线",
+      "由焦点和准线确定抛物线的位置，才能核对光源是否安装在焦点上。"
+    ],
+    "tasks": [
+      "math.reverse-a-parabolic-reflector-model-under-stated-conditions",
+      "math.conic-check-a-reflector-source-offset-from-the-rim-and-its-reflection-data"
+    ]
+  },
+  {
+    "title": "集合与运算",
+    "tasks": [
+      "math.translate-a-single-real-bound-into-an-unbounded-interval",
+      "math.convert-between-roster-and-set-builder-with-an-explicit-domain",
+      "math.bnu-interval-subset-parameter",
+      "math.bnu-interval-grid-count",
+      "math.test-feasibility-of-a-moving-linear-window-at-equal-endpoints",
+      "math.compare-a-two-feature-observation-with-labeled-reference-regions"
+    ]
+  },
+  {
+    "title": "有限集、无限集与一一对应",
+    "rule": "非空有限实数集有最大元和最小元。若能从任一元素构造集内更大的数，该集合必为无限集。比较两个无限集能否一一对应，要检验每个元素恰好配对一次。",
+    "primary": "math.bnu-pair-countable-sets",
+    "related": [
+      "集合与运算",
+      "判断构造的元素是否仍在集合内，先要核验集合的定义条件。"
+    ],
+    "tasks": [
+      "math.bnu-pair-countable-sets",
+      "math.rule-out-a-nonzero-member-in-a-finite-additively-closed-real-set",
+      "math.separate-a-finite-bounded-list-from-an-infinite-family-with-a-successor"
+    ]
+  },
+  {
+    "title": "绝对值与距离区间",
+    "rule": "|x−a|是x到a的距离。解含多个绝对值的式子时，用各内部表达式的零点划分区间，逐段去掉绝对值并把解限制在该段内。",
+    "primary": "math.split-a-sum-of-absolute-affine-expressions-at-both-breakpoints",
+    "related": [
+      "数轴与绝对值",
+      "数轴上到两定点的距离之和在两点之间最小。"
+    ],
+    "tasks": [
+      "math.intersect-inner-and-outer-distance-conditions-for-a-two-sided-absolute-bound",
+      "math.identify-every-minimizer-of-a-two-point-distance-sum",
+      "math.split-a-sum-of-absolute-affine-expressions-at-both-breakpoints",
+      "math.test-when-two-signed-increments-attain-the-triangle-bound",
+      "math.turn-an-absolute-affine-limit-into-a-double-inequality",
+      "math.pepa-r1-s3-solar-angle",
+      "math.solve-a-quadratic-model-agreement-band-relative-to-a-varying-positive-reference"
+    ]
+  },
+  {
+    "title": "充分条件与必要条件",
+    "tasks": [
+      "math.extract-the-premise-and-conclusion-of-a-conditional-statement",
+      "math.recover-both-sign-branches-from-equality-of-real-squares"
+    ]
+  },
+  {
+    "title": "量词与命题否定",
+    "tasks": [
+      "math.construct-an-existence-witness-by-working-backward-from-the-required-property",
+      "math.negate-an-integer-cardinality-threshold-without-losing-the-boundary"
+    ]
+  },
+  {
+    "title": "一元二次不等式",
+    "tasks": [
+      "math.pepa-r1-level",
+      "math.bnu-price-cap-profit",
+      "math.bnu-subsidy-volume-range",
+      "math.combine-unit-return-and-a-falling-count-with-integral-price-limits",
+      "math.bound-a-moving-vertex-parameter-by-the-farthest-endpoint-of-a-fixed-domain",
+      "math.classify-a-parameterized-leading-coefficient-before-solving-a-quadratic-inequality",
+      "math.decide-existence-of-a-quadratic-threshold-solution-from-a-peak-or-trough",
+      "math.bnu-equation-boundary-map",
+      "math.read-a-constant-nonzero-quadratic-sign-when-there-are-no-real-roots",
+      "math.use-a-factored-quadratic-sign-table-with-root-order-and-leading-sign",
+      "math.turn-a-nonzero-output-threshold-into-a-horizontal-line-crossing"
+    ]
+  },
+  {
+    "title": "不等式的性质",
+    "tasks": [
+      "math.distinguish-side-order-from-a-numerical-length-in-triangle-data",
+      "math.derive-the-order-of-squares-by-splitting-sign-and-absolute-value",
+      "math.split-inequality-multiplication-into-positive-zero-and-negative-cases",
+      "math.track-order-of-reciprocals-within-one-sign-range"
+    ]
+  },
+  {
+    "title": "区间运算与可达边界",
+    "rule": "估计线性式的上下界，先合并同一变量的各项。各变量独立取值时，正系数取大、负系数取小可求上界，下界反之。端点能否同时取到要另验。",
+    "primary": "math.propagate-independent-intervals-through-a-difference-with-endpoint-attainment",
+    "related": [
+      "不等式的性质",
+      "负系数使大小顺序反转，因而计算上界时要选变量的下端。"
+    ],
+    "tasks": [
+      "math.bound-a-signed-weighted-sum-from-independent-measurement-ranges",
+      "math.propagate-independent-intervals-through-a-difference-with-endpoint-attainment",
+      "math.tighten-an-interval-bound-by-substituting-a-dependence-between-inputs"
+    ]
+  },
+  {
+    "title": "基本不等式",
+    "tasks": [
+      "math.bound-the-sum-of-a-positive-ratio-and-its-reciprocal-and-check-scaled-equality",
+      "math.limit-the-product-by-a-sum-cap-and-a-realizable-equality-pair",
+      "math.use-distance-from-an-equal-split-when-the-am-gm-equality-pair-is-excluded",
+      "math.bnu-batch-storage-cost",
+      "math.bnu-poster-margin-optimum",
+      "math.bnu-wall-partitions",
+      "math.minimize-an-uneven-border-by-expanding-the-outer-rectangle"
+    ]
+  },
+  {
+    "title": "分式不等式的符号表",
+    "rule": "用分子和分母的实零点把数轴分段，逐段检验分式的正负。原分母为零的点一律排除，分子为零的点看不等号是否含等号。",
+    "primary": "math.distinguish-numerator-zeros-from-excluded-poles-in-rational-inequalities",
+    "related": [
+      "一元二次不等式",
+      "先求二次因子的零点和区间符号，再与其他因子合并。"
+    ],
+    "tasks": [
+      "math.distinguish-numerator-zeros-from-excluded-poles-in-rational-inequalities"
+    ]
+  },
+  {
+    "title": "函数的反向对应",
+    "tasks": [
+      "math.recover-a-function-rule-from-an-equation-with-a-renamed-affine-input",
+      "math.invert-an-affine-unit-conversion-in-reverse-operation-order",
+      "math.prove-the-reflection-of-an-inverse-point-by-midpoint-and-perpendicularity"
+    ]
+  },
+  {
+    "title": "函数的定义域与值域",
+    "tasks": [
+      "math.bnu-glossary-domain-range",
+      "math.pepa-r1-trace"
+    ]
+  },
+  {
+    "title": "向下取整与向上取整",
+    "rule": "n为整数。向下取整得n等价于n≤x＜n＋1，向上取整得n等价于n−1＜x≤n。负数也按这个区间判定。",
+    "primary": "math.bnu-floor-negative-interval",
+    "related": [
+      "集合与运算",
+      "取整结果对应一端开、一端闭的实数区间。"
+    ],
+    "tasks": [
+      "math.encode-a-round-up-rule-as-a-step-function-with-the-correct-boundary",
+      "math.bnu-floor-negative-interval",
+      "math.map-a-real-input-to-the-integer-immediately-below-or-equal-to-it"
+    ]
+  },
+  {
+    "title": "满减金额与优惠率",
+    "rule": "原价为正时，优惠率等于减免额除以原价，实付额等于原价减去减免额。同一档减免额固定且为正，原价越高优惠率越低，跨档要重新计算。",
+    "primary": "math.compare-the-lowest-eligible-order-in-each-fixed-reduction-band",
+    "related": [
+      "反比例函数",
+      "每一档内减免额固定，优惠率与原价成反比。"
+    ],
+    "tasks": [
+      "math.compare-the-lowest-eligible-order-in-each-fixed-reduction-band",
+      "math.distinguish-coupon-savings-from-relative-discount-and-outlay",
+      "math.interpret-a-jump-in-the-coupon-rate-at-the-next-threshold",
+      "math.filter-ineligible-discounts-before-selecting-one-reduction",
+      "math.recover-and-check-all-order-amounts-for-a-given-discount-rate",
+      "math.compare-discrete-feasible-baskets-to-a-continuous-discount-optimum"
+    ]
+  },
+  {
+    "title": "一次项与倒数项的和",
+    "rule": "对x＞0、a＞0，x＋a/x在(0,√a]上递减，在[√a,＋∞)上递增。若有区间限制，要核对√a是否可取。",
+    "primary": "math.bnu-reciprocal-turn",
+    "related": [
+      "基本不等式",
+      "两个正项的积固定，令两项相等可定位最小值。"
+    ],
+    "tasks": [
+      "math.bnu-reciprocal-turn"
+    ]
+  },
+  {
+    "title": "函数单调性",
+    "tasks": [
+      "math.compare-a-constant-plus-reciprocal-on-a-bounded-speed-interval",
+      "math.compare-a-radical-gap-by-rationalising-a-fixed-numerator"
+    ]
+  },
+  {
+    "title": "函数的奇偶性",
+    "tasks": [
+      "math.bnu-parity-point-reflection"
+    ]
+  },
+  {
+    "title": "周期函数与重复状态",
+    "rule": "若输入相差T的各点对应相同函数值，且定义域在前后平移T时保持不变，则正数T是周期。最小正周期需要检验一整段的重复，个别等值点不够。",
+    "primary": "math.bnu-r2-natural",
+    "related": [
+      "三角函数图像与周期",
+      "正弦曲线相邻两个波峰之间的横向距离给出其最小正周期。"
+    ],
+    "tasks": [
+      "math.bnu-r2-cycles",
+      "math.bnu-r2-natural",
+      "math.bnu-r2-wheel",
+      "math.pepa-r1-s3-recurrence",
+      "math.pepa-r1-s3-repeat-check",
+      "math.recover-the-period-of-a-repeated-polyline-from-equivalent-vertices"
+    ]
+  },
+  {
+    "title": "有理指数幂与幂函数",
+    "tasks": [
+      "math.count-real-nth-roots-by-the-parity-of-the-index-and-sign-of-the-target",
+      "math.check-real-power-boundaries-for-zero-and-for-negative-bases",
+      "math.invert-a-positive-variable-rational-power-to-recover-the-input",
+      "math.bnu-power-block-rounding",
+      "math.pepa-r1-exp-roots",
+      "math.exponent-reciprocal"
+    ]
+  },
+  {
+    "title": "指数函数与增长",
+    "tasks": [
+      "math.derive-an-equivalent-constant-period-growth-rate-from-varying-period-factors",
+      "math.bnu-generation-order",
+      "math.bnu-withdrawal-growth-order",
+      "math.pepa-r1-exp-baseline",
+      "math.pepa-r1-exp-compound",
+      "math.pepa-r1-exp-first",
+      "math.pepa-r1-exp-octave",
+      "math.compare-successive-absolute-increments-in-a-fixed-ratio-growth-model",
+      "math.count-growth-periods-from-the-year-of-the-initial-observation",
+      "math.relate-exponential-graphs-with-reciprocal-bases-by-horizontal-reflection",
+      "math.solve-an-exponential-equation-by-substituting-a-strictly-positive-new-variable",
+      "math.bnu-larger-base-growth",
+      "math.multiply-period-specific-growth-and-decline-factors-to-find-net-change",
+      "math.bnu-retention-time-units",
+      "math.pepa-r1-exp-dating",
+      "math.pepa-r1-exp-fade",
+      "math.derive-the-halving-period-from-an-exponential-remainder-ratio"
+    ]
+  },
+  {
+    "title": "对数及其运算",
+    "tasks": [
+      "math.audit-a-log-table-multiplication-by-forward-and-inverse-lookups"
+    ]
+  },
+  {
+    "title": "弧度与终边相同的角",
+    "tasks": [
+      "math.bnu-r2-arc-distance",
+      "math.bnu-r2-signed",
+      "math.combine-signed-turns-without-losing-complete-revolutions"
+    ]
+  },
+  {
+    "title": "单位圆与三角函数值",
+    "tasks": [
+      "math.trig-sine-cosine-parity-centers",
+      "math.bnu-r2-slope-ray",
+      "math.bnu-r2-tangent-parity",
+      "math.pepa-r1-s3-axis-ratio",
+      "math.pepa-r1-s3-reduction-order",
+      "math.pepa-r1-s3-triangle-reduce",
+      "math.intersect-strict-sign-conditions-for-sine-and-tangent",
+      "math.separate-cotangent-zeros-from-undefined-axis-directions",
+      "math.trig-quarter-turn-coordinate-swap"
+    ]
+  },
+  {
+    "title": "三角函数图像与周期",
+    "tasks": [
+      "math.bnu-r2-sine-zeros",
+      "math.pepa-r1-s3-cos-shift",
+      "math.bnu-r2-isolate",
+      "math.bnu-r2-reflected-cos",
+      "math.bnu-r2-shift-baseline",
+      "math.bnu-r2-slider-zero",
+      "math.pepa-r1-s3-phase-amount",
+      "math.trig-find-first-and-next-threshold-crossings-in-sinusoidal-model",
+      "math.bnu-r2-melody",
+      "math.pepa-r1-s3-spring-window",
+      "math.pepa-r1-s3-wheel-level",
+      "math.pepa-r1-s3-wheel-time"
+    ]
+  },
+  {
+    "title": "反三角函数主值与方程的解",
+    "rule": "反正弦主值在[−π/2,π/2]，反余弦在[0,π]，反正切在(−π/2,π/2)。求原方程的全部解还须结合对称性、周期和题给区间。",
+    "primary": "math.distinguish-principal-arcsine-from-interior-sine-solutions",
+    "related": [
+      "单位圆与三角函数值",
+      "在单位圆上找出同一横坐标或纵坐标对应的点，可避免漏解。"
+    ],
+    "tasks": [
+      "math.write-all-tangent-solutions-using-a-half-turn-period",
+      "math.choose-an-inverse-cosine-or-inverse-tangent-branch-by-range",
+      "math.distinguish-principal-arcsine-from-interior-sine-solutions"
+    ]
+  },
+  {
+    "title": "函数图像的横向伸缩",
+    "rule": "对非零a，y＝f(ax＋b)上与原图输入u对应的横坐标为(u−b)/a。用这个关系追踪关键点，顺序不同的平移和伸缩要分别计算。",
+    "primary": "math.bnu-r2-horizontal-scale",
+    "related": [
+      "函数图像的平移",
+      "令a＝1就只剩水平平移，平移方向由括号内常数的符号确定。"
+    ],
+    "tasks": [
+      "math.trig-order-horizontal-trig-transforms",
+      "math.bnu-r2-horizontal-scale",
+      "math.pepa-r1-s3-phase-order",
+      "math.pepa-r1-s3-scale-origin"
+    ]
+  },
+  {
+    "title": "三角恒等变换",
+    "tasks": [
+      "math.bnu-r2-t4-divide-cos",
+      "math.bnu-r2-t4-pair-invariant",
+      "math.bnu-r2-t4-power-drop",
+      "math.bnu-r2-t4-quadratic-tan",
+      "math.pepa-r1-s3-valid-domain",
+      "math.bnu-r2-t4-square-root",
+      "math.audit-the-angle-range-of-a-geometric-trigonometric-proof",
+      "math.disprove-termwise-cosine-addition-using-a-common-test-angle",
+      "math.bnu-r2-t4-angle-split",
+      "math.bnu-r2-t4-formula-path",
+      "math.pepa-r1-s3-double-sum",
+      "math.pepa-r1-s3-matched-coefficients",
+      "math.deduce-an-apex-ratio-from-one-base-angle-in-an-isosceles-triangle",
+      "math.derive-the-tangent-sum-product-relation-for-three-triangle-angles",
+      "math.infer-the-first-unit-circle-point-from-a-doubled-turn",
+      "math.trig-preserve-domain-in-trig-cancellation",
+      "math.bnu-r2-t4-range-window",
+      "math.pepa-r1-s3-peak-test",
+      "math.pepa-r1-s3-square-sequence"
+    ]
+  },
+  {
+    "title": "函数零点与二分法",
+    "tasks": [
+      "math.bnu-separate-root-brackets",
+      "math.pepa-r1-exp-touch",
+      "math.bound-a-bisection-midpoint-error-and-calculate-enough-halving-steps",
+      "math.bnu-r2-cx-gap",
+      "math.bnu-audit-bisection-flow",
+      "math.bnu-balance-area-sweep",
+      "math.pepa-r1-exp-bisect",
+      "math.distinguish-a-general-radical-formula-from-an-individual-equation-solution"
+    ]
+  },
+  {
+    "title": "同时满足多个限额",
+    "rule": "多个上限同时生效，可达到的量不能超过其中最小的一个。多个最低要求同时生效，至少要达到其中最大的一个。还要验证所选值实际可行。",
+    "primary": "math.maximize-a-joint-capacity-by-finding-where-two-active-limits-switch",
+    "related": [
+      "函数单调性",
+      "不同限制随输入一增一减时，可从交点和允许区间的端点寻找最优值。"
+    ],
+    "tasks": [
+      "math.maximize-a-joint-capacity-by-finding-where-two-active-limits-switch",
+      "math.bnu-check-cumulative-supply"
+    ]
+  },
+  {
+    "title": "线性增长与指数增长",
+    "rule": "按相等时间间隔观测，线性模型的相邻差固定，非零初值的指数模型相邻比固定。数据有限时还要用新观测核对，不能仅从一次交点判断长期高低。",
+    "primary": "math.distinguish-multiplicative-and-additive-growth-from-equal-time-samples",
+    "related": [
+      "指数函数与增长",
+      "固定倍率的模型中，相邻两期的比给出指数底数。"
+    ],
+    "tasks": [
+      "math.distinguish-multiplicative-and-additive-growth-from-equal-time-samples",
+      "math.pepa-r1-exp-pick",
+      "math.pepa-r1-exp-square",
+      "math.pepa-r1-exp-race",
+      "math.seq-compare-a-constant-additive-increment-with-a-constant-factor-using-normalized-observations"
+    ]
+  },
+  {
+    "title": "分段累计量与优化目标",
+    "rule": "先确定要比较的是单段量还是各段总量。累计量可按互不重叠的时间段求和，各段速率固定时用该段速率乘持续时间。最大单段量不一定对应最大总量。",
+    "primary": "math.sum-waiting-and-per-item-restart-costs-without-double-counting",
+    "related": [
+      "数列求和",
+      "把各阶段的实际贡献依次写成数列的项，再对指定范围求和。"
+    ],
+    "tasks": [
+      "math.pepa-r1-exp-total",
+      "math.sum-waiting-and-per-item-restart-costs-without-double-counting",
+      "math.choose-an-accumulated-quantity-rather-than-duration-as-the-objective",
+      "math.combine-top-and-front-rain-rates-over-a-shared-travel-time"
+    ]
+  },
+  {
+    "title": "向量的线性运算",
+    "tasks": [
+      "math.bnu-r2-vec-bearing",
+      "math.bnu-r2-vec-kind",
+      "math.bnu-r2-vec-legend",
+      "math.bnu-r2-vec-north",
+      "math.bnu-r2-vec-regroup",
+      "math.bnu-r2-vec-route",
+      "math.pepa2-loop-distance",
+      "math.vector-solve-components-in-an-oblique-basis",
+      "math.bnu-r2-vec-basis",
+      "math.bnu-r2-vec-match",
+      "math.bnu-r2-vec-bearing-grid",
+      "math.pepa2-bearing-turn"
+    ]
+  },
+  {
+    "title": "线段上的向量分点",
+    "rule": "A、B为不同点。若向量AP＝t·向量AB，则P在直线AB上。0＜t＜1时在两端之间，t＝0或1时在端点，其余在延长线上。",
+    "primary": "math.vector-position-vector-affine-combination-for-division-of-a-segment",
+    "related": [
+      "向量的线性运算",
+      "把位置向量写成(1−t)倍的起点向量加t倍的终点向量，可逐坐标求分点。"
+    ],
+    "tasks": [
+      "math.pepa2-parallel-trisection",
+      "math.pepa2-weighted-line",
+      "math.pepa2-diagonal-split",
+      "math.bnu-r2-vec-trisect",
+      "math.vector-position-vector-affine-combination-for-division-of-a-segment",
+      "math.bnu-r2-solid-centroid-link"
+    ]
+  },
+  {
+    "title": "向量的数量积",
+    "tasks": [
+      "math.bnu-r2-vec-squares",
+      "math.bnu-r2-vec-sumproj",
+      "math.bnu-r2-vec-signwork",
+      "math.project-weight-onto-the-inward-normal-of-an-inclined-plane"
+    ]
+  },
+  {
+    "title": "二维柯西不等式",
+    "rule": "对实数a、b、x、y，有(ax＋by)²≤(a²＋b²)(x²＋y²)。右边减左边等于(ay−bx)²，故等号恰在ay＝bx时成立。",
+    "primary": "math.use-a-cross-product-square-to-check-a-two-term-cauchy-bound",
+    "related": [
+      "向量的数量积",
+      "左边是数量积的平方，右边是两个向量模的平方之积。"
+    ],
+    "tasks": [
+      "math.use-a-cross-product-square-to-check-a-two-term-cauchy-bound"
+    ]
+  },
+  {
+    "title": "向量共线的坐标判定",
+    "rule": "检查两个非零向量是否成比例，可选一个非零分量确定倍数，再核对其余分量。平面向量(a,b)、(c,d)共线当且仅当ad−bc＝0。",
+    "primary": "math.bnu-r2-vec-zero",
+    "related": [
+      "空间向量与平面",
+      "空间中验证平行时，三个方向分量都要满足相同比例。"
+    ],
+    "tasks": [
+      "math.bnu-r2-vec-zero",
+      "math.svec-test-three-dimensional-direction-proportionality-including-zero-components"
+    ]
+  },
+  {
+    "title": "向量分解与合成",
+    "rule": "选定相互垂直的两个正方向，各向量分别投影并带符号相加。要使合向量沿某方向，垂直于该方向的合分量必须为零，平衡时两个分量都为零。",
+    "primary": "math.bnu-r2-vec-node",
+    "related": [
+      "向量的数量积",
+      "用向量与单位方向向量的数量积求带符号的投影。"
+    ],
+    "tasks": [
+      "math.bnu-r2-vec-balance",
+      "math.bnu-r2-vec-course",
+      "math.bnu-r2-vec-drift",
+      "math.bnu-r2-vec-node",
+      "math.bnu-r2-vec-suspend",
+      "math.pepa2-close-force",
+      "math.cancel-transverse-force-while-preserving-forward-resultant",
+      "math.elective-resolve-a-swimmers-velocity-into-crossing-and-drift-components"
+    ]
+  },
+  {
+    "title": "解三角形",
+    "tasks": [
+      "math.vector-derive-sine-law-pairing-through-common-altitude",
+      "math.bnu-r2-vec-inverse",
+      "math.bnu-r2-vec-opposite",
+      "math.pepa2-common-height",
+      "math.match-trigonometric-terms-by-side-ratios-across-translations",
+      "math.bnu-r2-vec-diameter",
+      "math.bnu-r2-vec-harbor",
+      "math.bnu-r2-vec-meet",
+      "math.bnu-r2-vec-third",
+      "math.derive-an-included-angle-from-bearings-with-a-common-reference"
+    ]
+  },
+  {
+    "title": "已知两边及一边对角的解数",
+    "rule": "已知a、b和角A，先由正弦定理算s＝b·sinA/a。s＞1无解。0＜s≤1时，检查反正弦主值及其补角，去掉重复及使A＋B≥180°的候选角。",
+    "primary": "math.vector-distinguish-zero-one-and-two-triangles-in-the-ssa-case",
+    "related": [
+      "解三角形",
+      "用正弦定理反求角时，相同正弦值可能对应两个不同内角。"
+    ],
+    "tasks": [
+      "math.vector-distinguish-zero-one-and-two-triangles-in-the-ssa-case",
+      "math.bnu-r2-vec-ambiguous",
+      "math.count-ssa-triangles-by-comparing-a-side-with-altitude"
+    ]
+  },
+  {
+    "title": "数系扩充与方程可解性",
+    "rule": "讨论方程有无解要指明数集。扩充数系保留原来数的运算规律，并可使原先无解的方程有解，例如x²＝−1在复数中有两个解。",
+    "primary": "math.bnu-r2-cx-need",
+    "related": [
+      "复数的表示与运算",
+      "引入虚数单位i后，i与−i的平方都等于−1。"
+    ],
+    "tasks": [
+      "math.bnu-r2-cx-consistency",
+      "math.bnu-r2-cx-measure",
+      "math.bnu-r2-cx-need",
+      "math.pepa-r1-domain"
+    ]
+  },
+  {
+    "title": "实系数方程的共轭根",
+    "rule": "实系数多项式若有非实根a＋bi，也有根a−bi。由这一对根组成的首一二次式为x²−2ax＋a²＋b²。",
+    "primary": "math.recover-a-real-quadratic-from-one-nonreal-root",
+    "related": [
+      "复数的表示与运算",
+      "共轭复数的和与积都是实数，可用来构造实系数二次式。"
+    ],
+    "tasks": [
+      "math.recover-a-real-quadratic-from-one-nonreal-root"
+    ]
+  },
+  {
+    "title": "降次三次方程的和式代换",
+    "rule": "解x³＋px＋q＝0可令x＝u＋v。若u³＋v³＝−q且3uv＝−p，展开可知u＋v是根。选择立方根时必须同时核对乘积条件。",
+    "primary": "math.enforce-the-product-condition-when-pairing-complex-cube-roots",
+    "related": [
+      "复数的表示与运算",
+      "三次方根可能是复数，配对时须用复数乘法检查uv。"
+    ],
+    "tasks": [
+      "math.enforce-the-product-condition-when-pairing-complex-cube-roots"
+    ]
+  },
+  {
+    "title": "复数的表示与运算",
+    "tasks": [
+      "math.bnu-r2-cx-quarter"
+    ]
+  },
+  {
+    "title": "凸多面体的顶点、棱与面",
+    "rule": "凸多面体满足顶点数−棱数＋面数＝2。各面边数之和、各顶点连接的棱数之和都等于棱数的两倍。",
+    "primary": "math.space-use-euler-characteristic-to-check-convex-polyhedron-counts",
+    "related": [
+      "几何体的展开图",
+      "从展开图数棱时，要把折起后重合的两边视为同一条棱。"
+    ],
+    "tasks": [
+      "math.bnu-r2-solid-apex",
+      "math.bnu-r2-solid-frame-joints",
+      "math.bnu-r2-solid-frustum-edges",
+      "math.pepa2-corner-count",
+      "math.space-double-count-face-edge-and-vertex-edge-incidences",
+      "math.space-use-euler-characteristic-to-check-convex-polyhedron-counts",
+      "math.bnu-r2-solid-boundary",
+      "math.elective-check-the-euler-characteristic-of-a-sphere-like-polyhedral-surface-under-edge-subdivision"
+    ]
+  },
+  {
+    "title": "斜二测画法",
+    "rule": "常用斜二测画法把水平面的两坐标轴画成45°或135°，沿横轴的长度不变，沿另一轴的长度减半，竖直方向的高度不变。斜向线段要先分解再作图。",
+    "primary": "math.bnu-r2-solid-oblique-depth",
+    "related": [
+      "投影与三视图",
+      "区分斜二测图和正投影视图，才能判断哪些尺寸可以直接读。"
+    ],
+    "tasks": [
+      "math.pepa2-axis-choice",
+      "math.bnu-r2-solid-centered-base",
+      "math.bnu-r2-solid-isometric",
+      "math.bnu-r2-solid-oblique-depth",
+      "math.pepa2-ellipse-image",
+      "math.space-compute-the-floor-area-conversion-in-an-oblique-sketch",
+      "math.space-draw-an-oblique-sketch-with-the-45-degree-half-depth-rule",
+      "math.space-rebuild-an-oblique-sketch-by-projecting-each-point-to-the-model-axes",
+      "math.space-separate-incidence-and-parallelism-from-lengths-and-right-angles-in-a-sketch"
+    ]
+  },
+  {
+    "title": "相似立体的面积比和体积比",
+    "rule": "相似立体对应长度比为k，表面积比为k²，体积比为k³。平行于锥底的截面截出相似小锥，长度比从锥顶量起。",
+    "primary": "math.bnu-r2-solid-fill-fraction",
+    "related": [
+      "空间几何体的度量",
+      "底面积乘高时，面积已缩放两次，高再缩放一次。"
+    ],
+    "tasks": [
+      "math.bnu-r2-solid-fill-fraction",
+      "math.bnu-r2-solid-sphere-scale",
+      "math.space-relate-a-parallel-cone-section-area-to-height-from-the-apex",
+      "math.pepa2-classify-goal"
+    ]
+  },
+  {
+    "title": "球与球面",
+    "tasks": [
+      "math.bnu-r2-solid-old-estimate"
+    ]
+  },
+  {
+    "title": "空间几何体的度量",
+    "tasks": [
+      "math.bnu-r2-solid-rain-depth",
+      "math.bnu-r2-solid-three-faces",
+      "math.bnu-scale-section-table",
+      "math.derive-a-volume-rate-from-swept-depth-area-and-volume-fraction",
+      "math.space-hold-a-pyramid-volume-fixed-while-a-base-vertex-slides",
+      "math.match-the-dimensions-of-a-box-model-to-the-exposed-face",
+      "math.add-the-rectangular-loop-lengths-and-a-single-knot-allowance"
+    ]
+  },
+  {
+    "title": "空间点、线、面的基本事实",
+    "rule": "三个不共线的点确定一个平面。一条直线上两点在平面内，则整条直线在面内。两个不同平面有公共点时，它们的全部公共点构成一条直线。",
+    "primary": "math.space-place-a-line-plane-meeting-on-the-line-shared-by-two-planes",
+    "related": [
+      "异面直线与共面判定",
+      "判断两条直线能否共面，可先由三个不共线的点确定候选平面。"
+    ],
+    "tasks": [
+      "math.space-use-the-plane-intersection-fact-to-find-a-unique-common-line",
+      "math.space-translate-point-membership-and-exclusion-in-a-plane",
+      "math.space-prove-plane-uniqueness-from-two-intersecting-lines",
+      "math.space-use-two-points-in-a-plane-to-establish-line-containment",
+      "math.bnu-r2-solid-membership",
+      "math.bnu-r2-solid-common-points",
+      "math.bnu-r2-solid-crossings",
+      "math.space-find-the-line-shared-by-a-box-diagonal-planes",
+      "math.space-place-a-line-plane-meeting-on-the-line-shared-by-two-planes",
+      "math.space-classify-three-distinct-intersection-lines-of-three-planes"
+    ]
+  },
+  {
+    "title": "异面直线与共面判定",
+    "tasks": [
+      "math.space-pair-tetrahedron-edges-without-common-vertices"
+    ]
+  },
+  {
+    "title": "空间直线的平行关系",
+    "rule": "空间中，两条不同直线若平行于同一条直线，或都垂直于同一平面，就互相平行。三条直线两两平行，仍可能不在同一平面内。",
+    "primary": "math.space-transfer-parallelism-between-three-distinct-space-lines",
+    "related": [
+      "异面直线与共面判定",
+      "任意两条平行线能确定一个平面，第三条平行线是否在这个平面内要另验。"
+    ],
+    "tasks": [
+      "math.bnu-r2-solid-parallel-family",
+      "math.space-transfer-parallelism-between-three-distinct-space-lines",
+      "math.space-separate-pairwise-parallel-lines-from-a-common-plane",
+      "math.bnu-r2-solid-same-normal"
+    ]
+  },
+  {
+    "title": "空间角的平移与换向",
+    "rule": "把两条射线平移到同一顶点，分别保持原方向时夹角不变。只反向一条射线时夹角变为补角，同时反向两条时夹角不变。",
+    "primary": "math.space-compare-space-angles-whose-corresponding-rays-are-parallel",
+    "related": [
+      "向量的数量积",
+      "一个非零向量反向会使数量积变号，对应夹角变为补角。"
+    ],
+    "tasks": [
+      "math.bnu-r2-solid-reversal",
+      "math.bnu-r2-solid-skew-diagonal",
+      "math.pepa2-cube-diagonal",
+      "math.space-compare-space-angles-whose-corresponding-rays-are-parallel"
+    ]
+  },
+  {
+    "title": "空间直线与平面",
+    "tasks": [
+      "math.bnu-r2-solid-wall-trace",
+      "math.pepa2-parallel-traces",
+      "math.pepa2-unique-normal-plane",
+      "math.bnu-r2-solid-diagonal-midpoint",
+      "math.bnu-r2-solid-outside",
+      "math.bnu-r2-solid-double-direction",
+      "math.bnu-r2-solid-check-post",
+      "math.bnu-r2-solid-two-tests",
+      "math.pepa2-two-directions"
+    ]
+  },
+  {
+    "title": "平行平面的截线与截比",
+    "rule": "两个平行平面被第三个平面所截，所得交线平行。三个平行平面在两条截线上截得的对应线段成比例。平行平面间距沿公垂线测量。",
+    "primary": "math.bnu-r2-solid-slice-lines",
+    "related": [
+      "空间直线与平面",
+      "把空间中不同方向的截线放进辅助平面，可以转为平面内的平行关系。"
+    ],
+    "tasks": [
+      "math.bnu-r2-solid-cross-support",
+      "math.bnu-r2-solid-ray-ratio",
+      "math.bnu-r2-solid-slice-lines",
+      "math.bnu-r2-solid-slice-point",
+      "math.pepa2-parallel-slice",
+      "math.space-locate-midpoints-between-parallel-planes-in-one-middle-plane",
+      "math.space-measure-the-separation-of-parallel-planes-with-one-normal-segment"
+    ]
+  },
+  {
+    "title": "两平面垂直的性质",
+    "rule": "两个平面垂直时，在其中一个平面内作垂直于交线的直线，这条直线垂直于另一个平面。先确定交线，再检查垂直条件。",
+    "primary": "math.bnu-r2-solid-drop",
+    "related": [
+      "空间直线与平面",
+      "利用面面垂直得到线面垂直，便可继续判断面内直线间的关系。"
+    ],
+    "tasks": [
+      "math.bnu-r2-solid-drop",
+      "math.bnu-r2-solid-joint-normal",
+      "math.space-prove-space-perpendicularity-with-a-chain-of-intersection-and-classification-steps"
+    ]
+  },
+  {
+    "title": "斜线与正投影",
+    "rule": "由点向平面作垂线，垂足就是正投影。连接线段两端的投影可得投影线段。从面外一点连到面内任一点，斜长的平方等于垂距的平方加投影长的平方。",
+    "primary": "math.space-locate-an-orthogonal-projection-of-a-point-and-an-inclined-segment-on-a-plane",
+    "related": [
+      "勾股定理及逆定理",
+      "斜线段、投影线段和垂线段组成直角三角形，可由其中两边求第三边。"
+    ],
+    "tasks": [
+      "math.bnu-r2-solid-equidistant",
+      "math.space-derive-an-angle-bisector-from-the-projection-of-an-equiangular-ray",
+      "math.space-identify-point-to-plane-distance-as-the-shortest-perpendicular-segment",
+      "math.space-locate-an-orthogonal-projection-of-a-point-and-an-inclined-segment-on-a-plane"
+    ]
+  },
+  {
+    "title": "事件的交、并与对立",
+    "tasks": [
+      "math.prob-distinguish-uncertainty-in-an-outcome-from-a-fixed-feature-of-the-experiment"
+    ]
+  },
+  {
+    "title": "提前终止的比赛概率",
+    "rule": "按先达到规定胜局数就结束的规则列出比赛过程，决出胜负后停止分支。各局独立时沿每条终止路径乘概率，再把同一方获胜的路径概率相加。",
+    "primary": "math.prob-stop-a-series-as-soon-as-a-winner-is-known",
+    "related": [
+      "事件的交、并与对立",
+      "不同的终止路径互斥，可以直接相加求并事件的概率。"
+    ],
+    "tasks": [
+      "math.prob-stop-a-series-as-soon-as-a-winner-is-known",
+      "math.prob-compare-best-of-three-with-one-game"
+    ]
+  },
+  {
+    "title": "条件概率与独立性",
+    "tasks": [
+      "math.prob-identify-dependence-caused-by-a-shared-random-condition",
+      "math.prob-distinguish-pre-draw-position-symmetry-from-revealed-draw-information"
+    ]
+  },
+  {
+    "title": "数据的来源与产生方式",
+    "rule": "亲自收集的是直接数据，引用已有记录的是间接数据。区分观察与实验，还要看研究者是否主动安排了处理条件。",
+    "primary": "math.stats-tell-recorded-conditions-from-assigned-treatments",
+    "related": [
+      "回归与相关",
+      "解释相关关系前先检查数据产生过程，避免仅凭相关推断因果。"
+    ],
+    "tasks": [
+      "math.bnu-source-role-change",
+      "math.stats-tell-recorded-conditions-from-assigned-treatments"
+    ]
+  },
+  {
+    "title": "连续编号与总量估计",
+    "rule": "总体从1连续编号，不放回简单随机抽取n个，最大编号为m。用m/n估计末段到总数加1的间隔，得总数估计值m＋m/n−1。观测到的最大号只是总数的下界。",
+    "primary": "math.pepa2-serial-tail",
+    "related": [
+      "连续均匀分布",
+      "均匀抽取连续编号时，可用相邻样本编号的平均间隔估计未抽到的末段。"
+    ],
+    "tasks": [
+      "math.pepa2-serial-tail"
+    ]
+  },
+  {
+    "title": "等可能的随机编号",
+    "rule": "把[0,1)等分成N段，均匀随机数落在哪一段就取相应编号。若按固定长度读随机数字，先排除越界值，不放回抽取时还要跳过重复编号。",
+    "primary": "math.map-a-uniform-decimal-to-equal-probability-integer-registry-ids",
+    "related": [
+      "连续均匀分布",
+      "均匀分布下各段等长才有相等的抽中概率。"
+    ],
+    "tasks": [
+      "math.pepa2-random-bins",
+      "math.map-a-uniform-decimal-to-equal-probability-integer-registry-ids",
+      "math.stat-use-a-fixed-random-digit-rule-to-sample-ids-without-bias"
+    ]
+  },
+  {
+    "title": "绝对误差与偏差方向",
+    "rule": "先约定预测值减实测值为带符号偏差，正值表示高估。比较误差大小用偏差的绝对值，直接相加会让正负偏差相互抵消。",
+    "primary": "math.bnu-model-trajectory-residual",
+    "related": [
+      "近似数与估算",
+      "把近似值和准确值相减再取绝对值，就能比较两种估算的误差。"
+    ],
+    "tasks": [
+      "math.compare-estimates-with-later-verified-population-counts",
+      "math.pepa-s3-time",
+      "math.bnu-r2-vec-report",
+      "math.bnu-model-trajectory-residual",
+      "math.pepa-r1-exp-review",
+      "math.compare-competing-models-on-the-same-held-out-task"
+    ]
+  },
+  {
+    "title": "数列的起始项与编号",
+    "rule": "先确定哪次记录是第一项、相邻两项相隔多久。第n项距首项有n−1个间隔，遇到缺测还要分清按实际时段还是现有记录编号。",
+    "primary": "math.derive-indexed-start-times-from-a-common-inter-start-delay-and-time-origin",
+    "related": [
+      "等差数列",
+      "等时间间隔下，各项对应的时刻构成等差数列。"
+    ],
+    "tasks": [
+      "math.derive-indexed-start-times-from-a-common-inter-start-delay-and-time-origin",
+      "math.pepa-s2-annual-index",
+      "math.seq-distinguish-a-skipped-date-from-a-missing-calendar-slot-when-indexing-annual-data",
+      "math.seq-reverse-a-stacked-record-and-keep-its-level-labels"
+    ]
+  },
+  {
+    "title": "用相邻项之差判断数列增减",
+    "rule": "比较后一项与前一项的差。差从正变负的交界处可能取得最大值，差为零时注意并列。若分界落在两个整数间，要代回相邻项核对。",
+    "primary": "math.seq-detect-a-plateau-of-maxima-from-a-zero-step-between-opposite-signs",
+    "related": [
+      "函数单调性",
+      "在正整数上比较相邻项，是把单调性判断用于数列。"
+    ],
+    "tasks": [
+      "math.pepa-s2-discrete-step",
+      "math.seq-detect-a-plateau-of-maxima-from-a-zero-step-between-opposite-signs",
+      "math.seq-find-the-positive-integer-indices-nearest-an-absolute-value-zero"
+    ]
+  },
+  {
+    "title": "递推与通项",
+    "tasks": [
+      "math.seq-recover-a-term-from-two-neighboring-partial-sums-and-treat-the-first-term-separately",
+      "math.seq-sum-consecutive-recursive-increments-by-canceling-intermediate-levels",
+      "math.seq-check-parity-in-decaying-alternating-terms",
+      "math.seq-count-point-array-growth-by-adding-a-border-once",
+      "math.seq-distinguish-new-and-cumulative-holes-in-a-repeated-grid-removal",
+      "math.seq-update-two-age-groups-with-a-delay-before-adding-their-totals",
+      "math.seq-build-a-coefficient-system-from-early-partial-sums",
+      "math.seq-count-optimal-three-peg-transfers-via-two-smaller-subproblems",
+      "math.seq-isolate-the-final-term-when-a-partial-sum-is-proportional-to-it"
+    ]
+  },
+  {
+    "title": "新直线分割平面",
+    "rule": "一条与原直线均不重合的新直线，若与原图共有k个不同交点，就被分成k＋1段，使平面新增k＋1个区域。共点只能计一次。",
+    "primary": "math.seq-count-new-line-regions-by-distinct-crossings",
+    "related": [
+      "递推与通项",
+      "把新增区域数加到上一轮总数，可递推当前区域总数。"
+    ],
+    "tasks": [
+      "math.seq-count-new-line-regions-by-distinct-crossings"
+    ]
+  },
+  {
+    "title": "平方根的迭代估计",
+    "rule": "对正数a，从正的估计值x开始，每轮把x更新为(x＋a/x)/2。正估计与对应的商分别在√a两侧，更新后可用平方与a的差核验精度。",
+    "primary": "math.seq-update-a-root-estimate-by-averaging-it-with-the-complementary-quotient",
+    "related": [
+      "平方根和立方根",
+      "每次迭代都在寻找平方等于给定正数的正根。"
+    ],
+    "tasks": [
+      "math.seq-update-a-root-estimate-by-averaging-it-with-the-complementary-quotient"
+    ]
+  },
+  {
+    "title": "等比数列",
+    "tasks": [
+      "math.pepa-s2-period-count",
+      "math.pepa-s2-ratio-observation",
+      "math.seq-distinguish-perimeter-and-area-ratios-in-nested-midpoint-squares",
+      "math.seq-track-piece-count-and-unit-length-in-an-iterated-outline",
+      "math.track-the-number-of-growth-periods-for-staggered-equal-deposits",
+      "math.seq-balance-a-halving-remainder-against-accumulated-removal",
+      "math.seq-index-an-infinite-midpoint-triangle-sum-from-the-first-included-layer",
+      "math.seq-separate-last-allocation-from-cumulative-geometric-demand",
+      "math.seq-separate-the-original-drop-from-paired-bounce-distances",
+      "math.seq-align-the-update-and-contribution-order-when-summing-finite-compounding-cash-flow-models",
+      "math.pepa-s2-volume-share",
+      "math.seq-recover-a-constant-per-period-reduction-from-terminal-fractions"
+    ]
+  },
+  {
+    "title": "数学归纳法",
+    "tasks": [
+      "math.pepa-s2-cancel-step",
+      "math.seq-carry-an-inequality-through-induction-by-validating-the-order-and-the-index-dependent-margin",
+      "math.seq-complete-an-inductive-sum-identity-by-adding-exactly-the-next-missing-term",
+      "math.seq-prove-a-sequence-divisibility-invariant-by-exposing-the-previous-multiple-and-a-new-multiple",
+      "math.seq-certify-a-fitted-sum-by-its-first-value-and-forward-difference",
+      "math.seq-compare-overlapping-weighted-sums-after-the-index-advances",
+      "math.seq-diagnose-a-constant-error-that-survives-the-induction-step",
+      "math.seq-locate-the-last-guaranteed-index-in-a-broken-induction-chain",
+      "math.seq-match-expanded-endpoints-to-the-base-case-of-a-shifted-sum"
+    ]
+  },
+  {
+    "title": "导数与切线",
+    "tasks": [
+      "math.diff-find-tangents-through-an-external-point-by-solving-for-the-unknown-contact-coordinate"
+    ]
+  },
+  {
+    "title": "空间直角坐标系",
+    "rule": "三条坐标轴两两垂直。点到某坐标面的正投影保留面内两坐标，另一个坐标变为零。关于该面反射时，只把对应的法向坐标变号。",
+    "primary": "math.svec-read-sign-regions-and-coordinate-plane-traces-in-a-spatial-frame",
+    "related": [
+      "坐标平面内的距离与中点",
+      "在同一个坐标面上可沿用平面两点的距离和中点公式。"
+    ],
+    "tasks": [
+      "math.cube-centered-signs",
+      "math.pepa-s1-dual-check",
+      "math.pepa-s1-height-component",
+      "math.svec-distinguish-changing-the-origin-from-changing-the-components-of-a-displacement",
+      "math.svec-place-a-spatial-point-by-choosing-three-consistent-orthogonal-axes",
+      "math.svec-read-sign-regions-and-coordinate-plane-traces-in-a-spatial-frame",
+      "math.svec-audit-which-signs-flip-across-a-coordinate-plane-or-axis",
+      "math.svec-distinguish-the-foot-on-an-axis-from-the-foot-on-a-coordinate-plane"
+    ]
+  },
+  {
+    "title": "空间两点间的距离",
+    "rule": "空间直角坐标系中，两点距离的平方等于三个对应坐标差的平方和。由定距反求坐标时，要检查正负两种可能和位置限制。",
+    "primary": "math.svec-derive-three-dimensional-point-distance-by-horizontal-then-vertical-pythagoras",
+    "related": [
+      "坐标平面内的距离与中点",
+      "先算水平投影间距离，再把高度差作为第三个方向的变化。"
+    ],
+    "tasks": [
+      "math.pepa-s1-moving-gap",
+      "math.svec-derive-three-dimensional-point-distance-by-horizontal-then-vertical-pythagoras",
+      "math.svec-recover-a-spatial-coordinate-from-a-fixed-distance-and-a-side-condition",
+      "math.svec-recover-a-box-edge-from-the-diagonal-and-two-axis-extents"
+    ]
+  },
+  {
+    "title": "空间向量的分解与运算",
+    "rule": "空间向量按三个坐标分别相加和数乘。三个不共面的向量可作一组基底，任一空间向量都能唯一表示成它们的线性组合。",
+    "primary": "math.pepa2-dimension-sum",
+    "related": [
+      "空间向量与平面",
+      "把平面内两个独立方向和法向量合在一起，就得到一组空间基底。"
+    ],
+    "tasks": [
+      "math.pepa2-dimension-sum",
+      "math.pepa-s1-parallel-bridges",
+      "math.svec-find-a-box-face-center-by-averaging-opposite-endpoint-coefficients",
+      "math.svec-subtract-fractional-edge-heights-before-combining-oblique-base-steps",
+      "math.svec-decide-when-a-three-leg-route-can-be-drawn-in-one-plane",
+      "math.svec-recover-an-unknown-start-from-a-directed-spatial-step"
+    ]
+  },
+  {
+    "title": "空间向量与平面",
+    "tasks": [
+      "math.svec-check-an-invariant-perpendicular-direction-over-an-entire-moving-segment",
+      "math.pepa-s1-normal-check",
+      "math.space-reduce-skew-line-distance-to-parallel-plane-separation",
+      "math.svec-track-the-zero-of-signed-distance-on-a-moving-edge",
+      "math.svec-represent-a-spatial-plane-with-two-independent-directions-from-an-anchor"
+    ]
+  },
+  {
+    "title": "三垂线定理及其逆定理",
+    "rule": "在平面内，一条直线垂直于斜线在该平面上的正投影，当且仅当它垂直于这条斜线。先确认斜线的投影是直线。",
+    "primary": "math.space-transfer-perpendicularity-between-an-inclined-line-and-its-projection",
+    "related": [
+      "空间直线与平面",
+      "斜线的垂直分量与平面内各方向都垂直，因此只需检查它的面内投影。"
+    ],
+    "tasks": [
+      "math.construct-an-in-plane-perpendicular-to-a-slanted-line-using-its-projection",
+      "math.space-transfer-perpendicularity-between-an-inclined-line-and-its-projection",
+      "math.space-find-an-in-plane-direction-normal-to-an-oblique-line"
+    ]
+  },
+  {
+    "title": "斜面、坡角与水平投影",
+    "rule": "坡角取斜坡最大倾斜方向与水平面的夹角。沿该方向，升高量除以水平距离等于坡角的正切。平面斜坡的水平投影面积等于坡面面积乘坡角的余弦。",
+    "primary": "math.bnu-r2-solid-inclination",
+    "related": [
+      "三角比与解直角三角形",
+      "斜长、高度差和水平投影长构成直角三角形，可据已知量选三角比。"
+    ],
+    "tasks": [
+      "math.bnu-r2-solid-inclination",
+      "math.bnu-r2-solid-roof-area",
+      "math.bnu-r2-solid-slope-rise",
+      "math.space-measure-a-raised-point-to-a-ground-line-through-two-perpendicular-legs",
+      "math.space-minimize-the-angle-with-a-plane-by-taking-the-projection-direction"
+    ]
+  },
+  {
+    "title": "二面角的平面角",
+    "rule": "在公共棱上同一点，分别在两个半平面内作垂直于棱的射线。两条射线的夹角就是二面角的平面角，取射线时要核对所在的半平面。",
+    "primary": "math.bnu-r2-solid-screen",
+    "related": [
+      "空间向量与平面",
+      "用法向量求二面角时，还须根据半平面方向判断是否取补角。"
+    ],
+    "tasks": [
+      "math.bnu-r2-solid-screen"
+    ]
+  },
+  {
+    "title": "直线方程与斜率",
+    "tasks": [
+      "math.translate-a-map-line-from-grid-units-to-ground-units-on-unequal-axes",
+      "math.convert-a-coordinate-curve-relation-to-a-motion-record-with-labeled-axes",
+      "math.test-axis-intercepts-before-using-their-product-as-a-triangle-area",
+      "math.analytic-use-normalized-signed-line-values-to-check-which-side-points-occupy",
+      "math.analytic-read-a-planar-line-normal-and-direction-from-the-general-equation-coefficients",
+      "math.analytic-construct-an-intercept-form-from-two-nonzero-axis-crossings",
+      "math.analytic-derive-a-two-point-equation-by-cross-multiplying-direction-proportionality",
+      "math.enumerate-intercept-signs-for-isosceles-right-triangles-on-the-axes",
+      "math.locate-a-fixed-point-of-lines-by-separating-a-free-parameter",
+      "math.elective-correct-unequal-axis-scales-in-a-local-roof-elevation"
+    ]
+  },
+  {
+    "title": "点到直线的距离",
+    "tasks": [
+      "math.analytic-align-the-normal-coefficients-before-subtracting-offsets-of-parallel-planar-lines",
+      "math.analytic-find-the-midline-and-all-equally-spaced-parallel-lines-with-a-normal-coordinate",
+      "math.pepa-s1-height-area",
+      "math.analytic-find-the-perpendicular-foot-and-reflected-point-across-an-arbitrary-coordinate-line"
+    ]
+  },
+  {
+    "title": "定距比的点的轨迹",
+    "rule": "两定点A、B不同，PA/PB＝k且k＞0。把两边平方并展开，k＝1时得到AB的垂直平分线，k≠1时得到圆。须排除P＝B。",
+    "primary": "math.analytic-decide-an-arrival-region-by-comparing-times-on-both-sides-of-a-distance-ratio-circle",
+    "related": [
+      "圆的方程与位置关系",
+      "将两段距离平方展开，合并平方项后配方可以确定圆心和半径。"
+    ],
+    "tasks": [
+      "math.analytic-derive-the-locus-for-a-fixed-positive-distance-ratio-and-handle-the-unit-ratio-case",
+      "math.analytic-decide-an-arrival-region-by-comparing-times-on-both-sides-of-a-distance-ratio-circle"
+    ]
+  },
+  {
+    "title": "圆的方程与位置关系",
+    "tasks": [
+      "math.pepa-s1-midpoint-orbit",
+      "math.analytic-recover-the-standard-circle-equation-from-two-diameter-endpoints",
+      "math.analytic-model-coverage-overlap-with-circle-boundaries-and-distinguish-two-areas-from-two-circumferences"
+    ]
+  },
+  {
+    "title": "椭圆的定义与方程",
+    "tasks": [
+      "math.conic-compute-the-area-of-a-right-focal-triangle-from-its-perimeter-and-focal-spacing",
+      "math.conic-identify-the-equal-focal-distances-at-a-minor-axis-vertex",
+      "math.conic-verify-a-reflected-ray-at-a-minor-vertex-with-the-axis-tangent-and-symmetry"
+    ]
+  },
+  {
+    "title": "二次曲线的类型与退化",
+    "rule": "对Ax²＋By²＝C且ABC≠0，先除以C。两平方项系数为正时是椭圆或圆，异号时是双曲线，同为负时无实点。系数或常数为零要单独检查。",
+    "primary": "math.classify-a-parameterized-diagonal-conic-including-its-degenerate-levels",
+    "related": [
+      "双曲线的定义与方程",
+      "将异号平方项化成标准形式后，正项所在方向决定双曲线的开口方向。"
+    ],
+    "tasks": [
+      "math.classify-a-parameterized-diagonal-conic-including-its-degenerate-levels",
+      "math.pepa-s1-sum-difference"
+    ]
+  },
+  {
+    "title": "抛物线的焦点与准线",
+    "tasks": [
+      "math.switch-the-input-axis-to-read-a-sideways-parabola-as-a-function",
+      "math.conic-eliminate-time-from-an-ideal-horizontal-projectile-model-to-get-the-spatial-parabola-and-its-domain"
+    ]
+  },
+  {
+    "title": "双曲线的定义与方程",
+    "tasks": [
+      "math.conic-correct-receiver-clock-offsets-before-choosing-a-delay-branch",
+      "math.conic-locate-a-revolved-hyperbola-waist-and-distinguish-radius-from-diameter"
+    ]
+  },
+  {
+    "title": "曲线与方程的双向验证",
+    "rule": "先证明曲线上的每个点都满足方程，再验证每个符合范围的实数解都对应曲线上的点。平方、消元或约去因式后尤其要查漏解和增解。",
+    "primary": "math.curve-test-both-inclusions-for-the-equation-of-a-locus",
+    "related": [
+      "充分条件与必要条件",
+      "两个方向都成立，方程才是点在指定曲线上的充要条件。"
+    ],
+    "tasks": [
+      "math.pepa-s1-analytic-cycle",
+      "math.distinguish-a-geometric-locus-from-one-sample-satisfying-its-equation",
+      "math.curve-test-both-inclusions-for-the-equation-of-a-locus",
+      "math.translate-geometric-hypotheses-and-conclusions-into-polynomial-conditions"
+    ]
+  },
+  {
+    "title": "圆锥曲线的离心率",
+    "tasks": [
+      "math.compare-conic-names-by-invariant-definition-and-evidence-of-proof"
+    ]
+  },
+  {
+    "title": "排列与组合",
+    "tasks": [
+      "math.switch-route-count",
+      "math.fixed-center-line",
+      "math.count-combine-products-within-cases-and-a-sum-over-disjoint-cases-when-options-depend-on-a-choice",
+      "math.count-count-multi-stage-routes-by-aggregating-partial-counts-at-shared-intermediate-states",
+      "math.count-define-what-counts-as-one-complete-result-before-choosing-a-counting-rule",
+      "math.count-handle-leading-zero-and-digit-reuse-by-counting-positions-in-an-order-that-exposes-restrictions",
+      "math.count-shapes-by-selecting-two-opposite-boundaries-per-direction",
+      "math.pepa-s3-alternatives",
+      "math.pepa-s3-constrained",
+      "math.pepa-s3-expand",
+      "math.pepa-s3-module",
+      "math.pepa-s3-reserve",
+      "math.count-assign-ordered-roles-with-overlapping-eligibility-by-counting-available-choices-for-the-restricted-slot",
+      "math.count-count-a-configuration-by-fixing-its-unique-largest-or-smallest-member",
+      "math.count-count-each-verbal-plan-once-by-proving-a-bijection-with-a-simpler-encoding",
+      "math.pepa-s3-rotation",
+      "math.count-distinguish-unordered-selection-from-assignment-by-factoring-the-task-into-two-parts",
+      "math.count-count-a-fixed-size-selection-with-mandatory-and-forbidden-distinct-members",
+      "math.count-count-unlabeled-groupings-only-by-dividing-for-groups-that-can-be-interchanged",
+      "math.count-apply-the-sum-rule-using-categories-that-are-complete-and-pairwise-disjoint"
+    ]
+  },
+  {
+    "title": "插空法与不相邻排列",
+    "rule": "先排好n个普通元素，连两端共形成n＋1个空位。让另一些元素两两不相邻时，每个空位至多放一个，元素不同时还要计入它们的排列。",
+    "primary": "math.count-insert-distinct-nonadjacent-items-into-gaps-created-by-an-ordered-base",
+    "related": [
+      "排列与组合",
+      "先从空位中选位置，再把不同元素安排进去，分别用组合和排列计数。"
+    ],
+    "tasks": [
+      "math.count-insert-distinct-nonadjacent-items-into-gaps-created-by-an-ordered-base"
+    ]
+  },
+  {
+    "title": "二项式定理",
+    "tasks": [
+      "math.count-solve-for-a-target-power-or-constant-term-by-matching-the-integer-exponent-and-the-index-range",
+      "math.count-find-the-largest-weighted-expansion-coefficient-by-modifying-the-adjacent-ratio",
+      "math.count-separate-even-and-odd-power-coefficients-by-combining-values-at-one-and-minus-one"
+    ]
+  },
+  {
+    "title": "回归与相关",
+    "tasks": [
+      "math.pepa-s3-wear",
+      "math.pepa-s3-units",
+      "math.pepa-s3-output"
+    ]
+  },
+  {
+    "title": "列联表与独立性检验",
+    "tasks": [
+      "math.recover-category-counts-from-normalized-stacked-bars-only-with-group-totals",
+      "math.paired-check-tabulation-margins-and-detect-duplicated-or-inconsistent-counting-units-before-analysis"
+    ]
+  },
+  {
+    "title": "留出数据检验预测",
+    "rule": "拟合和检验使用不同数据。预测未来时按时间先后留出后段，同一对象的重复记录按任务需要分组。用相同误差指标和同一批检验数据比较模型。",
+    "primary": "math.use-new-measurements-to-validate-a-function-model-outside-its-fit-points",
+    "related": [
+      "回归与相关",
+      "回归式可用已知样本拟合，预测能力应再用未参与拟合的记录检验。"
+    ],
+    "tasks": [
+      "math.pepa-s3-holdout",
+      "math.pepa-s3-report",
+      "math.use-new-measurements-to-validate-a-function-model-outside-its-fit-points",
+      "math.bnu-sort-forecast-observation",
+      "math.pepa-r1-exp-forecast",
+      "math.paired-separate-data-by-independent-group-when-evaluating-predictions-for-unseen-objects",
+      "math.pepa-r1-s3-model-review",
+      "math.elective-validate-a-population-multiplier-on-a-held-out-year"
+    ]
+  },
+  {
+    "title": "建模的目标与约束",
+    "rule": "用可以测量或计算的量表示目标，标明单位和复算所需的输入。比较方案时统一评价指标，先按限制筛选可行方案，再判断优劣。",
+    "primary": "math.separate-a-route-budget-constraint-from-the-criterion-being-minimized",
+    "related": [
+      "一元二次不等式",
+      "若限制可写成二次不等式，先求它的解集再筛选方案。"
+    ],
+    "tasks": [
+      "math.select-a-function-or-distribution-model-by-the-question-being-asked",
+      "math.turn-an-open-case-into-a-comparison-with-a-measurable-outcome",
+      "math.select-a-mathematical-method-by-the-structure-of-the-task",
+      "math.separate-a-route-budget-constraint-from-the-criterion-being-minimized",
+      "math.bnu-r2-vec-topic",
+      "math.supply-a-comparison-rule-for-an-open-modelling-brief",
+      "math.bnu-r2-vec-test",
+      "math.plan-a-checkable-output-for-a-prompted-modelling-task"
+    ]
+  },
+  {
+    "title": "图形在指定方向上的宽度",
+    "rule": "把图形投影到指定轴上，最大投影坐标减最小投影坐标就是这个方向的宽度。图形转动时，要检查允许角度内的中间位置。",
+    "primary": "math.check-a-corner-clearance-at-intermediate-orientations",
+    "related": [
+      "点到直线的距离",
+      "点在单位方向上的投影之差可用垂直该方向的两条平行线的距离表示。"
+    ],
+    "tasks": [
+      "math.check-a-corner-clearance-at-intermediate-orientations",
+      "math.pep-a42-span-swept-segment"
+    ],
+    "note": "其中人教A版选修4-2《矩阵与变换》为历史教材。涉及该册的例题用于方法对照，按所列选修条目理解。"
+  },
+  {
+    "title": "图的一笔画判定",
+    "rule": "把地点作为顶点，通道作为边，同一对地点间的不同通道分别计数。去掉孤立点后，非空无向图能一笔画完当且仅当连通且奇度顶点有0个或2个。",
+    "primary": "math.check-connectedness-and-odd-degrees-before-selecting-an-edge-once-trail",
+    "related": [
+      "倍数与整除",
+      "中途经过顶点时每进一次都要出一次，奇偶性决定哪些点能作起点和终点。"
+    ],
+    "tasks": [
+      "math.reduce-a-bridge-map-to-a-multigraph-with-one-edge-per-distinct-crossing",
+      "math.check-connectedness-and-odd-degrees-before-selecting-an-edge-once-trail"
+    ]
+  },
+  {
+    "title": "建模中的实测量与估计参数",
+    "rule": "标明每个参数的单位、取值来源和适用范围。用估计值代替未知量时，可在合理范围内改变该值，检查结果对假设是否敏感。",
+    "primary": "math.record-which-model-inputs-were-given-and-which-were-estimated",
+    "related": [
+      "平均变化率",
+      "其他条件固定时，可用输出变化除以参数变化，比较结果对该参数的敏感程度。"
+    ],
+    "tasks": [
+      "math.pepa-r1-exp-report",
+      "math.record-which-model-inputs-were-given-and-which-were-estimated"
+    ]
+  },
+  {
+    "title": "定积分与累积量",
+    "tasks": [
+      "math.elective-estimate-work-from-force-components-along-displacement-and-integrate-over-the-path-coordinate"
+    ],
+    "note": "涉及历史选修教材的例题供方法对照，学习范围以相应课标条目为准。"
+  },
+  {
+    "title": "线性子空间的判定",
+    "rule": "实向量空间中的子集若包含零向量，且对向量加法和任意实数的数乘都封闭，就是线性子空间。平移后不经过原点的平面不满足条件。",
+    "primary": "math.elective-test-a-subspace-by-zero-and-closure",
+    "related": [
+      "矩阵与线性变换",
+      "线性变换保持加法和数乘，因此它的全部输出组成线性子空间。"
+    ],
+    "tasks": [
+      "math.elective-test-a-subspace-by-zero-and-closure"
+    ],
+    "note": "此处选用拓展材料，适用范围按所列选修条目掌握。"
+  },
+  {
+    "title": "矩阵与线性变换",
+    "tasks": [
+      "math.pep-a42-span-entry-association",
+      "math.pep-a42-span-grouping",
+      "math.pep-a42-span-rotate-shear",
+      "math.pep-a42-span-self-inverse",
+      "math.pep-a42-span-two-region",
+      "math.elective-compose-spatial-symmetries-on-cube-coordinates",
+      "math.pep-a42-span-collision",
+      "math.pep-a42-span-compressed-turn",
+      "math.pep-a42-span-invariant-axis",
+      "math.elective-balance-total-output-between-intermediate-consumption-and-external-demand-with-matrix-rows"
+    ],
+    "note": "其中人教A版选修4-2《矩阵与变换》为历史教材。涉及该册的例题用于方法对照，按所列选修条目理解。"
+  },
+  {
+    "title": "线性方程组的解集",
+    "rule": "消元后若出现0等于非零常数，方程组无解。有解时，全部解等于一个特解加对应齐次方程组的任意解，有自由未知量时实数解有无穷多个。",
+    "primary": "math.elective-separate-a-particular-solution-from-the-kernel-directions",
+    "related": [
+      "方程组与消元",
+      "消元既能求特解，也能找出哪些未知量可以自由取值。"
+    ],
+    "tasks": [
+      "math.elective-separate-a-particular-solution-from-the-kernel-directions",
+      "math.classify-a-parameter-system-when-elimination-leaves-a-zero-coefficient"
+    ],
+    "note": "此处选用拓展材料，适用范围按所列选修条目掌握。"
+  },
+  {
+    "title": "平面坐标变换",
+    "tasks": [
+      "math.analytic-choose-a-coordinate-frame-that-uses-only-symmetries-actually-given-in-a-proof",
+      "math.pep-a42-span-inverse-rotation",
+      "math.pep-a42-span-rotate-thirty",
+      "math.pep-a42-span-square-angle",
+      "math.pep-a42-span-angle-sum",
+      "math.elective-fit-an-undistorted-drawing-to-a-viewport-and-calculate-the-margins",
+      "math.elective-map-a-drawing-between-logical-coordinates-and-screen-pixels"
+    ],
+    "note": "其中人教A版选修4-2《矩阵与变换》为历史教材。涉及该册的例题用于方法对照，按所列选修条目理解。"
+  },
+  {
+    "title": "卡方分布与t分布的矩",
+    "rule": "自由度ν＞0时，卡方分布均值为ν、方差为2ν。中心t分布仅在ν＞1时有均值0，仅在ν＞2时有方差ν/(ν−2)。",
+    "primary": "math.elective-distinguish-moments-of-chi-square-and-student-t-by-degrees-of-freedom",
+    "related": [
+      "正态分布",
+      "独立标准正态变量的平方和服从卡方分布，变量个数就是自由度。"
+    ],
+    "tasks": [
+      "math.elective-distinguish-moments-of-chi-square-and-student-t-by-degrees-of-freedom"
+    ],
+    "note": "此处选用拓展材料，适用范围按所列选修条目掌握。"
+  },
+  {
+    "title": "联合分布与边缘分布",
+    "rule": "离散型联合分布表中，沿行或列求和可得对应的边缘概率。两个变量独立，当且仅当每格的联合概率都等于对应两个边缘概率之积。",
+    "primary": "math.elective-recover-marginal-distributions-from-a-joint-probability-table-and-check-independence-cell-by-cell",
+    "related": [
+      "条件概率与独立性",
+      "检查各对取值对应的事件是否满足独立性的乘法关系。"
+    ],
+    "tasks": [
+      "math.elective-recover-marginal-distributions-from-a-joint-probability-table-and-check-independence-cell-by-cell"
+    ],
+    "note": "此处选用拓展材料，适用范围按所列选修条目掌握。"
+  },
+  {
+    "title": "极大似然估计",
+    "rule": "固定已观察到的数据，把概率或密度看作参数的函数。独立观测的似然相乘，在允许的参数范围内使似然达到最大的参数就是极大似然估计。",
+    "primary": "math.elective-compare-likelihoods-of-candidate-parameters-by-holding-observed-data-fixed",
+    "related": [
+      "条件概率与独立性",
+      "联合概率能否直接写成各次概率的乘积，要先核实独立性。"
+    ],
+    "tasks": [
+      "math.elective-compare-likelihoods-of-candidate-parameters-by-holding-observed-data-fixed"
+    ],
+    "note": "此处选用拓展材料，适用范围按所列选修条目掌握。"
+  },
+  {
+    "title": "矩估计与参数范围",
+    "rule": "用样本矩替代对应的总体矩求参数。例如在[0,θ]上的均匀分布，均值为θ/2，矩估计为样本平均值的两倍。还要检查估出的上界能否覆盖最大观测值。",
+    "primary": "math.elective-test-a-moment-estimated-upper-endpoint-against-the-sample-maximum",
+    "related": [
+      "连续均匀分布",
+      "均匀分布的均值在区间中点，可由样本均值反推未知端点。"
+    ],
+    "tasks": [
+      "math.elective-test-a-moment-estimated-upper-endpoint-against-the-sample-maximum"
+    ],
+    "note": "此处选用拓展材料，适用范围按所列选修条目掌握。"
+  },
+  {
+    "title": "单样本与配对均值t检验",
+    "rule": "独立正态样本的总体标准差未知且样本标准差s＞0时，单样本t统计量为样本均值减假设均值，再除以s/√n。配对数据先求各对差值，再核对差值的检验条件。",
+    "primary": "math.elective-choose-a-t-test-for-a-means-question-by-checking-unknown-spread-sampling-design-and-distance-from-the-null",
+    "related": [
+      "正态分布",
+      "检验前要明确正态分布假设针对原始观测还是配对差值。"
+    ],
+    "tasks": [
+      "math.elective-choose-a-t-test-for-a-means-question-by-checking-unknown-spread-sampling-design-and-distance-from-the-null"
+    ],
+    "note": "此处选用拓展材料，适用范围按所列选修条目掌握。"
+  },
+  {
+    "title": "卡方拟合优度",
+    "rule": "单一分类变量的各类期望频数E等于样本量乘假设概率。E＞0时，把各类(观测频数−E)²/E相加。作检验还要核对独立性、期望频数和参数估计所影响的自由度。",
+    "primary": "math.elective-compute-a-goodness-of-fit-statistic-from-expected-category-counts-and-separate-it-from-independence",
+    "related": [
+      "列联表与独立性检验",
+      "两种检验都比较观测与期望频数，但拟合优度按假设分布确定期望值。"
+    ],
+    "tasks": [
+      "math.elective-compute-a-goodness-of-fit-statistic-from-expected-category-counts-and-separate-it-from-independence"
+    ],
+    "note": "此处选用拓展材料，适用范围按所列选修条目掌握。"
+  },
+  {
+    "title": "祖暅原理",
+    "rule": "两个可求体积的立体夹在同一对平行平面之间。若每一高度的平行截面面积都相等，两个立体的体积就相等。只比较几个截面还不够。",
+    "primary": "math.space-apply-cavalieri-by-matching-every-cross-section-at-the-same-height",
+    "related": [
+      "定积分与累积量",
+      "体积是按高度累积截面积的结果，这解释了为什么要逐层比较。"
+    ],
+    "tasks": [
+      "math.space-apply-cavalieri-by-matching-every-cross-section-at-the-same-height"
+    ]
+  },
+  {
+    "title": "线性规划的等值线法",
+    "rule": "非空有界闭凸多边形上，非恒定线性目标的等值线互相平行。沿目标增大的方向平移到最后接触处，可在一个顶点或整条边上取得最大值。",
+    "primary": "math.elective-sweep-level-lines-across-a-feasible-polygon",
+    "related": [
+      "直线方程与斜率",
+      "等值线的系数固定，改变常数项只改变直线的位置。"
+    ],
+    "tasks": [
+      "math.elective-sweep-level-lines-across-a-feasible-polygon"
+    ],
+    "note": "两题由同一课标条目列出。教材位置供核对任务方法，该页未同时登记这两道题。"
+  },
+  {
+    "title": "椭圆域上的二次式最值",
+    "rule": "对x²/a²＋y²/b²≤1且a、b为正，令u＝x/a、v＝y/b。原点和边界上两对轴端点可给出Ax²＋By²的最值，比较0、Aa²、Bb²即可。",
+    "primary": "math.elective-rescale-an-elliptic-disk-to-bound-a-quadratic-objective",
+    "related": [
+      "椭圆的定义与方程",
+      "按半轴分别缩放两坐标，可把闭椭圆域变成单位圆盘。"
+    ],
+    "tasks": [
+      "math.elective-rescale-an-elliptic-disk-to-bound-a-quadratic-objective"
+    ],
+    "note": "两题由同一课标条目列出。教材位置供核对任务方法，该页未同时登记这两道题。"
+  },
+  {
+    "title": "聚类与组内差异",
+    "tasks": [
+      "math.assign-a-measurement-vector-to-fixed-reference-profiles-by-distance"
+    ]
+  },
+  {
+    "title": "配对差的符号检验",
+    "rule": "对独立配对差值只记录正负。常规做法去掉零差。若差值同分布且连续、原假设中位数为零，余下n对的正号数服从二项分布B(n,1/2)。按备择方向选尾部。",
+    "primary": "math.elective-test-paired-median-change-with-a-sign-test-and-account-for-tied-pairs",
+    "related": [
+      "离散型随机变量",
+      "把每一对的正负作为一次二值试验，正号数就是成功次数。"
+    ],
+    "tasks": [
+      "math.elective-test-paired-median-change-with-a-sign-test-and-account-for-tied-pairs"
+    ],
+    "note": "此处选用拓展材料，适用范围按所列选修条目掌握。"
+  },
+  {
+    "title": "平面切变",
+    "rule": "水平切变把(x,y)变为(x＋ky,y)。同一高度的点移动相同距离，水平底边长和高都不变，因此面积保持。把k换成−k可还原。",
+    "primary": "math.infer-a-horizontal-shear-factor-from-level-and-displacement",
+    "related": [
+      "矩阵与线性变换",
+      "把新坐标写成原坐标的线性组合，可直接读出切变矩阵。"
+    ],
+    "tasks": [
+      "math.pep-a42-span-shear-area",
+      "math.pep-a42-span-undo-shear",
+      "math.pep-a42-span-vertical-shear",
+      "math.infer-a-horizontal-shear-factor-from-level-and-displacement"
+    ],
+    "note": "其中人教A版选修4-2《矩阵与变换》为历史教材。涉及该册的例题用于方法对照，按所列选修条目理解。"
+  },
+  {
+    "title": "圆锥截线的类型",
+    "rule": "平面截无限双圆锥且不过顶点。比较平面与轴的夹角和圆锥半顶角，前者较大得到椭圆，垂直于轴时为圆。两角相等得抛物线，前者较小得双曲线。",
+    "primary": "math.conic-classify-sections-of-a-double-cone-by-axis-plane-angle",
+    "related": [
+      "圆锥曲线的离心率",
+      "同一组曲线也可按离心率小于、等于或大于1来区分。"
+    ],
+    "tasks": [
+      "math.conic-classify-sections-of-a-double-cone-by-axis-plane-angle"
+    ]
+  },
+  {
+    "title": "参数方程与轨迹范围",
+    "rule": "两个坐标必须对应同一参数值。消去参数后还要保留参数区间带来的限制，核验端点和运动方向。一个横坐标可能对应多个参数值。",
+    "primary": "math.pepa-s1-common-time",
+    "related": [
+      "函数的反向对应",
+      "用横坐标反求参数时，只有一一对应才能直接使用单值的反函数。"
+    ],
+    "tasks": [
+      "math.pepa-s1-common-time",
+      "math.analytic-connect-a-planar-line-parameter-to-real-motion-and-eliminate-it-without-losing-a-domain",
+      "math.curve-distinguish-the-covered-arc-from-its-full-parametric-circle",
+      "math.curve-enumerate-all-parameters-for-a-repeated-horizontal-coordinate",
+      "math.elective-recover-the-traced-arc-from-parametric-equations-with-its-time-domain-and-direction",
+      "math.curve-build-a-parametric-line-from-two-signed-component-speeds"
+    ],
+    "note": "涉及历史选修教材的例题供方法对照，学习范围以相应课标条目为准。"
+  },
+  {
+    "title": "极坐标与直角坐标",
+    "rule": "极轴取横轴正向，点的直角坐标为x＝ρcosθ、y＝ρsinθ。解极坐标方程要检查极角范围，约去ρ前先核验极点。",
+    "primary": "math.curve-project-a-polar-radius-onto-signed-cartesian-axes",
+    "related": [
+      "单位圆与三角函数值",
+      "把单位圆上对应角的坐标乘极径，就得到目标点的坐标。"
+    ],
+    "tasks": [
+      "math.curve-check-the-admissible-angle-after-eliminating-a-common-polar-radius",
+      "math.curve-locate-a-point-by-a-polar-axis-angle-and-distance",
+      "math.curve-project-a-polar-radius-onto-signed-cartesian-axes",
+      "math.curve-read-turn-spacing-from-a-constant-rate-polar-spiral",
+      "math.curve-recognize-a-diameter-circle-in-the-polar-equation-r-equals-k-cosine",
+      "math.curve-restore-the-pole-after-cancelling-a-polar-radius-factor"
+    ]
+  },
+  {
+    "title": "圆柱螺旋线的螺距与长度",
+    "rule": "等螺距圆柱螺旋线每转一周沿轴前进一个螺距。将圆柱侧面展开，一圈曲线成为直角三角形的斜边，两直角边分别是底面周长和螺距。",
+    "primary": "math.elective-distinguish-a-helix-turn-rise-from-its-wire-length",
+    "related": [
+      "圆柱和圆锥",
+      "将圆柱侧面沿母线展开成矩形，一周的横向距离就是底面周长。"
+    ],
+    "tasks": [
+      "math.elective-distinguish-a-helix-turn-rise-from-its-wire-length",
+      "math.elective-read-radius-pitch-and-direction-from-a-helical-space-parametrization"
+    ],
+    "note": "此处选用拓展材料，适用范围按所列选修条目掌握。"
+  },
+  {
+    "title": "反证法",
+    "rule": "保留原命题条件，暂设结论不成立。若由此推出与条件、已知事实或推理结果的矛盾，就可排除这个假设。否定结论时要保留论域。",
+    "primary": "math.retain-the-premise-while-assuming-the-negation-of-the-conclusion",
+    "related": [
+      "量词与命题否定",
+      "结论含有量词时，反设应同时改变相应量词并否定它所约束的判断。"
+    ],
+    "tasks": [
+      "math.retain-the-premise-while-assuming-the-negation-of-the-conclusion"
+    ]
+  },
+  {
+    "title": "等额本金模型",
+    "rule": "固定利率、每期归还相同本金时，每期利息等于期初未还本金乘期利率。每期总还款等于当期本金加利息，下一期按减少后的本金计息。",
+    "primary": "math.elective-separate-equal-principal-payments-from-interest-on-the-remaining-balance",
+    "related": [
+      "等差数列",
+      "在每期利率相同的等额本金模型中，各期利息形成等差数列。"
+    ],
+    "tasks": [
+      "math.elective-separate-equal-principal-payments-from-interest-on-the-remaining-balance"
+    ],
+    "note": "此处选用拓展材料，适用范围按所列选修条目掌握。"
+  },
+  {
+    "title": "逻辑斯蒂函数与分类阈值",
+    "rule": "函数p＝1/(1＋e^(−z))把实数得分z映到0与1之间，随z增大而增大。用p分级还需另定阈值，并说明恰好等于阈值时归哪一类。",
+    "primary": "math.elective-turn-a-logistic-score-into-a-bounded-probability-and-distinguish-it-from-a-decision-threshold",
+    "related": [
+      "指数函数与增长",
+      "先看负指数项随输入如何改变，再判断整个分式的变化方向。"
+    ],
+    "tasks": [
+      "math.elective-turn-a-logistic-score-into-a-bounded-probability-and-distinguish-it-from-a-decision-threshold"
+    ],
+    "note": "此处选用拓展材料，适用范围按所列选修条目掌握。"
+  },
+  {
+    "title": "带状图案的平移与滑动反射",
+    "rule": "带状图案沿带轴平移后与原图重合，最小正平移距离是图案的周期。先关于带轴反射，再沿轴平移一段距离的复合变换叫滑动反射。",
+    "primary": "math.elective-test-a-frieze-glide-reflection-by-composing-a-flip-and-a-half-period-shift",
+    "related": [
+      "平移与旋转",
+      "固定一个标记点，检查反射后还需沿带轴移动多远才能重合。"
+    ],
+    "tasks": [
+      "math.elective-test-a-repeated-frieze-by-its-shortest-preserving-translation",
+      "math.elective-test-a-frieze-glide-reflection-by-composing-a-flip-and-a-half-period-shift"
+    ],
+    "note": "涉及历史选修教材的例题供方法对照，学习范围以相应课标条目为准。"
+  },
+  {
+    "title": "公因数与公倍数",
+    "tasks": [
+      "math.elective-express-rhythmic-subdivisions-on-a-common-time-grid-and-find-recurring-coincidences"
+    ]
+  },
+  {
+    "title": "相近频率的叠加与拍频",
+    "rule": "两个等幅、频率相近的正弦振动相加时，和差化积可分出快振动与缓变因子。快振动频率是两频率的平均值，拍频是频率差的绝对值。",
+    "primary": "math.elective-separate-the-beat-rate-from-the-average-frequency-when-superposing-close-pure-tones",
+    "related": [
+      "三角恒等变换",
+      "把两个正弦的和改写成乘积，可分别读取快振动和包络的变化。"
+    ],
+    "tasks": [
+      "math.elective-separate-the-beat-rate-from-the-average-frequency-when-superposing-close-pure-tones"
+    ],
+    "note": "此处选用拓展材料，适用范围按所列选修条目掌握。"
+  },
+  {
+    "title": "频率比与音分",
+    "rule": "两个正频率之比为r时，对应的音分数为1200log₂r。频率比相乘，音分数相加。频率翻倍相当于增加1200音分。",
+    "primary": "math.elective-compare-tunings-by-the-log-frequency-ratio-in-cents",
+    "related": [
+      "对数及其运算",
+      "利用乘积的对数等于对数之和，可把连续的频率倍率换成音分加法。"
+    ],
+    "tasks": [
+      "math.elective-compare-tunings-by-the-log-frequency-ratio-in-cents"
+    ],
+    "note": "此处选用拓展材料，适用范围按所列选修条目掌握。"
+  },
+  {
+    "title": "弦的振型与频率比",
+    "rule": "长L、波速v的理想两端固定弦，第n个振型包含n个半波长，有n个波腹，频率为nv/(2L)。第一个振型对应基频。",
+    "primary": "math.elective-identify-standing-string-modes-from-nodes-and-frequencies",
+    "related": [
+      "三角函数图像与周期",
+      "在相同传播速度下，由相邻波腹的间隔可以推断波长和频率。"
+    ],
+    "tasks": [
+      "math.elective-identify-standing-string-modes-from-nodes-and-frequencies"
+    ],
+    "note": "此处选用拓展材料，适用范围按所列选修条目掌握。"
+  },
+  {
+    "title": "有向差序列的平移、反射与逆序",
+    "rule": "记录相邻数的后项减前项。整体平移不改变这串差，关于同一数值反射会让各差变号。把原数列倒排时，相邻差要倒排并变号。",
+    "primary": "math.elective-distinguish-transposition-from-pitch-inversion-in-a-melodic-pattern",
+    "related": [
+      "递推与通项",
+      "由起点和逐项增量能还原原数列，可据此核验变换结果。"
+    ],
+    "tasks": [
+      "math.elective-distinguish-transposition-from-pitch-inversion-in-a-melodic-pattern",
+      "math.elective-reverse-a-melodic-interval-sequence-in-order-and-sign"
+    ],
+    "note": "此处选用拓展材料，适用范围按所列选修条目掌握。"
+  },
+  {
+    "title": "中心投影与灭点",
+    "rule": "中心投影中，一组不平行于画面的同向平行直线，延长其像通常交于同一灭点。沿深度方向的图上长度受远近影响，不能直接当作实长。",
+    "primary": "math.elective-locate-a-vanishing-point-from-parallel-depth-lines-and-distinguish-image-geometry-from-world-geometry",
+    "related": [
+      "投影与三视图",
+      "先辨认投影线是否共点，再判断物体上的平行边在图中是否保持平行。"
+    ],
+    "tasks": [
+      "math.bnu-r2-solid-viewpoint",
+      "math.elective-locate-a-vanishing-point-from-parallel-depth-lines-and-distinguish-image-geometry-from-world-geometry"
+    ],
+    "note": "此处选用拓展材料，适用范围按所列选修条目掌握。"
+  },
+  {
+    "title": "幻方的等和条件",
+    "rule": "n阶幻方的每行、每列和两条主对角线的数之和相同。公共和等于所有数之和除以n，核对时还要检查指定的数字是否有重复或遗漏。",
+    "primary": "math.elective-use-the-magic-square-in-durers-melencolia-to-test-a-geometric-design",
+    "related": [
+      "字母表示数",
+      "把未知格用同一个字母表示，可用行和列的等和条件核验填法。"
+    ],
+    "tasks": [
+      "math.elective-use-the-magic-square-in-durers-melencolia-to-test-a-geometric-design"
+    ],
+    "note": "此处选用拓展材料，适用范围按所列选修条目掌握。"
+  },
+  {
+    "title": "球面角与切向",
+    "rule": "两条大圆弧在公共顶点的球面角，是沿指定弧从顶点出发的两条切射线的夹角。若只反转一条切射线，所得角与原角互补。",
+    "primary": "math.elective-measure-a-spherical-angle-by-the-tangents-to-its-great-circle-arcs",
+    "related": [
+      "球与球面",
+      "两条大圆的切线都垂直于球心到顶点的半径，因而位于同一个切平面中。"
+    ],
+    "tasks": [
+      "math.elective-measure-a-spherical-angle-by-the-tangents-to-its-great-circle-arcs"
+    ],
+    "note": "涉及历史选修教材的例题供方法对照，学习范围以相应课标条目为准。"
+  }
+]

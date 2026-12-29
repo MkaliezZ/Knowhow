@@ -195,7 +195,9 @@ def reader(page, payload):
     template = (UI / 'index.html').read_bytes().split(b'  <link')[0]
     check(template.startswith(head.split(b'  <title>')[0]), 'Unexpected header')
     css = b'\n'.join((UI / f).read_bytes() for f in ('style.css', 'study.css'))
-    js = b'\n'.join((UI / f).read_bytes() for f in ('study-art.js', 'lens.js', 'study.js', 'review.js', 'recheck.js'))
+    # R832 predates the six-subject data loader. Keep its standalone reader reproducible.
+    js = b'\n'.join(path.read_bytes() for path in (UI / 'study-art.js', UI / 'lens.js',
+                      HERE / 'study.js', UI / 'review.js', UI / 'recheck.js'))
     return (template + b'<style>' + css + b'</style></head><body><header class="masthead">Knowhow</header>'
             + head[head.index(b'<main>'):] + b'<script>' + js + b'\nstartStudy(' + payload + b', ' + args)
 

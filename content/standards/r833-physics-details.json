@@ -1,0 +1,127 @@
+[
+  {
+    "topic": "physics.inertia",
+    "title": "牛顿第一定律",
+    "rule": "合外力为零时，物体保持静止或匀速直线运动。惯性是物体保持原有运动状态的性质。"
+  },
+  {
+    "topic": "physics.suke8-lower-collinear",
+    "title": "二力平衡",
+    "rule": "同一物体只受两个力而保持平衡时，这两个力大小相等、方向相反，作用在同一直线上。"
+  },
+  {
+    "topic": "physics.action-reaction",
+    "title": "牛顿第三定律",
+    "rule": "两物体相互作用的力大小相等、方向相反，作用在同一直线上。它们分属两个物体，不能作为同一物体上的平衡力抵消。"
+  },
+  {
+    "topic": "physics.buoyancy",
+    "title": "阿基米德原理",
+    "rule": "浸在液体或气体中的物体所受浮力，等于它排开的流体所受重力。F浮＝ρ流体 gV排，部分浸入时只取浸入的体积。"
+  },
+  {
+    "topic": "physics.coulomb-force-sign-distance",
+    "title": "库仑定律",
+    "rule": "真空中两个静止点电荷之间的力沿两者连线，大小为 k|q₁q₂|/r²。同号相斥，异号相吸。"
+  },
+  {
+    "topic": "physics.apply-lenz-law-to-the-change-in-oriented-flux-before-reading-a-coil-current",
+    "title": "楞次定律",
+    "rule": "感应电流的磁场阻碍原磁通量的变化。原磁通量增加时与原来的方向相反，减小时与原来的方向相同。"
+  },
+  {
+    "topic": "physics.suke9-lower-reverse-coil",
+    "title": "安培定则",
+    "rule": "判断通电螺线管的磁极时，右手四指环绕的方向跟电流方向一致，大拇指所指的一端就是北极。"
+  },
+  {
+    "topic": "physics.sk8u-reflection-pair",
+    "title": "光的反射定律",
+    "rule": "反射光线、入射光线和法线在同一平面内，反射光线和入射光线分居法线两侧。反射角等于入射角，两角都从法线量起。"
+  },
+  {
+    "topic": "physics.momentum-system-boundary",
+    "title": "动量守恒定律",
+    "rule": "先选系统。系统不受外力或所受合外力为零时，总动量不变。一维计算要按同一正方向给速度加符号。"
+  },
+  {
+    "topic": "physics.photoelectric-threshold-frequency",
+    "title": "光电效应的截止频率",
+    "rule": "单光子模型下，入射频率低于截止频率时，增加光强也不能使电子逸出。超过阈值后，光电子最大初动能为 hν−W₀。"
+  },
+  {
+    "topic": "physics.read-two-sided-membrane-pressure-and-find-a-null-height-ratio",
+    "title": "液体压强公式",
+    "rule": "密度均匀、静止的液体中，相对液面增加的压强为 ρgh。h 是该点到液面的竖直深度。"
+  },
+  {
+    "topic": "physics.calculate-pressure-using-normal-force-and-actual-contact-area",
+    "title": "压强与受力面积",
+    "rule": "平均压强 p＝F/S，F 是垂直于接触面的压力，S 是实际受力面积。1 Pa＝1 N/m²。"
+  },
+  {
+    "topic": "physics.circuit-series-current",
+    "title": "串联电路的电流",
+    "rule": "串联电路只有一条电流路径。稳恒状态下，各处电流相等，电流经过用电器后大小不变。"
+  },
+  {
+    "topic": "physics.balance-branch-currents-at-splitting-and-merging-junctions",
+    "title": "并联电路的电流",
+    "rule": "同一时刻，流进分流点的总电流等于各支路流出电流之和。分支的电阻不同，电流可以不同。"
+  },
+  {
+    "topic": "physics.find-a-spring-constant-from-force-versus-extension-and-its-valid-range",
+    "title": "胡克定律",
+    "rule": "在弹性限度内，理想弹簧弹力的大小 F＝kx。x 是弹簧长度与原长之差的绝对值，k 的单位是 N/m。"
+  },
+  {
+    "topic": "physics.specific-heat-row-by-state",
+    "title": "比热容与热量",
+    "rule": "不发生物态变化且比热容可视为常量时，吸收或放出的热量大小为 cm|ΔT|。只比较温差时要同时核对物质和质量。"
+  },
+  {
+    "topic": "physics.construct-a-lever-arm-from-the-pivot-to-the-extended-line-of-action",
+    "title": "力臂的作法",
+    "rule": "力臂是支点到力的作用线的垂直距离。先延长作用线，再从支点向它作垂线。"
+  },
+  {
+    "topic": "physics.sh2-focus",
+    "title": "开普勒第一定律",
+    "rule": "行星绕太阳运动的轨道近似椭圆，太阳在椭圆的一个焦点上。近日点、远日点的远近都相对于太阳判断。"
+  },
+  {
+    "topic": "physics.derive-time-ratios-from-unequal-swept-areas-on-the-same-ellipse",
+    "title": "开普勒第二定律",
+    "rule": "行星与太阳的连线在相等时间内扫过相等面积。靠近太阳时运动较快，远离太阳时较慢。"
+  },
+  {
+    "topic": "physics.apply-kepler-period-scaling-to-semimajor-axes-with-a-common-central-mass",
+    "title": "开普勒第三定律",
+    "rule": "绕同一天体公转且轨道天体质量可忽略时，周期平方与轨道半长轴立方成正比。比较时取半长轴，不用瞬时距离。"
+  },
+  {
+    "topic": "physics.moon-again",
+    "title": "万有引力定律",
+    "rule": "两个质点间的引力大小为 Gm₁m₂/r²，方向沿两者连线。质量不变而距离变为两倍时，引力减至四分之一。"
+  },
+  {
+    "topic": "physics.calculate-kinetic-friction-from-the-actual-normal-force-instead-of-weight",
+    "title": "滑动摩擦力",
+    "rule": "相对滑动时，滑动摩擦力与接触面间的相对运动方向相反。常用模型为 f＝μN，N 是接触面的支持力大小。"
+  },
+  {
+    "topic": "physics.estimate-induced-emf-from-a-flux-versus-time-slope-and-account-for-turn-count",
+    "title": "感应电动势",
+    "rule": "线圈各匝磁通量变化相同时，平均感应电动势的大小为 n|ΔΦ/Δt|。磁通量随时间变化图线的斜率表示磁通量变化率。"
+  },
+  {
+    "topic": "physics.kinetic-potential-tradeoff",
+    "title": "机械能守恒",
+    "rule": "只有重力或系统内弹力做功时，系统的动能和势能可以互相转化，总机械能保持不变。比较前后状态要选同一势能零点。"
+  },
+  {
+    "topic": "physics.boiling-rate-evidence",
+    "title": "沸腾和汽化",
+    "rule": "沸腾是液体内部和表面同时发生的剧烈汽化。一定压强下，纯液体沸腾时持续吸热，温度保持不变。"
+  }
+]

@@ -48,6 +48,19 @@ impl IntoResponse for ApiError {
     }
 }
 
+async fn study_subject(Path(name): Path<String>) -> Result<impl IntoResponse, StatusCode> {
+    let script: &'static [u8] = match name.as_str() {
+        "english.js" => include_bytes!("../handoff/R833/study/english.js"),
+        "math.js" => include_bytes!("../handoff/R833/study/math.js"),
+        "physics.js" => include_bytes!("../handoff/R833/study/physics.js"),
+        "chemistry.js" => include_bytes!("../handoff/R833/study/chemistry.js"),
+        "biology.js" => include_bytes!("../handoff/R833/study/biology.js"),
+        "science.js" => include_bytes!("../handoff/R833/study/science.js"),
+        _ => return Err(StatusCode::NOT_FOUND),
+    };
+    Ok(([("Content-Type", "text/javascript; charset=utf-8")], script))
+}
+
 pub fn router(graph: Catalog, path: &path::Path) -> Result<Router> {
     let source_url =
         std::env::var("KNOWHOW_SOURCE_URL").unwrap_or_else(|_| env!("CARGO_PKG_REPOSITORY").into());
@@ -93,7 +106,9 @@ pub fn router(graph: Catalog, path: &path::Path) -> Result<Router> {
                     concat!(
                         include_str!("../ui/style.css"),
                         "\n",
-                        include_str!("../ui/study.css")
+                        include_str!("../ui/study.css"),
+                        "\n",
+                        include_str!("../ui/academy.css")
                     ),
                 )
             }),
@@ -121,6 +136,7 @@ pub fn router(graph: Catalog, path: &path::Path) -> Result<Router> {
                 ))
             }),
         )
+        .route("/study/{name}", get(study_subject))
         .route(
             "/concepts.js",
             get(|| async {
@@ -130,6 +146,18 @@ pub fn router(graph: Catalog, path: &path::Path) -> Result<Router> {
                         include_str!("../ui/study-art.js"),
                         "\n",
                         include_str!("../ui/lens.js"),
+                        "\n",
+                        include_str!("../ui/academy.js"),
+                        "\n",
+                        include_str!("../ui/math-labs.js"),
+                        "\n",
+                        include_str!("../ui/english-labs.js"),
+                        "\n",
+                        include_str!("../ui/physics-labs.js"),
+                        "\n",
+                        include_str!("../ui/biology-labs.js"),
+                        "\n",
+                        include_str!("../ui/chemistry-labs.js"),
                         "\n",
                         include_str!("../ui/study.js"),
                         "\n",

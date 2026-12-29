@@ -8,7 +8,7 @@
 
 > **一至九年级英数订正包 · R828**　[网页选练](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R828/Knowhow-R828-handoff.zip) · [分年级题包](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R828/Knowhow-R828-grades-1-9.zip) · [R744 五道题勘误，含六年级英语 Q04732](handoff/R828/README.md#r744-题包勘误)　｜　录音需联网
 
-> **全库精简版 · R832**　[下载 23 科学习空间、例题与离线录音](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R832/Knowhow-R832.zip) · [使用与核验](handoff/R832/README.md) · [界面预览](handoff/R832/ux.md) · [校验值](handoff/R832/SHA256SUMS.txt)
+> **六科互动学习版 · R833**　[下载 23 科学习空间、例题与离线录音](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R833/Knowhow-R833.zip) · [使用与核验](handoff/R833/README.md) · [界面预览](handoff/R833/interaction.md) · [校验值](handoff/R833/SHA256SUMS.txt)
 
 > **九科精简版 · R818**　[下载九科知识提要](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R812/Knowhow-R812.zip) · [使用与核验](handoff/R818/README.md)
 
@@ -25,7 +25,17 @@ cargo run --release --locked -- serve knowhow.sqlite 8799
 
 打开 [本地学习页](http://127.0.0.1:8799/)。诊断记录保存在本机的 `knowhow.sqlite`。详见[运行与接口参考](docs/usage.md)。
 
-## 当前进度 · R832（开发版）
+## 当前进度 · R833（开发版）
+
+**R833 六科知识卡与互动课堂**　[界面调研与学习路径](handoff/R833/interaction.md) · [知识点与题组](handoff/R833/cards.csv) · [分科统计](handoff/R833/subjects.csv) · [课标覆盖](handoff/R833/standards.csv) · [补充题组](handoff/R833/pairs.csv)
+
+解压整个包，打开 `index.html`。首页可直接进入英语、数学、物理、化学、生物和科学。点“互动课堂”里的二次函数拖动顶点，或选英语重排疑问句。搜“韦达定理”可直接打开对应讲解和题组。其余 17 科仍在知识库。
+
+![Knowhow 六科学习首页，含互动课堂和课标检索](handoff/R833/preview.png)
+
+**六科新增 714 张知识卡，现有 1,526 张。** 另外 186 个考点放在卡内，按题目切换。23 科共 2,033 张卡。六科 19,594 项原任务全部可检索，19,442 项归到知识卡，152 项保留为资料。另选 702 组题补足卡内不同考法。30 种互动演示可从 65 张卡进入，选择题和数值题答错后自动加入复习清单。
+
+“课标与原题”收录六科 **3,515 条在库课标登记**，均有关联知识卡。其中 3,484 条能直接打开同条登记的基础题和迁移题，另外 31 条科学登记只涉及单题或任务。按原任务统计，仍有 168 项科学任务未见直接登记。缺原件的 9 项和依据不足的 5 项仍待核验。[查看范围与复核方法](handoff/R833/README.md)
 
 **R832 学习空间与理化生知识点**　[界面调研与操作路径](handoff/R832/ux.md) · [知识点与题组](handoff/R832/cards.csv) · [分科统计](handoff/R832/subjects.csv) · [任务归类](handoff/R832/review.csv) · [教材原件](handoff/R832/books.csv)
 
@@ -846,6 +856,7 @@ R686 为高中生物学 20 条、地理 15 条和地理图册 25 条记录新增
 
 ## 开发与交接
 
+- [R833 六科知识卡与互动课堂](handoff/R833/README.md) · [界面调研](handoff/R833/interaction.md) · [知识点与题组](handoff/R833/cards.csv) · [归类明细](handoff/R833/review.csv)
 - [R832 学习空间与理化生知识点](handoff/R832/README.md) · [界面调研](handoff/R832/ux.md) · [知识点与题组](handoff/R832/cards.csv) · [归类明细](handoff/R832/review.csv)
 - [R831 理化生知识点与课标索引](handoff/R831/README.md) · [教材原页](handoff/R831/books.csv) · [课标原件](handoff/R831/originals.csv) · [五项复核](handoff/R831/recheck.csv)
 - [R830 五项复核与课堂练习](handoff/R830/README.md) · [逐题依据](handoff/R830/questions.csv) · [旧版目标对照](handoff/R830/historical.csv)

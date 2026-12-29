@@ -1,0 +1,58 @@
+{
+  "math.check-injectivity-by-reversing-the-arrows-in-a-finite-function-table": [
+    "函数的反向对应",
+    "题中的箭头表示函数对应关系，需判断同一输出能否唯一反查输入。"
+  ],
+  "math.predict-pitch-from-controlled-changes-in-a-string-length": [
+    "弦的振型与频率比",
+    "这里的弦是乐器的弦，题目比较弦长与基频的关系。"
+  ],
+  "math.rv-reverse-a-probability-tree-by-dividing-one-positive-path-by-all-positive-paths": [
+    "条件概率与独立性",
+    "各来源的权重不同，题目要求以观察到的结果为条件反推来源。"
+  ],
+  "math.rv-apply-the-multiplication-rule-using-the-next-stage-probability-under-the-current-condition": [
+    "条件概率与独立性",
+    "计算同时发生的概率时，第二步要用第一步已经发生条件下的概率。"
+  ],
+  "math.rv-choose-partition-branches-that-have-a-useful-known-conditional-probability-and-include-residual-cases": [
+    "条件概率与独立性",
+    "分来源计算总体概率时，要纳入所有互斥分支，并用各分支的条件概率。"
+  ],
+  "math.rv-solve-for-one-missing-rate-or-source-weight-by-inverting-a-total-probability-equation": [
+    "条件概率与独立性",
+    "按全概率公式反求某一来源的条件概率，还要核验结果是否在 0 到 1 之间。"
+  ],
+  "math.rv-use-conditional-invariance-as-a-test-of-independence-with-positive-reference-probabilities": [
+    "条件概率与独立性",
+    "比较已知条件前后的事件概率来判断独立性，所给条件的概率必须大于零。"
+  ],
+  "math.stat-recover-an-anonymous-population-rate-from-a-randomized-response-protocol": [
+    "条件概率与独立性",
+    "按固定回答和如实回答的概率分支列出总体回答率，再反求真实比例。"
+  ],
+  "math.rv-build-a-probability-mass-table-by-merging-all-outcomes-with-the-same-numerical-image": [
+    "离散型随机变量",
+    "同一得分可能对应多个结果，要把这些结果的概率相加后写入分布列。"
+  ],
+  "math.rv-infer-a-missing-weight-or-check-a-reported-distribution-with-a-second-moment-constraint": [
+    "离散型随机变量",
+    "按取值及其概率计算期望和二阶矩，再用方差非负核对分布。"
+  ],
+  "math.rv-read-a-discrete-cumulative-step-graph-as-probability-below-a-cut-and-recover-mass-from-jumps": [
+    "离散型随机变量",
+    "离散型随机变量在一点的概率等于累计概率在该点的跳跃量。"
+  ],
+  "math.rv-recover-a-parameterized-mass-table-using-total-mass-and-check-each-entry-for-feasibility": [
+    "离散型随机变量",
+    "用分布列各项概率之和为 1 求参数，还要检查每项概率非负。"
+  ],
+  "math.rv-show-that-different-random-mechanisms-can-produce-the-same-finite-distribution": [
+    "离散型随机变量",
+    "判断两个随机变量是否同分布，要比较全部可能取值及其对应概率。"
+  ],
+  "math.rv-verify-which-tail-a-probability-function-returns-before-comparing-software-and-hand-results": [
+    "离散型随机变量",
+    "二项分布的单点概率和累计概率不同，求尾概率时要核对边界值是否计入。"
+  ]
+}
