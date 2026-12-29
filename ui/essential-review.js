@@ -16,7 +16,7 @@ function mountPracticeReview({ concepts, tasks, links }) {
   }
   function render(list, ids) {
     const displayed = new Set();
-    list.append(node('small', '按库中登记的代表题核对。条款标明考查范围，作答一组不能证明已掌握整条要求。'));
+    list.append(node('small', '“复核”说明两道题实际考到的内容。其余仅显示题号登记。原件链接需联网。'));
     ids.forEach((id, i) => {
       const task = tasks[id];
       const entry = node('div', '', 'brief-source');
@@ -27,6 +27,17 @@ function mountPracticeReview({ concepts, tasks, links }) {
       if (task.section) evidence.append(node('span', task.section));
       entry.append(evidence);
       if (task.note) entry.append(node('small', task.note));
+      if (task.refs?.length) {
+        const sources = node('div', '', 'brief-link');
+        for (const [label, url] of task.refs) {
+          const a = node('a', label);
+          a.href = url;
+          a.target = '_blank';
+          a.rel = 'noopener noreferrer';
+          sources.append(a);
+        }
+        entry.append(sources);
+      }
       const idsLine = node('div');
       idsLine.append(node('small', '基础题 ' + task.basic + '　迁移题 ' + task.transfer));
       entry.append(idsLine);

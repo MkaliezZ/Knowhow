@@ -285458,7 +285458,7 @@
       "prerequisite": "math.circumference",
       "unlocks": "math.circle-area-sector-rearrange",
       "strength": "required",
-      "reason": "解释重排后长边为何接近 πr，要看两排弧各占半个圆周，并用圆周长 2πr 求出一半。"
+      "reason": "解释圆面积公式时，重排后的长边约为圆周长的一半，即 πr。代表题只问高和面积。补充题给出周长 36 厘米，长边约为 18 厘米。"
     },
     {
       "prerequisite": "math.circumference",
@@ -285494,7 +285494,7 @@
       "prerequisite": "math.linear-inequality-sign",
       "unlocks": "math.inequality-integer-endpoint",
       "strength": "helpful",
-      "reason": "若未知数的系数为负，解出范围前要反向。已知整数 n＞4 时，只需看端点 4 能否取到。"
+      "reason": "不等式两边同乘或同除以负数时，要改变不等号方向。题中 n＞4 已给出范围，4 不能取，最小整数是 5。"
     },
     {
       "prerequisite": "math.principal-square-root",
@@ -297098,7 +297098,7 @@
       "prerequisite": "math.combine-like-terms-same-variables-and-exponents",
       "unlocks": "math.recognize-a-quadratic-equation-after-collecting-terms",
       "strength": "required",
-      "reason": "判断 (x＋2)²＝x²＋5 的次数，必须展开并合并两边的同类项，确认 x² 抵消后只剩一次项。"
+      "reason": "把 (x＋2)²＝x²＋5 展开并合并同类项，x² 抵消后得到 4x＋4＝5。也可用平方差化简。方程的次数要看整理后的结果。"
     },
     {
       "prerequisite": "math.rational-expression-domain",
@@ -339926,7 +339926,7 @@
       "prerequisite": "math.principal-square-root",
       "unlocks": "math.bnu-eight-upper-pair",
       "strength": "required",
-      "reason": "数清 16 的实平方根须同时计入 4 与 −4。迁移题还要用两个不同平方根互为相反数，才可由差 18 求出 9。"
+      "reason": "0 只有一个平方根，负数没有实平方根，16 有 4 与 −4 两个平方根。迁移题中两根互为相反数，相差 18，所以是 9 和 −9，所求原数为 9²＝81。"
     },
     {
       "prerequisite": "math.real-cube-root-unique-and-signed",

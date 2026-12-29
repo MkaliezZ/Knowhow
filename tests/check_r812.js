@@ -27,10 +27,38 @@ assert.equal(Object.keys(concepts).length, 215);
 assert.equal(Object.keys(tasks).length, 486);
 assert.deepEqual(Object.values(concepts).flat().sort(), Object.keys(tasks).sort());
 assert.equal(new Set(Object.values(tasks).flatMap(t => [t.basic, t.transfer])).size, 972);
+const reviewed = Object.values(tasks).filter(t => t.refs);
+assert.equal(reviewed.length, 214);
+assert.equal(reviewed.filter(t => t.subject === '英语').length, 59);
+assert.equal(reviewed.filter(t => t.subject === '数学').length, 105);
+assert.equal(reviewed.flatMap(t => t.refs).length, 263);
+assert.equal(reviewed.filter(t => t.status === '复核 · 暂不认定对应').length, 11);
+for (const t of reviewed) {
+  assert.ok(t.note && t.refs.length && t.status.startsWith('复核 · '), t.title);
+  if (!t.section) {
+    assert.equal(t.status, '复核 · 暂不认定对应');
+    assert.equal(t.refs.length, 1);
+    assert.doesNotMatch(t.refs[0][0], /课程标准/);
+  }
+}
+const food = tasks['english.countable-food-quantity'];
+assert.match(food.section, /可数名词单复数.*不可数名词/);
+assert.match(food.refs[0][1], /#page=141$/);
+assert.match(tasks['math.multiplication-distribution'].refs[0][1], /#page=28$/);
+assert.match(tasks['math.place-value'].refs[0][1], /#page=21$/);
+const eclipse = tasks['science.eclipse-sun-earth-moon-alignment'];
+assert.equal(eclipse.grade, 6);
+assert.equal(eclipse.section, '');
+assert.match(eclipse.note, /四学段/);
+assert.match(tasks['it.audit-unequal-errors-and-provide-review'].note, /另设/);
 
 const key = ({from, to}) => from + '>' + to;
 const directed = new Map(links.map(link => [key(link), link]));
 assert.equal(directed.size, links.length);
+assert.equal(directed.get('physics.work-aligned-force>physics.power-work-rate').use, '辅助理解');
+assert.match(directed.get('math.principal-square-root>math.bnu-eight-upper-pair').reason, /81/);
+assert.match(directed.get('english.object-pronoun-after-verb>english.inferring-pronoun-reference').reason,
+  /介词 with .*动词 hung/);
 for (const link of links) {
   assert.notEqual(link.from, link.to);
   const same = tasks[link.from].subject === tasks[link.to].subject;
@@ -55,6 +83,12 @@ function verifyList(list, ids) {
     assert.equal(evidence.querySelector('span')?.textContent || '', t.section);
     assert.deepEqual(all(entry, 'small').map(n => n.textContent),
       [t.note, '基础题 ' + t.basic + '　迁移题 ' + t.transfer].filter(Boolean));
+    assert.deepEqual(all(entry, 'a').map(a => {
+      assert.equal(a.target, '_blank');
+      assert.equal(a.rel, 'noopener noreferrer');
+      assert.equal(a.protocol, 'https:');
+      return [a.textContent, a.getAttribute('href')];
+    }), t.refs || []);
   }
   // An internal edge appears once. An edge between cards appears once on each card.
   const incident = links.filter(l => ids.includes(l.from) || ids.includes(l.to));

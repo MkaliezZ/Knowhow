@@ -1,12 +1,12 @@
 ﻿起点,终点,题库强度,用途,复核依据,原题库说明,现题库说明
-science.control-variables,biology.germination-oxygen-water-temperature,required,必要先修,土壤或温度是要检验的变量，比较组须保持其他相关条件相同。,先会保持其他条件一致，才能确定哪一项造成发芽差异。,先会保持其他条件一致，才能确定哪一项造成发芽差异。
+science.control-variables,biology.germination-oxygen-water-temperature,required,必要先修,科学课比较土壤类型时要控制其他条件。萌发题改为比较温度，选同为湿润的甲和乙，避免同时改变水分。,先会保持其他条件一致，才能确定哪一项造成发芽差异。,先会保持其他条件一致，才能确定哪一项造成发芽差异。
 science.seed-germination-needs,biology.germination-oxygen-water-temperature,helpful,方法迁移,从一组水分对照转到多组记录，筛选湿润程度相同而温度不同的两组。,从小学的水分对照延伸到温度和空气的多组检验。,从小学的水分对照延伸到温度和空气的多组检验。
 science.control-variables,biology.cell-enzyme-activity-temperature-ph-and-recovery,helpful,方法迁移,比较实测初速要注意条件是否相同。恢复相同条件后的结果另作判断。,研究一个条件时保持其他需要匹配的条件。,研究一个条件时保持其他需要匹配的条件。
 science.food-chain-direction-and-decomposers,biology.food-chain,helpful,方法迁移,食物链的箭头从被吃者指向取食者，两题沿用同一方向。,先从食物指向取食者读出传递方向。把多个纸面取食关系写成食物链时，用相同箭头约定逐段检查起点和受体是否对应。,先从食物指向取食者读出传递方向。把多个纸面取食关系写成食物链时，用相同箭头约定逐段检查起点和受体是否对应。
 math.percent-original-price,biology.dominance-is-not-prevalence-or-fitness,helpful,情境拓展,出现比例要看分母。判断显性要看杂合子的表现，频率不能代替遗传证据。,核清百分数的分母，分开群体中出现的比例和遗传模型中的表现。,核清百分数的分母，分开群体中出现的比例和遗传模型中的表现。
 math.percent-original-price,chemistry.compute-a-dry-air-component-volume-with-the-correct-mixture-denominator,required,必要先修,解释氧气体积分数要先认定整体。将水蒸气计入后分母就变了。,把空气总量作为百分数的整体。,把空气总量作为百分数的整体。
 science.eclipse-sun-earth-moon-alignment,english.gist-evidence-across-sentences,helpful,情境拓展,仅日食阅读补充题用到天体相对位置。英语主旨还需综合观察地区等信息。,科学课用遮挡模型解释天体位置，再读英文日食短文，从天体顺序和观察位置共同提取主旨。,英文日食短文要合并天体顺序和观察地点两条信息。可以借助遮挡模型读懂这篇短文，其他主旨题要回到各自的文本。
-geography.population-distribution-density-pattern-and-exceptions,english.subject-opinion-main-reason-and-example,helpful,情境拓展,地理社团图注题可比较等面积街区人数。不能由此推断街区内部人口分布。,在人口图上比较面积相等的两个街区，再在 geography 社团的图注中说明人口分布。,地理社团的英文图注比较两个等面积街区。可按图中人数比较平均密度，但不能断言街区内部处处同样密集。
+geography.population-distribution-density-pattern-and-exceptions,english.subject-opinion-main-reason-and-example,helpful,情境拓展,代表题用校园地图找图书馆，支持喜欢用地图的理由。另有地理社团图注补充题，两个街区面积相同，800 人的街区平均人口密度高于 300 人的街区。,在人口图上比较面积相等的两个街区，再在 geography 社团的图注中说明人口分布。,地理社团的英文图注比较两个等面积街区。可按图中人数比较平均密度，但不能断言街区内部处处同样密集。
 science.connected-water-cycle-route,geography.asia-rainfall-ocean-distance-and-relief-transect,helpful,方法迁移,沿海到内陆可追踪水汽来源，山地迎背风的差异还要看地形。,将水汽的海陆移动和成雨过程联系起来。,将水汽的海陆移动和成雨过程联系起来。
 science.connected-water-cycle-route,geography.tarim-mountain-water-oases-and-downstream-balance,helpful,方法迁移,从支流和山地来水追踪水的去向，再分开中游取用、损耗与下游余量。,用储存和流动过程连起山地水源、河道与地下水。,用储存和流动过程连起山地水源、河道与地下水。
 science.seed-germination-needs,geography.tibetan-river-valley-farming-and-local-climate,helpful,方法迁移,比较谷地出苗情况时要同时看温度和供水，不能只看海拔。,把作物萌发所需的温度、水等条件与田间实测联系起来。,把作物萌发所需的温度、水等条件与田间实测联系起来。
@@ -20,8 +20,8 @@ math.rectangle-area-unit-squares-rows-columns,physics.pressure-contact,helpful,�
 science.ruler-offset-endpoint-length,math.circumference,helpful,方法迁移,补充题 q4 中两圈滚过 50 厘米，需用实际路程除以圈数。,测圆滚动一周时可从纸上两个接触标记作差，避免用终点刻度代替实际滚动长度。,圆盘沿直线无滑动地滚动整数圈，用终点刻度减起点刻度，再除以圈数求周长。
 science.read-temperature-scale,math.integer-axis,helpful,方法迁移,温度计上数值增大的方向对应数轴向右。零无需在刻度正中。,把零刻度放在中间，沿温度计向上读，再把高低关系转到向右增大的数轴上。,温度计上 −4 ℃ 的刻度高于 −11 ℃。在向右增大的数轴上，−4 也在 −11 的右侧。
 physics.pressure-contact,math.quadratic-zero-product,helpful,情境拓展,纸板题要从两个根中选符合长宽关系的一个。压强只用于另设的面积情境。,给定压力和压强可先反求实际受力面积，再用底面尺寸列方程。零乘积所得的根还要符合长度为正的条件。,在压强应用题中，可由压力和压强求受力面积，再用长宽关系列方程。解出后要核对边长和大小关系。单独解方程无需压强知识。
-math.pep3b-bracket-first,physics.series-resistance-equivalent,helpful,方法迁移,利用括号先算串联电压差，再用电流求电阻。这一步不要求推导串联公式。,把同一电流下的各段电压相加，再用括号表示总电阻，能看清串联公式的来源。,串联电路中，已知总电压、另一电阻两端的电压和电流时，先用括号算电压差，再除以电流求待测电阻。
-math.fraction-equation-extraneous,physics.ohm-test-fixed-resistor,helpful,方法迁移,从分式中排除分母为零的条件可迁移到求电阻，不要求解分式方程。,先排除让分母为零的候选读数，再用同一工况下非零电流和对应电压求电阻。,用 R＝U/I 求电阻，先核对同一工况下的电流是否为零。这和解分式方程先检查分母的要求相同。
+math.pep3b-bracket-first,physics.series-resistance-equivalent,helpful,方法迁移,两道代表题只需把串联电阻相加，并判断定压下的电流变化。补充题先求第二只电阻两端的电压，再算阻值，列式为 (6.0−2.0)÷0.20＝20 欧。,把同一电流下的各段电压相加，再用括号表示总电阻，能看清串联公式的来源。,串联电路中，已知总电压、另一电阻两端的电压和电流时，先用括号算电压差，再除以电流求待测电阻。
+math.fraction-equation-extraneous,physics.ohm-test-fixed-resistor,helpful,方法迁移,分式有意义要求分母不为零。代表题用 6 伏除以 12 欧得到 0.5 安。若在补充题中改用电压除以电流求电阻，就要确认电流不为零。,先排除让分母为零的候选读数，再用同一工况下非零电流和对应电压求电阻。,用 R＝U/I 求电阻，先核对同一工况下的电流是否为零。这和解分式方程先检查分母的要求相同。
 science.simple-circuit-closed,physics.circuit-series-current,required,必要先修,串联灯任一处断路会破坏唯一通路，判断电流前先核通路。,要在串联电路判断电流，先找闭合回路。,要在串联电路判断电流，先找闭合回路。
 science.water-cycle-condensation,physics.evaporation-cooling,helpful,方法迁移,比较蒸发与凝结两个相反过程，蒸发吸热还要结合降温证据。,比较蒸发、冷凝这两个相反的物态过程。,比较蒸发、冷凝这两个相反的物态过程。
 science.day-night-earth-spin,geography.earth-orbit-seasons,helpful,方法迁移,先分开一日与一年的变化，四季差异还要考虑地轴倾斜和公转。,先区分一天内的自转变化，可避免用同一机制解释一年的季节变化。,先区分一天内的自转变化，可避免用同一机制解释一年的季节变化。
@@ -29,7 +29,7 @@ science.sediment-deposition-current-model,geography.terrain-river-gradient,helpf
 science.switch-bridge-open-gap,physics.circuit-parallel-voltage,helpful,方法迁移,把单个回路的通断迁移到并联的一条支路，判断电压还要看共同端点。,认识单回路断点与旁路的区别，便于判断并联各支路共享的节点。,认识单回路断点与旁路的区别，便于判断并联各支路共享的节点。
 science.repeated-trials-unusual-reading,chemistry.reaction-evidence-differentiate,helpful,方法迁移,复查读数的习惯有助于核对证据。多次冒泡仍不足以断言产生新物质。,习惯保留原始记录并复查异常，有助于用一致且独立的现象确认反应。,复查异常读数的习惯可以用于检查反应证据。即使反复看到气泡，也要另查是否生成了新物质。
 science.separation-salt-sand-two-step,chemistry.classify-pure-mixture,helpful,方法迁移,从滤液里同时有水和盐，说明透明溶液也可能是混合物。,追踪两份分离后的组分有助于理解为什么分离前可能是混合物。,追踪两份分离后的组分有助于理解为什么分离前可能是混合物。
-science.lever-support-effort-load-locate,physics.lever-perpendicular-arm,required,必要先修,确定支点和力的作用位置后才能作出力臂，不能把杆长直接当力臂。,量支点到力的作用线之前，先识别支点以及在哪里施力。,量支点到力的作用线之前，先识别支点以及在哪里施力。
-science.repeated-trials-unusual-reading,math.median-ordered,helpful,方法迁移,保留温升异常值并核对条件，求中位数时按整理后的数据排序。,先保留原始距离及异常备注，再给同条件读数排序找中间一项，比较异常值对代表值的影响。,保留原始读数和异常备注，再将同条件读数排序找中位数。不能因为结果偏离其余记录就直接删除。
+science.lever-support-effort-load-locate,physics.lever-perpendicular-arm,required,必要先修,先找支点和施力点，再按力的方向画出作用线。力臂是支点到作用线的垂直距离。同一位置推扳手，垂直杆身施力时力臂更大。,量支点到力的作用线之前，先识别支点以及在哪里施力。,量支点到力的作用线之前，先识别支点以及在哪里施力。
+science.repeated-trials-unusual-reading,math.median-ordered,helpful,方法迁移,温升 14 ℃ 的记录照了 20 分钟，应保留原记录，另列在 10 分钟组之外。求中位数先确定可比数据，再排序。四家店的价格排好后取中间两项 28 和 40 的平均数 34。,先保留原始距离及异常备注，再给同条件读数排序找中间一项，比较异常值对代表值的影响。,保留原始读数和异常备注，再将同条件读数排序找中位数。不能因为结果偏离其余记录就直接删除。
 physics.two-force-balance-object,tech.trace-load-through-a-structure-and-its-supports,helpful,方法迁移,先隔离受力对象。桁架节点可能受到多个力，不能直接套用二力平衡。,先确定要分析的物体及其受力，再把作用沿各构件串联起来。,先确定要分析的物体及其受力，再把作用沿各构件串联起来。
 physics.lever-perpendicular-arm,tech.predict-motion-from-linkage-function-and-gear-ratio,helpful,方法迁移,辨认转轴有助于看懂连杆运动。外啮合齿轮的转速比还要用齿数。,分析传动的转动轴和作用位置，便于读懂连杆如何传递运动。,读连杆图时可以沿用找转轴、看作用位置的方法。求齿轮传动比还要比较齿数。

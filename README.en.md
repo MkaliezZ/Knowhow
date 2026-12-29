@@ -6,7 +6,7 @@
 >
 > Workbook · [Offline audio](https://github.com/MkaliezZ/Knowhow/releases/download/R744/Knowhow-R744-handoff-offline.zip) · [Online audio](https://github.com/MkaliezZ/Knowhow/releases/download/R744/Knowhow-R744-handoff.zip)　|　Grade worksheets · [Offline audio](https://github.com/MkaliezZ/Knowhow/releases/download/R744/Knowhow-R744-grades-1-9-offline.zip) · [Online audio](https://github.com/MkaliezZ/Knowhow/releases/download/R744/Knowhow-R744-grades-1-9.zip)　|　[SHA-256 checksums](https://github.com/MkaliezZ/Knowhow/releases/download/R744/SHA256SUMS.txt) · [Grade 9 math correction for Q21216](handoff/R744/README.md#q21216)
 
-> **R812 concise edition** · [Download the nine-subject guide](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R812/Knowhow-R812.zip) · [Scope and checks](handoff/R812/README.md)
+> **Concise edition · R816 review** · [Download the nine-subject guide](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R812/Knowhow-R812.zip) · [Scope and checks](handoff/R816/README.md)
 
 Knowhow links K–12 topics to textbook references and diagnostic questions. Teachers can choose a grade and volume, check basic understanding, then use transfer questions to see how learners apply an idea in a new setting.
 
@@ -21,7 +21,15 @@ cargo run --release --locked -- serve knowhow.sqlite 8799
 
 Open the [local learning interface](http://127.0.0.1:8799/). Sessions are stored locally in `knowhow.sqlite`. See the [API and setup guide in Chinese](docs/usage.md).
 
-## Current status · R815 (development)
+## Current status · R816 (development)
+
+**R816 Exercise and link review** · [Guide](handoff/R816/README.md) · [Question-level review](handoff/R816/review.csv) · [Original standards](handoff/R816/standards.json) · [Within-subject links](handoff/R812/same-subject.csv) · [Cross-subject links](handoff/R811/cross-practice.csv)
+
+The guide still contains **215 concepts**. Open `index.html` after unzipping, search for `名词的数与量`, expand the card and select **查课标与关联** to check *how many* and *how much* against the relevant pages.
+
+We reviewed 105 math, 59 English and 50 science and technology pairs. The recommended clauses changed for nine math and twelve English pairs. Of **214 pairs**, 192 share a clause, six need separate clauses and five have support for only one question. Eleven lack sufficient evidence. We checked 44 textbook files and 87 printed pages across 12 curriculum documents. None of the [21 outstanding references](handoff/R754/priority.csv) gained a printed page covering the full activity.
+
+We rechecked **289 within-subject and 34 cross-subject links** in the concise guide and revised 22 explanations. Calculating work from force and displacement is optional when work and time are given. Two questions now distinguish velocity from speed and specify that differences in drought tolerance are heritable.
 
 **R815 Check sources in the learning interface** · [Guide](handoff/R815/README.md) · [Science sources](handoff/R815/sources.json) · [Links and examples](handoff/R815/relations.csv) · [English and math evidence](handoff/R815/references.json)
 
@@ -45,7 +53,7 @@ In `teacher.html`, expand **查先修与应用** to see the reasoning behind **6
 
 Open `index.html` after unzipping. The Chinese-language guide keeps **215 concepts across nine subjects**. Search for `勾股定理` (the Pythagorean theorem), expand the card and select **查课标与关联** to see which skills each exercise needs. The review covers all **289 within-subject and 34 cross-subject links** between the 486 selected tasks. We promoted 14 links to prerequisites and moved 30 to supporting material.
 
-We changed three mathematics pairs and five English pairs. All 164 pairs in these two subjects now have both questions listed under a shared standard in the catalog. Across all nine subjects, 436 of 486 pairs meet that test. [The guide](handoff/R812/README.md) distinguishes the other 50 by the evidence available. [All 21 original page references](handoff/R812/priority.md) still await matching editions. Separate links to reports and a lecture appear in the local app.
+We changed three mathematics pairs and five English pairs. The catalog listed both questions under a shared clause for all 164 pairs. See the [R816 review](handoff/R816/review.csv) for what each question assesses. Across all nine subjects, 436 of 486 pairs meet that test. [The guide](handoff/R812/README.md) distinguishes the other 50 by the evidence available. [All 21 original page references](handoff/R812/priority.md) still await matching editions. Separate links to reports and a lecture appear in the local app.
 
 <details>
 <summary>Question bank totals and updates through R811 (topics count catalog entries)</summary>
@@ -736,6 +744,7 @@ R686 added **60 topics and 120 questions** for 20 senior biology textbooks, 15 g
 
 ## Development and handoff
 
+- [R816 Exercise and link review](handoff/R816/README.md) · [Question-level review](handoff/R816/review.csv) · [Original standards](handoff/R816/standards.json)
 - [R815 Source checks and curriculum editions](handoff/R815/README.md) · [Evidence](handoff/R815/references.json) · [Link review](handoff/R815/relations.csv)
 - [R814 Source pages and teaching notes](handoff/R814/README.md) · [PDF and printed pages](handoff/R814/pages.csv) · [Science links](handoff/R814/relations.csv) · [English excerpts](handoff/R814/english.md)
 - [R813 Geography and chemistry](handoff/R813/README.md) · [Page index](handoff/R813/practice.csv) · [Link review](handoff/R813/relations.csv) · [Source checks](handoff/R813/priority.md)

@@ -6,6 +6,7 @@ import io
 import json
 from pathlib import Path
 import re
+from runpy import run_path
 from urllib.parse import urlsplit
 
 HERE = Path(__file__).resolve().parent
@@ -69,6 +70,10 @@ def supplements():
 def table():
     index = json.loads((ROOT / 'content/textbooks/source-pairs.json').read_text(encoding='utf-8'))
     details = supplements()
+    fieldwork = run_path(str(HERE.parent / 'R813/observations.py'))['supplements']()
+    if details.keys() & fieldwork.keys():
+        raise ValueError('补充资料编号重叠')
+    expected = run_path(str(HERE.parent / 'R815/supplements.py'))['add_to']({**details, **fieldwork})
     data = evidence()
     out = io.StringIO()
     rows = csv.writer(out, lineterminator='\n')
@@ -78,11 +83,9 @@ def table():
     for topic, group in index.items():
         for pair in group:
             code = pair['id']
-            if code in ('V030', 'V033', 'V056', 'V206'):
-                continue  # Verified separately by R813/observations.py.
-            extra = details.pop(code, None)
-            if pair.get('supplement') != extra:
+            if pair.get('supplement') != expected.pop(code, None):
                 raise ValueError('补充资料与索引不符 ' + code)
+            extra = details.pop(code, None)
             if not extra:
                 continue
             orig = pair['registered']
@@ -100,7 +103,7 @@ def table():
                 rows.writerow((code, topic, pair['status'], orig['url'], basic, transfer,
                                data['assets'][item['asset']]['name'], loc['label'], page,
                                loc['file'] if page else '', '' if page else loc['file'], link['url']))
-    if details or len(questions) != 14:
+    if details or expected or len(questions) != 14:
         raise ValueError('原登记或配题遗漏')
     return out.getvalue().encode('utf-8-sig')
 

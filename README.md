@@ -6,7 +6,7 @@
 >
 > 网页选练　[含离线录音](https://github.com/MkaliezZ/Knowhow/releases/download/R744/Knowhow-R744-handoff-offline.zip) · [在线录音](https://github.com/MkaliezZ/Knowhow/releases/download/R744/Knowhow-R744-handoff.zip)　｜　分年级题包　[含离线录音](https://github.com/MkaliezZ/Knowhow/releases/download/R744/Knowhow-R744-grades-1-9-offline.zip) · [在线录音](https://github.com/MkaliezZ/Knowhow/releases/download/R744/Knowhow-R744-grades-1-9.zip)　｜　[SHA-256 校验值](https://github.com/MkaliezZ/Knowhow/releases/download/R744/SHA256SUMS.txt) · [九年级数学 Q21216 勘误](handoff/R744/README.md#q21216)
 
-> **R812 精简版**　[下载九科知识提要](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R812/Knowhow-R812.zip) · [使用与核验](handoff/R812/README.md)
+> **九科精简版 · R816 复核**　[下载九科知识提要](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R812/Knowhow-R812.zip) · [使用与核验](handoff/R816/README.md)
 
 Knowhow 把中小学知识点、教材页码和诊断题连成一张图。教师可以按年级和册次选题，用基础题检查理解，再用迁移题观察学生能否把方法用到新情境。
 
@@ -21,7 +21,15 @@ cargo run --release --locked -- serve knowhow.sqlite 8799
 
 打开 [本地学习页](http://127.0.0.1:8799/)。诊断记录保存在本机的 `knowhow.sqlite`。详见[运行与接口参考](docs/usage.md)。
 
-## 当前进度 · R815（开发版）
+## 当前进度 · R816（开发版）
+
+**R816 代表题与关联复核**　[核验说明](handoff/R816/README.md) · [逐题复核表](handoff/R816/review.csv) · [课标原件](handoff/R816/standards.json) · [同科关联](handoff/R812/same-subject.csv) · [跨科关联](handoff/R811/cross-practice.csv)
+
+仍为 **215 条提要**。解压后打开 `index.html`，搜“名词的数与量”，点“查课标与关联”，可分别核对 how many 和 how much 的用法及课标原页。
+
+逐题复核数学 105 组、英语 59 组和理科 50 组。数学 9 组、英语 12 组调整了条款对应。**214 组**中，192 组两题同条，6 组分条，5 组仅一题有依据，11 组暂不认定。核对 44 份教材文件、12 份课标的 87 个印刷页。[原 21 项](handoff/R754/priority.csv)本轮未新增整项页码。
+
+复核精简版 **289 条同科、34 条跨科关联**，改写其中 22 条。已知功和时间即可求功率，“由力和位移求功”改为辅助。另订正物理速度与速率、生物耐旱差异遗传条件两道题。
 
 **R815 在学习页查原件**　[查证说明](handoff/R815/README.md) · [理科原件](handoff/R815/sources.json) · [关联与例题](handoff/R815/relations.csv) · [英语与数学依据](handoff/R815/references.json)
 
@@ -45,7 +53,7 @@ cargo run --release --locked -- serve knowhow.sqlite 8799
 
 解压打开 `index.html`。九科仍为 **215 条提要**。搜索“勾股定理”，展开后点“查课标与关联”，看为什么求直角边要先掌握勾股定理。486 个代表任务之间的 **289 条同科、34 条跨科关联**已复核，其中同科 14 条调为必要先修，30 条调为辅助。
 
-数学改配 3 组，英语改配 5 组。数英 164 组均能在同一课标条目下查到两道题号。九科合计 436 组符合该条件，[其余 50 组](handoff/R812/README.md)标明现有依据。[原 21 处页码](handoff/R812/priority.md)仍缺同版原件。本地应用另附公报和视频对照入口。
+数学改配 3 组，英语改配 5 组。按当时的题号登记，数英 164 组均能在同一课标条目下查到两题。教学对应以 [R816 逐题复核](handoff/R816/review.csv)为准。九科合计 436 组符合该条件，[其余 50 组](handoff/R812/README.md)标明现有依据。[原 21 处页码](handoff/R812/priority.md)仍缺同版原件。本地应用另附公报和视频对照入口。
 
 <details>
 <summary>原题库统计及截至 R811 的更新记录（按学习条目计数）</summary>
@@ -736,6 +744,7 @@ R686 为高中生物学 20 条、地理 15 条和地理图册 25 条记录新增
 
 ## 开发与交接
 
+- [R816 代表题与关联复核](handoff/R816/README.md) · [逐题复核表](handoff/R816/review.csv) · [课标原件](handoff/R816/standards.json)
 - [R815 原件查证与两版课标](handoff/R815/README.md) · [查证清单](handoff/R815/references.json) · [关联复核](handoff/R815/relations.csv)
 - [R814 教材与资料原页查证](handoff/R814/README.md) · [文件页与印刷页](handoff/R814/pages.csv) · [理科关联](handoff/R814/relations.csv) · [英语对读](handoff/R814/english.md)
 - [R813 地理与化学读图和选练](handoff/R813/README.md) · [逐页索引](handoff/R813/practice.csv) · [关联复核](handoff/R813/relations.csv) · [原件补查](handoff/R813/priority.md)

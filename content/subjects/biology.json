@@ -84567,7 +84567,7 @@
       "prerequisite": "biology.dominant-heterozygote",
       "unlocks": "biology.adaptation-selection-variation",
       "strength": "helpful",
-      "reason": "高茎豌豆的例子说明相同表现可能来自不同基因型。解释耐旱性状的跨代变化，只需题设支持差异可遗传和后代贡献不同。"
+      "reason": "高茎豌豆的例子提醒我们区分表型与基因型。耐旱植株留下更多后代时，还要知道耐旱差异可以遗传，才能据此预计后代中耐旱类型的比例可能上升。"
     },
     {
       "prerequisite": "biology.co2-plants",
@@ -86121,7 +86121,7 @@
       "prerequisite": "biology.sexual-asexual-offspring",
       "unlocks": "biology.vegetative-origin-root-stem-leaf",
       "strength": "helpful",
-      "reason": "区分有性与无性繁殖有助于说明新株来源。连续图已标出块茎芽眼或独立种子时，按图追踪起点即可。"
+      "reason": "马铃薯块茎属于茎，芽眼长出新枝说明新株可来自亲本的茎。仅凭一张小苗照片还无法判断来源，要补看新芽初现时连接的是旧叶还是种子。"
     },
     {
       "prerequisite": "science.leaf-bud-seed-spread-plant-part",
@@ -86391,7 +86391,7 @@
       "prerequisite": "biology.taxonomic-rank-nested-and-species",
       "unlocks": "biology.biodiversity-levels-species-genes-ecosystems",
       "strength": "helpful",
-      "reason": "分类表能帮助判断是否同种。题中已说明是同一种作物的不同品系，区分遗传多样性与物种多样性无需比较科属层级。"
+      "reason": "分类等级有助于辨认是否同种。题中同一种作物的籽粒颜色差异有遗传基础，体现遗传多样性。青蛙、野鸭和睡莲的清单体现物种多样性。"
     },
     {
       "prerequisite": "math.survey-define-population-observation-unit-and-target-window",
@@ -109310,7 +109310,7 @@
     {
       "id": "biology.adaptation-selection-variation.q1",
       "topic": "biology.adaptation-selection-variation",
-      "prompt": "环境变干后，原先就较耐旱的植株平均留下更多后代。几代后耐旱类型比例通常怎样？",
+      "prompt": "某群体原有的耐旱差异可以遗传。环境变干后，较耐旱的植株平均留下更多后代。其他条件相同时，几代后耐旱类型的比例通常怎样变化？",
       "hint": "观察哪些植株有更多繁殖机会。",
       "feedback": "若差异可遗传，耐旱类型贡献更多后代，其比例可能上升。",
       "transfer": false,

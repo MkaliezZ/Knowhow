@@ -104801,8 +104801,8 @@
     {
       "prerequisite": "physics.work-aligned-force",
       "unlocks": "physics.power-work-rate",
-      "strength": "required",
-      "reason": "计算平均功率必须确定一段时间内做了多少功。同样的提升任务若做功相同，用时减半才有功率加倍。"
+      "strength": "helpful",
+      "reason": "由力和位移求功可用于补足缺少的做功数据。题中已给 360 焦和 12 秒，直接相除得 30 瓦。两台吊机做功相同，用时减半时平均功率加倍。"
     },
     {
       "prerequisite": "physics.work-aligned-force",
@@ -104886,7 +104886,7 @@
       "prerequisite": "physics.acceleration-direction",
       "unlocks": "physics.uniform-acceleration-velocity-time",
       "strength": "required",
-      "reason": "判断滑块首次停下须统一速度和加速度的正方向，才能把每秒的速度变化与初速度相加，求出速度降到零的时刻。"
+      "reason": "规定向东为正，向西的速度从 −4 变为 −6 米每秒，速率从 4 增至 6 米每秒。滑块题也要沿同一正方向记速度和加速度，令 6−2t＝0，得 t＝3 秒。"
     },
     {
       "prerequisite": "physics.uniform-acceleration-velocity-time",
@@ -136693,9 +136693,9 @@
     {
       "id": "physics.uniform-acceleration-velocity-time.q1",
       "topic": "physics.uniform-acceleration-velocity-time",
-      "prompt": "设向东为正，车速起初为 −4 米每秒，加速度恒为 −1 米每二次方秒。最初 2 秒车速大小如何变？",
+      "prompt": "设向东为正，汽车初速度为 −4 米每秒，加速度恒为 −1 米每二次方秒。最初 2 秒内汽车的速率如何变化？",
       "hint": "先求 2 秒末的有向速度再取大小。",
-      "feedback": "车速由 −4 变为 −6，速度大小由 4 增到 6。",
+      "feedback": "速度从 −4 米每秒变为 −6 米每秒，速率从 4 米每秒增至 6 米每秒。",
       "transfer": false,
       "type": "choice",
       "options": [
