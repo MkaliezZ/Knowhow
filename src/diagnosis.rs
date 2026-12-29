@@ -1572,14 +1572,11 @@ mod tests {
         let graph = Catalog::embedded().unwrap();
         let mut session =
             Session::start(&graph, vec!["physics.buoyancy".into()], 12, None).unwrap();
-        for _ in 0..2 {
-            submit_incorrect(&mut session, &graph);
-        }
-        for answer in ["２．７", "白球"] {
-            assert!(submit(&mut session, &graph, answer, false).correct);
-        }
-        for _ in 0..2 {
-            submit_incorrect(&mut session, &graph);
+        for topic in ["physics.buoyancy", "physics.displaced-volume"] {
+            for _ in 0..2 {
+                assert_eq!(session.next(&graph).unwrap().topic, topic);
+                submit_incorrect(&mut session, &graph);
+            }
         }
         assert!(session.next(&graph).is_none());
         let report = session.report(&graph);
@@ -1594,8 +1591,15 @@ mod tests {
             "physics.displaced-volume"
         );
         assert_eq!(report.path_links[0].unlocks, "physics.buoyancy");
+        // R812 made density helpful, so only a direct request should test it here.
+        assert!(!report.topics.contains_key("physics.mass-per-volume"));
+        let mut density =
+            Session::start(&graph, vec!["physics.mass-per-volume".into()], 2, None).unwrap();
+        for answer in ["２．７", "白球"] {
+            assert!(submit(&mut density, &graph, answer, false).correct);
+        }
         assert_eq!(
-            report.topics["physics.mass-per-volume"],
+            density.report(&graph).topics["physics.mass-per-volume"],
             Mastery::Demonstrated
         );
     }

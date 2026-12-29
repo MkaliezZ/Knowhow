@@ -5,7 +5,7 @@ import json
 import unittest
 from zipfile import ZipFile
 
-from r811_archive import historical_edge, historical_question
+from r811_archive import historical_edges, historical_question
 from export_core_practice import TYPES, safe
 from export_grade_practice import curriculum_entries
 from grade_nine_routes import CORE, SOURCES
@@ -53,6 +53,7 @@ class GradeNineDirectPractice(unittest.TestCase):
         cls.topics, cls.editions, cls.items, cls.bank = {}, {}, {}, {}
         cls.links, cls.directed = defaultdict(set), {}
         content = ROOT / 'content'
+        edges = []
         for path in [content / 'curriculum.json', *sorted((content / 'subjects').glob('*.json'))]:
             data = read(path)
             for t in data['topics']:
@@ -65,14 +66,14 @@ class GradeNineDirectPractice(unittest.TestCase):
                 cls.items[q['id']] = q['topic'], bool(q.get('transfer')), bool(q.get('textbook_only'))
                 if q['id'] in wanted:
                     cls.bank[q['id']] = historical_question(q)
-            for e in data['links']:
-                e = historical_edge(e)
-                a, b = e['prerequisite'], e['unlocks']
-                if e['reason'].strip():
-                    cls.links[frozenset((a, b))].add(e['reason'])
-                    if a in keys or b in keys:
-                        cls.directed[a, b] = e
+            edges.extend(data['links'])
             del data
+        for e in historical_edges(edges):
+            a, b = e['prerequisite'], e['unlocks']
+            if e['reason'].strip():
+                cls.links[frozenset((a, b))].add(e['reason'])
+                if a in keys or b in keys:
+                    cls.directed[a, b] = e
         cls.entries = curriculum_entries()
         cls.standards = {(subject, r['section']): r for subject, (name, source) in SOURCES.items()
                          for r in read(content / f'standards/{name}.json')[source]}

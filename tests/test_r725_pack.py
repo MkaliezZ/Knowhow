@@ -9,6 +9,7 @@ from zipfile import ZipFile
 
 from archive_placements import before_r735
 from grade_nine_routes import CONTENT, early_evidence, edition_evidence, evidence, read
+from r811_archive import historical_edges
 
 
 BATCH = CONTENT.parent / 'handoff/R725'
@@ -16,6 +17,9 @@ STANDARDS = {'数学': ('math', 'moe-math-2025'), '英语': ('english', 'en-comp
 # Sorted (question, section) differences against R724. A partial match in
 # R724 remains evidence for that question when we reconstruct the old groups.
 ADDITIONS = '4f5b2828d0745a028bbd84a08a24462975e46ddb1eb414069ad4c8203e1cb9b2'
+FRACTIONS = 'english.read-an-english-fraction-and-mixed-number'
+CHARTS = '三级 八年级 表18 理解性技能 8'
+GRAMMAR = '三级 表11 语法知识 3'
 
 
 class VolumeAudit(unittest.TestCase):
@@ -44,16 +48,21 @@ class VolumeAudit(unittest.TestCase):
     def test_additions_are_exact_and_distinct(self):
         self.assertEqual((len(self.added), sum(map(len, self.added.values()))), (526, 11083))
         self.assertEqual(len({q for q, _ in self.delta}), 11083)
-        encoded = json.dumps(sorted(self.delta), separators=(',', ':')).encode()
+        # Restore only the four pairs that R828 moved from chart reading to grammar.
+        fractions = {q for q, _ in self.delta if self.questions[q][0] == FRACTIONS}
+        self.assertEqual(len(fractions), 8)
+        self.assertTrue(all(self.direct[q] == {GRAMMAR} for q in fractions))
+        original = {(q, CHARTS if q in fractions else section) for q, section in self.delta}
+        encoded = json.dumps(sorted(original), separators=(',', ':')).encode()
         self.assertEqual(sha256(encoded).hexdigest(), ADDITIONS)
         self.assertFalse(self.delta & early_evidence())
         self.assertEqual(edition_evidence() - early_evidence(), self.delta)
         self.assertFalse([(q, section) for q, section in self.delta if section not in self.direct[q]])
         wanted = {(q, r['section']) for rows in self.rows.values() for r in rows
                   if r['section'] for q in r['questions']}
-        self.assertFalse(self.delta - wanted)
-        for regs, counts in ((self.delta, {'数学': 3569, '英语': 7514}),
-                             (wanted - self.delta, {'数学': 60, '英语': 99})):
+        self.assertFalse(original - wanted)
+        for regs, counts in ((original, {'数学': 3569, '英语': 7514}),
+                             (wanted - original, {'数学': 60, '英语': 99})):
             self.assertEqual(Counter(self.topics[self.questions[q][0]]['subject'] for q, _ in regs), counts)
 
     def test_reconstruct_all_missing_placements(self):
@@ -68,7 +77,11 @@ class VolumeAudit(unittest.TestCase):
                 for grade, n in r['records']:
                     signature = r['topic'], grade, n
                     self.assertNotIn(signature, claims)
-                    claims[signature] = tuple(r['questions']), r['section']
+                    section = r['section']
+                    if r['topic'] == FRACTIONS:
+                        self.assertEqual(section, CHARTS)
+                        section = GRAMMAR
+                    claims[signature] = tuple(r['questions']), section
 
         books = {k: list(before_r735(k, t['editions'])) for k, t in self.topics.items()}
         for subject, count in (('math', 9), ('english', 4)):
@@ -159,17 +172,19 @@ class VolumeAudit(unittest.TestCase):
     def test_index_review_paths(self):
         """Every intermediate and end topic has a usable pair at or before the selected grade."""
         info, edges, ordinary = {}, defaultdict(set), defaultdict(set)
+        links = []
         for path in [CONTENT / 'curriculum.json', *sorted((CONTENT / 'subjects').glob('*.json'))]:
             data = read(path)
             info.update((t['id'], (t['subject'], t['grade'])) for t in data['topics'])
             for q in data['questions']:
                 if not q.get('preview') and not q.get('textbook_only'):
                     ordinary[q['topic']].add(bool(q.get('transfer')))
-            for link in data['links']:
-                if link['reason'].strip():
-                    a, b = link['prerequisite'], link['unlocks']
-                    edges[a].add(b)
-                    edges[b].add(a)
+            links.extend(data['links'])
+        for link in historical_edges(links):
+            if link['reason'].strip():
+                a, b = link['prerequisite'], link['unlocks']
+                edges[a].add(b)
+                edges[b].add(a)
         paths = Counter()
         with ZipFile(BATCH / 'Knowhow-R725-index.zip') as archive:
             for book in ('math', 'english-1-6', 'english-7-9'):
@@ -207,6 +222,9 @@ class VolumeAudit(unittest.TestCase):
         self.assertEqual(chosen.keys(), topics.keys())
         for key, old in expected.items():
             t = topics[key]
+            if key == FRACTIONS:
+                self.assertEqual(old[3], CHARTS)
+                old = (*old[:3], GRAMMAR, *old[4:])
             self.assertEqual((t['subject'], t['grade'], *chosen[key][1:]), old, key)
 
 

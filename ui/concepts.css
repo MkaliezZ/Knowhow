@@ -31,6 +31,12 @@
 .concept-years button { min-height: 32px; padding: 4px 8px; font-size: .88rem; }
 .concept-years button[aria-pressed=true] { color: white; background: var(--accent); }
 .concept-example { flex: 1 1 54%; min-width: 0; }
+.concept-exercises { display: flex; flex-wrap: wrap; gap: 6px; margin: 12px 0; }
+.concept-exercises button { min-height: 36px; padding: 5px 12px; }
+.concept-exercises button[aria-pressed=true] { background: var(--accent); color: white; }
+.concept-work audio, .concept-work img { display: block; max-width: 100%; margin: 12px 0; }
+.concept-work img { height: auto; }
+.concept-relations .meta { display: block; margin: 4px 0; }
 .concept-proof { margin: 12px 0; overflow-wrap: anywhere; font-size: .94rem; }
 .concept-proof summary { color: var(--accent); cursor: pointer; }
 .concept-proof[open] { border-left: 3px solid var(--border); padding-left: 12px; }

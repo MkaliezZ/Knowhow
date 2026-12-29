@@ -118,6 +118,8 @@ pub fn router(graph: Catalog, path: &path::Path) -> Result<Router> {
                         include_str!("../content/concepts.json"),
                         ", true, ",
                         include_str!("../content/practice/concept-supplement.json"),
+                        ", ",
+                        include_str!("../content/practice/grade-concepts.json"),
                         ");"
                     ),
                 )

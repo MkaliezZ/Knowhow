@@ -5093,5 +5093,83 @@
       ],
       "correct": 0
     }
+  ],
+  "math.ordinal-start-side-reference.q2": [
+    {
+      "id": "math.ordinal-start-side-reference.q2",
+      "topic": "math.ordinal-start-side-reference",
+      "prompt": "六把椅子排成一行。蓝椅从左数是第2把。从右端数它是第几把？请填数字。",
+      "hint": "右边有几把椅子在蓝椅之前？",
+      "feedback": "蓝椅右侧有4把，从右数时蓝椅在它们之后，排第5。",
+      "transfer": true,
+      "type": "number",
+      "value": 5.0,
+      "tolerance": 0.0,
+      "unit": "序号"
+    }
+  ],
+  "math.write-small-nonzero-numbers-in-normalized-scientific-notation.q4": [
+    {
+      "id": "math.write-small-nonzero-numbers-in-normalized-scientific-notation.q4",
+      "topic": "math.write-small-nonzero-numbers-in-normalized-scientific-notation",
+      "prompt": "8.1×10⁻⁶ 和 81×10⁻⁷ 数值相同。为何前者才是规范形式？",
+      "hint": "检验系数范围之前，可以把两个数都还原成同一小数。",
+      "feedback": "81×10⁻⁷＝8.1×10⁻⁶；前者系数满足 1≤系数＜10。",
+      "transfer": true,
+      "type": "choice",
+      "options": [
+        "只有前者数值等于 0.0000081",
+        "后者指数更小，因此数值也一定更小",
+        "两个值相等，但前者系数在 1 与 10 之间，后者的 81 超界"
+      ],
+      "correct": 2
+    }
+  ],
+  "math.select-an-equal-group-plan-by-testing-two-limits-on-table-fact-candidates.q2": [
+    {
+      "id": "math.select-an-equal-group-plan-by-testing-two-limits-on-table-fact-candidates.q2",
+      "topic": "math.select-an-equal-group-plan-by-testing-two-limits-on-table-fact-candidates",
+      "prompt": "18只玩具装进相同的盒子，每盒只准装2只或3只，全部装完且盒数不能超过7个。需要用几个盒？",
+      "hint": "分别试每盒2只和每盒3只。",
+      "feedback": "18÷2＝9，超过7个；18÷3＝6，符合要求。",
+      "transfer": false,
+      "type": "number",
+      "value": 6.0,
+      "tolerance": 0,
+      "unit": "个"
+    }
+  ],
+  "math.bnu-eight-lower-shrink.r340-p12-transfer": [
+    {
+      "id": "math.bnu-eight-lower-shrink.r340-p12-transfer",
+      "topic": "math.bnu-eight-lower-shrink",
+      "transfer": true,
+      "prompt": "在一张按比例缩小的凸四边形路线图上，三个外角之和为272°。实地第四个外角为几度？",
+      "hint": "先算地图上的第四个外角。",
+      "feedback": "图示余角为360°−272°＝88°，实地对应转角也是88°。",
+      "type": "number",
+      "value": 88,
+      "tolerance": 0,
+      "unit": ""
+    }
+  ],
+  "english.jieli5b-plans-use-to-after-the-intended-action-under-going-to-learn.jieli-five-lower-r299-p56-basic": [
+    {
+      "id": "english.jieli5b-plans-use-to-after-the-intended-action-under-going-to-learn.jieli-five-lower-r299-p56-basic",
+      "topic": "english.jieli5b-plans-use-to-after-the-intended-action-under-going-to-learn",
+      "type": "choice",
+      "prompt": "计划便签写“学习弹鼓”。选符合“I’m going to ___ this summer.” 的补语。",
+      "options": [
+        "learn played the drums",
+        "learn to play the drums",
+        "to learn to play the drums",
+        "learn go plays the drums"
+      ],
+      "correct": 1,
+      "hint": "going to 已经印好；learn 后接 to play。",
+      "feedback": "补 learn to play the drums。",
+      "transfer": false,
+      "textbook_only": true
+    }
   ]
 }

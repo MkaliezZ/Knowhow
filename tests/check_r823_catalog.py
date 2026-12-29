@@ -5,7 +5,7 @@ from itertools import zip_longest
 import json
 from zipfile import ZipFile
 
-from check_r822_catalog import CONTENT, OUT as BASE, check, rows, sources
+from check_r822_catalog import CONTENT, OUT as BASE, check, check_published_strength, rows, sources
 
 OUT = BASE.parent / 'R823'
 PARTS = ('physical', 'nature', 'languages')
@@ -116,8 +116,8 @@ def check_links(old, new, base, delta, topics, sources_by_pair, groups, anchors,
             before['处理'] = '例题联系'
         check(after == before and after['处理'].strip(), pair)
         scope = '同科' if topics[a][0] == topics[b][0] else '跨科'
-        check((after['范围'], after['原强度'], after['起点知识'], after['终点知识']) ==
-              (scope, sources_by_pair[pair], x, y), pair)
+        check_published_strength(pair, after['原强度'], sources_by_pair[pair])
+        check((after['范围'], after['起点知识'], after['终点知识']) == (scope, x, y), pair)
         check((after['目标基础题'], after['目标迁移题']) == anchors[b], pair)
         decisions[pair] = after['处理']
     check(decisions.keys() == sources_by_pair.keys() and len(decisions) == 83515, 'Edge inventory')

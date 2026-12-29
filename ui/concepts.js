@@ -1,11 +1,25 @@
 // One compact, searchable view for the local service and the offline handoff.
-function mountConcepts({cards, links, linked = {}}, hosted = false, supplement = {}) {
+function mountConcepts({cards, links, linked = {}}, hosted = false, supplement = {}, grades) {
   const key = c => c.subject + '/' + c.title;
   const {practice = {}, evidence = {}, clauses = [], notes = {}, originals = {}, pending = {}} = supplement;
   const corrected = new Map((supplement.cards || []).map(c => [key(c), c]));
   cards = cards.map(c => corrected.get(key(c)) || c);
   links = links.concat(supplement.links || []);
   linked = {...linked, ...supplement.linked};
+  const lessons = grades?.lessons || {};
+  if (grades) {
+    const changes = new Map(grades.cards.map(c => [key(c), c]));
+    cards = cards.flatMap(c => {
+      if (grades.retired.includes(key(c))) return [];
+      const replacement = changes.get(key(c));
+      changes.delete(key(c));
+      return [replacement || c];
+    }).concat([...changes.values()]);
+    links = links.map(([a, b, note, x, y, scope]) =>
+      [grades.moves[x] || a, grades.moves[y] || b, note, x, y, scope]).concat(grades.links);
+  }
+  const examplesById = new Map(cards.flatMap(c => c.examples.map(e => [e[0], e])));
+  for (const e of Object.values(linked)) examplesById.set(e[0], e);
   const root = document.getElementById('concepts');
   const create = (tag, text, cls) => {
     const node = document.createElement(tag);
@@ -29,12 +43,13 @@ function mountConcepts({cards, links, linked = {}}, hosted = false, supplement =
   const index = new Map(cards.map(c => [key(c), c]));
   const related = new Map(cards.map(c => [key(c), []]));
   for (const [from, to, note, a, b, scoped] of links) {
-    related.get(from).push({next:to, note, topic:b, forward:true, scoped});
-    related.get(to).push({next:from, note, topic:a, forward:false, scoped});
+    related.get(from).push({next:to, note, topic:b, start:a, forward:true, scoped});
+    related.get(to).push({next:from, note, topic:a, start:b, forward:false, scoped});
   }
   const norm = value => value.normalize('NFKC').toLowerCase().replace(/\s+/g, '');
   const searchText = cards.map(c => norm([c.subject, c.title, c.rule].join(' ')));
   const selections = new Map();
+  const attempts = new Map();
   const head = create('div', '', 'concept-head');
   head.append(create('h1', '核心知识点'), create('span', '展开看例题与关联', 'meta'));
   const filters = create('div', '', 'concept-filters');
@@ -82,19 +97,26 @@ function mountConcepts({cards, links, linked = {}}, hosted = false, supplement =
     if (!last) return;
     if (last.previous === undefined) selections.delete(last.target);
     else selections.set(last.target, last.previous);
+    if (last.mode === undefined) attempts.delete(last.topic);
+    else attempts.set(last.topic, last.mode);
     [subject.value, stage.value, grade.value, query.value, offset] = last.state;
     render(last.open);
   });
   info.append(status, back, control('清除筛选', clear));
   root.append(head, filters, info, list, pager);
 
-  function showTarget(id, source, task) {
+  function showTarget(id, source, task, start) {
     remember.push({state: [subject.value, stage.value, grade.value, query.value, offset],
-      open: source, target: id, previous: selections.get(id)});
+      open: source, target: id, previous: selections.get(id), topic: task, mode: attempts.get(task)});
     const target = index.get(id);
     selections.set(id, task);
     subject.value = target.subject;
-    stage.value = grade.value = '';
+    const example = examplesById.get(task);
+    if (grades && example) {
+      stage.value = example[2];
+      grade.value = String(example[1]);
+      attempts.set(task, grades.transferFrom[start]?.includes(task) ? 1 : 0);
+    } else stage.value = grade.value = '';
     query.value = target.title;
     offset = Math.floor(matches().findIndex(group => group.some(c => key(c) === id)) / size) * size;
     render(id);
@@ -104,7 +126,9 @@ function mountConcepts({cards, links, linked = {}}, hosted = false, supplement =
     const groups = new Map();
     cards.forEach((c, i) => {
       if (subject.value && c.subject !== subject.value) return;
-      if (!c.examples.some(ex => inScope(ex) && (!q || searchText[i].includes(q) || norm(ex[3]).includes(q)))) return;
+      const selected = linked[selections.get(key(c))];
+      const eligible = ex => inScope(ex) && (!q || searchText[i].includes(q) || norm(ex[3]).includes(q));
+      if (!c.examples.some(eligible) && !(selected && eligible(selected))) return;
       // A shared rule has one heading. Its examples and links keep the original subject.
       if (!groups.has(c.rule)) groups.set(c.rule, []);
       groups.get(c.rule).push(c);
@@ -113,6 +137,61 @@ function mountConcepts({cards, links, linked = {}}, hosted = false, supplement =
   }
   function inScope([, n, band]) {
     return (!stage.value || stage.value === band) && (!grade.value || n === +grade.value);
+  }
+  function pairedPractice(task, id) {
+    const {pair, quiz, book, standard, usage, guidance, system} = lessons[id];
+    const observed = usage === '课堂观察';
+    const labels = observed ? ['听说活动一', '听说活动二'] : ['基础题', '迁移题'];
+    if (quiz) labels.push(observed ? '口头练习' : '独立自测');
+    const buttons = create('div', '', 'concept-exercises');
+    const work = create('div', '', 'concept-work');
+    function present(n) {
+      attempts.set(id, n);
+      [...buttons.children].forEach((el, i) => el.setAttribute('aria-pressed', String(n === i)));
+      const q = n === 2 ? quiz : pair[n];
+      work.replaceChildren();
+      work.dataset.question = q.id || 'practice';
+      if (observed || n === 2) {
+        work.append(create('p', observed ? '课堂观察 · 不计分' : '另编自测 · 不计分', 'meta'));
+      }
+      if (q.audio) {
+        const player = create('audio');
+        player.controls = true;
+        player.preload = 'none';
+        player.setAttribute('aria-label', labels[n] + '录音');
+        player.src = (hosted ? '/audio/' : 'audio/') + encodeURIComponent(q.audio);
+        work.append(player);
+      }
+      work.append(create('p', q.prompt));
+      if (q.image) {
+        const img = create('img');
+        img.alt = q.caption;
+        img.src = q.image;
+        work.append(img);
+      }
+      if (q.options) {
+        const ol = create('ol');
+        ol.type = 'A';
+        for (const option of q.options) ol.append(create('li', option));
+        work.append(ol);
+      }
+      const answer = create('details', '', 'concept-answer');
+      answer.append(create('summary', observed ? '参考回应与观察提示' : '核对答案'),
+        create('p', q.answer), create('p', q.feedback));
+      work.append(answer);
+      if (n === 2) work.append(create('p', '教材与课标记录对应前两项原题。', 'meta'));
+    }
+    labels.forEach((label, n) => buttons.append(control(label, () => present(n))));
+    present(attempts.get(id) || 0);
+    const proof = create('details', '', 'concept-proof');
+    proof.append(create('summary', '教材、课标与选练建议'),
+      create('p', book[0]), reference(book[1], book[2]),
+      create('p', system), create('p', usage + ' · ' + guidance),
+      reference(standard[0], standard[1]));
+    if (standard[2]) proof.append(create('p', (observed ? '' : '本组目标 · ') + standard[2]));
+    if (standard[3]) proof.append(create('p', standard[3], 'meta'));
+    proof.append(create('p', pair.map(x => x.id).join(' / '), 'meta'));
+    task.append(buttons, work, proof);
   }
   function worked(c) {
     const preferred = selections.get(key(c));
@@ -136,9 +215,11 @@ function mountConcepts({cards, links, linked = {}}, hosted = false, supplement =
         const [prompt, answer, explanation] = exercise;
         item = [null, prompt, [], answer, explanation];
         task.append(create('p', '独立自测 · 不计分', 'meta'));
-      } else if (goal) task.append(create('p', goal));
+      } else if (goal && !lessons[id]) task.append(create('p', goal));
       if (observation) task.append(create('p', observation.activity), create('p', observation.look_for));
-      if (item) {
+      if (lessons[id]) {
+        pairedPractice(task, id);
+      } else if (item) {
         const [, prompt, options, answer, explanation] = item;
         task.append(create('p', prompt));
         if (options.length) {
@@ -262,8 +343,11 @@ function mountConcepts({cards, links, linked = {}}, hosted = false, supplement =
           const target = index.get(link.next);
           const row = create('div');
           const direction = link.scoped === 2 ? '观察活动' : link.forward ? '应用' : '回顾';
-          row.append(create('span', target.subject === c.subject ? direction : '跨科' + direction, 'meta'),
-            control(target.subject + ' · ' + target.title, () => showTarget(link.next, id, link.topic)),
+          const ex = examplesById.get(link.topic);
+          const label = grades && ex ? ' · ' + (ex[1] ? ex[2] + ' ' : '') + gradeText(ex[1]) +
+            (ex[1] > 9 && examplesById.get(link.start)[1] <= 9 ? '拓展' : '') : '';
+          row.append(create('span', (target.subject === c.subject ? direction : '跨科' + direction) + label, 'meta'),
+            control(target.subject + ' · ' + target.title, () => showTarget(link.next, id, link.topic, link.start)),
             create('p', link.note));
           if (hosted && link.scoped) row.append(control('查关联原任务', () => run(() => select(link.topic))));
           aside.append(row);
@@ -296,6 +380,7 @@ function mountConcepts({cards, links, linked = {}}, hosted = false, supplement =
     offset = 0;
     remember.length = 0;
     selections.clear();
+    attempts.clear();
     render();
   }
   function page(delta) {

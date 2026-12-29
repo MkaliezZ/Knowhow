@@ -148,6 +148,14 @@ def check_cards(package, index, topics, groups, exercises):
     return rules
 
 
+def check_published_strength(pair, archived, current):
+    """R822 and R823 predate the R828 review of initial-sound discrimination."""
+    if pair == ('english.alphabet-match-upper-and-lower', 'english.first-sound-letter-not-letter-name'):
+        check((archived, current) == ('required', 'helpful'), pair)
+    else:
+        check(archived == current, pair)
+
+
 def check_links(package, links, topics, edges, groups, exercises, rules):
     review = {}
     for row in rows((OUT / 'review.csv').open('rb')):
@@ -162,8 +170,9 @@ def check_links(package, links, topics, edges, groups, exercises, rules):
         a, b = pair = row['起点'], row['终点']
         check(pair in edges and pair not in decisions, pair)
         scope = '同科' if topics[a][0] == topics[b][0] else '跨科'
-        check((row['范围'], row['原强度'], row['起点知识'], row['终点知识']) ==
-              (scope, edges[pair], groups[a], groups[b]), pair)
+        check_published_strength(pair, row['原强度'], edges[pair])
+        check((row['范围'], row['起点知识'], row['终点知识']) ==
+              (scope, groups[a], groups[b]), pair)
         check((row['目标基础题'], row['目标迁移题']) == exercises[b], pair)
         check(row['处理'].strip(), pair)
         decisions[pair] = row['处理']

@@ -13,6 +13,9 @@ VERIFY = runpy.run_path(str(HERE / 'verify.py'))
 BOOK = HERE / 'Knowhow-R715-grades-1-9.zip'
 PACK = HERE / 'Knowhow-R715-handoff.zip'
 records = VERIFY['records']
+PRISM = 'math.identify-prism-parts-from-bases'
+PRISM_R715 = '在模型上给两个底面涂同色，用手摸连接对应顶点的棱，逐个指出侧面。'
+PRISM_R828 = '在模型上把两个底面分别涂成红色和蓝色，用手摸连接对应顶点的棱，逐个指出侧面。'
 
 
 class GradeStage(unittest.TestCase):
@@ -21,13 +24,20 @@ class GradeStage(unittest.TestCase):
         with ZipFile(PACK) as z:
             for name in ['README.md', 'state.json', 'verify.py']:
                 self.assertEqual(z.read(name), (HERE / name).read_bytes())
-            self.assertEqual(z.read('math-stage-notes.json'), (CONTENT / 'practice/math-stage-notes.json').read_bytes())
+            # The R715 archive predates the correction to the two colours in the prism task.
+            archived = z.read('math-stage-notes.json')
+            current = (CONTENT / 'practice/math-stage-notes.json').read_bytes()
+            self.assertEqual(json.loads(archived)[PRISM], PRISM_R715)
+            self.assertEqual(json.loads(current)[PRISM], PRISM_R828)
+            self.assertEqual(archived.count(PRISM_R715.encode()), 1)
+            self.assertEqual(archived.replace(PRISM_R715.encode(), PRISM_R828.encode(), 1), current)
             self.assertEqual(json.loads(z.read('state.json'))['sha256'][BOOK.name],
                              hashlib.sha256(BOOK.read_bytes()).hexdigest())
 
     def test_rebuild_guidance_from_registered_pairs(self):
         entries = curriculum_entries()
-        notes = read('practice/math-stage-notes.json')
+        with ZipFile(PACK) as package:
+            notes = json.loads(package.read('math-stage-notes.json'))
         with ZipFile(BOOK) as z:
             for name in sorted(VERIFY['SHEETS']):
                 folder = name.rsplit('/', 1)[0] + '/'

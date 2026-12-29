@@ -6,7 +6,9 @@
 >
 > Workbook · [Offline audio](https://github.com/MkaliezZ/Knowhow/releases/download/R744/Knowhow-R744-handoff-offline.zip) · [Online audio](https://github.com/MkaliezZ/Knowhow/releases/download/R744/Knowhow-R744-handoff.zip)　|　Grade worksheets · [Offline audio](https://github.com/MkaliezZ/Knowhow/releases/download/R744/Knowhow-R744-grades-1-9-offline.zip) · [Online audio](https://github.com/MkaliezZ/Knowhow/releases/download/R744/Knowhow-R744-grades-1-9.zip)　|　[SHA-256 checksums](https://github.com/MkaliezZ/Knowhow/releases/download/R744/SHA256SUMS.txt) · [Grade 9 math correction for Q21216](handoff/R744/README.md#q21216)
 
-> **All 23 subjects · R827** · [Download core concepts, examples and self-checks](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R827/Knowhow-R827.zip) · [Scope and checks](handoff/R827/README.md)
+> **Grades 1–9 English and math corrections · R828** · [Workbook](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R828/Knowhow-R828-handoff.zip) · [Grade worksheets](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R828/Knowhow-R828-grades-1-9.zip) · [Five R744 corrections including Grade 6 English Q04732](handoff/R828/README.md#r744-题包勘误) · Audio requires internet access
+
+> **All 23 subjects · R828** · [Core concepts, exercises and offline English audio](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R828/Knowhow-R828.zip) · [Scope and checks](handoff/R828/README.md) · [Checksums](handoff/R828/SHA256SUMS.txt)
 
 > **Concise edition · R818** · [Download the nine-subject guide](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R812/Knowhow-R812.zip) · [Scope and checks](handoff/R818/README.md)
 
@@ -23,7 +25,13 @@ cargo run --release --locked -- serve knowhow.sqlite 8799
 
 Open the [local learning interface](http://127.0.0.1:8799/). Sessions are stored locally in `knowhow.sqlite`. See the [API and setup guide in Chinese](docs/usage.md).
 
-## Current status · R827 (development)
+## Current status · R828 (development)
+
+**R828 English and math for Grades 1–9** · [Grade totals](handoff/R828/grades.csv) · [118 classification changes](handoff/R828/moves.csv) · [English links](handoff/R828/english-links.json) · [Math links](handoff/R828/math-links.json)
+
+The compact edition includes **121 English and 128 math concept cards** for Grades 1–9. Each of the 1,012 examples offers two exercises tied to the same textbook location, with curriculum references and teaching notes. There are 58 additional exercises, 37 with audio. We added 108 recommendations so that every card has a connection within Grades 1–9. Links show the destination grade. Returning restores the previous filters and exercise.
+
+The workbooks cover 9,601 original tasks. For 9,519 tasks, a single curriculum entry cites both the basic and transfer questions. Each pair shows its own learning objective alongside the curriculum reference. The 82 English tasks in Grades 1–2 support classroom observation. The Grade 6 Spring Festival question now supplies the missing dates, and the Grade 9 rectangle problem gives the area. The Grade 2 packing problem in the source bank now specifies equal groups. See the [verification notes](handoff/R828/README.md) for scope and outstanding edition-specific page references.
 
 **R827 Review of nine entries** · [Decisions for 18 questions](handoff/R827/review.csv) · [Additional sources](handoff/R827/sources.csv) · [Deferred entries](handoff/R824/pending.csv)
 
@@ -55,7 +63,7 @@ The [R822 offline edition](https://raw.githubusercontent.com/MkaliezZ/Knowhow/ma
 
 **R822 Core concepts and links across the catalog** · [Subject totals](handoff/R822/subjects.csv) · [Recommended links](handoff/R822/links.csv) · [Selection and review](handoff/R822/README.md)
 
-The local app now opens on **860 distinct concepts** across 23 subjects, including 185 in mathematics and 123 in English. Search for “汽化与液化” to switch between science and physics examples of the same rule. Follow “一次函数与斜率” to a velocity–time graph in physics to find the average acceleration.
+R822 introduced **860 distinct concepts** across 23 subjects, including 185 in mathematics and 123 in English. Search for “汽化与液化” to switch between science and physics examples of the same rule. Follow “一次函数与斜率” to a velocity–time graph in physics to find the average acceleration.
 
 Automated checks covered 43,507 tasks. We grouped 20,318 under concepts and kept 23,189 vocabulary entries, readings and other resources in the full library. We removed six unsupported links and clarified the English V228 transfer question. We checked the remaining 83,515 task links, reviewed 308 candidates individually and selected **187 within subjects and 66 across subjects**. These recommendations connect 305 concepts across all 23 subjects. The offline ZIP includes the complete audit tables. Individual review covered selected examples and links. Items missing original sources remain pending.
 
@@ -810,6 +818,7 @@ R686 added **60 topics and 120 questions** for 20 senior biology textbooks, 15 g
 
 ## Development and handoff
 
+- [R828 English and math for Grades 1–9](handoff/R828/README.md) · [Grade totals](handoff/R828/grades.csv) · [Classification changes](handoff/R828/moves.csv)
 - [R827 Evidence by edition and grade](handoff/R827/README.md) · [Nine decisions](handoff/R827/review.csv) · [Additional sources](handoff/R827/sources.csv)
 - [R826 Standards by question](handoff/R826/README.md) · [12 decisions](handoff/R826/review.csv) · [24 questions](handoff/R826/questions.csv)
 - [R825 Follow-up review](handoff/R825/README.md) · [37 decisions](handoff/R825/recheck.csv) · [Textbook sources](handoff/R825/books.csv)

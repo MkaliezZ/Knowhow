@@ -8,12 +8,16 @@ from export_core_practice import safe
 from export_grade_practice import curriculum_entries
 from grade_nine_routes import CONTENT, SOURCES
 from page_reference import has_page
-from r811_archive import historical_edge
+from r811_archive import historical_edges
 from test_r735_workbook import read, table
 from test_r744_peers import HERE, GRADES, LIB, PREVIOUS, records
 
 PACK = HERE / 'Knowhow-R744-handoff.zip'
 OLD_GRADES = HERE.parent / 'R743/Knowhow-R743-grades-1-9.zip'
+FRACTIONS = 'english.read-an-english-fraction-and-mixed-number'
+CHARTS = '三级 八年级 表18 理解性技能 8'
+GRAMMAR = '三级 表11 语法知识 3'
+FRACTION_GOAL = '在用量说明和制作记录中，结合数词形式读写分数和带分数，核对完整单位数和所取份数。'
 
 
 def script(z, path, name):
@@ -57,6 +61,7 @@ class WorkbookRoutes(unittest.TestCase):
         cls.sources, cls.first, cls.questions, cls.links = {}, {}, {}, defaultdict(set)
         # A relation between two junior topics may be stored in a different
         # subject file, including english-senior.json. The endpoints determine age.
+        edges = []
         for path in [CONTENT / 'curriculum.json', *sorted((CONTENT / 'subjects').glob('*.json'))]:
             data = read(path)
             for t in data['topics']:
@@ -78,12 +83,12 @@ class WorkbookRoutes(unittest.TestCase):
             for q in data['questions']:
                 if q['topic'] in cls.code and not q.get('preview'):
                     cls.questions[q['id']] = (q['topic'], bool(q.get('transfer')))
-            for edge in data['links']:
-                edge = historical_edge(edge)
-                a, b = edge['prerequisite'], edge['unlocks']
-                if a in cls.code and b in cls.code and edge['reason'].strip():
-                    cls.links[frozenset((a, b))].add(edge['reason'])
+            edges.extend(data['links'])
             del data
+        for edge in historical_edges(edges):
+            a, b = edge['prerequisite'], edge['unlocks']
+            if a in cls.code and b in cls.code and edge['reason'].strip():
+                cls.links[frozenset((a, b))].add(edge['reason'])
 
     def test_grade_workbooks_and_curriculum(self):
         self.assertEqual(self.old.keys(), self.main)
@@ -150,6 +155,9 @@ class WorkbookRoutes(unittest.TestCase):
                         self.assertEqual((p['section'], p['standardUrl']), (g['同页登记条目'], g['同页课标原文']))
                         self.assertEqual((p['section'], p['standardUrl']), (previous['对应条目'], previous['课标原文']))
                         goal, _, url = entries[subject, p['section']]
+                        if subject == '英语' and p['section'] == GRAMMAR:
+                            self.assertTrue(goal.endswith(FRACTION_GOAL))
+                            goal = goal.removesuffix(FRACTION_GOAL)
                         self.assertEqual((p['goal'], p['standardUrl']), (goal, url))
                         if key in prep:
                             activity = prep[key]
@@ -161,7 +169,11 @@ class WorkbookRoutes(unittest.TestCase):
                         else:
                             self.assertNotIn('observe', p)
                             for q in p['ids']:
-                                self.assertIn((subject, p['section']), registered[q], key)
+                                if key == FRACTIONS:
+                                    self.assertEqual((subject, p['section']), ('英语', CHARTS))
+                                    self.assertEqual(registered[q], {('英语', GRAMMAR)}, q)
+                                else:
+                                    self.assertIn((subject, p['section']), registered[q], key)
         self.assertEqual(seen, self.main)
         self.assertEqual(usage, self.state['by_use'])
         self.assertEqual([usage[k] for k in ('课堂观察', '后段体验', '五四衔接', '词表参考')], [82, 42, 14, 4])

@@ -27,7 +27,8 @@ class EnglishSelections(unittest.TestCase):
         cls.rows = read(BATCH / 'english.json')
         cls.inventory = {i['section']: i for i in read('standards/english-inventory.json')
                          ['en-comp-2025']['items']}
-        cls.standards = {s['section']: s for s in read('standards/english.json')['en-comp-2025']}
+        cls.clauses = read('standards/english.json')['en-comp-2025']
+        cls.standards = {s['section']: s for s in cls.clauses}
         cls.entries = curriculum_entries()
         cls.prep = {r['topic']: r for r in read('practice/english-preparatory-topics.json')}
         cls.topics, cls.bank = {}, {}
@@ -77,11 +78,24 @@ class EnglishSelections(unittest.TestCase):
         direct = [r for r in self.rows if r['section']]
         self.assertEqual((len(direct), sum(len(r['records']) for r in direct)), (3817, 6720))
         self.assertEqual(len({key for r in direct for key in r['questions']}), 7613)
+        fractions = 'english.read-an-english-fraction-and-mixed-number'
+        revised = set()
         for r in direct:
             section, topic = r['section'], r['topic']
             with self.subTest(q=r['questions'][0]):
                 self.assertNotIn(topic, self.prep)
                 t = self.topics[topic]
+                if topic == fractions:
+                    # R725 archived these four textbook pairs under chart reading.
+                    # R828 rechecked the printed standard and moved them to grammar.
+                    self.assertEqual(section, '三级 八年级 表18 理解性技能 8')
+                    self.assertEqual(self.clauses[177]['section'], section)
+                    self.assertNotIn(topic, self.clauses[177]['topics'])
+                    self.assertTrue(set(r['questions']).isdisjoint(self.clauses[177]['questions']))
+                    section = self.clauses[153]['section']
+                    self.assertEqual(section, '三级 表11 语法知识 3')
+                    self.assertTrue(all((q, section) in self.extras for q in r['questions']))
+                    revised.add(tuple(r['questions']))
                 standard = self.standards[section]
                 self.assertIn(topic, standard['topics'])
                 self.assertLessEqual(set(r['questions']), set(standard['questions']))
@@ -100,6 +114,12 @@ class EnglishSelections(unittest.TestCase):
                 # The full group had no common row before R725. A few IDs already
                 # had direct evidence, so test the group rather than each ID.
                 self.assertTrue(any((key, section) in self.extras for key in r['questions']))
+        expected = ('g9-upper-reference-fraction-unit', 'g9-upper-reference-fraction-nonunit',
+                    'g9-upper-reference-fraction-mixed', 'g8-upper-reference-mixed')
+        self.assertEqual(revised, {
+            tuple(f'{fractions}.shanghai54-{name}-{kind}' for kind in ('basic', 'transfer'))
+            for name in expected
+        })
 
     def test_preparatory_activities_and_review(self):
         ages = Counter()

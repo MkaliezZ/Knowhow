@@ -6,7 +6,9 @@
 >
 > 网页选练　[含离线录音](https://github.com/MkaliezZ/Knowhow/releases/download/R744/Knowhow-R744-handoff-offline.zip) · [在线录音](https://github.com/MkaliezZ/Knowhow/releases/download/R744/Knowhow-R744-handoff.zip)　｜　分年级题包　[含离线录音](https://github.com/MkaliezZ/Knowhow/releases/download/R744/Knowhow-R744-grades-1-9-offline.zip) · [在线录音](https://github.com/MkaliezZ/Knowhow/releases/download/R744/Knowhow-R744-grades-1-9.zip)　｜　[SHA-256 校验值](https://github.com/MkaliezZ/Knowhow/releases/download/R744/SHA256SUMS.txt) · [九年级数学 Q21216 勘误](handoff/R744/README.md#q21216)
 
-> **全库精简版 · R827**　[下载 23 科知识点、例题与自测](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R827/Knowhow-R827.zip) · [使用与核验](handoff/R827/README.md)
+> **一至九年级英数订正包 · R828**　[网页选练](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R828/Knowhow-R828-handoff.zip) · [分年级题包](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R828/Knowhow-R828-grades-1-9.zip) · [R744 五道题勘误，含六年级英语 Q04732](handoff/R828/README.md#r744-题包勘误)　｜　录音需联网
+
+> **全库精简版 · R828**　[下载 23 科知识点、例题与自测，含英数离线录音](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R828/Knowhow-R828.zip) · [使用与核验](handoff/R828/README.md) · [校验值](handoff/R828/SHA256SUMS.txt)
 
 > **九科精简版 · R818**　[下载九科知识提要](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R812/Knowhow-R812.zip) · [使用与核验](handoff/R818/README.md)
 
@@ -23,7 +25,13 @@ cargo run --release --locked -- serve knowhow.sqlite 8799
 
 打开 [本地学习页](http://127.0.0.1:8799/)。诊断记录保存在本机的 `knowhow.sqlite`。详见[运行与接口参考](docs/usage.md)。
 
-## 当前进度 · R827（开发版）
+## 当前进度 · R828（开发版）
+
+**R828 一至九年级英语与数学**　[分年级统计](handoff/R828/grades.csv) · [118 项归类调整](handoff/R828/moves.csv) · [英语关联](handoff/R828/english-links.json) · [数学关联](handoff/R828/math-links.json)
+
+精简版收录**英语 121 张、数学 128 张**一至九年级知识卡。1,012 个例题入口均可切换同一教材位置的两道题，并查看教材、课标与选练建议。另编 58 道练习，37 道配有录音。新增 108 条推荐，249 张卡都能在一至九年级内找到关联。跨年级跳转前可见目标年级，返回后恢复原来的筛选和题型。
+
+英数题包有 9,601 组原任务，9,519 组的基础题、迁移题在同一条课标下登记。每组单独展示学习目标和课标出处。英语一、二年级 82 组用于课堂观察。六年级英语春节题补全日期条件，九年级数学纸板题补全面积条件。原库二年级装盒题已写明每盒等量。查证范围及指定版本仍缺的原页见[核验说明](handoff/R828/README.md)。
 
 **R827 再核 9 项课标依据**　[18 道原题核对结果](handoff/R827/review.csv) · [补充原页](handoff/R827/sources.csv) · [暂缓清单](handoff/R824/pending.csv)
 
@@ -55,7 +63,7 @@ R824 初版暂缓 46 项，[累计登记表](handoff/R824/matches.csv)已同步�
 
 **R822 全库知识点与关联精简**　[分科统计](handoff/R822/subjects.csv) · [推荐关联](handoff/R822/links.csv) · [筛选依据与核验范围](handoff/R822/README.md)
 
-本地学习页默认打开“核心知识点”。23 个学科共 **860 个知识点**，其中数学 185 个、英语 123 个。搜“汽化与液化”，同一条规律可切换科学和物理的例题。搜“一次函数与斜率”，可转到物理的运动图像，读出平均加速度。
+R822 的“核心知识点”收录 23 个学科共 **860 个知识点**，其中数学 185 个、英语 123 个。搜“汽化与液化”，同一条规律可切换科学和物理的例题。搜“一次函数与斜率”，可转到物理的运动图像，读出平均加速度。
 
 程序检查全库 43,507 项任务，20,318 项归入知识点，23,189 项词表、阅读与其他资料留在“全部资料”。移除 6 条存疑关联，修订英语 V228 迁移题。检查现存 83,515 条原任务关联，逐条复核 308 条候选，精选 **同科 187 条、跨科 66 条**。这些推荐涉及 23 科的 305 个知识点，离线包附全量核验表。缺原件的项目暂缓，未逐题重审全部原始资料。
 
@@ -810,6 +818,7 @@ R686 为高中生物学 20 条、地理 15 条和地理图册 25 条记录新增
 
 ## 开发与交接
 
+- [R828 一至九年级英语与数学](handoff/R828/README.md) · [分年级统计](handoff/R828/grades.csv) · [归类调整](handoff/R828/moves.csv)
 - [R827 版本与年级核对](handoff/R827/README.md) · [9 项结论](handoff/R827/review.csv) · [补充原页](handoff/R827/sources.csv)
 - [R826 逐题定位](handoff/R826/README.md) · [12 项结论](handoff/R826/review.csv) · [24 道原题](handoff/R826/questions.csv)
 - [R825 课标复核](handoff/R825/README.md) · [37 项结论](handoff/R825/recheck.csv) · [教材原页](handoff/R825/books.csv)

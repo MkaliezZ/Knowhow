@@ -391045,7 +391045,7 @@
       "type": "number",
       "value": 5.0,
       "tolerance": 0.0,
-      "unit": "序号"
+      "unit": ""
     },
     {
       "id": "math.ordinal-start-side-reference.q3",
@@ -444385,7 +444385,7 @@
       "topic": "math.write-small-nonzero-numbers-in-normalized-scientific-notation",
       "prompt": "8.1×10⁻⁶ 和 81×10⁻⁷ 数值相同。为何前者才是规范形式？",
       "hint": "检验系数范围之前，可以把两个数都还原成同一小数。",
-      "feedback": "81×10⁻⁷＝8.1×10⁻⁶；前者系数满足 1≤系数＜10。",
+      "feedback": "8.1×10⁻⁶＝81×10⁻⁷。规范形式要求系数的绝对值不小于1且小于10。8.1符合要求，81超过上限。",
       "transfer": true,
       "type": "choice",
       "options": [
@@ -668409,9 +668409,9 @@
     {
       "id": "math.select-an-equal-group-plan-by-testing-two-limits-on-table-fact-candidates.q2",
       "topic": "math.select-an-equal-group-plan-by-testing-two-limits-on-table-fact-candidates",
-      "prompt": "18只玩具装进相同的盒子，每盒只准装2只或3只，全部装完且盒数不能超过7个。需要用几个盒？",
-      "hint": "分别试每盒2只和每盒3只。",
-      "feedback": "18÷2＝9，超过7个；18÷3＝6，符合要求。",
+      "prompt": "把18只玩具全部装进盒子，每盒装得同样多。每盒只能装2只或3只，最多用7个盒子。需要用几个盒子？",
+      "hint": "先试每盒都装2只，再试每盒都装3只。",
+      "feedback": "每盒都装2只，需要18÷2＝9个盒子，超过7个。每盒都装3只，需要18÷3＝6个盒子，符合要求。",
       "transfer": false,
       "type": "number",
       "value": 6.0,
@@ -805737,7 +805737,7 @@
       "transfer": true,
       "prompt": "在一张按比例缩小的凸四边形路线图上，三个外角之和为272°。实地第四个外角为几度？",
       "hint": "先算地图上的第四个外角。",
-      "feedback": "图示余角为360°−272°＝88°，实地对应转角也是88°。",
+      "feedback": "第四个外角为360°−272°＝88°。按比例缩小不改变角度，实地对应转角也是88°。",
       "type": "number",
       "value": 88,
       "tolerance": 0,

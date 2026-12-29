@@ -101,7 +101,7 @@ class Workbook(unittest.TestCase):
                     self.assertIn('x(5−x)＝4', q['prompt'])
                     roots = [x for x in (1, 4) if x * (5 - x) == 4 and x > 5 - x > 0]
                     self.assertEqual(roots, [int(q['options'][q['correct']])])
-                    q = historical_question(q)
+                q = historical_question(q)
                 task = dict(mode='迁移' if q.get('transfer') else '基础', prompt=q['prompt'])
                 letter, expected, unit, tol, _ = answer(q)
                 if letter:
