@@ -1,6 +1,8 @@
 # 复制给 Windows Codex
 
-> 先看 [R813 地理与化学读图和选练](../R813/README.md)。运行 `python -B handoff/R813/readings.py`、`python -B handoff/R813/pack.py`、`python -B handoff/R813/observations.py`。用教师版 P02 复核针对例题的先修判断，用 P08 检查两幅暗云图，用 V206 区分观测和归档时刻。
+> 先读 [R814 教材与资料原页查证](../R814/README.md)。运行 `python -B handoff/R814/guide.py` 核对查证包、题号和关联。书中页序、文件页、实印页分别记录。原 21 项中英语的部分示例仅供对读，数学按网页标题查找。
+
+> 再看 [R813 地理与化学读图和选练](../R813/README.md)。运行 `python -B handoff/R813/readings.py`、`python -B handoff/R813/pack.py`、`python -B handoff/R813/observations.py`。用教师版 P02 复核针对例题的先修判断，用 P08 检查两幅暗云图，用 V206 区分观测和归档时刻。
 
 > 再看 [R812 练习与关联复核](../R812/README.md)。用 `python -B handoff/R812/guide.py` 核对关联方向和课标题号，用 `python -B handoff/R812/verify.py` 核对公报页及视频时间点。
 >

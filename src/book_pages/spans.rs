@@ -28,8 +28,21 @@ pub(crate) fn lookup(topic: &Topic, index: usize) -> Option<&'static Span> {
             .expect("读取教材多页与跨册索引失败")
     });
     static READINGS: LazyLock<BTreeMap<String, BTreeMap<usize, Span>>> = LazyLock::new(|| {
-        serde_json::from_str(include_str!("../../content/textbooks/open-readings.json"))
-            .expect("读取地理与化学拓展读本索引失败")
+        let mut index = BTreeMap::new();
+        for raw in [
+            include_str!("../../content/textbooks/open-readings.json"),
+            include_str!("../../content/textbooks/field-readings.json"),
+        ] {
+            let incoming: BTreeMap<String, BTreeMap<usize, Span>> =
+                serde_json::from_str(raw).expect("读取拓展读本索引失败");
+            for (id, entries) in incoming {
+                let group = index.entry(id).or_insert_with(BTreeMap::new);
+                for (key, span) in entries {
+                    assert!(group.insert(key, span).is_none(), "拓展读本重复登记");
+                }
+            }
+        }
+        index
     });
     if !matches!(
         topic.subject.as_str(),

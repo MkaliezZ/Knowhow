@@ -1142,13 +1142,13 @@ mod tests {
         assert_eq!(counts[&("地理", 8)], 748);
         assert_eq!(counts[&("地理", 10)], 291);
         assert_eq!(counts[&("地理", 11)], 578);
-        assert_eq!(counts[&("地理", 12)], 283);
+        assert_eq!(counts[&("地理", 12)], 337);
         assert_eq!(counts[&("科学", 12)], 1);
         assert_eq!(counts[&("生物", 6)], 84);
-        assert_eq!(counts[&("生物", 7)], 1047);
-        assert_eq!(counts[&("生物", 8)], 675);
+        assert_eq!(counts[&("生物", 7)], 1048);
+        assert_eq!(counts[&("生物", 8)], 681);
         assert_eq!(counts[&("生物", 10)], 321);
-        assert_eq!(counts[&("生物", 11)], 579);
+        assert_eq!(counts[&("生物", 11)], 603);
         assert_eq!(counts[&("生物", 12)], 24);
         assert_eq!(
             (1..=12)
@@ -1156,10 +1156,10 @@ mod tests {
                 .collect::<Vec<_>>(),
             [22, 16, 74, 68, 69, 91, 84, 76, 136, 54, 168, 15]
         );
-        // 580 scans, 1,258 direct book entries, 31 standards and 11 shared placements.
+        // 580 scans, 1,258 book entries, 31 standards, 11 shared placements and 2 data readings.
         assert_eq!(
             (1..=9).map(|g| counts[&("科学", g)]).collect::<Vec<_>>(),
-            [168, 191, 357, 258, 221, 224, 146, 216, 99]
+            [168, 191, 357, 258, 222, 225, 146, 216, 99]
         );
         eprintln!("Grade-expanded practice records {:?}", counts);
     }

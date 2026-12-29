@@ -1,0 +1,240 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>原页查证 · Knowhow R814 教师版</title>
+<style>
+:root{--ink:#152f36;--dim:#50636b;--accent:#00685d;--line:#d5e0df;--mint:#e3f4ee}
+*{box-sizing:border-box}
+body{margin:0;background:#f5f7f6;color:var(--ink);font:16px/1.65 system-ui,"PingFang SC","Microsoft YaHei",sans-serif}
+main{max-width:1160px;margin:auto;padding:22px 26px 44px}
+header,.bar,.meta,nav{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+header,.bar{justify-content:space-between}
+header{border-bottom:1px solid var(--line);padding-bottom:12px}
+header strong{font-size:20px;letter-spacing:-.5px}
+header strong::before{content:"";display:inline-block;width:10px;height:17px;vertical-align:-1px;border:3px solid var(--accent);border-right-width:1px;margin-right:8px;border-radius:2px}
+small,.muted,nav,.meta,.bar{color:var(--dim);font-size:.88rem}
+h1,h2,h3,p{margin:0}
+h1{font-size:1.65rem;margin:18px 0 10px}
+h2{font-size:1.35rem;line-height:1.45;margin:10px 0}
+h3{font-size:1rem;margin:20px 0 8px}
+form{display:grid;grid-template-columns:minmax(0,1fr) auto auto auto;gap:10px;align-items:end}
+label{font-size:.87rem;font-weight:600}
+input,select,button{border:1px solid #b8cbca;background:white;padding:9px 12px;color:inherit;border-radius:7px;font:inherit}
+input,select{display:block;margin-top:4px;width:100%;font-size:1rem;font-weight:400;height:45px}
+select{min-width:132px}
+button,summary,select{cursor:pointer}
+button{min-height:40px}
+button:disabled{opacity:.45;cursor:default}
+button:enabled:hover{background:#edf6f3;border-color:var(--accent)}
+:focus-visible{outline:3px solid #138572;outline-offset:2px}
+form button{height:45px;padding:5px 16px}
+.bar{margin:14px 0 10px}
+#count{color:var(--accent);font-weight:650}
+.layout{display:grid;grid-template-columns:minmax(265px,31%) minmax(0,1fr);gap:20px;align-items:start}
+aside,article,#empty{background:white;border:1px solid var(--line);border-radius:12px}
+aside{overflow:hidden}
+article{padding:22px 26px;overflow-wrap:anywhere;scroll-margin-top:8px}
+#list button{width:100%;display:block;text-align:left;padding:11px 15px;border:0;border-bottom:1px solid var(--line);border-radius:0;line-height:1.45}
+#list button:focus-visible{outline-offset:-3px}
+#list [aria-current=true]{background:var(--mint);box-shadow:inset 4px 0 var(--accent)}
+#list strong{display:-webkit-box;overflow:hidden;-webkit-box-orient:vertical;-webkit-line-clamp:2;font-weight:600;margin-top:3px}
+#list small{display:flex;justify-content:space-between;gap:8px;font-size:.8rem}
+nav{justify-content:space-between;padding:10px 12px}
+nav button{padding:5px 10px}
+.badge{display:inline-block;font-weight:600;font-size:.84rem;background:var(--mint);color:#005b51;padding:2px 9px;border-radius:5px}
+.pending{color:#874600;background:#fff1d7}
+.indirect{background:#eaf0fa;color:#244a7a}
+#scope{font-size:.9rem;margin-bottom:9px;color:var(--dim)}
+#pages{list-style:none;margin:0;padding:0}
+#pages li{padding:9px 14px;background:#f5f8f8;border-left:3px solid #c0d6d2}
+#pages li+li{margin-top:5px}
+#pages a{font-weight:600;color:#005f58;text-underline-offset:3px}
+#pages a::after{content:" ↗"}
+#pages p{font-size:.92rem;margin-top:3px}
+details{border-top:1px solid var(--line);padding:10px 0}
+summary{font-weight:550}
+summary .badge{margin-right:7px}
+.arrow{color:var(--accent);padding:0 .4em}
+details p{margin:10px 0 0}
+details b{color:var(--accent);margin-right:10px}
+#empty{padding:36px;text-align:center}
+[hidden]{display:none!important}
+@media(max-width:740px){
+ main{padding:10px 14px 26px}
+ h1{font-size:1.35rem;margin-top:10px}
+ form{grid-template-columns:1fr 1.35fr auto;gap:7px}
+ form label:first-child{grid-column:1/-1}
+ select{min-width:0;padding:6px}
+ form button{padding:5px 10px}
+ .layout{grid-template-columns:1fr;gap:12px}
+ .bar{gap:2px}
+ #list{max-height:204px;overflow:auto}
+ #list button{padding:8px 12px}
+ #list strong{-webkit-line-clamp:1}
+ nav{padding:6px 12px}
+ article{padding:15px}
+ h2{font-size:1.2rem}
+}
+@media(max-width:360px){
+ form{grid-template-columns:1fr 1.4fr}
+ form button{grid-column:1/-1}
+}
+@media print{
+ body{background:white}form,aside,.bar,h1{display:none}.layout{display:block}article{border:0;padding:0}
+ #pages a::after{content:" " attr(href);font-size:.75rem;font-weight:400}details{break-inside:avoid}
+}
+</style>
+</head>
+<body>
+<main>
+<header><strong>Knowhow</strong><span class="muted">R814　教师用 · 含解题提示</span></header>
+<h1>教材与资料原页查证</h1>
+<form role="search">
+  <label>查找学习任务<input type="search" id="find" placeholder="输入知识点、图号、页码或编号" autocomplete="off"></label>
+  <label>学科<select id="subject"><option value="">全部学科</option></select></label>
+  <label>定位状态<select id="status"><option value="">全部状态</option></select></label>
+  <button type="reset">重置</button>
+</form>
+<div class="bar"><span id="count" role="status"></span><span>查找和阅读提示可离线使用，打开原件需要联网。</span></div>
+<div class="layout">
+  <aside aria-label="匹配的学习任务">
+    <div id="list"></div>
+    <nav aria-label="结果翻页">
+      <button id="prev">上一页</button><span id="position"></span><button id="next">下一页</button>
+    </nav>
+  </aside>
+  <article id="detail" aria-labelledby="title">
+    <div class="meta"><span id="identity"></span><span class="badge" id="state"></span></div>
+    <h2 id="title" tabindex="-1"></h2><p id="summary"></p>
+    <h3 id="heading"></h3><p id="scope"></p>
+    <ul id="pages"></ul>
+    <section id="teaching">
+      <h3>关联例题与解题提示</h3>
+      <p class="muted">展开查看。箭头从已有知识指向例题考查的任务，标记表示它在这道题里的作用。</p>
+      <div id="examples"></div>
+    </section>
+  </article>
+</div>
+<div id="empty" hidden>没有匹配的任务。请缩短关键词，或重置筛选条件。</div>
+</main>
+<script>
+'use strict';
+const items = @@DATA@@;
+const $ = id => document.getElementById(id);
+const el = (name, text, cls) => {
+  const node = document.createElement(name);
+  if (text) node.textContent = text;
+  if (cls) node.className = cls;
+  return node;
+};
+const guidance = {
+  '有印刷页': ['原页与印刷页码', '按书上印出的页码核对。PDF 文件页从文件第一面起计，可能与印刷页不同。', ''],
+  '按文件定位': ['文件页与图表', '按文件中的页面顺序查找。未印页码处仅给出文件位置。', 'indirect'],
+  '按书中页序': ['原页与相邻页', '本页的印刷页码不可辨或未印出。书中页序依据相邻正文核对。', 'indirect'],
+  '整项待核': ['待核线索与对读材料', '尚未确认整项任务的同版原页。目录、登记记录或可对读的片段仅供追查。', 'pending'],
+  '网页无固定页码': ['网页与定位说明', '按网页标题和段落查找。网页没有固定页码，请勿将其他材料的页码填入。', 'pending']
+};
+for (const key of ['subject','status']) {
+  for (const value of new Set(items.map(item => item[key]))) $(key).add(new Option(value, value));
+}
+const normalize = s => s.normalize('NFKC').toLowerCase().replace(/\s+/g,'')
+  .replace(/[‐‑–—]/g,'-').replace(/第(?=\d+页)/g,'');
+const search = items.map(item => normalize([
+  item.id, item.subject, item.grade + '年级', item.title, item.status, item.summary,
+  ...item.pages.flatMap(p => {
+    const pdf = p.url.match(/#page=(\d+)/);
+    return [p.label, p.note, pdf ? 'PDF' + pdf[1] + '页' : ''];
+  }),
+  ...item.links.flatMap(l => [l.from, l.to, l.reason, l.prompt])
+].join('|')));
+let matches, offset;
+const size = 6;
+function show(item) {
+  const [heading, scope, tone] = guidance[item.status];
+  $('identity').textContent = [item.id, item.subject, item.grade + ' 年级'].join(' · ');
+  $('state').className = 'badge ' + tone;
+  $('state').textContent = item.status;
+  $('title').textContent = item.title;
+  $('summary').textContent = item.summary;
+  $('heading').textContent = heading;
+  $('scope').textContent = scope;
+  $('pages').replaceChildren();
+  for (const page of item.pages) {
+    const li = el('li');
+    const link = el('a', page.label);
+    link.href = page.url;
+    link.target = '_blank';
+    link.rel = 'noopener noreferrer';
+    li.append(link);
+    if (page.note) li.append(el('p', page.note));
+    $('pages').append(li);
+  }
+  $('teaching').hidden = !item.links.length;
+  $('examples').replaceChildren();
+  for (const link of item.links) {
+    const row = el('details'), title = el('summary');
+    const needed = link.strength === 'required';
+    title.append(el('span', needed ? '本题必需' : '辅助理解', 'badge' + (needed ? '' : ' indirect')),
+      el('span', link.from, 'from'), el('span', '→', 'arrow'), el('span', link.to, 'to'));
+    row.append(title);
+    for (const [name, value] of [['例题',link.prompt],['解题提示',link.reason]]) {
+      const p = el('p');
+      p.append(el('b',name), el('span',value));
+      row.append(p);
+    }
+    $('examples').append(row);
+  }
+  for (const button of $('list').children) button.setAttribute('aria-current', String(button.dataset.id === item.id));
+}
+function display(start) {
+  offset = start;
+  $('list').replaceChildren();
+  $('list').scrollTop = 0;
+  $('count').textContent = '找到 ' + matches.length + ' 项，共 ' + items.length + ' 项';
+  $('empty').hidden = matches.length > 0;
+  document.querySelector('.layout').hidden = !matches.length;
+  if (!matches.length) {
+    $('pages').replaceChildren();
+    $('examples').replaceChildren();
+    return;
+  }
+  for (const item of matches.slice(start, start + size)) {
+    const button = el('button'), info = el('small');
+    button.dataset.id = item.id;
+    info.append(el('span',item.id + ' · ' + item.subject), el('span',item.status));
+    button.append(info, el('strong',item.title));
+    button.addEventListener('click', () => {
+      show(item);
+      if (window.innerWidth <= 740) $('title').focus();
+    });
+    $('list').append(button);
+  }
+  $('prev').disabled = start === 0;
+  $('next').disabled = start + size >= matches.length;
+  $('position').textContent = (start / size + 1) + ' / ' + Math.ceil(matches.length / size);
+  show(matches[start]);
+}
+function filter() {
+  const terms = $('find').value.trim().split(/\s+/).map(normalize);
+  matches = items.filter((item, i) => (!$('subject').value || item.subject === $('subject').value) &&
+    (!$('status').value || item.status === $('status').value) && terms.every(term => search[i].includes(term)));
+  display(0);
+}
+$('prev').onclick = () => display(offset - size);
+$('next').onclick = () => display(offset + size);
+$('find').oninput = filter;
+$('subject').onchange = $('status').onchange = filter;
+document.querySelector('form').onsubmit = event => { event.preventDefault(); filter(); $('title').focus(); };
+document.querySelector('form').onreset = event => {
+  event.preventDefault();
+  $('find').value = $('subject').value = $('status').value = '';
+  filter();
+  $('find').focus();
+};
+filter();
+</script>
+</body>
+</html>

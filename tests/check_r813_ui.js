@@ -1,4 +1,5 @@
 // Run against a fresh jenny-knowledge server. The browser fetches only local app resources.
+// Use --field to check the R814 field readings instead of the R813 open readings.
 'use strict';
 const assert = require('node:assert/strict');
 const { spawn } = require('node:child_process');
@@ -8,19 +9,28 @@ const { createServer } = require('node:net');
 const { tmpdir } = require('node:os');
 const { join, resolve } = require('node:path');
 const { setTimeout: delay } = require('node:timers/promises');
+const { parseArgs } = require('node:util');
 const { JSDOM } = require('jsdom');
 
+const { values: {field}, positionals } = parseArgs({
+  options: {field: {type: 'boolean'}}, allowPositionals: true,
+});
 const root = resolve(__dirname, '..');
 const read = name => JSON.parse(readFileSync(join(root, 'content', name + '.json'), 'utf8'));
-function request(t, e, grade) {
-  return {topic: t.id, grade, edition: e.name, volume: e.volume, unit: e.unit, chapter: e.chapter,
+function request(t, e) {
+  return {topic: t.id, grade: e.grade ?? t.grade, edition: e.name, volume: e.volume, unit: e.unit, chapter: e.chapter,
     reference: e.reference, diagnostic_questions: e.diagnostic_questions};
 }
 
 function expected() {
-  const index = read('textbooks/open-readings'), rows = [], bank = new Map();
-  for (const stem of ['geography', 'chemistry']) {
+  const open = read('textbooks/open-readings');
+  const index = field ? read('textbooks/field-readings') : open;
+  const rows = [], bank = new Map();
+  const counts = field ? {geography: [54, 23], biology: [31, 14], science: [2, 2]}
+    : {geography: [52, 24], chemistry: [8, 4]};
+  for (const [stem, expectedCounts] of Object.entries(counts)) {
     const pack = read('subjects/' + stem);
+    const totals = [0, 0];
     for (const q of pack.questions) if (index[q.topic] && !q.preview) bank.set(q.id, q);
     for (const t of pack.topics) {
       if (!index[t.id]) continue;
@@ -28,14 +38,17 @@ function expected() {
       for (const [key, {previous, subject, ...span}] of Object.entries(index[t.id])) {
         assert.equal(subject, t.subject);
         assert.deepEqual(previous, t.editions[key], t.id + ':' + key);
-        assert.equal(previous.grade, 12);
+        if (!field) assert.equal(previous.grade, 12);
+        if (stem === 'science') assert.ok([5, 6].includes(previous.grade ?? t.grade));
+        totals[previous.diagnostic_questions?.length ? 0 : 1]++;
         entries[key] = span;
       }
-      rows.push({t, entries});
+      rows.push({t, entries, siblings: field ? open[t.id] : undefined});
     }
+    assert.deepEqual(totals, expectedCounts, stem);
   }
   assert.equal(rows.length, Object.keys(index).length);
-  assert.equal(rows.reduce((n, row) => n + Object.keys(row.entries).length, 0), 88);
+  if (field) assert.equal(rows.length, 50);
   return {rows, bank};
 }
 
@@ -68,18 +81,18 @@ function links(parent, e, span, picker = false) {
   });
 }
 
-function bookName(entry) {
-  return [entry.grade + ' 年级', entry.band || '高中', entry.name, entry.volume].join(' · ');
+function bookName(t, entry) {
+  return [(entry.grade ?? t.grade) + ' 年级', entry.band ?? t.band, entry.name, entry.volume].join(' · ');
 }
 
 function checkSelection(box, t, entry, span, active) {
   assert.ok(box && !box.closest('[hidden]'), t.id);
   const [book, page] = box.querySelectorAll('select');
-  assert.equal(book.value, bookName(entry));
+  assert.equal(book.value, bookName(t, entry));
   // The picker groups chapter aliases by URL and question pair. A deep link
   // must retain the exact chapter requested even when the group has one row.
   const distinct = new Set(active.map(i => t.editions[i])
-    .filter(e => bookName(e) === book.value)
+    .filter(e => bookName(t, e) === book.value)
     .map(e => JSON.stringify([e.reference, [...e.diagnostic_questions].sort()])));
   assert.equal([...page.options].filter(o => o.value).length, distinct.size, t.id);
   assert.notEqual(page.value, '', t.id);
@@ -125,11 +138,18 @@ async function check(base, data) {
     while (grade.options.length < 13 && Date.now() < deadline) await delay(50);
     assert.equal(grade.options.length, 13);
     doc.querySelector('#depth').value = '1';
-    for (const {t, entries} of data.rows) {
+    for (const {t, entries, siblings} of data.rows) {
       await w.select(t.id);
       assert.equal(detail.topic.id, t.id);
       const sources = [...card.querySelectorAll(':scope > p.source')].slice(1);
       assert.equal(sources.length, t.editions.length, t.id);
+      // Adding an R814 edition must preserve the R813 pages on the same topic.
+      for (const [key, {previous, subject, ...span}] of Object.entries(siblings ?? {})) {
+        assert.equal(subject, t.subject);
+        assert.ok(!Object.hasOwn(entries, key), t.id + ':' + key);
+        assert.deepEqual(detail.book_spans[key], span, t.id + ':' + key);
+        links(sources[key], previous, span);
+      }
       const active = [];
       for (const [key, span] of Object.entries(entries)) {
         const entry = t.editions[key], label = t.id + ':' + key;
@@ -144,7 +164,7 @@ async function check(base, data) {
       for (const [key, span] of Object.entries(entries)) {
         const entry = t.editions[key], label = t.id + ':' + key;
         const ids = entry.diagnostic_questions || [];
-        const pick = w.practiceKey('page', {...entry, diagnostic_questions: ids}, entry.grade);
+        const pick = w.practiceKey('page', {...entry, diagnostic_questions: ids}, entry.grade ?? t.grade);
         await w.select(t.id, true, pick);
         const box = card.querySelector('.page-picker:not(.curriculum-picker)');
         if (!ids.length) {
@@ -167,15 +187,15 @@ async function check(base, data) {
         const learner = w.localStorage.getItem('jenny-knowledge-learner');
         assert.ok(learner);
         assert.equal(posted.path, '/api/learners/' + encodeURIComponent(learner) + '/diagnoses');
-        assert.deepEqual(posted.body, {page: request(t, entry, 12), budget: 2}, label);
+        assert.deepEqual(posted.body, {page: request(t, entry), budget: 2}, label);
         assert.ok(!sessions.has(posted.session.id), label);
         sessions.add(posted.session.id);
         assert.equal(posted.session.next.id, ids[0], label);
         assert.equal(quiz.querySelector('.question').textContent, data.bank.get(ids[0]).prompt, label);
       }
     }
-    assert.deepEqual([readings, sessions.size], [28, 60]);
-    console.log('R813 OK:', data.rows.length, 'topics,', references, 'page labels,',
+    assert.deepEqual([readings, sessions.size], field ? [39, 87] : [28, 60]);
+    console.log(field ? 'R814 OK:' : 'R813 OK:', data.rows.length, 'topics,', references, 'page labels,',
       readings, 'readings,', sessions.size, 'exact page requests');
   } finally { w.close(); }
 }
@@ -187,8 +207,8 @@ async function main() {
   const port = socket.address().port;
   await new Promise(resolve => socket.close(resolve));
   const base = 'http://127.0.0.1:' + port;
-  const temp = mkdtempSync(join(tmpdir(), 'r813-'));
-  const child = spawn(resolve(process.argv[2] || join(root, 'target/release/jenny-knowledge')),
+  const temp = mkdtempSync(join(tmpdir(), field ? 'r814-' : 'r813-'));
+  const child = spawn(resolve(positionals[0] || join(root, 'target/release/jenny-knowledge')),
     ['serve', join(temp, 'test.sqlite'), String(port)], {stdio: ['ignore', 'ignore', 'inherit']});
   const ended = new Promise(resolve => child.once('close', resolve));
   let startupError;
