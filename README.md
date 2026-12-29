@@ -21,7 +21,13 @@ cargo run --release --locked -- serve knowhow.sqlite 8799
 
 打开 [本地学习页](http://127.0.0.1:8799/)。诊断记录保存在本机的 `knowhow.sqlite`。详见[运行与接口参考](docs/usage.md)。
 
-## 当前进度 · R814（开发版）
+## 当前进度 · R815（开发版）
+
+**R815 在学习页查原件**　[查证说明](handoff/R815/README.md) · [理科原件](handoff/R815/sources.json) · [关联与例题](handoff/R815/relations.csv) · [英语与数学依据](handoff/R815/references.json)
+
+在“全部资料”搜 **V226**，可看六下英语样本能核对哪些人物资料、还缺什么时间信息。搜 **V109** 直达按比分配的两处原文。原 21 项仍无可回填的整项印刷页，其中 4 项英语有分步示例。另核 **V111** 的版本和质心公式。
+
+信息技术和地理的 17 组对读新增 39 处定位。原题和对读题去重后共 66 题，每组都能在同一课标条款下查到。核查 68 条关联，并用 18 道例题区分解题必需的步骤和辅助知识。
 
 **R814 教材与资料原页查证**　[下载教师包](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R814/Knowhow-R814.zip) · [原件与核验范围](handoff/R814/README.md) · [物理订正](handoff/R814/physics.csv) · [英语与数学例题](handoff/R814/examples.csv)
 
@@ -730,6 +736,7 @@ R686 为高中生物学 20 条、地理 15 条和地理图册 25 条记录新增
 
 ## 开发与交接
 
+- [R815 原件查证与两版课标](handoff/R815/README.md) · [查证清单](handoff/R815/references.json) · [关联复核](handoff/R815/relations.csv)
 - [R814 教材与资料原页查证](handoff/R814/README.md) · [文件页与印刷页](handoff/R814/pages.csv) · [理科关联](handoff/R814/relations.csv) · [英语对读](handoff/R814/english.md)
 - [R813 地理与化学读图和选练](handoff/R813/README.md) · [逐页索引](handoff/R813/practice.csv) · [关联复核](handoff/R813/relations.csv) · [原件补查](handoff/R813/priority.md)
 - [R812 练习与关联复核](handoff/R812/README.md) · [题号与课标](handoff/R812/practice.csv) · [原件补查](handoff/R812/priority.md)

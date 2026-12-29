@@ -239,6 +239,30 @@ struct Supplement {
     links: Vec<Extra>,
 }
 
+// A note describes one existing registration. Its provenance stays internal
+// and cannot be used as an additional practice or page reference.
+#[derive(Deserialize, Serialize)]
+pub(crate) struct ReferenceNote {
+    pub id: String,
+    #[serde(flatten)]
+    reading: Supplement,
+    #[serde(skip_serializing)]
+    index: usize,
+    #[serde(skip_serializing)]
+    previous: Edition,
+}
+
+static NOTES: LazyLock<BTreeMap<String, ReferenceNote>> = LazyLock::new(|| {
+    serde_json::from_str(include_str!("../content/textbooks/reference-notes.json"))
+        .expect("读取原件查证索引失败")
+});
+
+pub(crate) fn reference_note(topic: &Topic) -> Option<&'static ReferenceNote> {
+    NOTES
+        .get(&topic.id)
+        .filter(|row| topic.editions.get(row.index) == Some(&row.previous))
+}
+
 #[derive(Deserialize, Serialize)]
 pub(crate) struct SourcePair {
     pub id: String,
@@ -310,6 +334,38 @@ pub(crate) fn check_pairs(graph: &crate::catalog::Catalog) -> anyhow::Result<()>
             }
         }
     }
+    for id in NOTES.keys() {
+        let row = graph
+            .topics
+            .get(id)
+            .and_then(reference_note)
+            .ok_or_else(|| anyhow::anyhow!("原件查证索引与登记不符 {id}"))?;
+        anyhow::ensure!(
+            row.id.len() == 4
+                && row.id.starts_with('V')
+                && row.id[1..].bytes().all(|b| b.is_ascii_digit())
+                && codes.insert(&row.id),
+            "重复或无效的原件查证编号 {}",
+            row.id
+        );
+        let reading = &row.reading;
+        anyhow::ensure!(
+            row.previous.reference.is_some()
+                && !reading.title.trim().is_empty()
+                && !reading.note.trim().is_empty()
+                && !reading.links.is_empty()
+                && reading.links.iter().all(|link| {
+                    !link.label.trim().is_empty()
+                        && link.url.starts_with("https://")
+                        && link
+                            .url
+                            .parse::<axum::http::Uri>()
+                            .is_ok_and(|uri| uri.host().is_some_and(|host| !host.is_empty()))
+                }),
+            "原件查证缺少说明或 HTTPS 出处 {}",
+            row.id
+        );
+    }
     Ok(())
 }
 
@@ -317,6 +373,28 @@ pub(crate) fn check_pairs(graph: &crate::catalog::Catalog) -> anyhow::Result<()>
 mod tests {
     use super::*;
     use crate::catalog::{Catalog, Filter};
+
+    #[test]
+    fn reference_notes_require_the_exact_registration() {
+        let graph = Catalog::embedded().unwrap();
+        assert_eq!(NOTES.len(), 22);
+        for (id, row) in NOTES.iter() {
+            let topic = &graph.topics[id];
+            let found = graph.search(&Filter {
+                q: row.id.to_lowercase(),
+                ..Default::default()
+            });
+            assert!(found.iter().any(|item| item.id == *id));
+            let public = serde_json::to_value(reference_note(topic).unwrap()).unwrap();
+            assert_eq!(public["id"], row.id);
+            assert!(public.get("previous").is_none() && public.get("index").is_none());
+            let mut stale = topic.clone();
+            stale.editions[row.index].location.clear();
+            assert!(reference_note(&stale).is_none());
+            stale.editions.truncate(row.index);
+            assert!(reference_note(&stale).is_none());
+        }
+    }
 
     #[test]
     fn paired_readings_keep_catalog_identity_and_grade() {

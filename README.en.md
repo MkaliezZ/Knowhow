@@ -21,7 +21,13 @@ cargo run --release --locked -- serve knowhow.sqlite 8799
 
 Open the [local learning interface](http://127.0.0.1:8799/). Sessions are stored locally in `knowhow.sqlite`. See the [API and setup guide in Chinese](docs/usage.md).
 
-## Current status · R814 (development)
+## Current status · R815 (development)
+
+**R815 Check sources in the learning interface** · [Guide](handoff/R815/README.md) · [Science sources](handoff/R815/sources.json) · [Links and examples](handoff/R815/relations.csv) · [English and math evidence](handoff/R815/references.json)
+
+In the full catalog, search for **V226** to see which details a Grade 6 English dialogue confirms and which date is missing. **V109** links to the two relevant sections on sharing a quantity in a given ratio. None of the original 21 items has a verified printed page for the entire activity. Four English activities have partial examples. **V111** separately identifies the calculus edition and the formula for center of mass.
+
+The 17 computing and geography comparisons now have 39 additional source links. Each comparison ties both sets of questions to the same curriculum clause, covering 66 distinct questions. We checked 68 links and examined 18 examples to distinguish necessary steps from supporting knowledge.
 
 **R814 Source pages and teaching notes** · [Teacher download](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R814/Knowhow-R814.zip) · [Scope and sources](handoff/R814/README.md) · [Physics corrections](handoff/R814/physics.csv) · [English and math examples](handoff/R814/examples.csv)
 
@@ -730,6 +736,7 @@ R686 added **60 topics and 120 questions** for 20 senior biology textbooks, 15 g
 
 ## Development and handoff
 
+- [R815 Source checks and curriculum editions](handoff/R815/README.md) · [Evidence](handoff/R815/references.json) · [Link review](handoff/R815/relations.csv)
 - [R814 Source pages and teaching notes](handoff/R814/README.md) · [PDF and printed pages](handoff/R814/pages.csv) · [Science links](handoff/R814/relations.csv) · [English excerpts](handoff/R814/english.md)
 - [R813 Geography and chemistry](handoff/R813/README.md) · [Page index](handoff/R813/practice.csv) · [Link review](handoff/R813/relations.csv) · [Source checks](handoff/R813/priority.md)
 - [R812 guide and link review](handoff/R812/README.md) · [Practice and standards](handoff/R812/practice.csv) · [Source checks](handoff/R812/priority.md)

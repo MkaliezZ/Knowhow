@@ -44,10 +44,10 @@ def math_card(originals, links):
                 summary='同一篇读物登记三次，两处选练共用一组题。原站按小标题定位。',
                 pages=[
                     dict(label='Ratio Sharing · The 3-Step Method',
-                         url=url+'#:~:text=The%203-Step%20Method',
+                         url=url+'#:~:text=The%203%2DStep%20Method',
                          note='加总份数，再求每份量。45 张标记卡按 2∶3∶4 分，蓝卡占 3 份，共 15 张。'),
                     dict(label='Ratio Sharing · Example: The Plaster Mix',
-                         url=url+'#:~:text=The%20Plaster%20Mix',
+                         url=url+'#:~:text=Example%3A%20The%20Plaster%20Mix',
                          note='原文给出三项配比。迁移题改用入场券，先分 72 张，队员组分到 40 张，再加另送的 2 张。')
                 ], links=links['V109'])
 

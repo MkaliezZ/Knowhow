@@ -495,6 +495,28 @@ function standardPanel(clauses) {
   return panel;
 }
 
+function sourceLink(label, url) {
+  const anchor = element('a', label);
+  anchor.href = url;
+  anchor.target = '_blank';
+  anchor.rel = 'noopener noreferrer';
+  return anchor;
+}
+
+function sourceReading({ id, title, note, links }, code) {
+  const box = element('details', undefined, id ? 'source-note' : 'source-supplement');
+  if (id) {
+    box.dataset.code = id;
+    box.open = id === code;
+  }
+  box.append(element('summary', id ? '原件查证 · ' + id + ' · ' + title : title));
+  const reading = element('div', undefined, 'source-reading');
+  reading.append(element('p', note));
+  for (const item of links) reading.append(sourceLink(item.label, item.url));
+  box.append(reading);
+  return box;
+}
+
 // Sessions post the registered editions. Supplementary pages or video
 // timestamps belong to the linked material and do not start sessions.
 function sourcePair(topic, pair, open) {
@@ -506,13 +528,6 @@ function sourcePair(topic, pair, open) {
   const shared = topic.editions[pair.registered.index].diagnostic_questions?.length &&
     JSON.stringify(topic.editions[pair.registered.index].diagnostic_questions)
       === JSON.stringify(topic.editions[pair.parallel.index].diagnostic_questions);
-  function link(label, url) {
-    const anchor = element('a', label);
-    anchor.href = url;
-    anchor.target = '_blank';
-    anchor.rel = 'noopener noreferrer';
-    return anchor;
-  }
   for (const side of ['registered', 'parallel']) {
     const { index, url, locator } = pair[side];
     const e = topic.editions[index];
@@ -521,9 +536,9 @@ function sourcePair(topic, pair, open) {
     const panel = element('section', undefined, 'source-side');
     panel.dataset.side = side;
     panel.append(element('h3', title + ' · ' + grade + ' 年级'),
-      link([e.name, e.volume].join(' · '), url), element('p', locator));
+      sourceLink([e.name, e.volume].join(' · '), url), element('p', locator));
     if (side === 'registered' && pair.extra)
-      panel.append(link(pair.extra.label, pair.extra.url));
+      panel.append(sourceLink(pair.extra.label, pair.extra.url));
     if (e.diagnostic_questions?.length === 2) {
       const label = [pair.id, title, grade + ' 年级', e.name, e.volume, locator].join(' · ');
       panel.append(button('练习' + title + '题组', () => showStart({ reading: {
@@ -536,16 +551,7 @@ function sourcePair(topic, pair, open) {
   box.append(sides);
   if (shared) box.append(element('p', '两份材料题号相同，任选一组即可。', 'meta'));
   box.append(element('p', pair.discussion, 'comparison-prompt'));
-  if (pair.supplement) {
-    const { title, note, links } = pair.supplement;
-    const more = element('details', undefined, 'source-supplement');
-    more.append(element('summary', title));
-    const reading = element('div', undefined, 'source-reading');
-    reading.append(element('p', note));
-    for (const item of links) reading.append(link(item.label, item.url));
-    more.append(reading);
-    box.append(more);
-  }
+  if (pair.supplement) box.append(sourceReading(pair.supplement));
   return box;
 }
 
@@ -571,8 +577,9 @@ async function select(id, updateHash = true, pick = null) {
   citation.append(url, ` · ${topic.section}`);
   detail.append(citation);
   if (result.standard_pages?.length) detail.append(standardPanel(result.standard_pages));
+  const code = filters.elements.q.value.trim().toUpperCase();
+  if (result.reference_note) detail.append(sourceReading(result.reference_note, code));
   if (result.source_pairs?.length) {
-    const code = filters.elements.q.value.trim().toUpperCase();
     const pairs = result.source_pairs;
     const active = pairs.find(p => p.id === code) ?? pairs[0];
     for (const pair of pairs) detail.append(sourcePair(topic, pair, pair === active));

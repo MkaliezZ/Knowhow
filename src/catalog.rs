@@ -1382,9 +1382,11 @@ impl Catalog {
                             .any(|term| term.contains(word))
                             || (word.len() == 4
                                 && word.starts_with('v')
-                                && crate::book_pages::source_pairs(node)
+                                && (crate::book_pages::source_pairs(node)
                                     .iter()
-                                    .any(|p| p.id.eq_ignore_ascii_case(word)))
+                                    .any(|p| p.id.eq_ignore_ascii_case(word))
+                                    || crate::book_pages::reference_note(node)
+                                        .is_some_and(|n| n.id.eq_ignore_ascii_case(word))))
                     })
             })
             .collect();

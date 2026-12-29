@@ -23,6 +23,7 @@ def sources():
     if supplements.keys() & fieldwork.keys():
         raise ValueError('重复的补充资料登记')
     supplements.update(fieldwork)
+    supplements = run_path(str(HERE.parent / 'R815/supplements.py'))['add_to'](supplements)
     items = read(BASE / 'proof.json')
     registry = defaultdict(list)
     for p, gap, t, first, second, _ in V['verified'](items):

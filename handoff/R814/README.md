@@ -56,4 +56,4 @@ python3 -B tests/check_r814_sessions.py target/debug/jenny-knowledge
 
 更新登记后用 `python3 -B handoff/R814/field.py --write` 重建应用索引。更新查证包用 `python3 -B handoff/R814/guide.py --write`。
 
-教师包 SHA-256 为 `a92704ef46e3879182dee1968818f7230a5f64c26569dbdd0dea9cba382604bd`。
+教师包 SHA-256 为 `d7283c0a3ea98eebceb7be0120c604f317ba911dd4c644a826724176f6202fb9`。
