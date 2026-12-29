@@ -1,4 +1,4 @@
-"""Verify cumulative R825–R826 decisions and reconstruct both frozen baselines without Git."""
+"""Verify cumulative R825–R827 decisions and reconstruct both frozen baselines without Git."""
 import argparse
 from collections import Counter
 import csv
@@ -20,10 +20,15 @@ SCOPE = '6b304fcec4557f0d30d556912245d269159eade1c05325720c1ef7265031fde2'
 BASE_825 = 'e9b76c1ef5a3180aa8f70a9418bc19b9562aae82b69fb23315416704634ed99e'
 REVISED = '462a29cf32f276e0d53f69a823721c0a0554595237fa38e4863129371b161f26'
 BOOK_HASHES = '39fe2954a65085e67779e905f4b0a934d5641a2fdaee3be70ba8032d85d2e72d'
-ADDED = {
+ADDED_826 = {
     WEATHER: ('BT', 'r824/science-2017/0'),
     'science.lunar-calendar-and-phase-cycle': ('B', 'r824/science-2017/2'),
     'pe.distinguish-a-sports-history-illustration-from-a-documented-object': ('T', 'r824/moe-pe-health-2025/1'),
+}
+ADDED_827 = {
+    'pe.read-the-labels-of-a-traditional-wushu-exhibition': ('B', 'r824/moe-pe-health-2025/2', '73–74', '76–77'),
+    'science.eclipse-sun-earth-moon-alignment': ('K', 'r824/stm-science/44', '39', '42'),
+    'science.food-nutrients-and-balanced-meals': ('K', 'r824/science-2022/0', '183', '190'),
 }
 
 
@@ -37,13 +42,17 @@ def verify(path=None):
     require(records == json.loads((HERE / 'review.json').read_bytes()), 'Stale review')
     require(sha256('\n'.join(sorted(records)).encode()).hexdigest() == SCOPE, 'Review cohort')
     require(Counter(r['scope'] for r in records.values()) ==
-            {'BT': 4, 'B': 11, 'T': 2, 'K': 11, 'XBT': 1, 'P': 8}, 'Scope counts')
+            {'BT': 4, 'B': 12, 'T': 2, 'K': 13, 'P': 6}, 'Scope counts')
     revised = {k for k, r in records.items() if r.get('revision') == 826}
     require(len(revised) == 12 and digest(sorted(revised)) == REVISED, 'R826 cohort')
-    require({k for k in revised if records[k]['scope'] not in ('P', 'XBT')} == ADDED.keys(), 'R826 registrations')
+    rechecked = {k for k, r in records.items() if r.get('last_review') == 827}
+    require(rechecked == revised - ADDED_826.keys() and all(records[k]['checks'] for k in rechecked), 'R827 cohort')
+    require({k for k in rechecked if records[k]['scope'] != 'P'} == ADDED_827.keys(), 'R827 registrations')
+    require({k for k in revised if records[k]['scope'] != 'P'} ==
+            ADDED_826.keys() | ADDED_827.keys(), 'Cumulative registrations')
     require({k for k, r in records.items() if 'transfer' in r} == {WEATHER}, 'Separate transfer clause')
     require(digest({k: r['book'][2] for k, r in records.items() if 'book' in r}) == BOOK_HASHES, 'Textbook hashes')
-    require(len(delta['clauses']) == 1560, 'Primary clause count')
+    require(len(delta['clauses']) == 1563, 'Primary clause count')
     matches, pending = read_table('matches.csv'), read_table('pending.csv')
     with ZipFile(HERE / 'Knowhow-R825.zip') as archive:
         require(archive.testzip() is None and len(archive.namelist()) == 16, 'Offline archive')
@@ -90,8 +99,11 @@ def verify(path=None):
             i = delta['evidence'][tid][1]
             require(i >= 1536 and tid not in pending and 'comparison' not in entry, tid)
             code, section, goal = delta['clauses'][i]
-            if tid in revised:
-                require(i >= 1557 and (scope, code) == ADDED[tid], tid)
+            why, printed, pdf, source = delta['notes'][tid]
+            if tid in rechecked:
+                require(i >= 1560 and (scope, code, printed, pdf) == ADDED_827[tid], tid)
+            elif tid in revised:
+                require(1557 <= i < 1560 and (scope, code) == ADDED_826[tid], tid)
             else:
                 require(i < 1557, tid)
             refs = code
@@ -101,7 +113,6 @@ def verify(path=None):
                         (pages, pdf_pages, key) == ('51–52', '54–55', 'science-2017'), tid)
                 refs += ' ' + extra
             require(row['直接登记编号'] == refs and row['查阅条目'] == section and row['条目概述'] == goal, tid)
-            why, printed, pdf, source = delta['notes'][tid]
             require(row['核对结果与限制'] == why, tid)
             for letter, field in [('B', '登记基础题号'), ('T', '登记迁移题号')]:
                 q = row[field]
@@ -114,13 +125,14 @@ def verify(path=None):
         require(row['原件链接'] == ref['url'] + '#page=' + str(span(pdf).start), tid)
         require(row['印刷页'] == printed and row['PDF页'] == pdf and
                 list(span(pdf)) == [p + BOOKS[source][3] for p in span(printed)], tid)
-    require(len(qids) == 21 and len(books) == 19, 'Evidence inventory')
-    # Undo the three new primary references first. This checks all 1557 prior indices,
+    require(len(qids) == 22 and len(books) == 19, 'Evidence inventory')
+    # Undo the six R826/R827 references first. This checks all 1557 prior indices,
     # the unchanged 25 review records and all nine deferrals lacking an original.
-    for tid in ADDED:
+    for tid in ADDED_826.keys() | ADDED_827.keys():
         del delta['notes'][tid]
         delta['evidence'][tid][:2] = ['条款表未直接登记该任务或题号', None]
     del delta['originals']['science-2017']
+    del delta['originals']['science-2022']
     delta['clauses'] = delta['clauses'][:1557]
     previous = {k: v for k, v in records.items() if k not in revised}
     require(digest(dict(delta, review=previous)) == BASE_825, 'R825 registrations or protected content changed')
@@ -136,7 +148,7 @@ def verify(path=None):
                 hashes.discard(sha256(f.read_bytes()).hexdigest())
         require(not hashes, ('Missing or changed originals', sorted(hashes)))
         print('Local source hashes verified')
-    print('R825–R826 verified 37 reviews, 28 mappings, 21 questions, 9 deferrals and the R824/R825 baselines')
+    print('R825–R827 verified 37 reviews, 31 mappings, 22 questions, 6 deferrals and the R824/R825 baselines')
 
 
 if __name__ == '__main__':

@@ -36,7 +36,7 @@ def reports(archive, patch):
             reason = patch['pending'][tid]['reason']
             primary = ['', section, goal, reason, printed, pdf, source]
         else:
-            check(mode in ('B', 'T', 'BT'), tid)
+            check(mode in ('B', 'T', 'BT', 'K'), tid)
             primary = [*patch['clauses'][index], *patch['notes'][tid]]
             reason = primary[3]
         approved = []
@@ -47,16 +47,22 @@ def reports(archive, patch):
             link = source['url'] + '#page=' + pdf.split('–')[0]
             if index is not None and code in mode:
                 check(ref in refs.split(), qid)
-                status = '教材对应的2017年版课标' if key == 'science-2017' else '课程实施建议'
+                status = record.get('applicability')
+                if not status:
+                    status = '教材对应的2017年版课标' if key == 'science-2017' else '课程实施建议'
                 approved.append(qid)
             else:
                 approved.append('')
                 ref = ''
-                if 'edition_grade' in record:
+                if mode == 'K':
+                    status = '仅登记部分任务目标，此题未登记'
+                elif 'edition_grade' in record:
                     check([a, b] == record['edition_questions'], tid)
                     status = f"仅供{record['edition_grade']}年级教材对照，主年级未登记"
                 else:
                     status = '跨科旁证，未登记' if mode == 'XBT' else '核对页，未登记'
+            if 'judgements' in record:
+                why = record['judgements'][0 if code == 'B' else 1]
             questions.append([*fields, kind, qid, status, ref, source['label'], section, printed, pdf,
                               goal, why, link])
         review.append([*fields, previous['KINDS'][mode], *approved, reason, book, url])

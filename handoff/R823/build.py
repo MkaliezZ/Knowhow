@@ -115,7 +115,9 @@ def references(records, shown, topics, labels):
     # Append each review cohort separately so older numeric references stay valid.
     review = read(HERE.parent / 'R825/review.json')
     def cohort(t):
-        return (review.get(t, {}).get('revision', 0), t in review, records[t][10].startswith('r824/'), t)
+        record = review.get(t, {})
+        return (record.get('last_review', record.get('revision', 0)),
+                t in review, records[t][10].startswith('r824/'), t)
 
     for tid in sorted(shown, key=cohort):
         row = records[tid]

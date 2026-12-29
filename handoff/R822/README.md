@@ -2,7 +2,7 @@
 
 [下载离线版](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R822/Knowhow-R822.zip) · [分科统计](subjects.csv) · [推荐关联](links.csv) · [候选复核](review.csv) · [返回首页](../../README.md)
 
-> 本包的任务表已同步 [R826 课标复核](../R826/README.md)。原例题选择、知识点和关联保持不变。
+> 本包的任务表已同步 [R827 课标复核](../R827/README.md)。原例题选择、知识点和关联保持不变。
 
 > [R823](../R823/README.md) 继续补充理科与其他学科的练习和关联。本版保留原来的 253 条推荐关联，已同步修正俄语复数主格 о́кна 的重音及返回关联前的选题恢复。
 

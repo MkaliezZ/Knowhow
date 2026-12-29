@@ -121,7 +121,7 @@ async function verify(hosted) {
       const registration = block.querySelector('.concept-proof');
       if (extra.evidence[id]) {
         const [kind, ref, label, location] = extra.evidence[id];
-        const {comparison, book, scope, transfer, edition_grade} = extra.review[id] || {};
+        const {comparison, book, scope, transfer, edition_grade, checks = [], judgements} = extra.review[id] || {};
         const lines = [label, location, '原题登记情况 · ' + (transfer ? '两题分条，先列基础题' : kind)];
         if (ref !== null) {
           const [source, section, outcome] = extra.clauses[ref];
@@ -147,13 +147,21 @@ async function verify(hosted) {
           }
         }
         const proofLinks = all(registration, 'a');
-        assert.equal(proofLinks.length, Number(!!(comparison || extra.notes[id])) + Number(!!book) + Number(!!transfer), id);
+        assert.equal(proofLinks.length, Number(!!(comparison || extra.notes[id])) + Number(!!book) +
+          Number(!!transfer) + checks.length, id);
         if (transfer) {
           const [code, title, goal, why, printed, pages, key] = transfer;
           lines.push('迁移题 · ' + title, '条目概述 · ' + goal, code, '对应理由 · ' + why);
           const {label, url} = extra.originals[key];
           assert.equal(proofLinks[1].href, url + '#page=' + pages.split('–')[0], id);
           assert.equal(proofLinks[1].textContent, label + ' · 印刷第 ' + printed + ' 页 · PDF 第 ' + pages + ' 页', id);
+        }
+        if (checks.length) {
+          const detail = registration.querySelector('details');
+          assert.equal(detail.querySelector('summary').textContent, '逐题核对与补充原页', id);
+          lines.push('基础题 · ' + judgements[0], '迁移题 · ' + judgements[1]);
+          assert.deepEqual(all(detail, 'a').map(a => [a.textContent, a.href]), checks.map(c => c.slice(0, 2)), id);
+          lines.push(...checks.map(c => c[3]));
         }
         if (book) {
           lines.push(book[3]);

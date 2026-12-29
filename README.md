@@ -6,7 +6,7 @@
 >
 > 网页选练　[含离线录音](https://github.com/MkaliezZ/Knowhow/releases/download/R744/Knowhow-R744-handoff-offline.zip) · [在线录音](https://github.com/MkaliezZ/Knowhow/releases/download/R744/Knowhow-R744-handoff.zip)　｜　分年级题包　[含离线录音](https://github.com/MkaliezZ/Knowhow/releases/download/R744/Knowhow-R744-grades-1-9-offline.zip) · [在线录音](https://github.com/MkaliezZ/Knowhow/releases/download/R744/Knowhow-R744-grades-1-9.zip)　｜　[SHA-256 校验值](https://github.com/MkaliezZ/Knowhow/releases/download/R744/SHA256SUMS.txt) · [九年级数学 Q21216 勘误](handoff/R744/README.md#q21216)
 
-> **全库精简版 · R826**　[下载 23 科知识点、例题与自测](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R826/Knowhow-R826.zip) · [使用与核验](handoff/R826/README.md)
+> **全库精简版 · R827**　[下载 23 科知识点、例题与自测](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R827/Knowhow-R827.zip) · [使用与核验](handoff/R827/README.md)
 
 > **九科精简版 · R818**　[下载九科知识提要](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R812/Knowhow-R812.zip) · [使用与核验](handoff/R818/README.md)
 
@@ -23,23 +23,27 @@ cargo run --release --locked -- serve knowhow.sqlite 8799
 
 打开 [本地学习页](http://127.0.0.1:8799/)。诊断记录保存在本机的 `knowhow.sqlite`。详见[运行与接口参考](docs/usage.md)。
 
-## 当前进度 · R826（开发版）
+## 当前进度 · R827（开发版）
 
-**R826 再核 12 项课标依据**　[逐项结论](handoff/R826/review.csv) · [24 道原题逐题定位](handoff/R826/questions.csv) · [暂缓清单](handoff/R824/pending.csv)
+**R827 再核 9 项课标依据**　[18 道原题核对结果](handoff/R827/review.csv) · [补充原页](handoff/R827/sources.csv) · [暂缓清单](handoff/R824/pending.csv)
 
-**补登 3 个入口，涉及 4 道原题**。四年级科学按教材对应的 2017 年版课标登记，天气与气候、灾害防御两题分别列出条款，月相只登记周期基础题。体育与健康依据课程实施建议，仅登记迁移题中选择体育史资料来源的环节。
+**补登 3 个入口，其中 1 道基础题、2 项部分任务目标**。二年级武术基础题仅适用于沪教五四学制。科学三年级按教材对应的 2022 年初版课标登记食物营养成分鉴别，六年级只登记日月食模型中的光路分析。科学这 4 道原题均未登记。
 
-2,605 个入口中已有 **2,587 项**可查登记，含上述 2 项旧版课标对应。仍有 9 项依据不足，另 9 项缺同版课标原件，保留原记录。英语、数学、原题和关联均未调整。
+2,605 个入口中已有 **2,590 项**可查登记，含部分任务目标。仍有 6 项依据不足，另 9 项缺同版课标原件，保留原记录。英语、数学、原题和关联均未调整。
+
+**R826 再核 12 项课标依据**　[R826 离线包](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R826/Knowhow-R826.zip) · [逐项结论](handoff/R826/review.csv) · [24 道原题逐题定位](handoff/R826/questions.csv) · [暂缓清单](handoff/R824/pending.csv)
+
+R826 初版补登 3 项，覆盖气象、月相和体育史资料选择的 4 道题。[逐项结论](handoff/R826/review.csv)已同步 R827，12 项中累计补登 6 项，其中 2 项仅登记部分任务目标。
 
 **R825 复核 37 项课标依据**　[R825 离线包](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R825/Knowhow-R825.zip) · [逐项结论](handoff/R825/recheck.csv) · [教材原页](handoff/R825/books.csv) · [分科统计](handoff/R825/subjects.csv) · [暂缓清单](handoff/R824/pending.csv)
 
-R825 初版核对 74 道原题，**补登 25 个入口，涉及 17 道原题**。[分科统计](handoff/R825/subjects.csv)已同步 R826，37 项中累计补登 28 项，涉及 21 道原题。
+R825 初版核对 74 道原题，**补登 25 个入口，涉及 17 道原题**。[分科统计](handoff/R825/subjects.csv)已同步 R827，37 项中累计补登 31 项，涉及 22 道原题。
 
 **R824 原任务与课标对照**　[R824 离线包](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R824/Knowhow-R824.zip) · [分科统计](handoff/R824/subjects.csv) · [新增登记](handoff/R824/matches.csv) · [暂缓清单](handoff/R824/pending.csv) · [课标原件](handoff/R824/sources.csv)
 
 R824 初版逐项核对 R823 留下的 666 个例题入口，**补登 620 项，涉及 1,022 道原题**。其中 439 项两题均有依据，90 项仅基础题，54 项仅迁移题，37 项仅支持原任务。2,605 个入口中当时有 **2,559 项**可直接查到课标登记。
 
-R824 初版暂缓 46 项，[累计登记表](handoff/R824/matches.csv)已同步 R825 和 R826 的核验结果。190 道独立自测仍单列。
+R824 初版暂缓 46 项，[累计登记表](handoff/R824/matches.csv)已同步至 R827。190 道独立自测仍单列。
 
 **R823 理科与其他学科的配套练习**　[R823 离线包](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R823/Knowhow-R823.zip) · [分科统计](handoff/R823/subjects.csv) · [自测与解法](handoff/R823/practice.csv) · [关联依据](handoff/R823/links.csv) · [归类调整](handoff/R823/corrections.csv)
 
@@ -806,6 +810,7 @@ R686 为高中生物学 20 条、地理 15 条和地理图册 25 条记录新增
 
 ## 开发与交接
 
+- [R827 版本与年级核对](handoff/R827/README.md) · [9 项结论](handoff/R827/review.csv) · [补充原页](handoff/R827/sources.csv)
 - [R826 逐题定位](handoff/R826/README.md) · [12 项结论](handoff/R826/review.csv) · [24 道原题](handoff/R826/questions.csv)
 - [R825 课标复核](handoff/R825/README.md) · [37 项结论](handoff/R825/recheck.csv) · [教材原页](handoff/R825/books.csv)
 - [R824 原任务与课标对照](handoff/R824/README.md) · [累计 645 项登记](handoff/R824/matches.csv) · [21 项暂缓](handoff/R824/pending.csv)

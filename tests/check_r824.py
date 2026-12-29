@@ -25,7 +25,7 @@ BOOKS = {
     'moe-senior-politics-2025': ('politics', 10, 12, 3), 'stm-science': ('science', 1, 9, 3),
     'stm-music': ('arts', 10, 12, 8), 'stm-visual': ('arts', 10, 12, 8),
     'stm-senior': ('arts', 10, 12, 8),
-    'science-2017': ('science', 1, 6, 3),
+    'science-2017': ('science', 1, 6, 3), 'science-2022': ('science', 1, 9, 7),
 }
 
 
@@ -57,12 +57,14 @@ def main():
     require(db.keys() == sources.keys() == BOOKS.keys() and sources == delta['originals'], 'Sources')
     require(pending.keys() == deferred.keys() and pending == delta['pending'], 'Deferrals')
     require(matches.keys() == delta['notes'].keys() and matches.keys().isdisjoint(pending), 'Matches')
-    require((len(matches), len(pending)) == (648, 18), 'Review scope')
-    require(Counter(r['类型'] for r in deferred.values()) == {'缺课标原件': 9, '依据不足': 9}, 'Deferral types')
-    require(len(delta['clauses']) == 1560 and
+    require((len(matches), len(pending)) == (651, 15), 'Review scope')
+    require(Counter(r['类型'] for r in deferred.values()) == {'缺课标原件': 9, '依据不足': 6}, 'Deferral types')
+    require(len(delta['clauses']) == 1563 and
             {k for k, r in delta['review'].items() if 'transfer' in r} == {WEATHER}, 'Split registration')
     require(sources['science-2017']['sha256'] ==
             '4c9ad9c14ac23cc82c57456497c01150f97fdc9f8da142650ab27042f4b48aa1', '2017 original')
+    require(sources['science-2022']['sha256'] ==
+            '630b2fb082aed2f0b6aaff1cd30cdea530c41459ee0ffd5847e3e07b7324546f', '2022 original')
     for tid, row in deferred.items():
         require(pending[tid] == dict(category=row['类型'], reason=row['暂缓原因']) and
                 row['暂缓原因'].strip() and delta['evidence'][tid][1] is None, tid)
@@ -110,9 +112,9 @@ def main():
                 qids.extend(q for q in (a, b) if q and not (tid == WEATHER and q == b))
             require(qids == c['questions'] and not cited.intersection(qids) and len(set(qids)) == len(qids), ref)
             cited.update(qids)
-    require(primary_refs == {c[0] for c in delta['clauses'][1208:]} and len(primary_refs) == 352, 'Clause index')
-    require(reviewed == matches.keys() and len(cited) == 1043 and len(pages) == 144, 'Coverage')
-    require(modes == {(True, True): 443, (True, False): 101, (False, True): 56, (False, False): 48}, modes)
+    require(primary_refs == {c[0] for c in delta['clauses'][1208:]} and len(primary_refs) == 355, 'Clause index')
+    require(reviewed == matches.keys() and len(cited) == 1044 and len(pages) == 147, 'Coverage')
+    require(modes == {(True, True): 443, (True, False): 102, (False, True): 56, (False, False): 50}, modes)
     # Undo only the new references. Every existing index and all practice/graph content
     # must reconstruct the complete pre-update supplement, even outside a Git checkout.
     previous = {k: delta[k] for k in ('cards', 'linked', 'links', 'practice', 'evidence', 'clauses')}
@@ -129,7 +131,7 @@ def main():
         for tid, row in matches.items():
             for field, original in [('登记基础题号', '基础题'), ('登记迁移题号', '迁移题')]:
                 require(not row[field] or row[field] == tasks[tid][original], (tid, field))
-    print('R824 through R826 verified 666 decisions, 648 tasks, 1043 questions, 18 deferrals, 15 PDFs, 144 pages')
+    print('R824 through R827 verified 666 decisions, 651 tasks, 1044 questions, 15 deferrals, 16 PDFs, 147 pages')
 
 
 if __name__ == '__main__':

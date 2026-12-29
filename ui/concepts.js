@@ -153,7 +153,7 @@ function mountConcepts({cards, links, linked = {}}, hosted = false, supplement =
       }
       if (evidence[id]) {
         const [kind, clause, label, location] = evidence[id];
-        const {book, comparison, scope, transfer, edition_grade} = supplement.review?.[id] || {};
+        const {book, comparison, scope, transfer, edition_grade, checks, judgements} = supplement.review?.[id] || {};
         const proof = create('details', '', 'concept-proof');
         proof.append(create('summary', '原任务来源与课标'), create('p', label), create('p', location, 'meta'),
           create('p', '原题登记情况 · ' + (transfer ? '两题分条，先列基础题' : kind)));
@@ -184,6 +184,15 @@ function mountConcepts({cards, links, linked = {}}, hosted = false, supplement =
             proof.append(reference(prefix + '（未登记） · ' + section + ' · 印刷第 ' + printed + ' 页',
               originals[key].url + '#page=' + pages.split('–')[0]));
           }
+        }
+        if (checks) {
+          const detail = create('details');
+          detail.append(create('summary', '逐题核对与补充原页'),
+            create('p', '基础题 · ' + judgements[0]), create('p', '迁移题 · ' + judgements[1]));
+          for (const [name, url, , explanation] of checks) {
+            detail.append(create('p', explanation), reference(name, url));
+          }
+          proof.append(detail);
         }
         if (book) {
           const [name, url, , note] = book;
