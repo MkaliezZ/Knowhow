@@ -6,7 +6,7 @@
 >
 > 网页选练　[含离线录音](https://github.com/MkaliezZ/Knowhow/releases/download/R744/Knowhow-R744-handoff-offline.zip) · [在线录音](https://github.com/MkaliezZ/Knowhow/releases/download/R744/Knowhow-R744-handoff.zip)　｜　分年级题包　[含离线录音](https://github.com/MkaliezZ/Knowhow/releases/download/R744/Knowhow-R744-grades-1-9-offline.zip) · [在线录音](https://github.com/MkaliezZ/Knowhow/releases/download/R744/Knowhow-R744-grades-1-9.zip)　｜　[SHA-256 校验值](https://github.com/MkaliezZ/Knowhow/releases/download/R744/SHA256SUMS.txt) · [九年级数学 Q21216 勘误](handoff/R744/README.md#q21216)
 
-> **全库精简版 · R822**　[下载 23 科核心知识点与例题](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R822/Knowhow-R822.zip) · [使用与核验](handoff/R822/README.md)
+> **全库精简版 · R823**　[下载 23 科知识点、例题与自测](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R823/Knowhow-R823.zip) · [使用与核验](handoff/R823/README.md)
 
 > **九科精简版 · R818**　[下载九科知识提要](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R812/Knowhow-R812.zip) · [使用与核验](handoff/R818/README.md)
 
@@ -23,7 +23,15 @@ cargo run --release --locked -- serve knowhow.sqlite 8799
 
 打开 [本地学习页](http://127.0.0.1:8799/)。诊断记录保存在本机的 `knowhow.sqlite`。详见[运行与接口参考](docs/usage.md)。
 
-## 当前进度 · R822（开发版）
+## 当前进度 · R823（开发版）
+
+**R823 理科与其他学科的配套练习**　[分科统计](handoff/R823/subjects.csv) · [自测与解法](handoff/R823/practice.csv) · [关联依据](handoff/R823/links.csv) · [归类调整](handoff/R823/corrections.csv)
+
+七门理科新增 **59 道自测、112 条关联**。选科学，搜“植物器官与生长”，用二年级的桃树题辨认果实，再转到生物，分清叶、表皮和整株植物的结构层次。生物与地理纠正 15 处归类。
+
+本轮检查数学、英语以外的 21 科，新增 **190 道独立自测、191 条推荐关联**，均含上述理科数据。全库保留 860 个知识点，共 444 条推荐关联，同科 326 条、跨科 118 条。2,605 个例题入口可查原任务来源，其中 666 个在课标条款表中未见直接登记。学前另列 18 项观察。数学和英语的内容与关联保持不变，缺原件项目暂缓。
+
+[R822 离线版](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R822/Knowhow-R822.zip)保留原有范围，已同步订正俄语重音和关联返回操作。
 
 **R822 全库知识点与关联精简**　[分科统计](handoff/R822/subjects.csv) · [推荐关联](handoff/R822/links.csv) · [筛选依据与核验范围](handoff/R822/README.md)
 
@@ -782,6 +790,7 @@ R686 为高中生物学 20 条、地理 15 条和地理图册 25 条记录新增
 
 ## 开发与交接
 
+- [R823 理科与其他学科的配套练习](handoff/R823/README.md) · [190 道自测](handoff/R823/practice.csv) · [444 条关联](handoff/R823/links.csv)
 - [R822 全库知识点与关联精简](handoff/R822/README.md) · [分科统计](handoff/R822/subjects.csv) · [253 条推荐关联](handoff/R822/links.csv)
 - [R821 关联逐题复核与原件溯源](handoff/R821/README.md) · [248 条关联](handoff/R821/relations.csv)
 - [R820 五科跨页阅读](handoff/R820/README.md) · [地理逐题复核](handoff/R820/questions.csv)

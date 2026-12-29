@@ -1,5 +1,7 @@
 # Windows Codex 开发交接
 
+> R823 参阅[理科与其他学科的练习和关联](../R823/README.md)。在仓库根目录运行 `python -B handoff/R823/build.py`，核对练习、课标和关联后运行 `node tests/check_r823_ui.js`。英数冻结检查见 `python -B tests/check_r823_freeze.py`。
+
 > R822 参阅[全库精简版](../R822/README.md)。运行 `python -B handoff/R822/build.py`、`python -B tests/check_r822_catalog.py` 和 `node tests/check_r822.js`。核对 23 科的 860 个知识点、253 条推荐关联及离线包，缺原件项目暂缓。
 
 > R821 参阅[关联与原件复核](../R821/README.md)。运行 `python -B handoff/R821/pages.py` 和 `python -B handoff/R814/guide.py` 核对地理、生物补读和 248 条关联。原 21 项没有新增整项印刷页。

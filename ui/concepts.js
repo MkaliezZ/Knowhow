@@ -1,5 +1,11 @@
 // One compact, searchable view for the local service and the offline handoff.
-function mountConcepts({cards, links, linked = {}}, hosted = false) {
+function mountConcepts({cards, links, linked = {}}, hosted = false, supplement = {}) {
+  const key = c => c.subject + '/' + c.title;
+  const {practice = {}, evidence = {}, clauses = []} = supplement;
+  const corrected = new Map((supplement.cards || []).map(c => [key(c), c]));
+  cards = cards.map(c => corrected.get(key(c)) || c);
+  links = links.concat(supplement.links || []);
+  linked = {...linked, ...supplement.linked};
   const root = document.getElementById('concepts');
   const create = (tag, text, cls) => {
     const node = document.createElement(tag);
@@ -13,7 +19,6 @@ function mountConcepts({cards, links, linked = {}}, hosted = false) {
     node.addEventListener('click', act);
     return node;
   }
-  const key = c => c.subject + '/' + c.title;
   const index = new Map(cards.map(c => [key(c), c]));
   const related = new Map(cards.map(c => [key(c), []]));
   for (const [from, to, note, a, b, scoped] of links) {
@@ -68,6 +73,8 @@ function mountConcepts({cards, links, linked = {}}, hosted = false) {
   const back = control('返回上一个知识点', () => {
     const last = remember.pop();
     if (!last) return;
+    if (last.previous === undefined) selections.delete(last.target);
+    else selections.set(last.target, last.previous);
     [subject.value, stage.value, grade.value, query.value, offset] = last.state;
     render(last.open);
   });
@@ -75,7 +82,8 @@ function mountConcepts({cards, links, linked = {}}, hosted = false) {
   root.append(head, filters, info, list, pager);
 
   function showTarget(id, source, task) {
-    remember.push({state: [subject.value, stage.value, grade.value, query.value, offset], open: source});
+    remember.push({state: [subject.value, stage.value, grade.value, query.value, offset],
+      open: source, target: id, previous: selections.get(id)});
     const target = index.get(id);
     selections.set(id, task);
     subject.value = target.subject;
@@ -102,8 +110,12 @@ function mountConcepts({cards, links, linked = {}}, hosted = false) {
   function worked(c) {
     const preferred = selections.get(key(c));
     const exact = linked[preferred];
-    const examples = c.examples.filter(inScope).map(ex =>
-      exact && ex[1] === exact[1] && ex[2] === exact[2] ? exact : ex);
+    const examples = c.examples.filter(inScope);
+    if (exact && inScope(exact)) {
+      const slot = examples.findIndex(ex => ex[1] === exact[1] && ex[2] === exact[2]);
+      if (slot >= 0) examples[slot] = exact;
+      else examples.push(exact);
+    }
     const q = norm(query.value);
     const first = examples.find(ex => ex[0] === preferred)
       || examples.find(ex => q && norm(ex[3]).includes(q)) || examples[0];
@@ -112,7 +124,12 @@ function mountConcepts({cards, links, linked = {}}, hosted = false) {
     function choose([id, , , title, item, observation, goal]) {
       selections.set(key(c), id);
       task.replaceChildren(create('strong', title));
-      if (goal) task.append(create('p', goal));
+      const exercise = practice[id];
+      if (exercise) {
+        const [prompt, answer, explanation] = exercise;
+        item = [null, prompt, [], answer, explanation];
+        task.append(create('p', '独立自测 · 不计分', 'meta'));
+      } else if (goal) task.append(create('p', goal));
       if (observation) task.append(create('p', observation.activity), create('p', observation.look_for));
       if (item) {
         const [, prompt, options, answer, explanation] = item;
@@ -127,6 +144,18 @@ function mountConcepts({cards, links, linked = {}}, hosted = false) {
         details.append(create('summary', '核对答案'), create('p', answer), create('p', explanation));
         task.append(details);
       }
+      if (evidence[id]) {
+        const [kind, clause, label, location] = evidence[id];
+        const proof = create('details', '', 'concept-proof');
+        proof.append(create('summary', '原任务来源与课标'), create('p', label), create('p', location, 'meta'),
+          create('p', '原题登记情况 · ' + kind));
+        if (clause !== null) {
+          const [source, section, outcome] = clauses[clause];
+          proof.append(create('p', section), create('p', '条目概述 · ' + outcome), create('p', source, 'meta'));
+        }
+        if (exercise) proof.append(create('p', '本页自测另编，以上登记仅供查阅原任务。', 'meta'));
+        task.append(proof);
+      }
       if (hosted) {
         const btn = control(observation
           ? '查看观察活动' : '查看原任务与练习', () => run(() => select(id)));
@@ -136,7 +165,9 @@ function mountConcepts({cards, links, linked = {}}, hosted = false) {
     }
     const bar = create('div', '', 'concept-years');
     for (const row of [...examples].sort((a,b) => a[1] - b[1])) {
-      const label = (row[1] === 6 ? row[2] : '') + gradeText(row[1]);
+      const peers = examples.filter(e => e[1] === row[1] && e[2] === row[2]);
+      const suffix = peers.length > 1 ? ' · ' + (peers.indexOf(row) + 1) : '';
+      const label = (row[1] === 6 ? row[2] : '') + gradeText(row[1]) + suffix;
       const btn = control(label, () => {
         for (const el of bar.children) el.setAttribute('aria-pressed', String(el === btn));
         choose(row);

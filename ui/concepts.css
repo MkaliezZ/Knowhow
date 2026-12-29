@@ -31,6 +31,9 @@
 .concept-years button { min-height: 32px; padding: 4px 8px; font-size: .88rem; }
 .concept-years button[aria-pressed=true] { color: white; background: var(--accent); }
 .concept-example { flex: 1 1 54%; min-width: 0; }
+.concept-proof { margin: 12px 0; overflow-wrap: anywhere; font-size: .94rem; }
+.concept-proof summary { color: var(--accent); cursor: pointer; }
+.concept-proof[open] { border-left: 3px solid var(--border); padding-left: 12px; }
 .concept-answer { background: #f1f7f7; border-radius: 8px; padding: 10px 14px; margin: 12px 0; }
 .concept-answer summary { cursor: pointer; color: var(--accent); }
 .concept-answer p:first-of-type { font-weight: 600; }

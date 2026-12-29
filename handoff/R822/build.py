@@ -51,11 +51,14 @@ def terms(text):
                              '通过', '需要', '两个', '使用', 'the', 'and', 'for', 'with'))
 
 
-def load():
+def load(source_labels=None):
     topics, questions, links = {}, {}, []
     by_task = defaultdict(lambda: [[], []])
     for path in [CONTENT / 'curriculum.json', *sorted((CONTENT / 'subjects').glob('*.json'))]:
         book = read(path)
+        if source_labels is not None:
+            for code, source in book['sources'].items():
+                source_labels[code] = source['label']
         for topic in book['topics']:
             key = topic['id']
             check(key not in topics and topic['subject'] in RANK, key)

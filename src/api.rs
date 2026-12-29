@@ -116,7 +116,9 @@ pub fn router(graph: Catalog, path: &path::Path) -> Result<Router> {
                         include_str!("../ui/concepts.js"),
                         "\nmountConcepts(",
                         include_str!("../content/concepts.json"),
-                        ", true);"
+                        ", true, ",
+                        include_str!("../content/practice/concept-supplement.json"),
+                        ");"
                     ),
                 )
             }),
