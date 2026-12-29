@@ -6,7 +6,7 @@
 >
 > 网页选练　[含离线录音](https://github.com/MkaliezZ/Knowhow/releases/download/R744/Knowhow-R744-handoff-offline.zip) · [在线录音](https://github.com/MkaliezZ/Knowhow/releases/download/R744/Knowhow-R744-handoff.zip)　｜　分年级题包　[含离线录音](https://github.com/MkaliezZ/Knowhow/releases/download/R744/Knowhow-R744-grades-1-9-offline.zip) · [在线录音](https://github.com/MkaliezZ/Knowhow/releases/download/R744/Knowhow-R744-grades-1-9.zip)　｜　[SHA-256 校验值](https://github.com/MkaliezZ/Knowhow/releases/download/R744/SHA256SUMS.txt) · [九年级数学 Q21216 勘误](handoff/R744/README.md#q21216)
 
-> **全库精简版 · R824**　[下载 23 科知识点、例题与自测](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R824/Knowhow-R824.zip) · [使用与核验](handoff/R824/README.md)
+> **全库精简版 · R825**　[下载 23 科知识点、例题与自测](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R825/Knowhow-R825.zip) · [使用与核验](handoff/R825/README.md)
 
 > **九科精简版 · R818**　[下载九科知识提要](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R812/Knowhow-R812.zip) · [使用与核验](handoff/R818/README.md)
 
@@ -23,13 +23,19 @@ cargo run --release --locked -- serve knowhow.sqlite 8799
 
 打开 [本地学习页](http://127.0.0.1:8799/)。诊断记录保存在本机的 `knowhow.sqlite`。详见[运行与接口参考](docs/usage.md)。
 
-## 当前进度 · R824（开发版）
+## 当前进度 · R825（开发版）
 
-**R824 原任务与课标对照**　[分科统计](handoff/R824/subjects.csv) · [新增登记](handoff/R824/matches.csv) · [暂缓清单](handoff/R824/pending.csv) · [课标原件](handoff/R824/sources.csv)
+**R825 复核 37 项课标依据**　[逐项结论](handoff/R825/recheck.csv) · [教材原页](handoff/R825/books.csv) · [分科统计](handoff/R825/subjects.csv) · [暂缓清单](handoff/R824/pending.csv)
 
-逐项核对 R823 留下的 666 个例题入口，**补登 620 项，涉及 1,022 道原题**。其中 439 项两题均有依据，90 项仅基础题，54 项仅迁移题，37 项仅支持原任务。2,605 个入口中已有 **2,559 项**可直接查到课标登记。
+核对 74 道原题，**补登 25 个入口，涉及 17 道题**。其中 3 项两题均有依据，10 项仅基础题，1 项仅迁移题，另 11 项只支持部分任务目标。展开“原任务来源与课标”可查引用页及适用范围。
 
-展开“原任务来源与课标”，可查对应理由、印刷页及 PDF 原件。余下 46 项中，9 项缺同版课标原件，37 项因学段、条款或题目材料不足暂缓。英语、数学保持原样。190 道独立自测仍单列。
+2,605 个入口中已有 **2,584 项**可直接查到课标登记。余下 21 项中，12 项仍缺充分依据，9 项缺同版课标原件，后者保留原记录。英语、数学以及原题和关联均未调整。
+
+**R824 原任务与课标对照**　[R824 离线包](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R824/Knowhow-R824.zip) · [分科统计](handoff/R824/subjects.csv) · [新增登记](handoff/R824/matches.csv) · [暂缓清单](handoff/R824/pending.csv) · [课标原件](handoff/R824/sources.csv)
+
+R824 初版逐项核对 R823 留下的 666 个例题入口，**补登 620 项，涉及 1,022 道原题**。其中 439 项两题均有依据，90 项仅基础题，54 项仅迁移题，37 项仅支持原任务。2,605 个入口中当时有 **2,559 项**可直接查到课标登记。
+
+R824 初版暂缓 46 项，[累计登记表](handoff/R824/matches.csv)已同步 R825 的核验结果。190 道独立自测仍单列。
 
 **R823 理科与其他学科的配套练习**　[R823 离线包](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R823/Knowhow-R823.zip) · [分科统计](handoff/R823/subjects.csv) · [自测与解法](handoff/R823/practice.csv) · [关联依据](handoff/R823/links.csv) · [归类调整](handoff/R823/corrections.csv)
 
@@ -796,7 +802,8 @@ R686 为高中生物学 20 条、地理 15 条和地理图册 25 条记录新增
 
 ## 开发与交接
 
-- [R824 原任务与课标对照](handoff/R824/README.md) · [620 项登记](handoff/R824/matches.csv) · [46 项暂缓](handoff/R824/pending.csv)
+- [R825 课标复核](handoff/R825/README.md) · [37 项结论](handoff/R825/recheck.csv) · [教材原页](handoff/R825/books.csv)
+- [R824 原任务与课标对照](handoff/R824/README.md) · [累计 645 项登记](handoff/R824/matches.csv) · [21 项暂缓](handoff/R824/pending.csv)
 - [R823 理科与其他学科的配套练习](handoff/R823/README.md) · [190 道自测](handoff/R823/practice.csv) · [444 条关联](handoff/R823/links.csv)
 - [R822 全库知识点与关联精简](handoff/R822/README.md) · [分科统计](handoff/R822/subjects.csv) · [253 条推荐关联](handoff/R822/links.csv)
 - [R821 关联逐题复核与原件溯源](handoff/R821/README.md) · [248 条关联](handoff/R821/relations.csv)

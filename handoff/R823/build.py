@@ -112,8 +112,9 @@ def references(records, shown, topics, labels):
     """Point to one registered clause. Local self-checks never inherit question IDs."""
     sources = {}
     ids, clauses, evidence, notes = {}, [], {}, {}
-    # Append the R824 clauses so existing numeric references remain valid.
-    for tid in sorted(shown, key=lambda t: (records[t][10].startswith('r824/'), t)):
+    # Append each review cohort separately so older numeric references stay valid.
+    review = read(HERE.parent / 'R825/review.json')
+    for tid in sorted(shown, key=lambda t: (t in review, records[t][10].startswith('r824/'), t)):
         row = records[tid]
         if row[1] not in SUBJECTS or not row[7]:
             continue
@@ -161,7 +162,7 @@ def references(records, shown, topics, labels):
     registry = sources['r824']
     check(notes.keys().isdisjoint(registry['_pending']), 'Conflicting decisions')
     return dict(clauses=clauses, evidence=dict(sorted(evidence.items())), notes=notes,
-                originals=registry['_sources'], pending=registry['_pending'])
+                originals=registry['_sources'], pending=registry['_pending'], review=review)
 
 
 def build(write):

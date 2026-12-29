@@ -13,6 +13,13 @@ function mountConcepts({cards, links, linked = {}}, hosted = false, supplement =
     if (cls) node.className = cls;
     return node;
   };
+  function reference(label, url) {
+    const link = create('a', label);
+    link.href = url;
+    link.target = '_blank';
+    link.rel = 'noopener noreferrer';
+    return link;
+  }
   function control(text, act, cls) {
     const node = create('button', text, cls);
     node.type = 'button';
@@ -146,6 +153,7 @@ function mountConcepts({cards, links, linked = {}}, hosted = false, supplement =
       }
       if (evidence[id]) {
         const [kind, clause, label, location] = evidence[id];
+        const {book, comparison, scope} = supplement.review?.[id] || {};
         const proof = create('details', '', 'concept-proof');
         proof.append(create('summary', '原任务来源与课标'), create('p', label), create('p', location, 'meta'),
           create('p', '原题登记情况 · ' + kind));
@@ -155,14 +163,22 @@ function mountConcepts({cards, links, linked = {}}, hosted = false, supplement =
           if (notes[id]) {
             const [why, printed, pages, key] = notes[id];
             const {label, url} = originals[key];
-            const link = create('a', label + ' · 印刷第 ' + printed + ' 页 · PDF 第 ' + pages + ' 页');
-            link.href = url + '#page=' + pages.split('–')[0];
-            link.target = '_blank';
-            link.rel = 'noopener noreferrer';
+            const link = reference(label + ' · 印刷第 ' + printed + ' 页 · PDF 第 ' + pages + ' 页',
+              url + '#page=' + pages.split('–')[0]);
             proof.append(create('p', '对应理由 · ' + why), link);
           }
         } else if (pending[id]) {
           proof.append(create('p', '暂缓原因 · ' + pending[id].reason));
+          if (comparison) {
+            const [key, section, printed, pages] = comparison;
+            const prefix = scope === 'XBT' ? '跨科旁证' : '核对原页';
+            proof.append(reference(prefix + '（未登记） · ' + section + ' · 印刷第 ' + printed + ' 页',
+              originals[key].url + '#page=' + pages.split('–')[0]));
+          }
+        }
+        if (book) {
+          const [name, url, , note] = book;
+          proof.append(create('p', note), reference('教材原页 · ' + name, url));
         }
         if (exercise) proof.append(create('p', '本页自测另编，以上登记仅供查阅原任务。', 'meta'));
         task.append(proof);

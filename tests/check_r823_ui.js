@@ -122,6 +122,7 @@ async function verify(hosted) {
       if (extra.evidence[id]) {
         const [kind, ref, label, location] = extra.evidence[id];
         const lines = [label, location, '原题登记情况 · ' + kind];
+        const {comparison, book, scope} = extra.review[id] || {};
         if (ref !== null) {
           const [source, section, outcome] = extra.clauses[ref];
           lines.push(section, '条目概述 · ' + outcome, source);
@@ -136,8 +137,22 @@ async function verify(hosted) {
           }
         } else {
           lines.push('暂缓原因 · ' + extra.pending[id].reason);
-          assert.equal(registration.querySelector('a'), null, id);
+          if (comparison) {
+            const [key, section, printed, pages] = comparison;
+            const link = registration.querySelector('a');
+            assert.equal(link.href, extra.originals[key].url + '#page=' + pages.split('–')[0], id);
+            const prefix = scope === 'XBT' ? '跨科旁证' : '核对原页';
+            assert.equal(link.textContent, prefix + '（未登记） · ' + section + ' · 印刷第 ' + printed + ' 页', id);
+          }
         }
+        const proofLinks = all(registration, 'a');
+        assert.equal(proofLinks.length, Number(!!(comparison || extra.notes[id])) + Number(!!book), id);
+        if (book) {
+          lines.push(book[3]);
+          assert.equal(proofLinks.at(-1).textContent, '教材原页 · ' + book[0], id);
+          assert.equal(proofLinks.at(-1).href, book[1], id);
+        }
+        for (const a of proofLinks) assert.equal(a.rel, 'noopener noreferrer', id);
         if (exercise) lines.push('本页自测另编，以上登记仅供查阅原任务。');
         assert.deepEqual(texts(registration, 'p'), lines, id);
         proof.add(id);

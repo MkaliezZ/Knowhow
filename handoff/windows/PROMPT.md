@@ -1,6 +1,8 @@
 # 复制给 Windows Codex
 
-> R824 参阅[原任务与课标对照](../R824/README.md)。在仓库根目录运行 `python -B handoff/R824/build.py` 和 `python -B tests/check_r824.py`。620 项已登记，46 项暂缓，原题和独立自测分开核对。
+> R825 参阅[37 项课标复核](../R825/README.md)。在仓库根目录运行 `python -B handoff/R825/build.py` 和 `python -B tests/check_r825.py`。本次补登 25 项，12 项仍暂缓，缺课标原件的 9 项保留原状。
+
+> R824 参阅[原任务与课标对照](../R824/README.md)。在仓库根目录运行 `python -B handoff/R824/build.py` 和 `python -B tests/check_r824.py`。累计 645 项已登记，21 项暂缓，原题和独立自测分开核对。
 
 > R823 参阅[理科与其他学科的练习和关联](../R823/README.md)。在仓库根目录运行 `python -B handoff/R823/build.py`，核对练习、课标和关联后运行 `node tests/check_r823_ui.js`。英数冻结检查见 `python -B tests/check_r823_freeze.py`。
 

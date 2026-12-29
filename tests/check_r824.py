@@ -52,8 +52,8 @@ def main():
     require(db.keys() == sources.keys() == BOOKS.keys() and sources == delta['originals'], 'Sources')
     require(pending.keys() == deferred.keys() and pending == delta['pending'], 'Deferrals')
     require(matches.keys() == delta['notes'].keys() and matches.keys().isdisjoint(pending), 'Matches')
-    require((len(matches), len(pending)) == (620, 46), 'Review scope')
-    require(Counter(r['类型'] for r in deferred.values()) == {'缺课标原件': 9, '依据不足': 37}, 'Deferral types')
+    require((len(matches), len(pending)) == (645, 21), 'Review scope')
+    require(Counter(r['类型'] for r in deferred.values()) == {'缺课标原件': 9, '依据不足': 12}, 'Deferral types')
     for tid, row in deferred.items():
         require(pending[tid] == dict(category=row['类型'], reason=row['暂缓原因']) and
                 row['暂缓原因'].strip() and delta['evidence'][tid][1] is None, tid)
@@ -87,8 +87,8 @@ def main():
                 qids.extend(q for q in (a, b) if q)
             require(qids == c['questions'] and not cited.intersection(qids) and len(set(qids)) == len(qids), ref)
             cited.update(qids)
-    require(reviewed == matches.keys() and len(cited) == 1022 and len(pages) == 128, 'Coverage')
-    require(modes == {(True, True): 439, (True, False): 90, (False, True): 54, (False, False): 37}, modes)
+    require(reviewed == matches.keys() and len(cited) == 1039 and len(pages) == 139, 'Coverage')
+    require(modes == {(True, True): 442, (True, False): 100, (False, True): 55, (False, False): 48}, modes)
     # Undo only the new references. Every existing index and all practice/graph content
     # must reconstruct the complete pre-update supplement, even outside a Git checkout.
     previous = {k: delta[k] for k in ('cards', 'linked', 'links', 'practice', 'evidence', 'clauses')}
@@ -100,7 +100,7 @@ def main():
     with ZipFile(HERE / 'Knowhow-R824.zip') as z:
         require(z.testzip() is None and len(z.namelist()) == 13, 'Package')
         require((CONTENT / 'practice/concept-supplement.json').read_bytes() in z.read('index.html'), 'Reader')
-    print('R824 verified 666 decisions, 620 references, 1022 questions, 46 deferrals, 14 PDFs, 128 pages')
+    print('R824 with R825 verified 666 decisions, 645 references, 1039 questions, 21 deferrals, 14 PDFs, 139 pages')
 
 
 if __name__ == '__main__':

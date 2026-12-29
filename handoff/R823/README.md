@@ -2,7 +2,7 @@
 
 [下载 23 科离线包](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R823/Knowhow-R823.zip) · [分科统计](subjects.csv) · [独立自测](practice.csv) · [关联及依据](links.csv) · [归类调整](corrections.csv) · [返回首页](../../README.md)
 
-> 本包的页面和课标表已同步 [R824](../R824/README.md)。原先的 666 项已补登 620 项，另 46 项暂缓。下文统计保留 [R823 初版](https://github.com/MkaliezZ/Knowhow/tree/9391323fb6afdb3d355c1621d1b60fdd6d802e43/handoff/R823) 口径。
+> 本包的页面和课标表已同步 [R825](../R825/README.md)。原先的 666 项已补登 645 项，另 21 项暂缓。下文统计保留 [R823 初版](https://github.com/MkaliezZ/Knowhow/tree/9391323fb6afdb3d355c1621d1b60fdd6d802e43/handoff/R823) 口径。
 
 解压后打开 `index.html`。本地应用从“核心知识点”进入，还可以跳到原任务做诊断练习。全库仍为 860 个知识点，包含原有的数学和英语。本次检查其余 21 科的例题、观察活动和关联。
 

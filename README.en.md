@@ -6,7 +6,7 @@
 >
 > Workbook · [Offline audio](https://github.com/MkaliezZ/Knowhow/releases/download/R744/Knowhow-R744-handoff-offline.zip) · [Online audio](https://github.com/MkaliezZ/Knowhow/releases/download/R744/Knowhow-R744-handoff.zip)　|　Grade worksheets · [Offline audio](https://github.com/MkaliezZ/Knowhow/releases/download/R744/Knowhow-R744-grades-1-9-offline.zip) · [Online audio](https://github.com/MkaliezZ/Knowhow/releases/download/R744/Knowhow-R744-grades-1-9.zip)　|　[SHA-256 checksums](https://github.com/MkaliezZ/Knowhow/releases/download/R744/SHA256SUMS.txt) · [Grade 9 math correction for Q21216](handoff/R744/README.md#q21216)
 
-> **All 23 subjects · R824** · [Download core concepts, examples and self-checks](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R824/Knowhow-R824.zip) · [Scope and checks](handoff/R824/README.md)
+> **All 23 subjects · R825** · [Download core concepts, examples and self-checks](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R825/Knowhow-R825.zip) · [Scope and checks](handoff/R825/README.md)
 
 > **Concise edition · R818** · [Download the nine-subject guide](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R812/Knowhow-R812.zip) · [Scope and checks](handoff/R818/README.md)
 
@@ -23,13 +23,19 @@ cargo run --release --locked -- serve knowhow.sqlite 8799
 
 Open the [local learning interface](http://127.0.0.1:8799/). Sessions are stored locally in `knowhow.sqlite`. See the [API and setup guide in Chinese](docs/usage.md).
 
-## Current status · R824 (development)
+## Current status · R825 (development)
 
-**R824 Curriculum standards for the original exercises** · [By subject](handoff/R824/subjects.csv) · [New mappings](handoff/R824/matches.csv) · [Deferred entries](handoff/R824/pending.csv) · [Source PDFs](handoff/R824/sources.csv)
+**R825 Follow-up review of 37 entries** · [Decisions and evidence](handoff/R825/recheck.csv) · [Textbook pages](handoff/R825/books.csv) · [By subject](handoff/R825/subjects.csv) · [Deferred entries](handoff/R824/pending.csv)
 
-We reviewed all 666 entries left open in R823 and mapped **620 entries and 1,022 original questions** to the standards. The evidence covers both questions in 439 entries, only the basic question in 90, only the transfer question in 54 and only the underlying task in 37. Of 2,605 entries, **2,559** now have a direct reference in the project’s tables.
+We checked 74 original questions and added **25 mappings covering 17 questions**. The standards support both questions in 3 entries, only the basic question in 10 and only the transfer question in 1. Another 11 entries have evidence for part of the task objective only. Open “原任务来源与课标” to see the page references and the limits of each mapping.
 
-Open “原任务来源与课标” to see the rationale, printed page and PDF link. Of the 46 deferred entries, 9 lack the matching edition of the standards and 37 lack sufficient evidence for the grade, task or question. English and mathematics are unchanged. The 190 independent self-checks retain their separate status.
+**2,584 of 2,605 entries** now have a direct reference. Of the 21 still open, 12 need stronger evidence and 9 still lack the matching edition of the standards. The latter 9 were outside this review. English, mathematics, exercises and links are unchanged.
+
+**R824 Curriculum standards for the original exercises** · [R824 offline edition](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R824/Knowhow-R824.zip) · [By subject](handoff/R824/subjects.csv) · [New mappings](handoff/R824/matches.csv) · [Deferred entries](handoff/R824/pending.csv) · [Source PDFs](handoff/R824/sources.csv)
+
+The original R824 review examined all 666 entries left open in R823 and mapped **620 entries and 1,022 original questions** to the standards. The evidence covers both questions in 439 entries, only the basic question in 90, only the transfer question in 54 and only the underlying task in 37. Of 2,605 entries, **2,559** then had a direct reference in the project’s tables.
+
+R824 initially left 46 entries open. The [cumulative register](handoff/R824/matches.csv) now incorporates R825. The 190 independent self-checks retain their separate status.
 
 **R823 Practice in the sciences and other subjects** · [R823 offline edition](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R823/Knowhow-R823.zip) · [By subject](handoff/R823/subjects.csv) · [Self-checks and solutions](handoff/R823/practice.csv) · [Link evidence](handoff/R823/links.csv) · [Classification corrections](handoff/R823/corrections.csv)
 
@@ -796,7 +802,8 @@ R686 added **60 topics and 120 questions** for 20 senior biology textbooks, 15 g
 
 ## Development and handoff
 
-- [R824 Curriculum standards review](handoff/R824/README.md) · [620 mappings](handoff/R824/matches.csv) · [46 deferred entries](handoff/R824/pending.csv)
+- [R825 Follow-up review](handoff/R825/README.md) · [37 decisions](handoff/R825/recheck.csv) · [Textbook sources](handoff/R825/books.csv)
+- [R824 Curriculum standards review](handoff/R824/README.md) · [645 cumulative mappings](handoff/R824/matches.csv) · [21 deferred entries](handoff/R824/pending.csv)
 - [R823 Practice across subjects](handoff/R823/README.md) · [190 self-checks](handoff/R823/practice.csv) · [444 links](handoff/R823/links.csv)
 - [R822 Core concepts across the catalog](handoff/R822/README.md) · [By subject](handoff/R822/subjects.csv) · [253 recommended links](handoff/R822/links.csv)
 - [R821 Question-level review and source history](handoff/R821/README.md) · [248 reviewed links](handoff/R821/relations.csv)
