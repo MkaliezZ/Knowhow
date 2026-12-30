@@ -91,6 +91,12 @@ async function check(browser, width) {
     assert.equal(await find('.quick-demo button').count(),6);
     await fits('home');
     await find('.quick-demo [data-subject=英语]').click();
+    // A dedicated activity may now precede the original English demonstration.
+    const sharedEnglish=find('.lesson-rule .shared-workshop > summary');
+    if(await sharedEnglish.count()) {
+      assert.ok(await find('.lesson-rule > .topic-lab').count());
+      await sharedEnglish.click();
+    }
     const upgraded=await find('.language-scene').count();
     if(upgraded){
       const scene=find('.language-scene');

@@ -13,6 +13,7 @@ assert.equal(code.split(hook).length,2);
 const context=vm.createContext({window:{},URL,URLSearchParams,console});
 try{
   vm.runInContext(code.replace(hook,hook+`window.capture={model,grades,workshops,studyR849,remapR849,
+    r868:typeof topics868==='undefined'?null:{topics868,labs868,topic868Key,other868Labs,maths868Labs,reading868Labs},
     r867:typeof topics867==='undefined'?null:{topics867,labs867,topic867Key,human867Labs,maths867Labs,reading867Labs},
     r866:typeof topics866==='undefined'?null:{topics866,labs866,topic866Key,civics866Labs,maths866Labs,reading866Labs},
     r865:typeof topics865==='undefined'?null:{topics865,labs865,topic865Key,history865Labs,maths865Labs,reading865Labs},
@@ -65,7 +66,7 @@ for(const d of data.courses) {
     themes+=Object.values(t.activities||{}).filter(a=>a.length===5).length;
     for(const [i,q] of t.pair.entries()) {
       assert(q.prompt&&q.answer&&q.feedback&&actual[i].id===q.id,q.id);
-      if(id.includes('.r849.')||id.includes('.r857.')||id.includes('.r858.')||id.includes('.r859.')||id.includes('.r860.')||/\.r861b?\./.test(id)||id.includes('.r865.')||id.includes('.r866.')||id.includes('.r867.'))extra++;
+      if(id.includes('.r849.')||id.includes('.r857.')||id.includes('.r858.')||id.includes('.r859.')||id.includes('.r860.')||/\.r861b?\./.test(id)||id.includes('.r865.')||id.includes('.r866.')||id.includes('.r867.')||id.includes('.r868.'))extra++;
       else {assert(expected.delete(q.id),q.id);originals++}
       if(q.audio){assert(fs.existsSync(path.join(dir,'audio',q.audio)),q.audio);audio++}
       if(q.image)images++;
@@ -74,8 +75,8 @@ for(const d of data.courses) {
   }
 }
 assert.equal(expected.size,0);
-assert.equal(extra,54+(context.window.capture.r857?48:0)+(context.window.capture.r858?54:0)+(context.window.capture.r859?72:0)+(context.window.capture.r860?124:0)+(context.window.capture.r861?228:0)+(context.window.capture.r865?.topics865.length||0)*2+(context.window.capture.r866?.topics866.length||0)*2+(context.window.capture.r867?.topics867.length||0)*2);
-assert.equal(themes,125+(context.window.capture.r859?36:0)+(context.window.capture.r860?62:0));
+assert.equal(extra,54+(context.window.capture.r857?48:0)+(context.window.capture.r858?54:0)+(context.window.capture.r859?72:0)+(context.window.capture.r860?124:0)+(context.window.capture.r861?228:0)+(context.window.capture.r865?.topics865.length||0)*2+(context.window.capture.r866?.topics866.length||0)*2+(context.window.capture.r867?.topics867.length||0)*2+(context.window.capture.r868?.topics868.length||0)*2);
+assert.equal(themes,125+(context.window.capture.r859?36:0)+(context.window.capture.r860?62:0)+(context.window.capture.r868?.topics868.length||0));
 const geographic=context.window.humanities.find(d=>d.name==='geography');
 for(let i=1;i<=26;i++){
   const id='geography.r849.'+String(i).padStart(3,'0'),t=geographic.more[id];
@@ -475,7 +476,7 @@ if(context.window.capture.r859){
   const d=data.courses.find(x=>x.name==='practice');
   const catalog=JSON.parse(fs.readFileSync(path.join(root,'content/standards/integrated-practice.json'))).themes;
   const used=new Set();
-  for(const [id,t] of Object.entries({...d.tasks,...d.more}))if(!id.includes('.r859.')){
+  for(const [id,t] of Object.entries({...d.tasks,...d.more}))if(!id.includes('.r859.')&&!id.includes('.r868.')){
     titles.add(t.title);
     for(const q of t.pair)prompts.add(q.prompt);
     for(const [ref] of t.refs)if(ref.startsWith('integrated-practice/themes/'))used.add(ref);
@@ -527,7 +528,7 @@ if(context.window.capture.r860){
   const d=data.courses.find(x=>x.name==='practice');
   const catalog=JSON.parse(fs.readFileSync(path.join(root,'content/standards/integrated-practice.json'))).themes;
   const used=new Set();
-  for(const [id,t] of Object.entries({...d.tasks,...d.more}))if(!id.includes('.r860.')){
+  for(const [id,t] of Object.entries({...d.tasks,...d.more}))if(!id.includes('.r860.')&&!id.includes('.r868.')){
     titles.add(t.title);
     for(const q of t.pair)prompts.add(q.prompt);
     for(const [ref] of t.refs)if(ref.startsWith('integrated-practice/themes/'))used.add(ref);
@@ -913,6 +914,63 @@ if(context.window.capture.r867){
     }
   }
   console.log('R867',seen.size,'individual models,',topics867.length,'new topics,',pages.size,'source pages,',clauses.size,'stage references');
+}
+if(context.window.capture.r868){
+  const {topics868,labs868,topic868Key,other868Labs,maths868Labs,reading868Labs}=context.window.capture.r868;
+  const seen=new Set(),models=new Set(),prompts=new Set(),titles=new Set(),pages=new Set(),clauses=new Set();
+  for(const [bank,subject,total] of [[other868Labs,null,305],[maths868Labs,'数学',214],[reading868Labs,'英语',412],[labs868,'综合实践活动',100]]){
+    assert.equal(Object.keys(bank).length,total);
+    for(const [id,entry] of Object.entries(bank)){
+      assert(!seen.has(id)&&entry.title&&entry.model&&typeof entry.run==='function',id);
+      assert(!models.has(entry.model),entry.model);models.add(entry.model);
+      assert(w.has(id)&&w.focused(id),id);
+      const expected=subject||({science:'科学',physics:'物理',chemistry:'化学',biology:'生物',math:'数学',english:'英语'})[id.split('.')[0]];
+      assert(expected&&m.byKey.get(m.owners.get(id))?.subject===expected,id);
+      if(!subject){
+        const course=context.window.studyData.find(d=>d.name===id.split('.')[0]);
+        assert((course.more[id]||course.tasks[id])&&!source.has(id)&&!id.includes('@'),id);
+      }
+      seen.add(id);
+    }
+  }
+  const d=data.courses.find(x=>x.name==='practice');
+  const catalog=JSON.parse(fs.readFileSync(path.join(root,'content/standards/integrated-practice.json'))).themes;
+  for(const [id,t] of Object.entries({...d.tasks,...d.more}))if(!/\.r868\./.test(id)){
+    titles.add(t.title);
+    for(const q of t.pair)prompts.add(q.prompt);
+  }
+  for(const [rows,bank,key] of [[topics868,labs868,topic868Key]]){
+    assert.equal(rows.length,Object.keys(bank).length);
+    for(const [n,grade,index,title,rule,goal,peer,why,artifact,observation] of rows){
+      const id=key(n),to='practice.'+peer,t=d.more[id],row=catalog[index];
+      assert(m.examples.has(id)&&t.grade===grade&&t.title===title&&!titles.has(title),id);
+      titles.add(title);
+      assert(row.grade_range[0]<=grade&&grade<=row.grade_range[1],id);
+      assert(m.owners.get(id)===t.card&&bank[id]&&t.origin===row.topic,id);
+      assert.equal(t.ref,'integrated-practice/themes/'+index);
+      assert.equal(t.refs[0][1],'仅主题');
+      assert.equal(t.bookGrade,null,id);
+      assert.equal(t.scheduledGrade,grade,id);
+      assert.equal(t.book[2],row.reference);
+      assert.equal(t.book[1],row.locator);
+      assert(t.activities[row.id].length===5&&t.activities[row.id].every(Boolean)&&t.book[0].endsWith(t.activities[row.id][0]),id);
+      assert.deepEqual(Array.from(t.activities[row.id]).slice(1),[row.reference,goal,artifact,observation]);
+      assert(d.standards[t.ref][3].some(x=>!x.includes('.r868.')),id);
+      pages.add(t.book[2]);clauses.add(t.ref);
+      assert(d.standards[t.ref][3].filter(x=>x===id).length===1,id);
+      assert(m.byKey.get(t.card).details.some(x=>x.topic===id&&x.rule===rule),id);
+      for(const [a,b] of [[id,to],[to,id]])assert(m.relations.get(m.owners.get(a)).some(x=>x.start===a&&x.example===b&&x.why&&x.to===m.owners.get(b)),a);
+      const qs=m.exercises(m.examples.get(id));
+      assert.equal(qs.length,2);
+      for(const [i,q] of qs.entries()){
+        assert(q.id===id+(i?'.transfer':'.basic')&&q.prompt&&!prompts.has(q.prompt)&&q.feedback&&q.hint,q.id);
+        assert.equal(new Set(q.options).size,3);
+        assert.equal(q.answer.slice(4),q.options['ABC'.indexOf(q.answer[0])]);
+        prompts.add(q.prompt);
+      }
+    }
+  }
+  console.log('R868',seen.size,'individual models,',topics868.length,'new topics,',pages.size,'source documents,',clauses.size,'recommended themes');
 }
 const bySubject={};
 const version=w.version||(w.media?'R850':'R849');

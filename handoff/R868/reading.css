@@ -1,0 +1,12 @@
+.reading868 .project-stage{background:#e8f1f1}
+.reading868 .project-stage svg{font-family:inherit;display:block}
+.reading868 [data-control]{cursor:grab;touch-action:none}
+.reading868 .project-stage:has([data-control]){touch-action:none}
+.reading868 [data-tap]{cursor:pointer}
+.reading868 .project-stage text{font-variant-numeric:tabular-nums}
+.reading868 .transcript-tools{display:flex;flex-wrap:wrap;gap:6px;margin:.6rem 0}
+.reading868 .transcript-tools button{font:inherit;font-size:.86rem;min-height:36px;padding:4px 10px;border:1px solid #a0c4bf;border-radius:10px;background:#fff;color:#1b524d;cursor:pointer}
+.reading868 .transcript-tools button[aria-pressed=true]{color:#fff;background:#006e61}
+.reading868 .transcript-tools span{display:block;flex:1 1 100%;font-size:.8rem;color:#315760}
+.reading868 .dictation-mask,.reading868.hide-lines .dictation-line{display:none}
+.reading868.hide-lines .dictation-mask{display:inline}

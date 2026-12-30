@@ -4,7 +4,7 @@
 
 Knowhow 是面向一至九年级的离线学习工具。按年级和学科查找知识点，用互动教具试一试，再做基础题和迁移题，看看换个情境还能不能用上。
 
-**[下载 R867 离线学习包（开发版，23 科，约 83 MB）](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R867/Knowhow-R867.zip)** · [使用说明](handoff/R867/README.md) · [SHA-256](handoff/R867/SHA256SUMS.txt) · [最新正式版 R744（数学与英语）](https://github.com/MkaliezZ/Knowhow/releases/latest)
+**[下载 R868 离线学习包（开发版，23 科，约 84 MB）](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R868/Knowhow-R868.zip)** · [使用说明](handoff/R868/README.md) · [SHA-256](handoff/R868/SHA256SUMS.txt) · [最新正式版 R744（数学与英语）](https://github.com/MkaliezZ/Knowhow/releases/latest)
 
 完整解压 ZIP，用浏览器打开 `index.html`。讲解、习题、教具和录音都能离线使用，查看外部教材和课标原页需要联网。
 
@@ -25,19 +25,19 @@ Knowhow 是面向一至九年级的离线学习工具。按年级和学科查找
 
 ![学习首页，可按学科选课、搜索知识点或打开互动课堂](docs/screenshots/home.png)
 
-移动中继星，让两段信号都绕开月球。再把列车停在车头刚出隧道的位置，看看车尾还要走多远。
+把物体慢慢压入液体，再改变液体密度，看浮力箭头怎样变化。把展开图折到一半，猜一猜哪些面将会相遇。
 
 <p align="center">
-  <a href="docs/screenshots/relay-moon.png"><img src="docs/screenshots/relay-moon.png" alt="月背通信中继" width="380"></a>
-  <a href="docs/screenshots/train-tunnel.png"><img src="docs/screenshots/train-tunnel.png" alt="列车过隧道" width="380"></a>
+  <a href="docs/screenshots/displaced-force.png"><img src="docs/screenshots/displaced-force.png" alt="浸入深度和浮力" width="380"></a>
+  <a href="docs/screenshots/open-net.png"><img src="docs/screenshots/open-net.png" alt="纸盒折叠" width="380"></a>
 </p>
 
-[远船与地平线](docs/screenshots/sailing-away.png) · [地形降雨](docs/screenshots/slope-rain.png) · [直线相遇](docs/screenshots/meet-rail.png) · [英语小词典](docs/screenshots/study-lookup.png) · [打扫顺序](docs/screenshots/crumb-order.png)
+[电动机](docs/screenshots/motor-cross.png) · [回声探深](docs/screenshots/sonar-bottom.png) · [离子配对](docs/screenshots/ion-units.png) · [元音字母](docs/screenshots/read-oo.png) · [光与影](docs/screenshots/shadow-curtain.png)
 
 <details>
 <summary>更多互动截图</summary>
 
-[屋脊排水](docs/screenshots/roof-rain.png) · [射门角度](docs/screenshots/goal-angle.png) · [北极星](docs/screenshots/north-star.png) · [词形对照](docs/screenshots/set-up-words.png) · [笔盒下面](docs/screenshots/wipe-under.png)
+[液体压强](docs/screenshots/steep-wall.png) · [立方换算](docs/screenshots/unit-cube.png) · [中和曲线](docs/screenshots/acid-trace.png) · [回寄地址](docs/screenshots/send-back.png) · [桥址选择](docs/screenshots/bridge-place.png)
 
 [三角形旋转](docs/screenshots/triangle-turn.png) · [两次反射](docs/screenshots/double-mirror.png) · [英语推断](docs/screenshots/clue-caps.png) · [表格对读](docs/screenshots/reading-gap.png) · [蜗牛路线](docs/screenshots/snail-trace.png)
 
@@ -47,11 +47,11 @@ Knowhow 是面向一至九年级的离线学习工具。按年级和学科查找
 
 [山脊通视](docs/screenshots/line-of-sight.png) · [地轴倾角](docs/screenshots/tilt-orbit.png) · [英语图注](docs/screenshots/moon-caption.png) · [史料对读](docs/screenshots/archive.png) · [表决规则](docs/screenshots/vote.png)
 
-[本版 199 张截图与操作说明](handoff/R867/README.md) · [往期示例](CHANGELOG.md)
+[本版 222 张截图与操作说明](handoff/R868/README.md) · [往期示例](CHANGELOG.md)
 
 </details>
 
-**定制互动**　在支持的知识点打开「定制互动 → 离线编排对照」，每次只改一个条件，记下两至四组，保存后可断网导入。有两套教具时，可用「编排教具」切换。想让模型帮忙编排，可在解压目录运行 `python3 coach.py` 接入自己的 API。[使用说明](handoff/R854/README.md#定制互动) · [逐卡覆盖](handoff/R867/interaction-coverage.csv) · [分年级清单](handoff/R867/grade-coverage.csv)
+**定制互动**　在支持的知识点打开「定制互动 → 离线编排对照」，每次只改一个条件，记下两至四组，保存后可断网导入。有两套教具时，可用「编排教具」切换。想让模型帮忙编排，可在解压目录运行 `python3 coach.py` 接入自己的 API。[使用说明](handoff/R854/README.md#定制互动) · [逐卡覆盖](handoff/R868/interaction-coverage.csv) · [分年级清单](handoff/R868/grade-coverage.csv)
 
 ## 数据与开发
 

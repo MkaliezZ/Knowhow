@@ -6,6 +6,10 @@ Counts, downloads and outstanding checks refer to the versions listed below.
 
 ## Version history
 
+**R868 Buoyancy, folding nets and practical projects** · [Study guide](handoff/R868/README.md) · [By grade and subject](handoff/R868/grade-coverage.csv)
+
+Adds 214 math and 412 English activities, plus 305 activities for existing science, math and English supplements. The 100 new integrated practice lessons include 200 exercises and 100 links. Grade assignments are suggestions within each curriculum stage. Of 18,192 original tasks, 16,256 have task or question support and 1,936 use a shared activity. Separately, 992 matching practice sets can open their parent activity.
+
 **R867 Lunar relays, moving trains and hands-on tasks** · [Study guide](handoff/R867/README.md) · [By grade and subject](handoff/R867/grade-coverage.csv)
 
 Adds 247 math and 468 English activities, plus 443 activities for existing geography, history and civics supplements. The 79 new labor education lessons include 158 exercises and 79 links. Grade assignments are suggestions within each curriculum stage. Of 18,192 original tasks, 15,630 have task or question support and 2,562 use a shared activity. Separately, 975 matching practice sets can open their parent activity.

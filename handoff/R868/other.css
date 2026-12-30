@@ -1,0 +1,18 @@
+.project-lab.other-868 {
+  --bench-ink:#233650;
+  --bench-active:#185f60;
+}
+.project-lab.other-868 .project-stage {
+  border:1px solid #b9bfdc;
+  background:#f8f7fb;
+  box-shadow:0 4px 12px #16557012;
+  isolation:isolate;
+}
+.other-868 .project-stage svg {font-family:inherit;font-variant-numeric:tabular-nums}
+.other-868 .project-legends {padding:6px 10px;border-inline-start:3px solid #2a808a;color:var(--bench-ink)}
+.other-868 .project-stage [data-tap]:hover {filter:brightness(.94)}
+.other-868 .project-row strong {color:var(--bench-ink)}
+.other-868 .project-choices button[aria-pressed=true] {background:var(--bench-active);color:#fff}
+.other-868 .project-row input {accent-color:var(--bench-active)}
+.other-868 .project-check {background:#185f60}
+@media(forced-colors:active) {.other-868 .project-choices button[aria-pressed=true] {outline:2px solid Highlight}}
