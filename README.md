@@ -8,7 +8,7 @@
 
 > **一至九年级英数订正包 · R828**　[网页选练](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R828/Knowhow-R828-handoff.zip) · [分年级题包](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R828/Knowhow-R828-grades-1-9.zip) · [R744 五道题勘误，含六年级英语 Q04732](handoff/R828/README.md#r744-题包勘误)　｜　录音需联网
 
-> **一至九年级学习版 · R846**　[下载 23 科学习空间、例题与离线录音](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R846/Knowhow-R846.zip) · [使用与核验](handoff/R846/README.md) · [界面预览](handoff/R833/interaction.md) · [校验值](handoff/R846/SHA256SUMS.txt)
+> **一至九年级学习版 · R847**　[下载 23 科学习空间、例题与离线录音](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R847/Knowhow-R847.zip) · [使用与核验](handoff/R847/README.md) · [界面预览](handoff/R833/interaction.md) · [校验值](handoff/R847/SHA256SUMS.txt)
 
 > **九科精简版 · R818**　[下载九科知识提要](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R812/Knowhow-R812.zip) · [使用与核验](handoff/R818/README.md)
 
@@ -25,7 +25,13 @@ cargo run --release --locked -- serve knowhow.sqlite 8799
 
 打开 [本地学习页](http://127.0.0.1:8799/)。诊断记录保存在本机的 `knowhow.sqlite`。详见[运行与接口参考](docs/usage.md)。
 
-## 当前进度 · R846（开发版）
+## 当前进度 · R847（开发版）
+
+**R847 科学同学段加练与文科要点**　[使用与核验](handoff/R847/README.md) · [51 道逐题结论](handoff/R847/review.csv) · [科学加练](handoff/R847/drills.csv) · [文科要点](handoff/R847/lessons.csv) · [文科新题](handoff/R847/practice.csv) · [原任务索引](handoff/R847/routes.csv)
+
+**科学复核 51 道原题，课标直引仍为 1,369 / 1,422 道。** 51 道题各配一道同学段加练，可独立作答、重试和查看解析。加练单独编号，原题和登记范围不变。[51 道依据不足、2 道座位题暂缓](handoff/R847/pending.csv)。
+
+**文科新增 664 条讲解，累计 2,169 条。** 地理新增 167 条、历史 231 条、道德与法治 266 条。461 条配已有题，203 条配 406 道新编题。3,699 个原任务均能找到对应讲解，其中 1,985 组作为拓展练习。页面标明 66 组旧登记疑点，[三科 561 条课标登记](handoff/R847/humanities.csv)保留原题入口。英语、数学未改动，座位题、缺原件项目和小语种暂缓。
 
 **R846 科学原题复核与文科配套练习**　[使用与核验](handoff/R846/README.md) · [53 道逐题结论](handoff/R846/review.csv) · [教材原页](handoff/R846/books.csv) · [文科要点](handoff/R846/lessons.csv) · [新编练习](handoff/R846/practice.csv)
 
@@ -940,6 +946,7 @@ R686 为高中生物学 20 条、地理 15 条和地理图册 25 条记录新增
 
 ## 开发与交接
 
+- [R847 科学同学段加练与文科要点](handoff/R847/README.md) · [51 道逐题结论](handoff/R847/review.csv) · [科学加练](handoff/R847/drills.csv) · [文科要点](handoff/R847/lessons.csv) · [文科新题](handoff/R847/practice.csv) · [原任务索引](handoff/R847/routes.csv)
 - [R846 科学原题复核与文科配套练习](handoff/R846/README.md) · [53 道逐题结论](handoff/R846/review.csv) · [教材原页](handoff/R846/books.csv) · [文科要点](handoff/R846/lessons.csv) · [新编练习](handoff/R846/practice.csv)
 - [R845 科学原题复核与文科配套练习](handoff/R845/README.md) · [56 道逐题结论](handoff/R845/review.csv) · [教材原页](handoff/R845/books.csv) · [文科要点](handoff/R845/lessons.csv) · [新编练习](handoff/R845/practice.csv)
 - [R844 科学原题复核与文科讲解](handoff/R844/README.md) · [58 道逐题结论](handoff/R844/review.csv) · [教材原页](handoff/R844/books.csv) · [文科要点](handoff/R844/lessons.csv) · [新编练习](handoff/R844/practice.csv)

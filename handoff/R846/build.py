@@ -15,11 +15,11 @@ previous = runpy.run_path(str(HERE.parent / 'R845/build.py'))
 audit, check, raw, prior = (previous[k] for k in ('audit', 'check', 'raw', 'prior'))
 
 
-def evidence(base, data, originals):
-    result = previous['evidence'](base, data, originals, previous='R845', current='r846', expected=53)
+def evidence(base, data, originals, *, source='R845', current='r846', expected=53):
+    result = previous['evidence'](base, data, originals, previous=source, current=current, expected=expected)
     # A similar question is useful for comparison only. Its reference must
     # already exist and has no effect on the counts for the reviewed item.
-    indexed = {r['原题号']: r for r in prior['previous']['old'](base, 'questions', 'R845')}
+    indexed = {r['原题号']: r for r in prior['previous']['old'](base, 'questions', source)}
     result['review'][0].extend(['同学段对照题号', '对照题干', '对照题已登记条款'])
     for row in result['review'][1:]:
         qid = row[4]

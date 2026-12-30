@@ -235,7 +235,9 @@ def humanities(base, content, originals, expansion=None, *, revisions=()):
         if expansion is not None:
             layers.append(('R844', expansion[name]['lessons']))
             added_cards.extend(expansion[name]['cards'])
-        authored_refs = {}
+        # R844 introduced authored pairs. They already count as focuses in
+        # the reader's course.details when the next revision is applied.
+        authored_refs = {'R844': {r['ref'] for r in expansion[name]['practice']}} if expansion else {}
         for version, data in revisions:
             # Match the reader: a supplementary lesson counts as a focus, but
             # never replaces the original example in the standards register.

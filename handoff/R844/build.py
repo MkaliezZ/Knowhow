@@ -208,7 +208,7 @@ def build(write, originals):
         package(base, page, result, write, save, BUNDLE, 'R844')
 
 
-def package(base, page, result, write, save, bundle, version):
+def package(base, page, result, write, save, bundle, version, *, labels=TABLES):
     """Keep all earlier files and append this round's UTF-8 evidence reports."""
     reports = {}
     for key, rows in result.items():
@@ -216,7 +216,7 @@ def package(base, page, result, write, save, bundle, version):
         csv.writer(out, lineterminator='\n').writerows(rows)
         body = out.getvalue().encode('utf-8-sig')
         save(key + '.csv', body)
-        reports['核验/' + version + TABLES[key] + '.csv'] = body
+        reports['核验/' + version + labels[key] + '.csv'] = body
 
     def members():
         for name in base.namelist():

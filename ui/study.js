@@ -596,7 +596,12 @@ function mountConcepts(core, hosted, supplement, grades) {
           const c=byKey.get(owners.get(chosen));
           openCard(c,chosen,hit===1||scope(chosen)==='迁移题'?1:0);
         },'study-primary');
+        const warning=node('p','evidence-warning');
+        if((choices||[id]).some(i=>task(i).caution)) row.append(warning);
         function refresh() {
+          const reason=task(chosen).caution;
+          warning.hidden=!reason;
+          warning.textContent=reason?'原登记待核 · '+reason:'';
           const owner=byKey.get(owners.get(chosen));
           go.textContent=owner.material?'打开资料练习':'学习 '+owner.title;
         }
@@ -629,6 +634,7 @@ function mountConcepts(core, hosted, supplement, grades) {
       if(text) proof.append(node('p','',text));
     }
     if(lesson?.refs) {
+      if(lesson.caution) paragraph('以下为原登记，引用前请核对 · '+lesson.caution);
       paragraph(lesson.book[0]);
       proof.append(ref(lesson.book[1]||'查看教材来源',lesson.book[2]));
       paragraph(lesson.scope+' · '+lesson.status);
@@ -755,6 +761,23 @@ function mountConcepts(core, hosted, supplement, grades) {
         text.prepend(node('strong','',item.title+'　'));
         summary.append(text);
       }
+    }
+    // A related practice task keeps its own card, grade, evidence and saved progress.
+    const lesson=grades.lessons[e[0]];
+    const visit=id=>openCard(byKey.get(owners.get(id)),id);
+    if(lesson?.caution) summary.append(node('p','evidence-warning','原登记待核 · '+lesson.caution));
+    if(lesson?.explanation) {
+      const {topic,title}=lesson.explanation;
+      const link=btn('读讲解 · '+gradeText(examples.get(topic)[1])+' · '+title,()=>visit(topic),'related-card','book');
+      link.dataset.lesson=topic;
+      summary.append(link);
+    }
+    if(lesson?.extensions?.length) {
+      const rows=lesson.extensions.map(id=>examples.get(id)).sort((a,b)=>a[1]-b[1]);
+      const label=node('label','switch-subject','拓展练习');
+      const options=rows.map(([id,g,,title])=>[gradeText(g)+' · '+title,id]);
+      label.append(field('拓展练习',[['选择原题组（'+rows.length+'）',''],...options],'',id=>{if(id) visit(id);}));
+      summary.append(label);
     }
     if(studyLabs.has(k)) summary.append(studyLabs.create(k));
     const versions=c.material?[]:cards.filter(x=>x.rule===c.rule);
@@ -965,6 +988,31 @@ function mountConcepts(core, hosted, supplement, grades) {
     }
     const proof=evidencePanel(e);
     if(proof) work.append(proof);
+    const drill=lesson?.drills?.[task?.id];
+    if(drill) {
+      const box=fold('同学段加练 · '+gradeText(e[1]));
+      box.dataset.drill=drill.id;
+      const [section,url,goal]=standards.get(drill.ref);
+      const result=node('p','result');
+      result.setAttribute('role','status');
+      result.hidden=true;
+      box.append(node('p','','原题的课标依据尚不充分。下面是另编的练习，作答不计入原题成绩。'),
+        node('p','question-text',drill.prompt));
+      const choices=drill.options.map((option,index)=>{
+        const choice=btn(option,()=>{
+          choices.forEach((b,i)=>b.setAttribute('aria-pressed',String(index===i)));
+          const ok=index===drill.answer;
+          result.classList.toggle('correct',ok);
+          result.textContent=(ok?'答对了。':'再想一想。')+(ok?drill.feedback:goal);
+          result.hidden=false;
+        },'option-row');
+        choice.setAttribute('aria-pressed','false');
+        choice.prepend(node('b','','ABC'[index]));
+        return choice;
+      });
+      box.append(...choices,result,ref(section,url),node('p','',drill.id+' · '+drill.ref));
+      work.append(box);
+    }
     if(hosted) work.append(btn('查看原任务与诊断练习',()=>run(async()=>{
       const tid=grades.lessons[e[0]]?.origin||e[0];
       history.pushState(null,'','#topic='+encodeURIComponent(tid));

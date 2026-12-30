@@ -124,6 +124,11 @@ pub(super) fn check(
             include_str!("../../../content/standards/r846.json"),
             53,
         ),
+        (
+            "r847",
+            include_str!("../../../content/standards/r847.json"),
+            51,
+        ),
     ] {
         let data: Register = serde_json::from_str(raw)?;
         ensure!(

@@ -443,7 +443,7 @@ def audit_archive(base, z):
     ]:
         assert page.count(path.read_bytes()) == 1, path
         assert str(path.relative_to(ROOT)) in api, path
-    assert page.count((ROOT / 'ui/study.js').read_bytes()) == 1
+    assert page.count((HERE / 'study.js').read_bytes()) == 1
     assert {f.stem for f in HERE.glob('*.csv')} == reports.keys()
     tables = {}
     for name, member in reports.items():

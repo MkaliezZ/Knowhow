@@ -248,7 +248,7 @@ def build(write, originals):
         inputs = [raw(k) for k in ('r843', 'r843-practice', 'r843-humanities')]
         review, practice, humanities = map(json.loads, inputs)
         old_ui = (HERE.parent / 'R841/study.js').read_bytes()
-        ui = (ROOT / 'ui/study.js').read_bytes()
+        ui = (HERE / 'study.js').read_bytes()
         start, call, end = b'\nstartStudy(', b', false, registerR842(', raw('r842') + b')'
         check(
             all(page.count(token) == 1 for token in (old_ui, start, call, end))

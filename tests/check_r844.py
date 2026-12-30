@@ -341,7 +341,7 @@ def humanities(z, tables, *, version='R844', previous_version='R843', counts=Non
         assert sum(row['示例编号'] != previous[k]['示例编号'] for k, row in linked.items()) == 48
 
 
-def archive(base, z, *, here=HERE, previous='R843'):
+def archive(base, z, *, here=HERE, previous='R843', extra=None, ui=None):
     version = here.name
     reports = {
         'review': '科学复核',
@@ -355,6 +355,7 @@ def archive(base, z, *, here=HERE, previous='R843'):
         'humanities': '文科课标与例题',
         'practice': '文科新编练习',
     }
+    reports.update(extra or {})
     assert len(z.namelist()) == len(set(z.namelist()))
     assert set(z.namelist()) == set(base.namelist()) | {
         f'核验/{version}{label}.csv' for label in reports.values()
@@ -380,6 +381,9 @@ def archive(base, z, *, here=HERE, previous='R843'):
     page = page.replace(b'\n' + js.read_bytes(), b'')
     page = page.replace(call, f', false, register{previous}('.encode())
     page = page.replace(b', ' + science_data.read_bytes() + b', ' + humanities_data.read_bytes() + b')', b'')
+    for original, replacement in ui or ():
+        assert page.count(replacement) == 1 and base.read('index.html').count(original) == 1
+        page = page.replace(replacement, original)
     assert page == base.read('index.html')
     assert {p.stem for p in here.glob('*.csv')} == reports.keys()
     tables = {}

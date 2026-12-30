@@ -4,7 +4,7 @@ const assert = require('node:assert/strict');
 const {pathToFileURL} = require('node:url');
 const {chromium} = require('playwright');
 const details = require('../content/standards/r841-humanities.json');
-const versions = ['r844','r845','r846'];
+const versions = ['r844','r845','r846','r847'];
 const revision = versions.findLastIndex(v=>process.argv.includes('--'+v));
 const layers = versions.slice(0,revision+1).map(version=>({
   version,data:require('../content/standards/'+version+'-humanities.json')
