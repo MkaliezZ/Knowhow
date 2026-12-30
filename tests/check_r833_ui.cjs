@@ -23,8 +23,8 @@ async function check(browser, width) {
       if (/^https?:/.test(req.url()) && (!hosted || new URL(req.url()).origin!==url.origin)) errors.push(req.url());
     });
     await page.goto(url.href, {timeout:40000});
-    const [reviewed,isR838] = await page.evaluate(()=>[
-      typeof registerR836==='function',typeof registerR838==='function'
+    const [reviewed,isR838,isR839] = await page.evaluate(()=>[
+      typeof registerR836==='function',typeof registerR838==='function',typeof registerR839==='function'
     ]);
     const find = s=>page.locator(s);
     const tab = async name=>{
@@ -162,7 +162,14 @@ async function check(browser, width) {
       await course(item.card,id,1);
       assert.equal(await find('.mini-quiz').getAttribute('data-question'),item.pair[1].id);
       if(id.includes('shadow')) assert.match(await find('.lesson-rule .study-tag').innerText(),/4 年级/);
-      if(id.includes('gear')) assert.match(await find('.lesson-task .study-fold').textContent(),/暂缓/);
+      if(id.includes('gear')) {
+        const evidence=await find('.lesson-task .study-fold').textContent();
+        if(isR839) {
+          assert.deepEqual(item.refs,[['r838/stm-science/1','仅任务']]);
+          assert.match(evidence,/仅任务 · 第三学段.*r838\/stm-science\/1/);
+          assert.doesNotMatch(evidence,/课标暂缓|暂缓原因/);
+        } else assert.match(evidence,/暂缓/);
+      }
     }
     const retryId='english.pep-selective-one-distinct-supplementary';
     await course('英语/关系从句',retryId,1);

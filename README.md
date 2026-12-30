@@ -8,7 +8,7 @@
 
 > **一至九年级英数订正包 · R828**　[网页选练](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R828/Knowhow-R828-handoff.zip) · [分年级题包](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R828/Knowhow-R828-grades-1-9.zip) · [R744 五道题勘误，含六年级英语 Q04732](handoff/R828/README.md#r744-题包勘误)　｜　录音需联网
 
-> **一至九年级理科学习版 · R838**　[下载 23 科学习空间、例题与离线录音](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R838/Knowhow-R838.zip) · [使用与核验](handoff/R838/README.md) · [界面预览](handoff/R833/interaction.md) · [校验值](handoff/R838/SHA256SUMS.txt)
+> **一至九年级理科学习版 · R839**　[下载 23 科学习空间、例题与离线录音](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R839/Knowhow-R839.zip) · [使用与核验](handoff/R839/README.md) · [界面预览](handoff/R833/interaction.md) · [校验值](handoff/R839/SHA256SUMS.txt)
 
 > **九科精简版 · R818**　[下载九科知识提要](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R812/Knowhow-R812.zip) · [使用与核验](handoff/R818/README.md)
 
@@ -25,13 +25,21 @@ cargo run --release --locked -- serve knowhow.sqlite 8799
 
 打开 [本地学习页](http://127.0.0.1:8799/)。诊断记录保存在本机的 `knowhow.sqlite`。详见[运行与接口参考](docs/usage.md)。
 
-## 当前进度 · R838（开发版）
+## 当前进度 · R839（开发版）
+
+**R839 科学两项任务再核验**　[两项复核](handoff/R839/review.csv) · [四道原题](handoff/R839/questions.csv) · [逐题依据](handoff/R839/evidence.md) · [原件与页码](handoff/R839/sources.csv) · [暂缓清单](handoff/R839/pending.csv) · [使用与核验](handoff/R839/README.md)
+
+补登 **六年级根据已知规则推算齿轮圈数的目标**。两轮连续啮合且不跳齿时，通过啮合处的齿数相等。知识卡在作答前给出了规则和算法，选对答案本身无法证明学生能独立推理。科学课标第 115 页表 2 支持这项推理练习，未要求掌握齿轮传动比。
+
+科学原任务中，**710 / 711 项**至少有一个目标已登记。原复核清单已登记 **167 / 168 项**，其中 12 项只登记目标。本轮四道原题均未新增直引，原题直引仍为 **261 / 336 道**。一年级“用排号和座号找座位”只需核对两个编号，保留为教材拓展，暂缓登记。英语、数学和缺原件项目未改动。
+
+进入“课标与原题”，选择“科学”，保留“课标条目”筛选。搜索 `r838/stm-science/1` 可切换齿轮转向和圈数两个任务，搜索 `science.locate-and-check-a-seat-by-row-and-number` 可查看座位题。
 
 **R838 科学三项任务再核验**　[三项复核](handoff/R838/review.csv) · [六道原题](handoff/R838/questions.csv) · [逐题依据](handoff/R838/evidence.md) · [原件与页码](handoff/R838/sources.csv) · [暂缓清单](handoff/R838/pending.csv) · [使用与核验](handoff/R838/README.md)
 
 补登 **1 项任务目标，6 道原题均未新增直接登记**。在“课标与原题”搜索 `r838/stm-science/1`，可查看六年级学生怎样根据相邻齿轮反向的规则推断输出方向。新增粤教粤科版六上第 29–30 页作为装配情境，保留苏教版二下的对照页。课标登记仅限演绎推理。
 
-科学原任务中至少有一个目标已登记的增至 **709 / 711 项**。原复核的 168 项中已有 166 项登记，直接对应的原题仍为 261 / 336 道。座位编号定位、按齿数精确换算圈数仍缺同学段直接依据。英语、数学保持原样。
+截至 R838，科学原任务中至少有一个目标已登记的增至 **709 / 711 项**。原复核的 168 项中已有 166 项登记，直接对应的原题仍为 261 / 336 道。座位编号定位、按齿数精确换算圈数当时暂缓登记。英语、数学保持原样。
 
 **R837 科学五项任务再核验**　[五项复核](handoff/R837/review.csv) · [十道原题](handoff/R837/questions.csv) · [教材与课标原页](handoff/R837/evidence.md) · [暂缓清单](handoff/R837/pending.csv) · [使用与核验](handoff/R837/README.md)
 
@@ -43,7 +51,7 @@ R837 时，科学原任务中至少有一个目标已登记的增至 **708 / 711
 
 复核此前没有课标直接登记的 **168 项科学原任务、336 道原题**，补登 **163 项任务、259 道原题**。其中 106 项登记两题，26 项仅登记基础题，21 项仅登记迁移题，10 项仅登记任务目标。当时另有 5 项因同学段依据不足暂缓。科学原任务中已有登记的从 543 项增至 **706 / 711 项**，包括仅登记部分目标的任务。
 
-本次使用 93 条已有登记，另从课标正文、附录和活动建议补录 35 条，科学现有 601 条登记。打开“课标与原题”，搜索 `r836/stm-science/20` 可查看种子与茎段繁殖的原题及出处。保留 R835 的新编练习，原题登记单独核对。英语、数学、其他学科与前端界面保持原样。
+本次使用 93 条已有登记，另从课标正文、附录和活动建议补录 35 条，截至 R836，科学共有 601 条登记。打开“课标与原题”，搜索 `r836/stm-science/20` 可查看种子与茎段繁殖的原题及出处。保留 R835 的新编练习，原题登记单独核对。英语、数学、其他学科与前端界面保持原样。
 
 **R835 一至九年级理科分年级配题**　[按年级选题](handoff/R835/coverage.csv) · [新增要点与依据](handoff/R835/details.csv) · [学生练习](handoff/R835/exercises.csv) · [参考答案](handoff/R835/answers.csv) · [课标逐条对照](handoff/R835/standards.csv) · [使用与核验](handoff/R835/README.md)
 
@@ -65,7 +73,7 @@ R837 时，科学原任务中至少有一个目标已登记的增至 **708 / 711
 
 **六科新增 714 张知识卡，现有 1,526 张。** 另外 186 个考点放在卡内，按题目切换。23 科共 2,033 张卡。六科 19,594 项原任务全部可检索，19,442 项归到知识卡，152 项保留为资料。另选 702 组题补足卡内不同考法。30 种互动演示可从 65 张卡进入，选择题和数值题答错后自动加入复习清单。
 
-“课标与原题”收录六科 **3,515 条在库课标登记**，均有关联知识卡。其中 3,484 条能直接打开同条登记的基础题和迁移题，另外 31 条科学登记只涉及单题或任务。按原任务统计，仍有 168 项科学任务未见直接登记。缺原件的 9 项和依据不足的 5 项仍待核验。[查看范围与复核方法](handoff/R833/README.md)
+截至 R833，“课标与原题”收录六科 **3,515 条在库课标登记**，均有关联知识卡。其中 3,484 条能直接打开同条登记的基础题和迁移题，另外 31 条科学登记只涉及单题或任务。按原任务统计，仍有 168 项科学任务未见直接登记。缺原件的 9 项和依据不足的 5 项仍待核验。[查看范围与复核方法](handoff/R833/README.md)
 
 **R832 学习空间与理化生知识点**　[界面调研与操作路径](handoff/R832/ux.md) · [知识点与题组](handoff/R832/cards.csv) · [分科统计](handoff/R832/subjects.csv) · [任务归类](handoff/R832/review.csv) · [教材原件](handoff/R832/books.csv)
 
@@ -886,6 +894,7 @@ R686 为高中生物学 20 条、地理 15 条和地理图册 25 条记录新增
 
 ## 开发与交接
 
+- [R839 科学两项任务再核验](handoff/R839/README.md) · [两项复核](handoff/R839/review.csv) · [四道原题](handoff/R839/questions.csv) · [逐题依据](handoff/R839/evidence.md) · [原件与页码](handoff/R839/sources.csv) · [暂缓清单](handoff/R839/pending.csv)
 - [R838 科学三项任务再核验](handoff/R838/README.md) · [三项复核](handoff/R838/review.csv) · [六道原题](handoff/R838/questions.csv) · [逐题依据](handoff/R838/evidence.md) · [原件与页码](handoff/R838/sources.csv) · [暂缓清单](handoff/R838/pending.csv)
 - [R837 科学五项任务再核验](handoff/R837/README.md) · [五项复核](handoff/R837/review.csv) · [十道原题](handoff/R837/questions.csv) · [原页依据](handoff/R837/evidence.md) · [暂缓](handoff/R837/pending.csv)
 - [R836 科学原任务课标复核](handoff/R836/README.md) · [分年级](handoff/R836/grades.csv) · [逐项复核](handoff/R836/review.csv) · [逐题登记](handoff/R836/questions.csv) · [课标对照](handoff/R836/standards.csv) · [原件](handoff/R836/sources.csv) · [暂缓](handoff/R836/pending.csv)

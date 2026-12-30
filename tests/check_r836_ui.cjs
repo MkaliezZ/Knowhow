@@ -1,4 +1,4 @@
-// Verify the original science questions and their evidence in R836–R838 readers.
+// Verify the original science questions and their evidence in R836–R839 readers.
 'use strict';
 const assert = require('node:assert/strict');
 const {readFileSync} = require('node:fs');
@@ -86,7 +86,7 @@ const turns = 'science.gear-drive-speed-count-mesh';
 const directions = 'science.gear-mesh-direction-sequence';
 // This original has an older evidence panel. The newer comparison pages
 // must follow the R830 exercise, R829 review and earlier comparison links.
-function previousTurnLinks() {
+function previousTurnEvidence() {
   const supplement = JSON.parse(read('content/practice/concept-supplement.json'));
   const audit = JSON.parse(read('content/standards/r829.json'));
   const {slug} = JSON.parse(read('content/standards/r830.json')).review[turns];
@@ -95,7 +95,12 @@ function previousTurnLinks() {
     const source = audit._sources[key] || supplement.originals[key];
     return source.url+(page?'#page='+page:'');
   });
-  return ['review-r830.html#'+slug,...links,...supplement.review[turns].checks.map(row=>row[1])];
+  const [key,section,,pages] = supplement.review[turns].comparison;
+  return {
+    rule:audit.review[turns].rule,
+    comparison:[section,supplement.originals[key].url+'#page='+pages.split('–')[0]],
+    previousLinks:['review-r830.html#'+slug,...links,...supplement.review[turns].checks.map(row=>row[1])]
+  };
 }
 
 function expectR838() {
@@ -118,9 +123,30 @@ function expectR838() {
       Object.assign(task,{ref,role:'仅任务',status:'仅条目',book:[label,location,pageUrl(key,page)],
         scope:'同年级教材活动对照'});
     } else assert.equal(book,undefined,id);
-    if (id===turns) task.previousLinks = previousTurnLinks();
+    if (id===turns) Object.assign(task,previousTurnEvidence());
   }
   assert.equal(Object.keys(clauses).length,602);
+}
+
+function expectR839() {
+  const {sources,review} = JSON.parse(read('content/standards/r839.json'));
+  const code = 'r838/stm-science/1';
+  assert.deepEqual(Object.keys(review).sort(),[turns,'science.locate-and-check-a-seat-by-row-and-number']);
+  assert.deepEqual(clauses[code].slice(3),[[directions],null]);
+  for (const [id,{ref,questions,reason,checks,book}] of Object.entries(review)) {
+    const task = expected[id];
+    assert.ok(!task.ref && reason.trim() && checks.length,id);
+    assert.deepEqual(questions,[],id);
+    assert.equal(book,undefined,id);
+    assert.equal(ref,id===turns?code:'',id);
+    task.note = (ref?'R839 · ':'R839 暂缓 · ')+reason;
+    for (const [key,page,label,why] of checks)
+      task.checks.push([label,sources[key].url+'#page='+page,why]);
+    if (ref) {
+      Object.assign(task,{ref,role:'仅任务',status:'仅条目'});
+      clauses[ref][3].push(id);
+    }
+  }
 }
 
 async function check(browser) {
@@ -128,14 +154,16 @@ async function check(browser) {
   const page = await browser.newPage({offline,viewport:{width:1280,height:880},reducedMotion:'reduce'});
   page.on('pageerror',err=>errors.push(err.message));
   await page.goto(url.href,{timeout:60000});
-  const [isR837,isR838] = await page.evaluate(()=>[
-    typeof registerR837==='function',typeof registerR838==='function'
+  const [isR837,isR838,isR839] = await page.evaluate(()=>[
+    typeof registerR837==='function',typeof registerR838==='function',typeof registerR839==='function'
   ]);
+  assert.ok(!isR839 || (isR838 && isR837),'R839 reader lacks earlier registrations');
   if (isR837) expectR837();
   if (isR838) expectR838();
+  if (isR839) expectR839();
   const pendingIds = Object.keys(_pending).filter(id=>!expected[id].ref);
-  if (isR837) assert.equal(pendingIds.length,isR838?2:3);
-  const counts = await page.evaluate(({originals,expected,clauses,extras})=>{
+  if (isR837) assert.equal(pendingIds.length,isR839?1:isR838?2:3);
+  const counts = await page.evaluate(({originals,expected,clauses,extras,turns})=>{
     const d = window.studyData.find(row=>row.name==='science');
     const find = sel=>document.querySelector(sel);
     function check(ok,label) {
@@ -163,10 +191,12 @@ async function check(browser) {
           !extra.note.includes('未见本任务的直接登记'),'Stale note '+id);
       if (expected[origin]?.note.startsWith('R837 · '))
         check(extra.note.includes('R837'),'R837 origin note '+id);
+      if (expected[origin]?.note.startsWith('R839 · '))
+        check(extra.note.includes('R839'),'R839 origin note '+id);
     }
     let questions=0, reverse=0, pending=0;
     for (const [id,old] of Object.entries(originals)) {
-      const {ref,role,status,note,book=old.book,scope=old.scope,checks=[],previousLinks} = expected[id];
+      const {ref,role,status,note,book=old.book,scope=old.scope,checks=[],previousLinks,comparison,rule} = expected[id];
       const t = d.tasks[id];
       check(t.card===old.card && t.grade===old.grade && t.status===status && t.note===note,'Task '+id);
       equal(t.refs,ref?[[ref,role]]:[],'Roles '+id);
@@ -201,19 +231,30 @@ async function check(browser) {
         const links = proof.querySelectorAll('a');
         check(links[0]?.getAttribute('href')===book[2] &&
           proof.textContent.includes(old.pair.map(q=>q.id).join(' / ')),'Textbook and pair '+q.id);
-        if (id==='science.gear-drive-speed-count-mesh') {
+        if (id===turns && !ref) {
           // R829 retains the detailed edition review and unregistered comparison links.
           check(!ref && links[0].textContent.includes('苏教版') && links[0].textContent.includes('第 44 页') &&
             proof.textContent.includes('课标暂缓') && links[1]?.textContent.includes('对照页（未登记）'),
             'R829 review '+id);
-          if (previousLinks)
-            equal([...links].slice(2,links.length-checks.length).map(link=>link.getAttribute('href')),
-              previousLinks,'Previous comparison pages '+id);
         } else {
           check(proof.textContent.includes(book[0]) && links[0].textContent===book[1] &&
             proof.textContent.includes(scope+' · '+status) && proof.textContent.includes(note),
             'Textbook evidence '+q.id);
-          check(links.length===(ref?2:1)+checks.length,'Unexpected evidence '+id);
+          if (id===turns) {
+            const cardRule = find('.lesson-rule > p');
+            check(cardRule?.innerText===rule && cardRule.checkVisibility({visibilityProperty:true}),
+              'R829 rule before answering '+q.id);
+            check(!proof.textContent.includes('课标暂缓') && !proof.textContent.includes('暂缓原因') &&
+              proof.textContent.includes(old.goal),'Stale gear evidence '+q.id);
+          } else check(links.length===(ref?2:1)+checks.length,'Unexpected evidence '+id);
+        }
+        if (previousLinks) {
+          const index = ref?2:1;
+          check(links[index]?.textContent.includes('对照页（未登记）') &&
+            links[index].textContent.includes(comparison[0]) && links[index].getAttribute('href')===comparison[1],
+            'Unregistered comparison '+q.id);
+          equal([...links].slice(index+1,links.length-checks.length).map(link=>link.getAttribute('href')),
+            previousLinks,'Previous comparison pages '+q.id);
         }
         for (const [index,[label,url,why]] of checks.entries()) {
           const link = links[links.length-checks.length+index];
@@ -242,12 +283,12 @@ async function check(browser) {
       }
     }
     return {questions,reverse,pending,total};
-  },{originals,expected,clauses,extras});
+  },{originals,expected,clauses,extras,turns});
   const newClauses = added+Number(isR838);
   assert.deepEqual(counts,{questions:336,reverse:168-pendingIds.length,
     pending:pendingIds.length,total:oldCount+newClauses});
   await page.setViewportSize({width:360,height:780});
-  const pendingId = pendingIds.find(id=>id!=='science.gear-drive-speed-count-mesh');
+  const pendingId = pendingIds.find(id=>id!==turns);
   const mobileIds = [Object.keys(expected).find(k=>expected[k].role==='迁移题'),pendingId];
   if (isR837) mobileIds.push(...Object.keys(transfers));
   if (isR838) mobileIds.push(directions,turns);
@@ -256,14 +297,19 @@ async function check(browser) {
     await page.locator('.study-search').fill(q.id);
     await page.locator('.source-actions .study-primary').first().click();
     assert.equal(await page.locator('.mini-quiz').getAttribute('data-question'),q.id);
+    if (id===turns && isR839) {
+      const rule = page.locator('.lesson-rule > p').first();
+      assert.ok(await rule.isVisible(),'Mobile gear rule');
+      assert.equal(await rule.innerText(),expected[id].rule);
+    }
     await page.locator('.lesson-task .study-fold summary').click();
     const proof = await page.locator('.lesson-task .study-fold').innerText();
-    assert.ok(proof.includes(id===turns?'课标暂缓':expected[id].note),id);
+    assert.ok(proof.includes(id===turns && !isR839?'课标暂缓':expected[id].note),id);
     for (const [label] of expected[id].checks||[]) assert.ok(proof.includes(label),id);
     assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),id);
   }
   assert.deepEqual(errors,[]);
-  console.log(isR838?'R838':isR837?'R837':'R836',offline?'offline':'hosted',counts,newClauses,'new clauses passed');
+  console.log(isR839?'R839':isR838?'R838':isR837?'R837':'R836',offline?'offline':'hosted',counts,newClauses,'new clauses passed');
 }
 
 (async()=>{

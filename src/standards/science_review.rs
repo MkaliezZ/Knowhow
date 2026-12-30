@@ -8,10 +8,16 @@ use std::collections::{BTreeMap, BTreeSet};
 pub(crate) const REGISTER: &str = include_str!("../../content/standards/r836.json");
 const RECHECK: &str = include_str!("../../content/standards/r837.json");
 const OBJECTIVES: &str = include_str!("../../content/standards/r838.json");
+const GUIDED: &str = include_str!("../../content/standards/r839.json");
 
 #[derive(Deserialize)]
 struct ObjectiveReview {
     clause: ObjectiveClause,
+    review: BTreeMap<String, Objective>,
+}
+
+#[derive(Deserialize)]
+struct GuidedReview {
     review: BTreeMap<String, Objective>,
 }
 
@@ -179,6 +185,31 @@ pub(crate) fn check(graph: &Catalog) -> Result<(usize, usize, usize)> {
             "科学复核 {id} 仅允许有依据的目标登记"
         );
         if direction {
+            pending.remove(id);
+            registered.insert(id);
+        }
+    }
+    // The gear card supplies the premise before practice. Neither prompt supplies it.
+    let guided: GuidedReview = serde_json::from_str(GUIDED)?;
+    ensure!(
+        guided.review.keys().eq(pending.iter().copied()),
+        "科学整卡复核与上次暂缓清单不符"
+    );
+    for (id, objective) in &guided.review {
+        let gears = id == "science.gear-drive-speed-count-mesh";
+        ensure!(
+            objective.questions.is_empty()
+                && !objective.reason.trim().is_empty()
+                && if gears {
+                    graph.topics[id].grade == 6 && objective.clause == clause.code
+                } else {
+                    id == "science.locate-and-check-a-seat-by-row-and-number"
+                        && graph.topics[id].grade == 1
+                        && objective.clause.is_empty()
+                },
+            "科学整卡复核 {id} 的学段、目标或题号不符"
+        );
+        if gears {
             pending.remove(id);
             registered.insert(id);
         }

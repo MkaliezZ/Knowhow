@@ -55,9 +55,14 @@ const academy = (() => {
       }
       for(const group of [d.tasks,d.more]) for(const [id,t] of Object.entries(group)) {
         const old=grades.lessons[id];
-        const reviewed=supplement.review[id]?.judgements;
+        const review=supplement.review[id];
         const quiz=supplement.practice[id];
-        if(!reviewed||!old) {
+        if(old && review?.useTaskEvidence) {
+          // Keep the checked questions and the earlier comparison alongside the new task citation.
+          review.checks.unshift([old.standard[0],old.standard[1],'','']);
+          delete supplement.pending[id];
+          grades.lessons[id]={...t,usage:t.status,pair:old.pair,quiz:old.quiz};
+        } else if(!review?.judgements||!old) {
           grades.lessons[id]={...old,...t,usage:t.status,quiz:old?.quiz||
             (quiz && {prompt:quiz[0],answer:quiz[1],feedback:quiz[2]})};
         }
