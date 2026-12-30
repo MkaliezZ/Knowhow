@@ -16,6 +16,7 @@ function startStudy(newCards, previous, core, hosted, supplement, grades, audit)
   registerTopics862(grades);
   registerTopics863(grades);
   registerTopics864(grades);
+  registerTopics865(grades);
   const extended = {
     ...grades,
     cards:grades.cards.concat(previous.cards, newCards.cards),
@@ -129,6 +130,7 @@ function studyModel(core, supplement, grades) {
 
 function mountConcepts(core, hosted, supplement, grades) {
   const model = studyModel(core,supplement,grades);
+  const practiceLinks=practiceLinks865([...window.studyData,...window.humanities,...window.extendedCourses],model,grades,workshops);
   const {byKey, cards, key, exercises, examples, relations,owners,standards} = model;
   const supportsMedia=id=>workshops.media(grades.lessons[id]);
   const courses=[...academy.data,...window.humanities,...window.extendedCourses];
@@ -853,8 +855,13 @@ function mountConcepts(core, hosted, supplement, grades) {
       summary.append(aside);
     }
     const hasDirect=workshops.has(e[0]);
-    const specific=workshops.focused(e[0]);
-    if(specific)summary.append(workshops.create(e[0]));
+    const pairedLab=practiceLinks.get(e[0]);
+    const specific=pairedLab||workshops.focused(e[0]);
+    if(pairedLab){
+      const hint=node('p','review-result','同一知识点的教具 · 可先操作再做本组练习');
+      hint.dataset.practiceSource=pairedLab;
+      summary.append(hint,workshops.create(pairedLab));
+    }else if(specific)summary.append(workshops.create(e[0]));
     if(workshops.hasCard(k)&&!(hasDirect&&workshops.prefersFocused(k)&&!specific)){
       if(specific){
         const more=fold('再看本课的共用教具');more.classList.add('shared-workshop');
@@ -1120,7 +1127,7 @@ function mountConcepts(core, hosted, supplement, grades) {
       box.append(...choices,result,ref(section,url),node('p','',drill.id+' · '+drill.ref));
       work.append(box);
     }
-    if(hosted&&(!/\.r(849|851|852|853|854|855|856|857|858|859|860|861b?|862|863|864)\./.test(e[0])||lesson?.origin)) work.append(btn('查看原任务与诊断练习',()=>run(async()=>{
+    if(hosted&&(!/\.r(849|851|852|853|854|855|856|857|858|859|860|861b?|862|863|864|865)\./.test(e[0])||lesson?.origin)) work.append(btn('查看原任务与诊断练习',()=>run(async()=>{
       const tid=grades.lessons[e[0]]?.origin||e[0];
       history.pushState(null,'','#topic='+encodeURIComponent(tid));
       await select(tid,false);

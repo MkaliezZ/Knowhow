@@ -6,6 +6,10 @@ Counts, downloads and outstanding checks refer to the versions listed below.
 
 ## Version history
 
+**R865 Water diversion, statistics and visual design** · [Study guide](handoff/R865/README.md) · [By grade and subject](handoff/R865/grade-coverage.csv)
+
+Adds 589 history, 308 math and 502 English activities. The 80 art lessons include 160 new exercises and 80 links. English listening uses an installed local voice when available. Of 18,192 original tasks, 12,780 have task or question support and 5,412 use a shared activity. Separately, 914 matching practice sets can open their parent activity while keeping their own questions.
+
 **R864 Animal anatomy, transformations and reading evidence** · [Study guide](handoff/R864/README.md) · [Coverage](handoff/R864/interaction-coverage.csv)
 
 Explore 642 biology, 273 math and 450 English tasks. The 84 primary science lessons include 168 new exercises and 84 links. Of 18,192 original tasks, 11,381 have task or question support and 6,811 use a shared card model.
