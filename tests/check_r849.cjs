@@ -13,6 +13,7 @@ assert.equal(code.split(hook).length,2);
 const context=vm.createContext({window:{},URL,URLSearchParams,console});
 try{
   vm.runInContext(code.replace(hook,hook+`window.capture={model,grades,workshops,studyR849,remapR849,
+    r855:typeof deepTopics==='undefined'?null:{mathPlusLabs,geometryLabs,englishPlusLabs,deepLabs,deepTopics},
     r854:typeof geoNewTopics==='undefined'?null:{cellPlusLabs,physicsPlusLabs,geoNewTopics,geoNewLabs},
     recent:typeof inquiries==='undefined'?null:{inquiries,inquiryEdges,atlasPlusLabs,forumLabs,organismScenes,organismLabs,fieldLabs},
     next:typeof sciencePoints==='undefined'?null:{sciencePoints,scienceConnections,studioCards,natureCards,forcesScenes,matterScenes,sourceScenes,scienceEarthScenes},
@@ -274,6 +275,51 @@ if(context.window.capture.r854){
   }
   console.log('R854',Object.keys(cellPlusLabs).length,'cell and tissue tasks,',
     Object.keys(physicsPlusLabs).length,'physics tasks,',geoNewTopics.length,'new geography topics');
+}
+if(context.window.capture.r855){
+  const {mathPlusLabs,geometryLabs,englishPlusLabs,deepLabs,deepTopics}=context.window.capture.r855;
+  const seen=new Set(),sci=context.window.studyData.find(d=>d.name==='science');
+  for(const [group,subject] of [[mathPlusLabs,'数学'],[geometryLabs,'数学'],[englishPlusLabs,'英语'],[deepLabs,'科学']]){
+    for(const [id,lab] of Object.entries(group)){
+      const example=m.examples.get(id);
+      assert(!seen.has(id)&&lab.title&&lab.model&&typeof lab.run==='function',id);
+      assert(w.focused(id)&&w.has(id)&&m.byKey.get(m.owners.get(id))?.subject===subject,id);
+      assert(example&&example[1]>=1&&example[1]<=9&&m.exercises(example).length>=2,id);
+      if(group===englishPlusLabs)assert(!w.paired(id)&&!w.media(grades.lessons[id]),id);
+      seen.add(id);
+    }
+  }
+  const questions=new Set(),titles=new Set();
+  for(const [id,t] of Object.entries({...sci.tasks,...sci.more})){
+    if(!id.includes('.r855.')){
+      titles.add(t.title);
+      for(const q of t.pair)questions.add(q.prompt);
+    }
+  }
+  assert.equal(deepTopics.length,Object.keys(deepLabs).length);
+  for(const [n,page,title,rule,peer] of deepTopics){
+    const id='science.r855.'+String(n).padStart(3,'0'),to='science.'+peer;
+    const t=sci.more[id],record=sci.standards[t.ref],pdf=page+(n>15?6:7);
+    assert.equal(t.grade,n>15?9:7);
+    assert.equal(t.title,title);
+    assert(!titles.has(title)&&deepLabs[id],id);titles.add(title);
+    assert.equal(t.ref,'science/moe-science-2025/'+(n>=18?329:330));
+    assert.equal(record[3].filter(x=>x===id).length,1);
+    assert(t.book[2].endsWith('#page='+pdf)&&t.book[1].includes('印刷第'+page+'页'),id);
+    assert.equal(m.owners.get(id),t.card);
+    assert(m.byKey.get(t.card).details.some(d=>d.topic===id&&d.rule===rule&&d.page===62),id);
+    for(const [a,b] of [[id,to],[to,id]])
+      assert(m.relations.get(m.owners.get(a)).some(x=>x.start===a&&x.example===b&&x.why&&x.to===m.owners.get(b)),a);
+    const qs=m.exercises(m.examples.get(id));
+    assert.equal(qs.length,2);
+    for(const [i,q] of qs.entries()){
+      assert(q.id===id+(i?'.transfer':'.basic')&&q.prompt&&!questions.has(q.prompt)&&q.feedback&&q.hint,q.id);
+      assert.equal(new Set(q.options).size,3);
+      assert.equal(q.answer.slice(4),q.options['ABC'.indexOf(q.answer[0])]);questions.add(q.prompt);
+    }
+  }
+  console.log('R855',Object.keys(mathPlusLabs).length,'primary math,',Object.keys(geometryLabs).length,'secondary math,',
+    Object.keys(englishPlusLabs).length,'English tasks,',deepTopics.length,'new science topics');
 }
 const bySubject={};
 const version=w.version||(w.media?'R850':'R849');

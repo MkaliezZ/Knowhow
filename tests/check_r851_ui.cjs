@@ -62,6 +62,8 @@ async function run(browser,width){
   assert.match(await result.innerText(),/氧从肺泡进入血液/);
   await open('数学/从不同方向观察');
   const number=find('.number-scene');
+  const shared=number.locator('xpath=ancestor::details[1]').locator(':scope > summary').filter({hasText:'再看本课的共用教具'});
+  if(await shared.count())await shared.click();
   const countBefore=await number.locator('output').first().innerText();
   const tile=number.locator('[data-move="!0"]');
   if(narrow)await tile.tap();else await tile.click();

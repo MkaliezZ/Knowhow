@@ -6,6 +6,10 @@ Counts, downloads and outstanding checks refer to the versions listed below.
 
 ## Version history
 
+**R855 Geometry, fractions, English and science** · [Study guide](handoff/R855/README.md) · [Coverage](handoff/R855/interaction-coverage.csv)
+
+Move a shot along a line, share a ribbon or change the speaker and the time in an illustrated English scene. This update connects 137 primary and 90 secondary math tasks, plus 209 English tasks. It also adds 20 science topics, 40 original questions and 20 links for grades 7 and 9. Among 18,192 primary source tasks, 2,431 now have task or question activities and 15,761 share a model.
+
 **R854 Exploring cells, generators and regional geography** · [Study guide](handoff/R854/README.md) · [Coverage](handoff/R854/interaction-coverage.csv)
 
 Inspect structures inside a cell, lift a generator brush or track monsoon winds. The reader adds 15 grade 7 geography topics with 30 original questions and 15 links. There are 134 biology and 104 physics activities linked to tasks, including nine supplementary records. Of 18,192 primary tasks, 2,094 now have task or question activities and 16,098 share a model. Supported topics allow offline comparison authoring and optional generation with your own API.

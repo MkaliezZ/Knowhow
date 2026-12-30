@@ -1,0 +1,14 @@
+/* Scope the paper, ink and control accents to the primary mathematics tools. */
+.project-lab.math-plus .project-stage {
+  border:1px solid #cce1de;
+  box-shadow:0 4px 10px #18534b0a;
+  background:#f2f8f7;
+}
+.math-plus .project-stage svg {font-family:inherit;font-variant-numeric:tabular-nums}
+.math-plus .project-stage [data-tap]:hover {filter:brightness(.94)}
+.math-plus .project-row strong {color:#194f54}
+.math-plus .project-row output {font-weight:650}
+.math-plus .project-legends {padding-inline:8px;border-inline-start:3px solid #e1ad44}
+@media (prefers-reduced-motion:no-preference) {
+  .math-plus .project-stage [data-tap] {transition:filter .12s ease-out}
+}

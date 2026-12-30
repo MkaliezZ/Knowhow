@@ -4,7 +4,7 @@
 
 Knowhow is an offline study app in Chinese for grades 1–9. Find a topic by grade and subject, explore it with an interactive model, then try a question and apply the idea to a new situation.
 
-**[Download R854 for offline study (development build, 23 subjects, 75 MB)](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R854/Knowhow-R854.zip)** · [Study guide](handoff/R854/README.md) · [SHA-256](handoff/R854/SHA256SUMS.txt) · [Latest release R744 (math and English)](https://github.com/MkaliezZ/Knowhow/releases/latest)
+**[Download R855 for offline study (development build, 23 subjects, 75 MB)](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R855/Knowhow-R855.zip)** · [Study guide](handoff/R855/README.md) · [SHA-256](handoff/R855/SHA256SUMS.txt) · [Latest release R744 (math and English)](https://github.com/MkaliezZ/Knowhow/releases/latest)
 
 Extract the entire ZIP and open `index.html` in a browser. Lessons, exercises, interactive tools and audio work offline. External textbook and curriculum links require internet access.
 
@@ -25,12 +25,23 @@ Extract the entire ZIP and open `index.html` in a browser. Lessons, exercises, i
 
 ![Home screen with subject cards, search and interactive lessons](docs/screenshots/home.png)
 
-Select the nucleus, inspect a section and rotate the cell to see which parts are hidden. In the generator, lift one brush and watch the circuit open.
+Move the shooter along a line, then reveal the circle that explains the widest angle. Switch between *every day* and *now* to see both the picture and the English question change.
 
 <p align="center">
-  <a href="docs/screenshots/cell-cutaway.png"><img src="docs/screenshots/cell-cutaway.png" alt="Inspect the nucleus" width="380"></a>
-  <a href="docs/screenshots/brushes.png"><img src="docs/screenshots/brushes.png" alt="Lift a brush to break the circuit" width="380"></a>
+  <a href="docs/screenshots/tangent-shot.png"><img src="docs/screenshots/tangent-shot.png" alt="The largest angle at a point of tangency" width="380"></a>
+  <a href="docs/screenshots/english-film.png"><img src="docs/screenshots/english-film.png" alt="Ask a question about the current action" width="380"></a>
 </p>
+
+[Bee dance](docs/screenshots/bee-dance.png) · [Stack blocks](docs/screenshots/stack-table.png) · [Inspect a nucleus](docs/screenshots/cell-cutaway.png) · [Open a circuit](docs/screenshots/brushes.png)
+
+<details>
+<summary>More activity screenshots</summary>
+
+[Share a ribbon](docs/screenshots/ribbon.png) · [Equal areas](docs/screenshots/equal-areas.png) · [Hidden cube](docs/screenshots/hidden-block.png)
+
+[Verb forms](docs/screenshots/verb-rail.png) · [Photo dialogue](docs/screenshots/photo-quiz.png) · [Past tense](docs/screenshots/past-ending.png) · [Compare heights](docs/screenshots/comparison.png)
+
+[Camouflage](docs/screenshots/mimicry.png) · [Ant trails](docs/screenshots/ants.png) · [Flowering dates](docs/screenshots/flowering.png)
 
 [Rotate a cell](docs/screenshots/cell-rotation.png) · [Paramecium](docs/screenshots/ciliate.png) · [Airway](docs/screenshots/airway.png) · [Compass](docs/screenshots/compass.png) · [Hot springs](docs/screenshots/hot-spring.png) · [Monsoon](docs/screenshots/monsoon.png) · [Plan a comparison](docs/screenshots/guided-comparison.png) · [Beam](docs/screenshots/beam.png) · [Gill flow](docs/screenshots/fish.png)
 
@@ -42,7 +53,9 @@ Select the nucleus, inspect a section and rotate the cell to see which parts are
 
 [Ohm’s law](docs/screenshots/circuit.png) · [Explore a cell](docs/screenshots/cell.png) · [Nucleus](docs/screenshots/nucleus.png) · [Listen](docs/screenshots/listening.png) · [Directions](docs/screenshots/picture.png) · [Atoms](docs/screenshots/particles.png) · [Historical evidence](docs/screenshots/timeline.png) · [Practice](docs/screenshots/practice.png)
 
-**Custom activities.** On supported topics, open 定制互动 → 离线编排对照. Record two to four settings, changing one control at a time. Save and import the JSON offline. For optional AI generation, run `python3 coach.py` and configure your own API. [Instructions](handoff/R854/README.md#定制互动) · [Coverage by card](handoff/R854/interaction-coverage.csv)
+</details>
+
+**Custom activities.** On supported topics, open 定制互动 → 离线编排对照. Record two to four settings, changing one control at a time. Save and import the JSON offline. For optional AI generation, run `python3 coach.py` and configure your own API. [Instructions](handoff/R854/README.md#定制互动) · [Coverage by card](handoff/R855/interaction-coverage.csv)
 
 ## Data and development
 

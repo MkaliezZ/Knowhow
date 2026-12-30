@@ -4,7 +4,7 @@
 
 Knowhow 是面向一至九年级的离线学习工具。按年级和学科查找知识点，用互动教具试一试，再做基础题和迁移题，看看换个情境还能不能用上。
 
-**[下载 R854 离线学习包（开发版，23 科，约 75 MB）](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R854/Knowhow-R854.zip)** · [使用说明](handoff/R854/README.md) · [SHA-256](handoff/R854/SHA256SUMS.txt) · [最新正式版 R744（数学与英语）](https://github.com/MkaliezZ/Knowhow/releases/latest)
+**[下载 R855 离线学习包（开发版，23 科，约 75 MB）](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R855/Knowhow-R855.zip)** · [使用说明](handoff/R855/README.md) · [SHA-256](handoff/R855/SHA256SUMS.txt) · [最新正式版 R744（数学与英语）](https://github.com/MkaliezZ/Knowhow/releases/latest)
 
 完整解压 ZIP，用浏览器打开 `index.html`。讲解、习题、教具和录音都能离线使用，查看外部教材和课标原页需要联网。
 
@@ -25,12 +25,23 @@ Knowhow 是面向一至九年级的离线学习工具。按年级和学科查找
 
 ![学习首页，可按学科选课、搜索知识点或打开互动课堂](docs/screenshots/home.png)
 
-点选细胞核，打开剖面看内部，再转动细胞，找出被遮住的结构。试试移开发电机的一个电刷，观察回路和电流指示怎样变化。
+拖动射门点，展开辅助圆，看看射门角在哪里最大。切换 *every day* 和 *now*，观察画面和英语问句怎样一起变化。
 
 <p align="center">
-  <a href="docs/screenshots/cell-cutaway.png"><img src="docs/screenshots/cell-cutaway.png" alt="剖开细胞并放大细胞核" width="380"></a>
-  <a href="docs/screenshots/brushes.png"><img src="docs/screenshots/brushes.png" alt="提起电刷观察回路通断" width="380"></a>
+  <a href="docs/screenshots/tangent-shot.png"><img src="docs/screenshots/tangent-shot.png" alt="球门、切点和最大射门角" width="380"></a>
+  <a href="docs/screenshots/english-film.png"><img src="docs/screenshots/english-film.png" alt="逐帧观察动作，切换人物和时间再提问" width="380"></a>
 </p>
+
+[追踪蜂舞](docs/screenshots/bee-dance.png) · [看层高表搭积木](docs/screenshots/stack-table.png) · [打开细胞核](docs/screenshots/cell-cutaway.png) · [移开发电机电刷](docs/screenshots/brushes.png)
+
+<details>
+<summary>更多互动截图</summary>
+
+[平分彩带](docs/screenshots/ribbon.png) · [移动分割线](docs/screenshots/equal-areas.png) · [隐藏的积木](docs/screenshots/hidden-block.png)
+
+[动词三态](docs/screenshots/verb-rail.png) · [看图问答](docs/screenshots/photo-quiz.png) · [过去式拼装](docs/screenshots/past-ending.png) · [比较身高](docs/screenshots/comparison.png)
+
+[保护色](docs/screenshots/mimicry.png) · [蚂蚁路标](docs/screenshots/ants.png) · [开花日历](docs/screenshots/flowering.png)
 
 [旋转细胞](docs/screenshots/cell-rotation.png) · [草履虫](docs/screenshots/ciliate.png) · [气道切面](docs/screenshots/airway.png) · [指南针](docs/screenshots/compass.png) · [温泉与断裂带](docs/screenshots/hot-spring.png) · [季风](docs/screenshots/monsoon.png) · [编排对照](docs/screenshots/guided-comparison.png) · [简支梁](docs/screenshots/beam.png) · [鱼鳃水流](docs/screenshots/fish.png)
 
@@ -42,7 +53,9 @@ Knowhow 是面向一至九年级的离线学习工具。按年级和学科查找
 
 [欧姆定律](docs/screenshots/circuit.png) · [打开细胞](docs/screenshots/cell.png) · [细胞核剖面](docs/screenshots/nucleus.png) · [听力选段](docs/screenshots/listening.png) · [听图走路线](docs/screenshots/picture.png) · [追踪原子](docs/screenshots/particles.png) · [历史证据](docs/screenshots/timeline.png) · [做题与反馈](docs/screenshots/practice.png)
 
-**定制互动**　在支持的知识点打开「定制互动 → 离线编排对照」，每次只改一个条件，记下两至四组，保存后可断网导入。想让模型帮忙编排，可在解压目录运行 `python3 coach.py` 接入自己的 API。[使用说明](handoff/R854/README.md#定制互动) · [逐卡覆盖](handoff/R854/interaction-coverage.csv)
+</details>
+
+**定制互动**　在支持的知识点打开「定制互动 → 离线编排对照」，每次只改一个条件，记下两至四组，保存后可断网导入。想让模型帮忙编排，可在解压目录运行 `python3 coach.py` 接入自己的 API。[使用说明](handoff/R854/README.md#定制互动) · [逐卡覆盖](handoff/R855/interaction-coverage.csv)
 
 ## 数据与开发
 

@@ -1,0 +1,13 @@
+.geometry-lab .project-question{font-size:15px;line-height:1.7;margin:5px 0 10px}
+.geometry-lab .project-stage{background-color:#f5f9f7;background-image:radial-gradient(#7cabac33 .85px,transparent 1px);background-size:16px 16px;border:1px solid #d2e5df;max-width:620px}
+.geometry-lab .project-stage:has([data-point]){touch-action:none}
+.geometry-lab [data-point]{cursor:grab;touch-action:none}
+.geometry-lab [data-point]:active{cursor:grabbing}
+.geometry-lab [data-point]:hover{filter:brightness(.93)}
+.geometry-lab .project-tools{gap:7px;min-width:0}
+.geometry-lab .project-row,.geometry-lab .project-choices{min-width:0}
+.geometry-lab .project-row input{max-width:100%;min-width:0}
+.geometry-lab .project-choices button{min-height:42px;white-space:normal}
+.geometry-lab .project-check{min-height:44px;white-space:normal;padding-block:9px}
+.topic-lab[data-model^="geo-proof-"] .topic-head strong{flex:1 1 186px;min-width:0}
+@media(max-width:500px){.geometry-lab .project-stage{margin-inline:-8px}.geometry-lab .project-choices button{min-height:44px}}

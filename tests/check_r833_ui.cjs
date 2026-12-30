@@ -36,6 +36,7 @@ async function check(browser, width) {
       return {clauses:clauses.length,partial:clauses.filter(row=>!row[4]).length,
         tasks:extra.flatMap(d=>Object.keys(d.tasks)).length,
         more:extra.flatMap(d=>Object.keys(d.more)).length+
+          (typeof deepTopics==='undefined'?0:deepTopics.length)+
           (typeof geoNewTopics==='undefined'?0:geoNewTopics.length)+
           (typeof inquiries==='undefined'?0:inquiries.length)+
           (typeof sciencePoints==='undefined'?0:sciencePoints.length)+
@@ -103,6 +104,8 @@ async function check(browser, width) {
     assert.match(await classic.locator('output').innerText(),/答对了/);
     await tab('home');
     await find('.quick-demo [data-subject=数学]').click();
+    const sharedGraph=find('.lesson-rule summary').filter({hasText:'再看本课的共用教具'});
+    if(await sharedGraph.count())await sharedGraph.click();
     const out = find('.lab-widget output');
     const initial = await out.textContent();
     await find('.lab-widget input').nth(1).press('Home');
