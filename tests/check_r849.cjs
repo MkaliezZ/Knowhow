@@ -12,7 +12,8 @@ const hook='const model = studyModel(core,supplement,grades);';
 assert.equal(code.split(hook).length,2);
 const context=vm.createContext({window:{},URL,URLSearchParams,console});
 try{
-  vm.runInContext(code.replace(hook,hook+'window.capture={model,grades,workshops,studyR849,remapR849};return;'),context);
+  vm.runInContext(code.replace(hook,hook+`window.capture={model,grades,workshops,studyR849,remapR849,
+    current:typeof lifeLessons==='undefined'?null:{lifeLessons,lifeLinks,lifeStart,languagePairs,lifeCards,civicCards,languageScenes,numberScenes,earthScenes}};return;`),context);
 }catch(e){throw Error(e.message)}
 const {model:m,grades,workshops:w,studyR849:data,remapR849}=context.window.capture;
 const subjects=new Set(data.courses.map(c=>c.subject));
@@ -73,10 +74,63 @@ for(const id of data.moved){
 }
 for(const k of w.keys())assert(m.byKey.has(k),k);
 for(const id of w.ids())assert(m.examples.has(id)&&m.examples.get(id)[1]<=9,id);
+if(context.window.capture.current){
+  const {lifeLessons,lifeLinks,lifeStart,languagePairs,lifeCards,civicCards,languageScenes,numberScenes,earthScenes}=context.window.capture.current;
+  const course=context.window.studyData.find(d=>d.name==='biology');
+  const prompts=new Set(),names=new Set(),ids=new Set();
+  for(const [key,t] of Object.entries({...course.tasks,...course.more})){
+    if(!key.includes('.r851.')){
+      names.add(t.title);
+      for(const q of t.pair)prompts.add(q.prompt);
+    }
+  }
+  assert.equal(lifeLessons.length,20);
+  for(const [code,grade] of lifeLessons){
+    const id='biology.r851.'+code, t=course.more[id], entry=course.standards[t.ref];
+    assert(t&&t.grade===grade&&[7,8].includes(grade)&&lifeStart[id],id);
+    assert(t.title&&!names.has(t.title)&&t.goal&&t.book[2]===entry[1]&&entry[1].includes('#page='),id);
+    names.add(t.title);
+    assert.deepEqual(Array.from(entry[3]).filter(name=>name===id),[id]);
+    assert.equal(m.owners.get(id),t.card);
+    assert(m.byKey.get(t.card).details.some(p=>p.topic===id&&p.rule&&p.page>0),id);
+    assert(m.relations.get(t.card).some(x=>x.start===id),id);
+    const qs=m.exercises(m.examples.get(id));
+    assert.equal(qs.length,2);
+    for(const [i,q] of qs.entries()){
+      assert(q.prompt&&!prompts.has(q.prompt)&&q.hint&&q.feedback,q.id);
+      assert.equal(new Set(q.options).size,3);
+      assert.equal(q.answer.slice(4),q.options['ABC'.indexOf(q.answer[0])]);
+      assert(q.id===id+(i?'.transfer':'.basic')&&!ids.has(q.id),q.id);
+      prompts.add(q.prompt);ids.add(q.id);
+    }
+  }
+  for(const [a,b] of lifeLinks){
+    const from='biology.r851.'+a,to=b.length===3?'biology.r851.'+b:b;
+    for(const [x,y] of [[from,to],[to,from]])
+      assert(m.relations.get(m.owners.get(x)).some(r=>r.start===x&&r.example===y&&r.to===m.owners.get(y)&&r.why),x);
+  }
+  for(const [id,start] of Object.entries(lifeStart))
+    assert.equal(lifeCards[m.owners.get(id)]?.model,start.model,id);
+  assert.equal(languagePairs.size,311);
+  for(const [id,pairs] of languagePairs){
+    assert(w.paired(id)&&languageScenes[m.owners.get(id)]&&pairs.length>=2,id);
+    for(const i of [0,1]){
+      const lines=pairs.map(row=>row[i]);
+      assert(lines.every(Boolean)&&new Set(lines).size===lines.length,id);
+    }
+  }
+  const sizes={};
+  for(const [group,cards] of Object.entries({lifeCards,civicCards,languageScenes,numberScenes,earthScenes})){
+    sizes[group]=Object.keys(cards).length;
+    for(const key of Object.keys(cards))assert(m.byKey.has(key)&&w.hasCard(key),key);
+  }
+  console.log('R851',sizes,new Set(Object.values(lifeCards).map(v=>v.model)).size,'biology models,',
+    Object.keys(lifeStart).length,'targeted starts,',ids.size,'new questions,',lifeLinks.length,'new links');
+}
 const bySubject={};
-const version=w.media?'R850':'R849';
+const version=w.version||(w.media?'R850':'R849');
 const includesMedia=id=>w.media?.(grades.lessons[id]);
-const bound=id=>w.has(id)||includesMedia(id);
+const bound=id=>w.has(id)||includesMedia(id)||w.paired?.(id);
 if(w.media){
   const ear=[],pictures=[];
   for(const [id,e] of m.examples)if(e[1]>=1&&e[1]<=9&&id.startsWith('english.')){

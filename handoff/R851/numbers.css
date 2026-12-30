@@ -1,0 +1,36 @@
+.study .number-scene {
+  min-width: 0;
+  container-type: inline-size;
+  font-variant-numeric: tabular-nums;
+}
+.number-heading, .number-actions {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+.study .number-heading button { margin: 0; flex-shrink: 0; }
+.study .number-actions button { margin: 0; flex: 1; }
+.study .number-scene > svg {
+  max-width: 490px;
+  background: linear-gradient(150deg,#f0f9f6,#f6f8fb);
+  touch-action: none;
+  user-select: none;
+  -webkit-user-select: none;
+}
+.number-scene > svg [data-move] { cursor: grab; }
+.number-scene > svg:active { cursor: grabbing; }
+@container (max-width: 355px) {
+  .study .number-scene label { gap: 5px; font-size: 14px; }
+  .study .number-heading button { padding: 5px 10px; font-size: 14px; }
+}
+@media (max-width: 520px) {
+  .study .number-scene { padding: 12px; margin-inline: -8px; }
+}
+.study .number-scene .number-actions button { padding-inline: 5px; font-size: 14px; }
+.study .number-scene svg [data-move^="!"] { cursor: pointer; }
+.study .number-scene input[type="range"] { min-width: 50px; }
+@container (max-width:325px) {
+  .study .number-scene .number-actions { flex-wrap: wrap; gap: 5px; }
+  .study .number-scene .number-actions button { min-width: 65px; }
+}

@@ -32,7 +32,10 @@ async function run(browser,width){
       if(example)check(get('.mini-quiz')?.dataset.question===task(example).pair[step].id,'Pair '+label);
       check(document.documentElement.scrollWidth<=innerWidth+1,'Page width '+label);
     }
-    function open(id,step=0){visit(task(id).card,id,step)}
+    function open(id,step=0){
+      const owner=courses.find(c=>c.tasks[id]||c.more[id]);
+      visit(task(id).card||owner.subject+'/资料/'+id,id,step);
+    }
     const input=(el,n)=>{el.value=n;el.dispatchEvent(new Event('input',{bubbles:true}))};
     const state=()=>JSON.parse(localStorage.getItem('knowhow.study.v2'));
     const stats={cards:0,points:0,pairs:0,examples:0};

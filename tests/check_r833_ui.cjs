@@ -36,6 +36,7 @@ async function check(browser, width) {
       return {clauses:clauses.length,partial:clauses.filter(row=>!row[4]).length,
         tasks:extra.flatMap(d=>Object.keys(d.tasks)).length,
         more:extra.flatMap(d=>Object.keys(d.more)).length+
+          (typeof lifeLessons==='undefined'?0:lifeLessons.length)+
           (typeof studyR849==='undefined'?0:Object.values(studyR849.lessons).flat().length)};
     });
     const additional = await page.evaluate(()=>window.humanities?.length===3);
@@ -81,9 +82,22 @@ async function check(browser, width) {
     assert.equal(await find('.quick-demo button').count(),6);
     await fits('home');
     await find('.quick-demo [data-subject=英语]').click();
-    const words = find('.lab-widget div button');
+    const upgraded=await find('.language-scene').count();
+    if(upgraded){
+      const scene=find('.language-scene');
+      await scene.getByRole('button',{name:'问地点'}).click();
+      await scene.getByRole('button',{name:'盖住改写句'}).click();
+      assert.equal(await scene.locator('.language-covered').count(),2);
+      await scene.getByRole('button',{name:'揭开下一块'}).click();
+      assert.equal(await scene.locator('.language-covered').count(),1);
+      await scene.getByRole('button',{name:'揭开下一块'}).click();
+      assert.match(await scene.locator('.language-sentence').last().innerText(),/tickets are/);
+      await find('.language-extra summary').click();
+    }
+    const classic=upgraded?find('.language-extra .lab-widget'):find('.lab-widget');
+    const words=classic.locator('div button');
     for (const index of [1,2,0]) await words.nth(index).click();
-    assert.match(await find('.lab-widget output').innerText(),/答对了/);
+    assert.match(await classic.locator('output').innerText(),/答对了/);
     await tab('home');
     await find('.quick-demo [data-subject=数学]').click();
     const out = find('.lab-widget output');

@@ -26,7 +26,7 @@ const workshops = (() => {
     'science.lunar-calendar-and-phase-cycle','geography.r848.004'],'moon','月相观察窗',moonLab);
   add(['history.r847.001'],'layers','地层里的后来者',layersLab);
 
-  for(const bank of [projectLabs,itLabs,atlasLabs,artLabs,historyLabs,particleLabs]){
+  for(const bank of [projectLabs,itLabs,atlasLabs,artLabs,historyLabs,particleLabs,earthLabs]){
     for(const [id,{model,title,run}] of Object.entries(bank))add([id],model,title,run);
   }
   const orderCases = [
@@ -95,7 +95,7 @@ const workshops = (() => {
   function dispose(parent){
     parent.querySelectorAll('audio').forEach(player=>player.pause());
     parent.querySelectorAll('.scene-coach').forEach(section=>section.cancelGeneration?.());
-    parent.querySelectorAll('.lab-sequence').forEach(list=>Sortable.get(list)?.destroy());
+    parent.querySelectorAll('.lab-sequence,.language-sort').forEach(list=>Sortable.get(list)?.destroy());
   }
   for (const [id,args] of sequences) {
     if(!topicLabs.has(id)&&!routes.has(id))add([id],'order',args[0],(root,out)=>order(root,out,args));
@@ -202,18 +202,33 @@ const workshops = (() => {
     box.append(panel);
     return box;
   }
-  const replacements={...mathScenes,...compareLabs,...mechanicsScenes,...physicsScenes};
+  const replacements={...mathScenes,...compareLabs,...mechanicsScenes,...physicsScenes,...numberScenes,...earthScenes};
   const special=new Map([
     ['物理/电阻与欧姆定律','circuit'],['科学/电阻与欧姆定律','circuit'],
     ['生物/细胞结构与功能','cell'],['科学/细胞结构与功能','cell']
   ]);
-  const hasCard=k=>special.has(k)||Object.hasOwn(replacements,k)||studyLabs.has(k);
+  const guided={...lifeCards,...civicCards};
+  const hasCard=k=>special.has(k)||Object.hasOwn(guided,k)||Object.hasOwn(languageScenes,k)||Object.hasOwn(replacements,k)||studyLabs.has(k);
   function card(k,id){
-    if(!special.has(k))return enhance(k,replacements[k]?.()||studyLabs.create(k));
-    const model=special.get(k);
+    if(Object.hasOwn(languageScenes,k)){
+      const current=languageScenes[k](id);
+      if(!studyLabs.has(k))return current;
+      // Keep the original seven practice widgets available alongside the
+      // new activity. Resetting either one leaves the other intact.
+      const group=make('div','','language-pair'),extra=make('details','','study-fold language-extra');
+      extra.append(make('summary','再练一次 · 原有练习'));
+      extra.ontoggle=()=>{
+        if(extra.open&&extra.children.length===1)extra.append(studyLabs.create(k));
+      };
+      group.append(current,extra);
+      return group;
+    }
+    const scene=guided[k];
+    if(!scene&&!special.has(k))return enhance(k,replacements[k]?.(id)||studyLabs.create(k));
+    const model=scene?.model||special.get(k);
     const box=make('section','','topic-lab');
     box.dataset.model=model;
-    const title=model==='cell'?'打开细胞 · 从整体到内部':'欧姆定律 · 改变电压与电阻';
+    const title=scene?scene.title:model==='cell'?'打开细胞 · 从整体到内部':'欧姆定律 · 改变电压与电阻';
     box.setAttribute('aria-label',title);
     const head=make('div','','topic-head'),out=make('output','','topic-result');
     out.setAttribute('role','status');
@@ -223,7 +238,8 @@ const workshops = (() => {
       fresh.querySelector('button').focus({preventScroll:true});
     }));
     box.append(head);
-    if(model==='cell'){
+    if(scene)scene.run(box,out,id);
+    else if(model==='cell'){
       const focus=[[/membrane|boundary/,'membrane'],[/wall/,'wall'],[/vacuole/,'vacuole'],
         [/mitochondrion|energy-maps/,'mitochondrion'],[/chloroplast|green-granules|leaf-color/,'chloroplast']];
       cellLab(box,out,{kind:/animal-cell/.test(id)&&!/plant/.test(id)?'animal':'plant',
@@ -237,6 +253,6 @@ const workshops = (() => {
     return !!lesson && lesson.grade>=1 && lesson.grade<=9 &&
       lesson.pair.some(questionMedia);
   }
-  return {media,questionMedia,has:id=>topicLabs.has(id)||routes.has(id),create,hasCard,card,dispose,
-    ids:()=>[...routes.keys()],keys:()=>[...new Set([...studyLabs.keys(),...special.keys(),...Object.keys(replacements)])]};
+  return {version:'R851',paired:id=>languagePairs.has(id),media,questionMedia,has:id=>topicLabs.has(id)||routes.has(id),create,hasCard,card,dispose,
+    ids:()=>[...routes.keys()],keys:()=>[...new Set([...studyLabs.keys(),...special.keys(),...Object.keys(replacements),...Object.keys(languageScenes),...Object.keys(guided)])]};
 })();

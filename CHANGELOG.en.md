@@ -6,6 +6,10 @@ Counts, downloads and outstanding checks refer to the versions listed below.
 
 ## Version history
 
+**R851 Explore a model and compare outcomes** · [Study guide](handoff/R851/README.md) · [Interaction coverage](handoff/R851/interaction-coverage.csv)
+
+Students can build block projections, change an English sentence by moving a schoolbag, switch hemispheres, follow blood circulation and compare voting rules. The reader adds 20 biology study points with 40 original questions and 18 links. Across 18,192 original tasks, 1,081 have a task or media link, 12,521 share a card activity and 4,590 still lack a built-in activity. Shared activities still need review against individual tasks.
+
 **R850 Offline science, listening and history** · [Study guide](handoff/R850/README.md) · [Interaction coverage](handoff/R850/interaction-coverage.csv)
 
 Manipulate 13 new physical science experiments across 45 lesson cards. Track atoms in 14 activities, compare 348 history entries, select audio in 644 English questions and explore 29 original figures. The built-in activities now reach 941 more original tasks. Of 18,192 tasks, 671 have a task or question activity, 1,963 only share a card tool and 15,558 have no built-in tool yet.

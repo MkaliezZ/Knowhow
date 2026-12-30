@@ -1,0 +1,21 @@
+.study .life-lab .project-stage{max-width:610px;background:linear-gradient(140deg,#eef8ef,#e0f1f4);box-shadow:inset 0 0 0 1px #194f5311}
+.study .life-lab .project-stage text{pointer-events:none}
+.study .life-lab .project-row{gap:10px;margin:0;flex-wrap:wrap}
+.study .life-lab .project-choices button{min-height:39px;padding:7px 12px}
+.study .life-lab .project-row>output{border-radius:9px;padding:3px 8px;background:#e4f6ee;color:#135748}
+.study .life-lab .project-check{margin:11px 0 0}
+.study .life-lab .project-stage [data-tap]:hover{filter:drop-shadow(0 1px 3px #14445955)}
+.study .life-lab .project-tools{grid-template-columns:1fr;gap:7px}
+.study .life-lab .project-stage .life-stream{stroke-dasharray:4 13;animation:life-flow 1.3s linear infinite}
+@keyframes life-flow{to{stroke-dashoffset:-34}}
+@media(prefers-reduced-motion:reduce){.study .life-lab .project-stage .life-stream{animation:none}}
+.study .life-lab>.project-check+button,.study .life-log button{font-size:14px;padding:7px 13px;min-height:37px;margin:8px 0 0}
+.study .life-log{margin-top:10px;padding:10px 12px;border:1px solid #c2e2dc;border-radius:12px;background:#f4faf7}
+.study .life-log .project-stage{max-width:390px;pointer-events:none}
+.study .life-log summary{cursor:pointer;font-weight:600;color:#08615c}
+.study .life-log p{margin:6px 0;color:#234d52;font-size:14px}
+.life-lab .life-air{animation:life-stop .95s ease-in forwards}
+@keyframes life-stop{0%,65%{opacity:1}100%{opacity:0}}
+@media(prefers-reduced-motion:reduce){.life-lab .life-air{animation-timing-function:step-end}}
+.study .civic-lab .project-choices button{min-height:40px}
+.study .civic-lab .project-stage{max-width:610px}

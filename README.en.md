@@ -4,7 +4,7 @@
 
 Knowhow is an offline study app in Chinese for grades 1–9. Find a topic by grade and subject, explore it with an interactive model, then try a question and apply the idea to a new situation.
 
-**[Download R850 for offline study (development build, 23 subjects, 75 MB)](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R850/Knowhow-R850.zip)** · [Study guide](handoff/R850/README.md) · [SHA-256](handoff/R850/SHA256SUMS.txt) · [Latest release R744 (math and English)](https://github.com/MkaliezZ/Knowhow/releases/latest)
+**[Download R851 for offline study (development build, 23 subjects, 75 MB)](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R851/Knowhow-R851.zip)** · [Study guide](handoff/R851/README.md) · [SHA-256](handoff/R851/SHA256SUMS.txt) · [Latest release R744 (math and English)](https://github.com/MkaliezZ/Knowhow/releases/latest)
 
 Extract the entire ZIP and open `index.html` in a browser. Lessons, exercises, interactive tools and audio work offline. External textbook and curriculum links require internet access.
 
@@ -25,18 +25,18 @@ Extract the entire ZIP and open `index.html` in a browser. Lessons, exercises, i
 
 ![Home screen with subject cards, search and interactive lessons](docs/screenshots/home.png)
 
-The R850 reader keeps the R833 label in the sidebar. In 课标与原题, search for `physics.ohm-test-fixed-resistor` to close the switch and change the resistance. Search for `biology.cell-nucleus-function` to open the nucleus and drag across its cutaway.
+In the topic library, try moving the schoolbag in **空间位置和参照物**. In **血液循环**, select a heart chamber and trace oxygen levels. The home page and sidebar are unchanged.
 
 <p align="center">
-  <a href="docs/screenshots/circuit.png"><img src="docs/screenshots/circuit.png" alt="A closed circuit with 6 V across 12 Ω and a current of 0.500 A" width="380"></a>
-  <a href="docs/screenshots/cell.png"><img src="docs/screenshots/cell.png" alt="A green leaf cell with seven selectable structures" width="380"></a>
+  <a href="docs/screenshots/prepositions.png"><img src="docs/screenshots/prepositions.png" alt="Move the bag and describe its position relative to the desk" width="380"></a>
+  <a href="docs/screenshots/blood-flow.png"><img src="docs/screenshots/blood-flow.png" alt="Follow a drop of blood from the heart to the lungs and back" width="380"></a>
 </p>
 
-[Inside the nucleus](docs/screenshots/nucleus.png) · [Ridge visibility](docs/screenshots/line-of-sight.png) · [Practice and feedback](docs/screenshots/practice.png)
+[Block projections](docs/screenshots/projection.png) · [Seasons and daylight](docs/screenshots/seasons.png) · [Vote thresholds](docs/screenshots/vote.png) · [Ridge visibility](docs/screenshots/line-of-sight.png)
 
-[Listen to a clip](docs/screenshots/listening.png) · [Follow directions](docs/screenshots/picture.png) · [Track atoms](docs/screenshots/particles.png) · [Compare historical evidence](docs/screenshots/timeline.png)
+[Ohm’s law](docs/screenshots/circuit.png) · [Explore a cell](docs/screenshots/cell.png) · [Nucleus](docs/screenshots/nucleus.png) · [Listen](docs/screenshots/listening.png) · [Directions](docs/screenshots/picture.png) · [Atoms](docs/screenshots/particles.png) · [Historical evidence](docs/screenshots/timeline.png) · [Practice](docs/screenshots/practice.png)
 
-**Optional custom activities.** Run `python3 coach.py` in the extracted folder, supply a compatible API endpoint, model and key, then open the local URL. Choose 定制互动 on a topic page to generate a scene. Save it as JSON for offline use. [Four examples](handoff/R849/examples/) work without an API. [Setup and limitations](handoff/R850/README.md) · [Interaction coverage by card](handoff/R850/interaction-coverage.csv)
+**Optional custom activities.** Run `python3 coach.py` in the extracted folder, supply a compatible API endpoint, model and key, then open the local URL. Choose 定制互动 on a topic page to generate a scene. Save it as JSON for offline use. [Four examples](handoff/R849/examples/) work without an API. [Setup and limitations](handoff/R849/README.md#接入自己的模型) · [Interaction coverage by card](handoff/R851/interaction-coverage.csv)
 
 ## Data and development
 
