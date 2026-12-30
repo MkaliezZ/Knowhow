@@ -4,7 +4,7 @@
 
 Knowhow is an offline study app in Chinese for grades 1–9. Find a topic by grade and subject, explore it with an interactive model, then try a question and apply the idea to a new situation.
 
-**[Download R858 for offline study (development build, 23 subjects, 76 MB)](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R858/Knowhow-R858.zip)** · [Study guide](handoff/R858/README.md) · [SHA-256](handoff/R858/SHA256SUMS.txt) · [Latest release R744 (math and English)](https://github.com/MkaliezZ/Knowhow/releases/latest)
+**[Download R859 for offline study (development build, 23 subjects, 76 MB)](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R859/Knowhow-R859.zip)** · [Study guide](handoff/R859/README.md) · [SHA-256](handoff/R859/SHA256SUMS.txt) · [Latest release R744 (math and English)](https://github.com/MkaliezZ/Knowhow/releases/latest)
 
 Extract the entire ZIP and open `index.html` in a browser. Lessons, exercises, interactive tools and audio work offline. External textbook and curriculum links require internet access.
 
@@ -25,17 +25,23 @@ Extract the entire ZIP and open `index.html` in a browser. Lessons, exercises, i
 
 ![Home screen with subject cards, search and interactive lessons](docs/screenshots/home.png)
 
-Drag a block below the surface and watch the buoyant force level off. On the lever, change the pull angle and see how the perpendicular distance changes.
+Change the side length and tap the missing corner to complete a square. On the clock, tap a number to set the minutes and watch the hour hand move.
 
 <p align="center">
-  <a href="docs/screenshots/buoyancy-plot.png"><img src="docs/screenshots/buoyancy-plot.png" alt="Buoyant force as a block enters water" width="380"></a>
-  <a href="docs/screenshots/moment-arm.png"><img src="docs/screenshots/moment-arm.png" alt="Moment arm and pull angle" width="380"></a>
+  <a href="docs/screenshots/complete-square.png"><img src="docs/screenshots/complete-square.png" alt="Complete a square with a missing corner" width="380"></a>
+  <a href="docs/screenshots/read-clock.png"><img src="docs/screenshots/read-clock.png" alt="Set an analog clock and read the time in English" width="380"></a>
 </p>
 
-[Range sensor](docs/screenshots/range-sensor.png) · [Curtain controller](docs/screenshots/curtain-control.png) · [Passing lane](docs/screenshots/passing-lane.png) · [Block print](docs/screenshots/fish-print.png) · [Cell nucleus](docs/screenshots/cell-cutaway.png)
+[Rolling penguin](docs/screenshots/penguin.png) · [Two-wheel cart](docs/screenshots/turning-wheels.png) · [Buoyancy](docs/screenshots/buoyancy-plot.png) · [Moment arm](docs/screenshots/moment-arm.png) · [Cell nucleus](docs/screenshots/cell-cutaway.png)
 
 <details>
 <summary>More activity screenshots</summary>
+
+[Two roots](docs/screenshots/both-roots.png) · [Balance](docs/screenshots/equal-pans.png) · [Calendar](docs/screenshots/first-monday.png) · [Free time](docs/screenshots/free-slot.png) · [Seating](docs/screenshots/class-seats.png)
+
+[Instrument parts](docs/screenshots/instrument-parts.png) · [Colonnade](docs/screenshots/colonnade.png) · [Brush strokes](docs/screenshots/brush-strokes.png) · [Petal loop](docs/screenshots/petal-loop.png)
+
+[Range sensor](docs/screenshots/range-sensor.png) · [Curtain controller](docs/screenshots/curtain-control.png) · [Passing lane](docs/screenshots/passing-lane.png) · [Block print](docs/screenshots/fish-print.png)
 
 [Ballast](docs/screenshots/ballast.png) · [Waterline](docs/screenshots/ball-waterline.png) · [Fulcrum](docs/screenshots/fulcrum.png) · [Water jet](docs/screenshots/water-jet.png) · [Pressure probe](docs/screenshots/liquid-probe.png) · [Footprint](docs/screenshots/footprint.png)
 
@@ -71,7 +77,7 @@ Drag a block below the surface and watch the buoyant force level off. On the lev
 
 </details>
 
-**Custom activities.** On supported topics, open 定制互动 → 离线编排对照. Record two to four settings, changing one control at a time. Save and import the JSON offline. Where both models are available, switch between them in 编排教具. For optional AI generation, run `python3 coach.py` and configure your own API. [Instructions](handoff/R854/README.md#定制互动) · [Coverage by card](handoff/R858/interaction-coverage.csv)
+**Custom activities.** On supported topics, open 定制互动 → 离线编排对照. Record two to four settings, changing one control at a time. Save and import the JSON offline. Where both models are available, switch between them in 编排教具. For optional AI generation, run `python3 coach.py` and configure your own API. [Instructions](handoff/R854/README.md#定制互动) · [Coverage by card](handoff/R859/interaction-coverage.csv)
 
 ## Data and development
 

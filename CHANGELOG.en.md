@@ -6,6 +6,10 @@ Counts, downloads and outstanding checks refer to the versions listed below.
 
 ## Version history
 
+**R859 Completing squares, time, art and integrated practice** · [Study guide](handoff/R859/README.md) · [Coverage](handoff/R859/interaction-coverage.csv)
+
+Explore 254 math, 133 English and 150 arts tasks. The 36 newly covered practice themes include 72 original questions and 36 links. The explanation for one quadratic equation question now refers to the equations directly. Of 18,192 source tasks, 4,290 have task or question support and 13,902 use a shared card model.
+
 **R858 Buoyancy, levers, sensor readings and sports measurements** · [Study guide](handoff/R858/README.md) · [Coverage](handoff/R858/interaction-coverage.csv)
 
 Explore 76 physics tasks, 203 information technology tasks and 152 physical education tasks. Grades 7–9 add 27 labor topics, 54 original questions and 27 links. Of 18,192 source tasks, 3,753 have task or question support and 14,439 use a shared card model.

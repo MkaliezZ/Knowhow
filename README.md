@@ -4,7 +4,7 @@
 
 Knowhow 是面向一至九年级的离线学习工具。按年级和学科查找知识点，用互动教具试一试，再做基础题和迁移题，看看换个情境还能不能用上。
 
-**[下载 R858 离线学习包（开发版，23 科，约 76 MB）](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R858/Knowhow-R858.zip)** · [使用说明](handoff/R858/README.md) · [SHA-256](handoff/R858/SHA256SUMS.txt) · [最新正式版 R744（数学与英语）](https://github.com/MkaliezZ/Knowhow/releases/latest)
+**[下载 R859 离线学习包（开发版，23 科，约 76 MB）](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R859/Knowhow-R859.zip)** · [使用说明](handoff/R859/README.md) · [SHA-256](handoff/R859/SHA256SUMS.txt) · [最新正式版 R744（数学与英语）](https://github.com/MkaliezZ/Knowhow/releases/latest)
 
 完整解压 ZIP，用浏览器打开 `index.html`。讲解、习题、教具和录音都能离线使用，查看外部教材和课标原页需要联网。
 
@@ -25,17 +25,23 @@ Knowhow 是面向一至九年级的离线学习工具。按年级和学科查找
 
 ![学习首页，可按学科选课、搜索知识点或打开互动课堂](docs/screenshots/home.png)
 
-把物块慢慢拖入水中，看看浮力曲线什么时候变平。再改变拉力的方向，观察支点到作用线的垂直距离怎样变化。
+拖动边长，再点右下角补齐正方形。缺角的面积会跟着变吗？在英语钟面上点数字改变分钟，观察短针怎样移动。
 
 <p align="center">
-  <a href="docs/screenshots/buoyancy-plot.png"><img src="docs/screenshots/buoyancy-plot.png" alt="物块入水与浮力曲线" width="380"></a>
-  <a href="docs/screenshots/moment-arm.png"><img src="docs/screenshots/moment-arm.png" alt="拉力方向与垂直力臂" width="380"></a>
+  <a href="docs/screenshots/complete-square.png"><img src="docs/screenshots/complete-square.png" alt="用两条长方形补齐正方形" width="380"></a>
+  <a href="docs/screenshots/read-clock.png"><img src="docs/screenshots/read-clock.png" alt="点选钟面，用英语读出时间" width="380"></a>
 </p>
 
-[测距探头](docs/screenshots/range-sensor.png) · [遮帘控制器](docs/screenshots/curtain-control.png) · [传球路线](docs/screenshots/passing-lane.png) · [木版印样](docs/screenshots/fish-print.png) · [细胞核](docs/screenshots/cell-cutaway.png)
+[圆底企鹅](docs/screenshots/penguin.png) · [双轮小车](docs/screenshots/turning-wheels.png) · [浮力曲线](docs/screenshots/buoyancy-plot.png) · [力臂](docs/screenshots/moment-arm.png) · [细胞核](docs/screenshots/cell-cutaway.png)
 
 <details>
 <summary>更多互动截图</summary>
+
+[两个实根](docs/screenshots/both-roots.png) · [天平](docs/screenshots/equal-pans.png) · [日历](docs/screenshots/first-monday.png) · [共同空档](docs/screenshots/free-slot.png) · [座位](docs/screenshots/class-seats.png)
+
+[发声部件](docs/screenshots/instrument-parts.png) · [列柱](docs/screenshots/colonnade.png) · [横画](docs/screenshots/brush-strokes.png) · [程序花圃](docs/screenshots/petal-loop.png)
+
+[测距探头](docs/screenshots/range-sensor.png) · [遮帘控制器](docs/screenshots/curtain-control.png) · [传球路线](docs/screenshots/passing-lane.png) · [木版印样](docs/screenshots/fish-print.png)
 
 [压载](docs/screenshots/ballast.png) · [水线](docs/screenshots/ball-waterline.png) · [支点](docs/screenshots/fulcrum.png) · [水柱](docs/screenshots/water-jet.png) · [压差计](docs/screenshots/liquid-probe.png) · [脚印](docs/screenshots/footprint.png)
 
@@ -71,7 +77,7 @@ Knowhow 是面向一至九年级的离线学习工具。按年级和学科查找
 
 </details>
 
-**定制互动**　在支持的知识点打开「定制互动 → 离线编排对照」，每次只改一个条件，记下两至四组，保存后可断网导入。有两套教具时，可用「编排教具」切换。想让模型帮忙编排，可在解压目录运行 `python3 coach.py` 接入自己的 API。[使用说明](handoff/R854/README.md#定制互动) · [逐卡覆盖](handoff/R858/interaction-coverage.csv)
+**定制互动**　在支持的知识点打开「定制互动 → 离线编排对照」，每次只改一个条件，记下两至四组，保存后可断网导入。有两套教具时，可用「编排教具」切换。想让模型帮忙编排，可在解压目录运行 `python3 coach.py` 接入自己的 API。[使用说明](handoff/R854/README.md#定制互动) · [逐卡覆盖](handoff/R859/interaction-coverage.csv)
 
 ## 数据与开发
 

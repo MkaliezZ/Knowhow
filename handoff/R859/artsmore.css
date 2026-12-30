@@ -1,0 +1,18 @@
+.project-lab.arts-more {
+  --art-grape:#75427b;
+  --art-leaf:#146961;
+}
+.project-lab.arts-more .project-stage {
+  border:1px solid #d6d9e6; background:#faf8f0;
+  box-shadow:0 4px 14px #41337510; isolation:isolate;
+}
+.arts-more .project-stage svg {font-family:inherit;font-variant-numeric:tabular-nums}
+.arts-more .project-legends {padding:4px 10px;border-inline-start:3px solid #887abd;color:#413b5a}
+.arts-more .project-stage [data-tap]:hover {filter:brightness(.94)}
+.arts-more .project-row strong {color:#453f67}
+.arts-more .project-choices button[aria-pressed=true] {background:var(--art-grape);color:white}
+.arts-more .project-row input {accent-color:var(--art-grape)}
+.arts-more .project-check {background:var(--art-leaf)}
+@media(forced-colors:active) {
+  .arts-more .project-choices button[aria-pressed=true] {outline:2px solid Highlight}
+}

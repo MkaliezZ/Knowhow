@@ -51,7 +51,16 @@ impl IntoResponse for ApiError {
 async fn study_subject(Path(name): Path<String>) -> Result<impl IntoResponse, StatusCode> {
     let script: &'static [u8] = match name.as_str() {
         "english.js" => include_bytes!("../handoff/R833/study/english.js"),
-        "math.js" => include_bytes!("../handoff/R833/study/math.js"),
+        "math.js" => {
+            // Preserve the archived R833 bundle but serve its corrected explanation.
+            static MATH: std::sync::LazyLock<String> = std::sync::LazyLock::new(|| {
+                include_str!("../handoff/R833/study/math.js").replace(
+                    "第一式只含 x，整理后仍有 4x²；第二式有两个未知数，第三式平方项抵消。",
+                    include_str!("../handoff/R859/quadratic.txt").trim(),
+                )
+            });
+            MATH.as_bytes()
+        }
         "physics.js" => include_bytes!("../handoff/R833/study/physics.js"),
         "chemistry.js" => include_bytes!("../handoff/R833/study/chemistry.js"),
         "biology.js" => include_bytes!("../handoff/R833/study/biology.js"),
@@ -209,7 +218,13 @@ pub fn router(graph: Catalog, path: &path::Path) -> Result<Router> {
                         "\n",
                         include_str!("../handoff/R858/sportmore.css"),
                         "\n",
-                        include_str!("../handoff/R858/mechanics.css")
+                        include_str!("../handoff/R858/mechanics.css"),
+                        "\n",
+                        include_str!("../handoff/R859/artsmore.css"),
+                        "\n",
+                        include_str!("../handoff/R859/algebra.css"),
+                        "\n",
+                        include_str!("../handoff/R859/timetable.css")
                     ),
                 )
             }),
@@ -440,6 +455,14 @@ pub fn router(graph: Catalog, path: &path::Path) -> Result<Router> {
                         include_str!("../handoff/R858/mechanics.js"),
                         "\n",
                         include_str!("../handoff/R858/expand.js"),
+                        "\n",
+                        include_str!("../handoff/R859/artsmore.js"),
+                        "\n",
+                        include_str!("../handoff/R859/algebra.js"),
+                        "\n",
+                        include_str!("../handoff/R859/timetable.js"),
+                        "\n",
+                        include_str!("../handoff/R859/learn.js"),
                         "\n",
                         include_str!("../ui/workshops.js"),
                         "\n",
