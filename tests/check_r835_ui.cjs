@@ -1,0 +1,165 @@
+// Check R835's authored questions against the rendered reader, offline or served.
+'use strict';
+const assert = require('node:assert/strict');
+const {execFileSync} = require('node:child_process');
+const {readFileSync} = require('node:fs');
+const {join} = require('node:path');
+const {pathToFileURL} = require('node:url');
+const {chromium} = require('playwright');
+
+const arg = process.argv[2];
+if (!arg) throw Error('Pass the extracted index.html or the local server URL');
+const url = /^https?:/i.test(arg) ? new URL(arg) : pathToFileURL(arg);
+const offline = url.protocol === 'file:';
+const read = path => readFileSync(join(__dirname, '..', path), 'utf8');
+const links = JSON.parse(read('handoff/R835/links.json'));
+const additions = [];
+const searches = [];
+for (const name of ['physics','chemistry','biology','science']) {
+  const source = read('handoff/R833/study/'+name+'.js');
+  const baseline = JSON.parse(source.slice(source.indexOf('{'), source.lastIndexOf('}')+1));
+  for (const suffix of name==='science' ? ['', '-legacy'] : ['']) {
+    const rows = JSON.parse(read('content/standards/r835-'+name+suffix+'.json'));
+    searches.push(rows[0].title);
+    rows.forEach((row,i)=>{
+      const id = name+(suffix ? '.r835-old.' : '.r835.')+String(i+1).padStart(3,'0');
+      const selected = baseline.standards[row.ref][4];
+      additions.push({...row, id, name, selected, legacy:!!suffix});
+    });
+  }
+}
+assert.equal(additions.length,247);
+assert.equal(links.length,35);
+
+async function check(browser) {
+  const errors = [];
+  const page = await browser.newPage({viewport:{width:1280,height:880}, offline, reducedMotion:'reduce'});
+  page.on('pageerror', err=>errors.push(err.message));
+  await page.goto(url.href,{timeout:60000});
+  for (const term of searches) {
+    await page.locator('[data-tab=catalog]').click();
+    await page.locator('.study-search').fill(term);
+    await page.locator('.study-card').filter({hasText:term}).first().locator('.open-card').click();
+    assert.equal(await page.locator('.detail-rule strong').textContent().then(s=>s.trim()),term);
+  }
+  await page.setViewportSize({width:360,height:780});
+  // Exercise the real routing and grading handlers without a browser round trip per click.
+  const counts = await page.evaluate(({additions,links})=>{
+    const data = new Map(window.studyData.map(d=>[d.name,d]));
+    const task = id=>{
+      const d = data.get(id.split('.')[0]);
+      return d.tasks[id] || d.more[id];
+    };
+    const find = sel=>document.querySelector(sel);
+    function expect(ok,label) {
+      if (!ok) throw Error(label);
+    }
+    function visit(params) {
+      history.replaceState(null,'','#'+new URLSearchParams(params));
+      dispatchEvent(new PopStateEvent('popstate'));
+    }
+    function open(example) {
+      visit({tab:'catalog',course:task(example).card,example});
+    }
+    function question() {
+      return find('.mini-quiz')?.dataset.question;
+    }
+    const counts = {questions:0, legacy:0, links:0};
+    for (const {name,id,ref,selected,title,rule,origin,grade,pair} of additions) {
+      const d = data.get(name), entry = d.more[id], clause = d.standards[ref];
+      expect(entry?.origin===origin && entry.grade===grade && entry.card===d.tasks[origin].card &&
+        clause[4]===selected && clause[3].includes(id),'Registration '+id+' '+ref);
+      open(id);
+      for (const [step,q] of pair.entries()) {
+        if (step) document.querySelectorAll('.task-tabs button')[step].click();
+        const qid = id+(step ? '.transfer' : '.basic');
+        const quiz = find('.mini-quiz');
+        expect(question()===qid && find('.action-list [aria-pressed=true]')?.textContent===title &&
+          find('.detail-rule')?.textContent.includes(rule) &&
+          find('.lesson-task .study-fold')?.textContent.includes(ref),'Lesson '+qid);
+        const choices = quiz.querySelectorAll('.option-row');
+        expect(quiz.querySelector('.question-text')?.textContent===q.prompt &&
+          quiz.querySelector('.hint p')?.textContent===q.hint && choices.length===3 &&
+          q.options.every((opt,i)=>choices[i].textContent==='ABC'[i]+opt),'Question '+qid);
+        choices[q.answer].click();
+        quiz.querySelector('.study-primary').click();
+        const result = quiz.querySelector('.result.correct');
+        expect(result && !result.hidden && choices[q.answer].classList.contains('right') &&
+          result.textContent.includes('ABC'[q.answer]+' · '+q.options[q.answer]) &&
+          result.textContent.includes(q.feedback),'Marking or feedback '+qid);
+        expect(document.documentElement.scrollWidth<=innerWidth+1,'Mobile overflow '+qid);
+        counts.questions++;
+      }
+    }
+    visit({tab:'reference',band:'部分'});
+    expect(find('.match-count')?.textContent==='31 条','Historical registration count');
+    for (const {id,ref,origin} of additions.filter(row=>row.legacy)) {
+      // Exact code matching avoids mistaking "/10" for "/1".
+      for (const original of [false,true]) {
+        visit({tab:'reference',band:'部分',q:ref});
+        const row = [...document.querySelectorAll('.source-row')].find(r=>r.querySelector('small').textContent===ref);
+        const select = row?.querySelector('[aria-label="选取登记任务"]');
+        expect(select?.value===id,'Default pair '+ref);
+        if (original) {
+          select.value=origin;
+          expect(select.value===origin,'Missing original '+ref);
+          select.dispatchEvent(new Event('change',{bubbles:true}));
+        }
+        row.querySelector('.source-actions .study-primary').click();
+        const old = task(origin);
+        const step = old.refs.find(([k])=>k===ref)?.[1]==='迁移题' ? 1 : 0;
+        expect(question()===(original ? old.pair[step].id : id+'.basic'),'Clause '+ref+' '+select.value);
+      }
+      counts.legacy++;
+    }
+    for (const [from,to,why] of links) {
+      open(from);
+      const link = [...document.querySelectorAll('button.related-card')].find(b=>b.querySelector('span')?.textContent===why);
+      expect(link,'Missing link '+from+' → '+to);
+      link.click();
+      expect(task(to).pair.some(q=>q.id===question()),'Wrong target '+from+' → '+to);
+      counts.links++;
+    }
+    return counts;
+  },{additions,links});
+  assert.deepEqual(counts,{questions:494, legacy:31, links:35});
+  if (process.argv.includes('--index')) {
+    const routes = execFileSync(process.env.PYTHON || 'python3',
+      ['-B', join(__dirname,'check_r835.py'), '--reader-index'], {encoding:'utf8', maxBuffer:4*1024*1024});
+    await page.evaluate(([cases, entries])=>{
+      const tasks = new Map(), standards = new Map();
+      for (const d of window.studyData) {
+        for (const [k,v] of Object.entries({...d.tasks,...d.more})) tasks.set(k,v);
+        for (const [k,v] of Object.entries(d.standards)) standards.set(k,v);
+      }
+      const paired = (t,ref)=>t?.pair.length===2 &&
+        t.refs.some(([key,role])=>key===ref && ['两题','新编两题'].includes(role));
+      for (const [ref,id,url] of entries) {
+        const row = standards.get(ref);
+        if (!row || row[1]!==url || (row[4] || row[3][0])!==id || !paired(tasks.get(id),ref))
+          throw Error('Standard '+ref+' '+id);
+      }
+      for (const [course,grade,example,ref,...ids] of cases) {
+        const task = tasks.get(example);
+        if (!paired(task,ref) || task.card!==course || academy.grade(example,task)!==grade)
+          throw Error('Grade or card '+course+' '+example);
+        for (const [step,qid] of ids.entries()) {
+          history.replaceState(null,'','#'+new URLSearchParams({tab:'catalog',course,grade,example,step}));
+          dispatchEvent(new PopStateEvent('popstate'));
+          if (document.querySelector('.mini-quiz')?.dataset.question!==qid ||
+              document.querySelector('.lesson-rule h2')?.textContent!==course.split('/')[1])
+            throw Error('Coverage route '+course+' '+qid);
+        }
+      }
+    },JSON.parse(routes));
+    console.log('Grade and card index passed for 990 pairs and 949 standards entries');
+  }
+  assert.deepEqual(errors,[]);
+  console.log('R835',offline?'offline':'hosted',counts,searches.length,'searches passed');
+}
+
+(async()=>{
+  const browser = await chromium.launch({channel:'chrome',headless:true});
+  try {await check(browser);}
+  finally {await browser.close();}
+})().catch(err=>{console.error(err);process.exitCode=1;});

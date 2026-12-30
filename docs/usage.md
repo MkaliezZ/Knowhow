@@ -2,6 +2,12 @@
 
 [返回首页](../README.md)
 
+## R835 按知识卡和年级选理科题
+
+解压[一至九年级理科学习版](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R835/Knowhow-R835.zip)，在浏览器打开 `index.html`。阅读器沿用 R833，“本次新增”仍指当时新建的知识卡。要查这次补充的内容，在“知识库”搜索[新增要点表](../handoff/R835/details.csv)里的名称。也可以在“课标与原题”输入完整题号，例如 `science.r835.003.transfer`，直接打开水钟的迁移题。
+
+[分年级配题表](../handoff/R835/coverage.csv)按学科、主年级和知识卡列出题号。需要纸笔练习时，按年级筛选[学生练习](../handoff/R835/exercises.csv)，凭题号查[答案与解析](../handoff/R835/answers.csv)。备课时可在[课标对照表](../handoff/R835/standards.csv)核对原件。选择“非双题登记”仍可查原库中没有成对登记题号的 31 条科学记录，例如 `r824/stm-science/23`。默认显示“新编两题”，可在“选取登记任务”中切回原例。新题不会改变原有的课标或教材登记。
+
 ## R834 按年级查找理科要点
 
 解压[一至九年级理科学习版](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R834/Knowhow-R834.zip)，双击 `index.html`。在“知识库”搜索“弹簧的伸长量”“膈肌与呼吸运动”“称重法测浮力”或“酚酞变色与中和终点”。进入知识卡后可在要点间切换，先做基础题，再做迁移题。页面沿用 R833 阅读器。
