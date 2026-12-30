@@ -43,6 +43,9 @@ async function run(browser,width){
   await shot('.matter-scene','atomic-shells');
   await open('生物/显微镜下的倒像');
   const lens=find('.topic-lab[data-model="slide-focus"]'),fields=lens.locator('input');
+  // A task-specific model can precede this shared microscope.
+  const shared=lens.locator('xpath=ancestor::details[1]').locator(':scope > summary').filter({hasText:'再看本课的共用教具'});
+  if(await shared.count())await shared.click();
   await fields.nth(0).press('ArrowLeft');await fields.nth(0).press('ArrowLeft');
   await fields.nth(1).press('ArrowRight');await fields.nth(1).press('ArrowRight');
   const high=lens.getByRole('button',{name:'20×'});

@@ -4,7 +4,7 @@
 
 Knowhow 是面向一至九年级的离线学习工具。按年级和学科查找知识点，用互动教具试一试，再做基础题和迁移题，看看换个情境还能不能用上。
 
-**[下载 R853 离线学习包（开发版，23 科，约 75 MB）](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R853/Knowhow-R853.zip)** · [使用说明](handoff/R853/README.md) · [SHA-256](handoff/R853/SHA256SUMS.txt) · [最新正式版 R744（数学与英语）](https://github.com/MkaliezZ/Knowhow/releases/latest)
+**[下载 R854 离线学习包（开发版，23 科，约 75 MB）](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R854/Knowhow-R854.zip)** · [使用说明](handoff/R854/README.md) · [SHA-256](handoff/R854/SHA256SUMS.txt) · [最新正式版 R744（数学与英语）](https://github.com/MkaliezZ/Knowhow/releases/latest)
 
 完整解压 ZIP，用浏览器打开 `index.html`。讲解、习题、教具和录音都能离线使用，查看外部教材和课标原页需要联网。
 
@@ -25,12 +25,14 @@ Knowhow 是面向一至九年级的离线学习工具。按年级和学科查找
 
 ![学习首页，可按学科选课、搜索知识点或打开互动课堂](docs/screenshots/home.png)
 
-在**结构强度与稳定性**里打开「用标记间距检验简支梁弯曲时的受压与受拉」，把梁向下拖，看看哪一面的标记靠得更近。搜**鱼的游泳与呼吸**，切换「推进」和「鳃区水流」，追踪水经过鱼鳃的方向。
+点选细胞核，打开剖面看内部，再转动细胞，找出被遮住的结构。试试移开发电机的一个电刷，观察回路和电流指示怎样变化。
 
 <p align="center">
-  <a href="docs/screenshots/beam.png"><img src="docs/screenshots/beam.png" alt="向下压弯简支梁，比较上下两面的标距" width="380"></a>
-  <a href="docs/screenshots/fish.png"><img src="docs/screenshots/fish.png" alt="观察水怎样经鱼的口腔流向鳃盖后缘" width="380"></a>
+  <a href="docs/screenshots/cell-cutaway.png"><img src="docs/screenshots/cell-cutaway.png" alt="剖开细胞并放大细胞核" width="380"></a>
+  <a href="docs/screenshots/brushes.png"><img src="docs/screenshots/brushes.png" alt="提起电刷观察回路通断" width="380"></a>
 </p>
+
+[旋转细胞](docs/screenshots/cell-rotation.png) · [草履虫](docs/screenshots/ciliate.png) · [气道切面](docs/screenshots/airway.png) · [指南针](docs/screenshots/compass.png) · [温泉与断裂带](docs/screenshots/hot-spring.png) · [季风](docs/screenshots/monsoon.png) · [编排对照](docs/screenshots/guided-comparison.png) · [简支梁](docs/screenshots/beam.png) · [鱼鳃水流](docs/screenshots/fish.png)
 
 [不倒翁回正](docs/screenshots/tumbler.png) · [血液的组成](docs/screenshots/blood.png) · [地方太阳时](docs/screenshots/solar-noon.png) · [沿溪观察](docs/screenshots/stream.png) · [平面镜成像](docs/screenshots/mirror.png) · [显微镜调焦](docs/screenshots/microscope.png)
 
@@ -40,7 +42,7 @@ Knowhow 是面向一至九年级的离线学习工具。按年级和学科查找
 
 [欧姆定律](docs/screenshots/circuit.png) · [打开细胞](docs/screenshots/cell.png) · [细胞核剖面](docs/screenshots/nucleus.png) · [听力选段](docs/screenshots/listening.png) · [听图走路线](docs/screenshots/picture.png) · [追踪原子](docs/screenshots/particles.png) · [历史证据](docs/screenshots/timeline.png) · [做题与反馈](docs/screenshots/practice.png)
 
-**可选的定制互动**　在解压目录运行 `python3 coach.py`，输入兼容接口的地址、模型和密钥，打开本机网址。进入知识点，在「定制互动」生成活动，保存为 JSON 后可断网导入。包内[四个样例](handoff/R849/examples/)无需 API。[设置与限制](handoff/R849/README.md#接入自己的模型) · [逐卡互动覆盖](handoff/R853/interaction-coverage.csv)
+**定制互动**　在支持的知识点打开「定制互动 → 离线编排对照」，每次只改一个条件，记下两至四组，保存后可断网导入。想让模型帮忙编排，可在解压目录运行 `python3 coach.py` 接入自己的 API。[使用说明](handoff/R854/README.md#定制互动) · [逐卡覆盖](handoff/R854/interaction-coverage.csv)
 
 ## 数据与开发
 

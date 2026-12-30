@@ -1,0 +1,15 @@
+.scene-coach .coach-compose,.scene-coach .coach-generate-plan{background:#e7f5f1;border-color:#a3cfc0;color:#125c4e}
+.scene-coach .investigation-editor{display:grid;gap:10px;min-width:0;margin-top:14px}
+.scene-coach .investigation-editor-fields{display:grid;gap:8px;padding:14px 12px;background:#edf6f5;border-radius:12px}
+.scene-coach .investigation-editor-fields label{display:grid;gap:5px;font-size:14px;font-weight:600;color:#275451}
+.scene-coach .investigation-editor-fields input,.scene-coach .investigation-editor-fields textarea{min-width:0;width:100%;font:inherit;font-weight:400;line-height:1.5;background:#fff;border-radius:8px;padding:8px;border:1px solid #b6cecb;color:#163c45;resize:vertical}
+.scene-coach .investigation-list p,.scene-coach .investigation-delta{margin:6px 0;font-weight:600;color:#315a65;background:#ecf4fc;font-size:14px;border-radius:9px;padding:8px 12px;word-break:break-word}
+.scene-coach .investigation-tabs{display:flex;flex-wrap:wrap;gap:7px;margin:8px 0}
+.scene-coach .investigation-tabs>button{border-radius:10px;font-size:15px;min-height:42px;border:1px solid #94c0b8;padding:8px 13px;background:white;color:#135c53;overflow-wrap:anywhere}
+.scene-coach .investigation-tabs>button[aria-pressed=true]{background:#006557;border-color:#006557;color:white}
+.scene-coach .investigation-view{min-width:0;margin-top:10px;container-type:inline-size}
+.scene-coach .investigation-view>.topic-lab,.scene-coach .investigation-view>.lab-widget{margin:6px 0;background:white}
+.scene-coach .investigation-view>.topic-lab>.topic-head,.scene-coach .investigation-view>.lab-widget .experiment-log{display:none}
+.scene-coach .investigation-editor .coach-actions>button:last-child:enabled{background:#026457;color:white}
+.scene-coach .investigation-editor .coach-actions>button:disabled{opacity:.55}
+.scene-coach .investigation-view .source-scene>.src-tabs,.scene-coach .investigation-view .source-scene .src-tools,.scene-coach .investigation-view .source-scene select,.scene-coach .investigation-view .source-scene .src-caption button{display:none}

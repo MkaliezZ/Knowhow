@@ -4,7 +4,7 @@
 
 Knowhow is an offline study app in Chinese for grades 1–9. Find a topic by grade and subject, explore it with an interactive model, then try a question and apply the idea to a new situation.
 
-**[Download R853 for offline study (development build, 23 subjects, 75 MB)](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R853/Knowhow-R853.zip)** · [Study guide](handoff/R853/README.md) · [SHA-256](handoff/R853/SHA256SUMS.txt) · [Latest release R744 (math and English)](https://github.com/MkaliezZ/Knowhow/releases/latest)
+**[Download R854 for offline study (development build, 23 subjects, 75 MB)](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R854/Knowhow-R854.zip)** · [Study guide](handoff/R854/README.md) · [SHA-256](handoff/R854/SHA256SUMS.txt) · [Latest release R744 (math and English)](https://github.com/MkaliezZ/Knowhow/releases/latest)
 
 Extract the entire ZIP and open `index.html` in a browser. Lessons, exercises, interactive tools and audio work offline. External textbook and curriculum links require internet access.
 
@@ -25,12 +25,14 @@ Extract the entire ZIP and open `index.html` in a browser. Lessons, exercises, i
 
 ![Home screen with subject cards, search and interactive lessons](docs/screenshots/home.png)
 
-In **结构强度与稳定性**, open the beam activity (简支梁) and drag the center down. Which two marks move closer together? In **鱼的游泳与呼吸**, switch from propulsion to gill flow to follow the water.
+Select the nucleus, inspect a section and rotate the cell to see which parts are hidden. In the generator, lift one brush and watch the circuit open.
 
 <p align="center">
-  <a href="docs/screenshots/beam.png"><img src="docs/screenshots/beam.png" alt="Change the curvature of a beam and compare the marks" width="380"></a>
-  <a href="docs/screenshots/fish.png"><img src="docs/screenshots/fish.png" alt="Follow water from the mouth through the gills" width="380"></a>
+  <a href="docs/screenshots/cell-cutaway.png"><img src="docs/screenshots/cell-cutaway.png" alt="Inspect the nucleus" width="380"></a>
+  <a href="docs/screenshots/brushes.png"><img src="docs/screenshots/brushes.png" alt="Lift a brush to break the circuit" width="380"></a>
 </p>
+
+[Rotate a cell](docs/screenshots/cell-rotation.png) · [Paramecium](docs/screenshots/ciliate.png) · [Airway](docs/screenshots/airway.png) · [Compass](docs/screenshots/compass.png) · [Hot springs](docs/screenshots/hot-spring.png) · [Monsoon](docs/screenshots/monsoon.png) · [Plan a comparison](docs/screenshots/guided-comparison.png) · [Beam](docs/screenshots/beam.png) · [Gill flow](docs/screenshots/fish.png)
 
 [Self-righting toy](docs/screenshots/tumbler.png) · [Blood cells](docs/screenshots/blood.png) · [Local solar time](docs/screenshots/solar-noon.png) · [Along a stream](docs/screenshots/stream.png) · [Reflection](docs/screenshots/mirror.png) · [Microscope](docs/screenshots/microscope.png)
 
@@ -40,7 +42,7 @@ In **结构强度与稳定性**, open the beam activity (简支梁) and drag the
 
 [Ohm’s law](docs/screenshots/circuit.png) · [Explore a cell](docs/screenshots/cell.png) · [Nucleus](docs/screenshots/nucleus.png) · [Listen](docs/screenshots/listening.png) · [Directions](docs/screenshots/picture.png) · [Atoms](docs/screenshots/particles.png) · [Historical evidence](docs/screenshots/timeline.png) · [Practice](docs/screenshots/practice.png)
 
-**Optional custom activities.** Run `python3 coach.py` in the extracted folder, supply a compatible API endpoint, model and key, then open the local URL. Choose 定制互动 on a topic page to generate a scene. Save it as JSON for offline use. [Four examples](handoff/R849/examples/) work without an API. [Setup and limitations](handoff/R849/README.md#接入自己的模型) · [Interaction coverage by card](handoff/R853/interaction-coverage.csv)
+**Custom activities.** On supported topics, open 定制互动 → 离线编排对照. Record two to four settings, changing one control at a time. Save and import the JSON offline. For optional AI generation, run `python3 coach.py` and configure your own API. [Instructions](handoff/R854/README.md#定制互动) · [Coverage by card](handoff/R854/interaction-coverage.csv)
 
 ## Data and development
 

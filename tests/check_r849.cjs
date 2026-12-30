@@ -13,6 +13,7 @@ assert.equal(code.split(hook).length,2);
 const context=vm.createContext({window:{},URL,URLSearchParams,console});
 try{
   vm.runInContext(code.replace(hook,hook+`window.capture={model,grades,workshops,studyR849,remapR849,
+    r854:typeof geoNewTopics==='undefined'?null:{cellPlusLabs,physicsPlusLabs,geoNewTopics,geoNewLabs},
     recent:typeof inquiries==='undefined'?null:{inquiries,inquiryEdges,atlasPlusLabs,forumLabs,organismScenes,organismLabs,fieldLabs},
     next:typeof sciencePoints==='undefined'?null:{sciencePoints,scienceConnections,studioCards,natureCards,forcesScenes,matterScenes,sourceScenes,scienceEarthScenes},
     current:typeof lifeLessons==='undefined'?null:{lifeLessons,lifeLinks,lifeStart,languagePairs,lifeCards,civicCards,languageScenes,numberScenes,earthScenes}};return;`),context);
@@ -230,6 +231,49 @@ if(context.window.capture.recent){
   }
   console.log('R853',inquiries.length,'inquiries,',added,'new questions,',inquiryEdges.length,'links,',
     new Set(Object.values(fieldLabs).map(x=>x.model)).size,'science models');
+}
+if(context.window.capture.r854){
+  const {cellPlusLabs,physicsPlusLabs,geoNewTopics,geoNewLabs}=context.window.capture.r854;
+  const seen=new Set();
+  for(const [bank,subject] of [[cellPlusLabs,'生物'],[physicsPlusLabs,'物理'],[geoNewLabs,'地理']]){
+    for(const [id,lab] of Object.entries(bank)){
+      assert(!seen.has(id)&&lab.title&&lab.model&&typeof lab.run==='function',id);
+      assert(w.focused(id)&&w.has(id)&&m.byKey.get(m.owners.get(id))?.subject===subject,id);
+      seen.add(id);
+    }
+  }
+  assert.equal(geoNewTopics.length,Object.keys(geoNewLabs).length);
+  const questions=new Set(),titles=new Set();
+  for(const [id,t] of Object.entries({...geographic.tasks,...geographic.more})){
+    if(!id.includes('.r854.')){
+      titles.add(t.title);
+      for(const q of t.pair)questions.add(q.prompt);
+    }
+  }
+  for(const [n,page,point,key,title,rule,peer] of geoNewTopics){
+    const id='geography.r854.'+String(n).padStart(3,'0'),to='geography.'+peer;
+    const t=geographic.more[id],record=geographic.standards[t.ref];
+    assert.equal(t.grade,7);assert.equal(t.title,title);
+    assert(!titles.has(title)&&t.card==='地理/'+key&&geoNewLabs[id],title);
+    titles.add(title);
+    assert.equal(t.ref,'geography/moe-junior-geography-2025/'+point);
+    assert.equal(record[3].filter(x=>x===id).length,1);
+    assert(t.book[2].endsWith('/'+(page+5)+'.jpg')&&t.book[1].includes('印刷第'+page+'页'),id);
+    assert.equal(m.owners.get(id),t.card);
+    assert(m.byKey.get(t.card).details.some(d=>d.topic===id&&d.rule===rule&&d.page===14),id);
+    for(const [a,b] of [[id,to],[to,id]])
+      assert(m.relations.get(m.owners.get(a)).some(x=>x.start===a&&x.example===b&&x.why&&x.to===m.owners.get(b)),a);
+    const qs=m.exercises(m.examples.get(id));
+    assert.equal(qs.length,2);
+    for(const [i,q] of qs.entries()){
+      assert(q.id===id+(i?'.transfer':'.basic')&&q.prompt&&!questions.has(q.prompt)&&q.feedback&&q.hint,q.id);
+      assert.equal(new Set(q.options).size,3);
+      assert.equal(q.answer.slice(4),q.options['ABC'.indexOf(q.answer[0])]);
+      questions.add(q.prompt);
+    }
+  }
+  console.log('R854',Object.keys(cellPlusLabs).length,'cell and tissue tasks,',
+    Object.keys(physicsPlusLabs).length,'physics tasks,',geoNewTopics.length,'new geography topics');
 }
 const bySubject={};
 const version=w.version||(w.media?'R850':'R849');

@@ -1,0 +1,32 @@
+/* Scoped controls keep the worksheet and annotated diagrams independently usable. */
+.cell-plus{--cp-ink:#11444a;--cp-fr:#006c62;min-width:0;overflow-wrap:anywhere;color:var(--cp-ink)}
+.study .cell-plus p{color:var(--cp-ink);font-size:15px;line-height:1.65;margin:7px 0}
+.cell-plus .cp-figure{margin:8px auto 0;background:#ecf6f4;border:1px solid #c3dfd9;border-radius:15px;overflow:hidden;isolation:isolate;max-width:620px;position:relative;user-select:none;-webkit-user-select:none}
+.cell-plus .cp-screen{position:relative;line-height:0}
+.cell-plus .cp-screen svg{display:block;width:100%;height:auto;max-width:none;max-height:none;font:bold 15px system-ui,sans-serif;font-variant-numeric:tabular-nums}
+.cell-plus [data-tap]{cursor:pointer;touch-action:manipulation}
+.cell-plus [data-control]{cursor:ew-resize;touch-action:none}
+.cell-plus [data-vertical]{cursor:ns-resize}
+.cell-plus .cp-screen:has([data-control]){touch-action:pan-y pinch-zoom}
+.cell-plus .cp-screen:has([data-vertical]){touch-action:pinch-zoom}
+.cell-plus [data-control]:hover,.cell-plus [data-tap]:hover{filter:brightness(1.08)}
+.cell-plus .cp-band{background:#123d47;color:#fff;padding:10px 14px;line-height:1.55;font-size:14px;letter-spacing:.01em;font-variant-numeric:tabular-nums}
+.cell-plus .cp-controls{margin:13px 0 7px;display:grid;gap:9px}
+.study .cell-plus .cp-row{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin:0;line-height:1.5;min-width:0}
+.study .cell-plus .cp-row strong{font-size:14px;color:var(--cp-ink);font-weight:650}
+.cell-plus .cp-group{display:flex;gap:6px;flex-wrap:wrap}
+.study .cell-plus button{margin:0;padding:8px 12px;color:#16525a;border:1px solid #b3d4ce;border-radius:10px;background:#fff;min-height:40px;font-size:14px;line-height:1.5;text-align:center;white-space:normal}
+.study .cell-plus button:hover{filter:brightness(.95)}
+.study .cell-plus button[aria-pressed="true"],.study .cell-plus .cp-verify{background:var(--cp-fr);border-color:var(--cp-fr);color:#fff}
+.study .cell-plus button:focus-visible,.study .cell-plus input:focus-visible{outline:3px solid #b8551e;outline-offset:2px}
+.study .cell-plus .cp-row input[type=range]{width:auto;min-width:80px;flex:1 1 130px;height:38px;margin:0 4px;accent-color:var(--cp-fr)}
+.study .cell-plus .cp-row .cp-reading{font-size:14px;font-weight:650;font-variant-numeric:tabular-nums;color:var(--cp-fr);margin-left:auto}
+.study .cell-plus .cp-verify{display:block;width:100%;font-size:15px;margin:11px 0;font-weight:650}
+.study .cell-plus .cp-note{font-size:13px;color:#456064;margin:6px 0}
+@media(max-width:480px){
+ .study .cell-plus .cp-row input[type=range]{flex-basis:100%;order:3}
+ .study .cell-plus .cp-group{width:100%}
+ .study .cell-plus .cp-group button{flex:auto;padding-inline:8px}
+ .cell-plus .cp-band{padding:9px 11px}
+}
+@media(pointer:coarse){.study .cell-plus button,.study .cell-plus .cp-row input[type=range]{min-height:44px}}

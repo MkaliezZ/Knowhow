@@ -6,6 +6,10 @@ Counts, downloads and outstanding checks refer to the versions listed below.
 
 ## Version history
 
+**R854 Exploring cells, generators and regional geography** · [Study guide](handoff/R854/README.md) · [Coverage](handoff/R854/interaction-coverage.csv)
+
+Inspect structures inside a cell, lift a generator brush or track monsoon winds. The reader adds 15 grade 7 geography topics with 30 original questions and 15 links. There are 134 biology and 104 physics activities linked to tasks, including nine supplementary records. Of 18,192 primary tasks, 2,094 now have task or question activities and 16,098 share a model. Supported topics allow offline comparison authoring and optional generation with your own API.
+
 **R853 Forces, living systems and map reading** · [Study guide](handoff/R853/README.md) · [Interaction coverage](handoff/R853/interaction-coverage.csv)
 
 Trace gill flow, move a toy’s center of mass or compare local solar times. This build adds nine science topics, 18 original questions and eight links. The 944 remaining tasks across geography, biology, civics and science now have access to built-in activities. Of the 18,192 source tasks, 1,865 use task or question activities and 16,327 rely on shared models. Review of each task and curriculum coverage continues.
