@@ -16,6 +16,7 @@ const links = JSON.parse(read('handoff/R835/links.json'));
 const additions = [];
 const searches = [];
 const selections = new Map();
+const legacyPairs = new Map();
 for (const name of ['physics','chemistry','biology','science']) {
   const source = read('handoff/R833/study/'+name+'.js');
   const baseline = JSON.parse(source.slice(source.indexOf('{'), source.lastIndexOf('}')+1));
@@ -26,6 +27,7 @@ for (const name of ['physics','chemistry','biology','science']) {
     rows.forEach((row,i)=>{
       const id = name+(suffix ? '.r835-old.' : '.r835.')+String(i+1).padStart(3,'0');
       const selected = baseline.standards[row.ref][4];
+      if (suffix) legacyPairs.set(row.ref,baseline.tasks[row.origin]);
       additions.push({...row, id, name, selected, legacy:!!suffix});
     });
   }
@@ -40,9 +42,11 @@ async function check(browser) {
   await page.goto(url.href,{timeout:60000});
   // Three formerly unpaired R824 entries gain a direct pair in R836.
   // Their R835 authored exercises must remain separately selectable.
-  const [reviewed,isR838,isR841] = await page.evaluate(()=>[
-    typeof registerR836==='function',typeof registerR838==='function',typeof registerR841==='function'
+  const [reviewed,isR838,isR841,isR842] = await page.evaluate(()=>[
+    typeof registerR836==='function',typeof registerR838==='function',typeof registerR841==='function',
+    typeof registerR842==='function'
   ]);
+  const review = isR842 ? JSON.parse(read('content/standards/r842.json')) : null;
   if (isR841) {
     const {subjects,clauses} = JSON.parse(read('content/standards/r841-practice.json'));
     for (const [name,rows] of Object.entries(subjects)) {
@@ -59,6 +63,14 @@ async function check(browser) {
     'r824/stm-science/41':'science.electromagnet-vs-magnet-and-application',
     'r824/stm-science/43':'science.nested-moon-earth-sun-path'
   } : {};
+  // R842 can complete an original pair for a legacy clause (e.g. lunar phases).
+  // Keep the R835 pair accessible even when the original becomes the default.
+  if (review) for (const {ref,origin} of additions.filter(row=>row.legacy)) {
+    const task = legacyPairs.get(ref);
+    const prior = task.refs.find(([code])=>code===ref)?.[1];
+    if (task.pair.every((q,i)=>prior===['基础题','迁移题'][i] || review.review[q.id]?.ref===ref))
+      defaults[ref] ??= origin;
+  }
   for (const term of searches) {
     await page.locator('[data-tab=catalog]').click();
     await page.locator('.study-search').fill(term);
@@ -67,7 +79,7 @@ async function check(browser) {
   }
   await page.setViewportSize({width:360,height:780});
   // Exercise the real routing and grading handlers without a browser round trip per click.
-  const counts = await page.evaluate(({additions,links,defaults,reviewed,isR838,isR841})=>{
+  const counts = await page.evaluate(({additions,links,defaults,reviewed,isR838,isR841,review})=>{
     const data = new Map(window.studyData.map(d=>[d.name,d]));
     const task = id=>{
       const d = data.get(id.split('.')[0]);
@@ -124,6 +136,20 @@ async function check(browser) {
       expect(find('.match-count')?.textContent==='1 条' && find('.source-row')?.textContent.includes('仅任务'),
         'R838 task-only registration');
     }
+    // R842 reuses original questions, including material-only tasks, without
+    // turning them into additional R835 exercises.
+    if (review) for (const [ref,c] of Object.entries(review.clauses)) {
+      const book = review.sources[c.source];
+      const url = book.url+'#page='+(c.printed+book.offset);
+      const ids = Object.keys(review.review).filter(id=>review.review[id].ref===ref);
+      const entry = data.get('science').standards[ref];
+      expect(ids.length && entry?.[0]===c.section && entry[1]===url && entry[2]===c.outcome,ref);
+      visit({tab:'reference',q:ref});
+      const row = [...document.querySelectorAll('.source-row')].find(r=>r.querySelector('small').textContent===ref);
+      expect(row?.querySelector('a')?.href===url,'Source '+ref);
+      row.querySelector('.study-primary').click();
+      expect(ids.includes(question()),'Original question '+ref);
+    }
     for (const {id,ref,origin} of additions.filter(row=>row.legacy)) {
       // Exact code matching avoids mistaking "/10" for "/1".
       for (const original of [false,true]) {
@@ -153,7 +179,7 @@ async function check(browser) {
       counts.links++;
     }
     return counts;
-  },{additions,links,defaults,reviewed,isR838,isR841});
+  },{additions,links,defaults,reviewed,isR838,isR841,review});
   assert.deepEqual(counts,{questions:additions.length*2, legacy:31, links:35});
   if (process.argv.includes('--index')) {
     const routes = execFileSync(process.env.PYTHON || 'python3',

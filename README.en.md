@@ -8,7 +8,7 @@
 
 > **Grades 1–9 English and math corrections · R828** · [Workbook](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R828/Knowhow-R828-handoff.zip) · [Grade worksheets](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R828/Knowhow-R828-grades-1-9.zip) · [Five R744 corrections including Grade 6 English Q04732](handoff/R828/README.md#r744-题包勘误) · Audio requires internet access
 
-> **Grades 1–9 study edition · R841** · [Download the study space, exercises and offline audio](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R841/Knowhow-R841.zip) · [Scope and checks](handoff/R841/README.md) · [Preview](handoff/R833/interaction.md) · [Checksums](handoff/R841/SHA256SUMS.txt)
+> **Grades 1–9 study edition · R842** · [Download the study space, exercises and offline audio](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R842/Knowhow-R842.zip) · [Scope and checks](handoff/R842/README.md) · [Preview](handoff/R833/interaction.md) · [Checksums](handoff/R842/SHA256SUMS.txt)
 
 > **Concise edition · R818** · [Download the nine-subject guide](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R812/Knowhow-R812.zip) · [Scope and checks](handoff/R818/README.md)
 
@@ -25,7 +25,13 @@ cargo run --release --locked -- serve knowhow.sqlite 8799
 
 Open the [local learning interface](http://127.0.0.1:8799/). Sessions are stored locally in `knowhow.sqlite`. See the [API and setup guide in Chinese](docs/usage.md).
 
-## Current status · R841 (development)
+## Current status · R842 (development)
+
+**R842 Review of 98 original science questions** · [Scope and checks](handoff/R842/README.md) · [98 decisions](handoff/R842/review.csv) · [All 1,422 questions](handoff/R842/questions.csv) · [By grade](handoff/R842/grades.csv) · [Remaining 67](handoff/R842/pending.csv)
+
+**33 additional questions now have direct citations.** Five came from the 40 questions with insufficient evidence in R841, and 28 came from the 58 outside that review. Examples include following an assembly plan, organizing a demonstration of handmade instruments and identifying the engineering problem in a Mars landing.
+
+Direct citations now cover **1,355 of 1,422** science questions, up from 1,322. Of the 67 still open, 35 and 30 remain from the two groups above. The other two are the deferred Grade 1 seat-number questions. The [task register](handoff/R842/tasks.csv) still has 710 of 711 objectives on record. Original questions and answers, English, mathematics and items missing source documents are unchanged.
 
 **R841 Science questions, six-subject audit and humanities lessons** · [Study guide](handoff/R841/README.md) · [75 questions](handoff/R841/review.csv) · [Grades 1–9](handoff/R841/grades.csv) · [148 lessons](handoff/R841/lessons.csv)
 
@@ -908,6 +914,7 @@ R686 added **60 topics and 120 questions** for 20 senior biology textbooks, 15 g
 
 ## Development and handoff
 
+- [R842 Review of 98 original science questions](handoff/R842/README.md) · [98 decisions](handoff/R842/review.csv) · [All 1,422 questions](handoff/R842/questions.csv) · [By grade](handoff/R842/grades.csv) · [Remaining 67](handoff/R842/pending.csv)
 - [R841 Science questions, six-subject audit and humanities lessons](handoff/R841/README.md) · [75 questions](handoff/R841/review.csv) · [Grades 1–9](handoff/R841/grades.csv) · [148 lessons](handoff/R841/lessons.csv)
 - [R840 Grade 1 science seat-number review](handoff/R840/README.md) · [Two original questions](handoff/R840/questions.csv) · [Textbook and standards pages](handoff/R840/sources.csv)
 - [R839 Review of two science tasks](handoff/R839/README.md) · [Task decisions](handoff/R839/review.csv) · [Four original questions](handoff/R839/questions.csv) · [Evidence](handoff/R839/evidence.md) · [Source pages](handoff/R839/sources.csv) · [Deferred task](handoff/R839/pending.csv)

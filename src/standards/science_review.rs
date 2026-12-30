@@ -1,3 +1,4 @@
+mod remainder;
 // R836 is an additive register. A citation to a task alone must not grant
 // either question a direct reference.
 use crate::catalog::Catalog;
@@ -322,5 +323,5 @@ pub(crate) fn check(graph: &Catalog) -> Result<(usize, usize, usize)> {
     }
     let questions = serde_json::from_str(include_str!("../../content/standards/r841.json"))?;
     check_questions(graph, &data, &registered, &mut cited, &questions)?;
-    Ok((registered.len(), cited.len(), pending.len()))
+    remainder::check(graph, &data, &registered, &cited, &pending)
 }

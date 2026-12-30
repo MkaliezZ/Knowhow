@@ -149,33 +149,46 @@ function expectR839() {
   }
 }
 
-function expectR841() {
-  const {clauses:added,review} = JSON.parse(read('content/standards/r841.json'));
-  const practice = JSON.parse(read('content/standards/r841-practice.json'));
-  const source = _sources['stm-science'].url;
-  for (const [ref,{section,printed,outcome}] of Object.entries(added)) {
+function expectOriginalReview(release) {
+  const {clauses:added,review,sources} = JSON.parse(read('content/standards/r'+release+'.json'));
+  for (const [ref,{section,printed,outcome,source}] of Object.entries(added)) {
     assert.ok(!clauses[ref],ref);
-    clauses[ref] = [section,source+'#page='+(printed+3),outcome,[],null];
+    const url = sources ? sources[source].url : _sources['stm-science'].url;
+    const offset = source==='science-2022'?7:3;
+    clauses[ref] = [section,url+'#page='+(printed+offset),outcome,[],null];
   }
-  // The input consists of every still uncited original question with an existing
-  // task registration. A new pair on the same card cannot fill an original slot.
+  // R842 adds the original tasks already registered before R836. A new pair
+  // on the same card cannot fill an original slot in either round.
   const roles = ['基础题','迁移题'];
+  if (release===842) {
+    const supplement = JSON.parse(read('content/practice/concept-supplement.json'));
+    for (const [id,old] of Object.entries(bank.tasks)) {
+      if (expected[id] || !old.refs.length) continue;
+      const refs = old.refs.map(row=>[...row]);
+      if (roles.every(role=>refs.some(([,r])=>r==='两题' || r===role))) continue;
+      originals[id] = old;
+      const checks = supplement.review[id]?.checks?.map(([label,url,,reason])=>[label,url,reason]);
+      expected[id] = {ref:refs[0][0],role:refs[0][1],refs,checks};
+    }
+    assert.equal(Object.keys(originals).length,168+43);
+  }
   const uncovered = new Map();
   for (const [id,task] of Object.entries(expected)) {
-    const {ref,role} = task;
-    if (!ref || role==='两题') continue;
+    if (!task.ref) continue;
+    const refs = task.refs || [[task.ref,task.role]];
     originals[id].pair.forEach((q,i)=>{
-      if (role!==roles[i]) uncovered.set(q.id,[id,roles[i]]);
+      if (!refs.some(([,r])=>r==='两题'||r===roles[i])) uncovered.set(q.id,[id,roles[i]]);
     });
   }
   assert.deepEqual(Object.keys(review).sort(),[...uncovered.keys()].sort());
   const notes = new Map();
-  for (const [qid,{topic,ref,reason,page}] of Object.entries(review)) {
+  for (const [qid,{topic,ref,reason,page,source}] of Object.entries(review)) {
     const [id,role] = uncovered.get(qid);
     assert.equal(topic,id,qid);
     assert.ok(reason.trim() && Number.isInteger(page) && page>0,qid);
     if (!notes.has(id)) notes.set(id,[]);
-    notes.get(id).push(role+(ref?'':'暂缓')+'（印刷第'+page+'页）'+reason);
+    const edition = sources ? sources[source].year+' 版' : '印刷';
+    notes.get(id).push(role+(ref?'':'暂缓')+'（'+edition+'第'+page+'页）'+reason);
     if (!ref) continue;
     const task = expected[id];
     const refs = task.refs ??= [[task.ref,task.role]];
@@ -191,10 +204,15 @@ function expectR841() {
     const task = expected[id];
     const refs = task.refs ??= [[task.ref,task.role]];
     task.role = refs[0][1];
-    const direct = refs.filter(([,r])=>r!=='仅任务');
-    task.status = direct.some(([,r])=>r==='两题')?'同条直引两题':['仅条目','单题直引','分条直引'][direct.length];
-    task.note = 'R841 · '+lines.join(' ');
+    const direct = new Set(refs.map(([,r])=>r).filter(r=>r!=='仅任务'));
+    task.status = direct.has('两题')?'同条直引两题':['仅条目','单题直引','分条直引'][direct.size];
+    task.note = 'R'+release+' · '+lines.join(' ');
   }
+}
+
+function expectR841() {
+  expectOriginalReview(841);
+  const practice = JSON.parse(read('content/standards/r841-practice.json'));
   const authored = [];
   for (const [name,rows] of Object.entries(practice.subjects)) {
     rows.forEach((row,i)=>{
@@ -220,9 +238,9 @@ async function check(browser) {
   const page = await browser.newPage({offline,viewport:{width:1280,height:880},reducedMotion:'reduce'});
   page.on('pageerror',err=>errors.push(err.message));
   await page.goto(url.href,{timeout:60000});
-  const [isR837,isR838,isR839,isR841] = await page.evaluate(()=>[
+  const [isR837,isR838,isR839,isR841,isR842] = await page.evaluate(()=>[
     typeof registerR837==='function',typeof registerR838==='function',typeof registerR839==='function',
-    typeof registerR841==='function'
+    typeof registerR841==='function',typeof registerR842==='function'
   ]);
   assert.ok(!isR839 || (isR838 && isR837),'R839 reader lacks earlier registrations');
   if (isR837) expectR837();
@@ -230,9 +248,11 @@ async function check(browser) {
   if (isR839) expectR839();
   assert.ok(!isR841 || isR839,'R841 reader lacks R839 registration');
   const authored = isR841?expectR841():[];
+  assert.ok(!isR842 || isR841,'R842 reader lacks R841 registration');
+  if (isR842) expectOriginalReview(842);
   const pendingIds = Object.keys(_pending).filter(id=>!expected[id].ref);
   if (isR837) assert.equal(pendingIds.length,isR839?1:isR838?2:3);
-  const counts = await page.evaluate(({originals,expected,clauses,extras,turns,authored})=>{
+  const counts = await page.evaluate(({originals,expected,clauses,extras,turns,authored,isR842})=>{
     const d = window.studyData.find(row=>row.name==='science');
     const find = sel=>document.querySelector(sel);
     function check(ok,label) {
@@ -250,6 +270,7 @@ async function check(browser) {
     check(find('.match-count')?.textContent===total+' 条','Science clause count');
     equal(Object.keys(d.standards).sort(),Object.keys(clauses).sort(),'Science inventory');
     for (const [ref,clause] of Object.entries(clauses)) equal(d.standards[ref],clause,'Index '+ref);
+    let extraRoutes=0;
     for (const [id,{ref,origin}] of Object.entries(extras)) {
       const extra = d.more[id];
       check(extra?.origin===origin && extra.status==='R835 原创双题','R835 origin '+id);
@@ -262,13 +283,27 @@ async function check(browser) {
         check(extra.note.includes('R837'),'R837 origin note '+id);
       if (expected[origin]?.note.startsWith('R839 · '))
         check(extra.note.includes('R839'),'R839 origin note '+id);
-      if (expected[origin]?.note.startsWith('R841 · ')) {
-        check(extra.note.includes('R841'),'R841 origin note '+id);
+      const round = expected[origin]?.note.match(/^R84[12] · /)?.[0].slice(0,4);
+      if (round) {
+        check(extra.note.includes(round),round+' origin note '+id);
         for (const [code,role] of expected[origin].refs)
-          check(extra.note.includes(code+'（'+role+'）'),'R841 origin role '+id);
+          check(extra.note.includes(code+'（'+role+'）'),round+' origin role '+id);
+      }
+      if (isR842) {
+        reference(ref);
+        const entry = [...document.querySelectorAll('.source-row')].find(r=>r.querySelector('small').textContent===ref);
+        const picker = entry?.querySelector('[aria-label="选取登记任务"]');
+        check(picker && picker.value===(clauses[ref][4]||clauses[ref][3][0]),'R835 default '+ref);
+        picker.value=id;
+        picker.dispatchEvent(new Event('change',{bubbles:true}));
+        check(picker.selectedOptions[0]?.textContent.includes(' · 新编两题 · 补充 · '+extra.title),'R835 selection '+id);
+        entry.querySelector('.source-actions .study-primary').click();
+        check(find('.mini-quiz')?.dataset.question===id+'.basic' &&
+          find('.lesson-task .study-fold')?.textContent.includes(extra.note),'R835 route '+id);
+        extraRoutes++;
       }
     }
-    let questions=0, reverse=0, pending=0, authoredQuestions=0;
+    let questions=0, reverse=0, pending=0, authoredQuestions=0, otherQuestions=0;
     for (const {name,id,origin,grade,ref,rule,title,pair,why} of authored) {
       const subject = window.studyData.find(row=>row.name===name);
       const t = subject.more[id];
@@ -336,7 +371,7 @@ async function check(browser) {
           picker.dispatchEvent(new Event('change',{bubbles:true}));
           check(picker.selectedOptions[0]?.textContent.includes(' · '+role+' · '+old.title),'Option '+id);
         } else check(ids.length===1 && row.textContent.includes(' · '+role+' · '+old.title),'Single '+id);
-        reverse++;
+        if (old.status==='未见直接登记') reverse++;
       } else pending++;
       row.querySelector('.source-actions .study-primary').click();
       const first = role==='迁移题'?1:0;
@@ -396,20 +431,23 @@ async function check(browser) {
         quiz.querySelector('.study-primary').click();
         const result = quiz.querySelector('.result.correct');
         check(result?.textContent.includes(q.answer) && result.textContent.includes(q.feedback),'Grading '+q.id);
-        questions++;
+        if (old.status==='未见直接登记') questions++;
+        else otherQuestions++;
       }
     }
-    return {questions,reverse,pending,total,authoredQuestions};
-  },{originals,expected,clauses,extras,turns,authored});
+    return {questions,reverse,pending,total,authoredQuestions,otherQuestions,extraRoutes};
+  },{originals,expected,clauses,extras,turns,authored,isR842});
   const newClauses = Object.keys(clauses).length-oldCount;
   assert.deepEqual(counts,{questions:336,reverse:168-pendingIds.length,
-    pending:pendingIds.length,total:oldCount+newClauses,authoredQuestions:authored.length*2});
+    pending:pendingIds.length,total:oldCount+newClauses,authoredQuestions:authored.length*2,
+    otherQuestions:isR842?86:0,extraRoutes:isR842?Object.keys(extras).length:0});
   await page.setViewportSize({width:360,height:780});
   const pendingId = pendingIds.find(id=>id!==turns);
   const mobileIds = [Object.keys(expected).find(k=>expected[k].role==='迁移题'),pendingId];
   if (isR837) mobileIds.push(...Object.keys(transfers));
   if (isR838) mobileIds.push(directions,turns);
   if (isR841) mobileIds.push(Object.keys(expected).find(id=>expected[id].status==='分条直引'));
+  if (isR842) mobileIds.push(Object.keys(expected).find(id=>expected[id].refs?.some(([code])=>code.startsWith('r842/'))));
   for (const id of new Set(mobileIds.filter(Boolean))) {
     const q = originals[id].pair[1];
     await page.locator('.study-search').fill(q.id);
@@ -427,7 +465,7 @@ async function check(browser) {
     assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),id);
   }
   assert.deepEqual(errors,[]);
-  console.log(isR841?'R841':isR839?'R839':isR838?'R838':isR837?'R837':'R836',offline?'offline':'hosted',counts,newClauses,'new clauses passed');
+  console.log(isR842?'R842':isR841?'R841':isR839?'R839':isR838?'R838':isR837?'R837':'R836',offline?'offline':'hosted',counts,newClauses,'new clauses passed');
 }
 
 (async()=>{

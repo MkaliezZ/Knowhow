@@ -23,15 +23,17 @@ async function check(browser, width) {
       if (/^https?:/.test(req.url()) && (!hosted || new URL(req.url()).origin!==url.origin)) errors.push(req.url());
     });
     await page.goto(url.href, {timeout:40000});
-    const {reviewed,isR838,isR839,isR841,partial} = await page.evaluate(()=>({
+    const {reviewed,isR838,isR839,isR841,isR842,partial} = await page.evaluate(()=>({
       reviewed:typeof registerR836==='function',isR838:typeof registerR838==='function',
       isR839:typeof registerR839==='function',isR841:typeof registerR841==='function',
+      isR842:typeof registerR842==='function',
       partial:studyData.flatMap(d=>Object.values(d.standards)).filter(row=>!row[4]).length
     }));
     const additional = await page.evaluate(()=>window.humanities?.length===3);
     const practice = isR841 ? require('../content/standards/r841-practice.json') : null;
-    const extraClauses = isR841 ? Object.keys(require('../content/standards/r841.json').clauses).length+
-      Object.keys(practice.clauses).length : 0;
+    const extraClauses = (isR841 ? Object.keys(require('../content/standards/r841.json').clauses).length+
+      Object.keys(practice.clauses).length : 0) +
+      (isR842 ? Object.keys(require('../content/standards/r842.json').clauses).length : 0);
     if (!isR841) assert.equal(partial,isR838?37:reviewed?36:31);
     const find = s=>page.locator(s);
     const tab = async name=>{

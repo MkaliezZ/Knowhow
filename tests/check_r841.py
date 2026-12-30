@@ -140,7 +140,10 @@ def check():
         humanities(z)
     for file in (ROOT/'README.md',ROOT/'README.en.md',HERE/'README.md'):
         text = file.read_text()
-        assert 'handoff/R841/Knowhow-R841.zip' in text[:2200]
+        if file.parent==HERE:
+            assert 'handoff/R841/Knowhow-R841.zip' in text[:2200]
+        else:
+            assert 'handoff/R841/README.md' in text
         for url in re.findall(r'\]\(([^)]+)\)',text):
             if '://' not in url and ('R841' in url or file.parent==HERE):
                 assert (file.parent / url.split('#')[0]).exists(), url
