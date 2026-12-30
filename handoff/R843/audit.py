@@ -180,7 +180,7 @@ def grades(previous, science, practice):
     return rows
 
 
-def humanities(base, content, originals, expansion=None):
+def humanities(base, content, originals, expansion=None, *, revisions=()):
     from humanities import collect
 
     files, _ = collect(base, originals)
@@ -235,6 +235,9 @@ def humanities(base, content, originals, expansion=None):
         if expansion is not None:
             layers.append(('R844', expansion[name]['lessons']))
             added_cards.extend(expansion[name]['cards'])
+        for version, data in revisions:
+            layers.append((version, data[name]['lessons']))
+            added_cards.extend(data[name]['cards'])
         for card in added_cards:
             key = subject + '/' + card['title']
             check(card['rule'].strip() and key not in cards, key)
@@ -277,7 +280,7 @@ def humanities(base, content, originals, expansion=None):
                     ]
                 )
                 ids = {q['id'] for q in t['pair']}
-                if rev == 'R844':
+                if rev not in ('R841', 'R843'):
                     low, high = stage(name, section)
                     check(not exercised.intersection(ids) and low <= t['grade'] <= high, tid)
                     if ref not in primary:

@@ -29,6 +29,21 @@ ADDED = {
 }
 
 
+def verify_page(sources, row, key, number, link):
+    source = sources[key]
+    leaf = number + int(source['页码偏移'])
+    assert 0 < number < leaf <= {'2017': 101, '2022': 193, '2025': 189}[source['版本']]
+    fields(
+        row,
+        '版本 印刷页 PDF页 原件SHA-256 ' + link,
+        source['版本'],
+        number,
+        leaf,
+        source['SHA-256'],
+        source['原件链接'] + '#page=' + str(leaf),
+    )
+
+
 def science(z, tables):
     data = read('r844')
     bank = reader(z, 'science')
@@ -45,20 +60,6 @@ def science(z, tables):
     assert data['clauses'].keys() == {'r844/stm-science/61'}
     assert pending.keys() == previous.keys() - ADDED.keys()
     assert all(pending[k] == previous[k] for k in seat)
-
-    def verify_page(row, key, number, link):
-        source = sources[key]
-        leaf = number + int(source['页码偏移'])
-        assert 0 < number < leaf <= {'2017': 101, '2022': 193, '2025': 189}[source['版本']]
-        fields(
-            row,
-            '版本 印刷页 PDF页 原件SHA-256 ' + link,
-            source['版本'],
-            number,
-            leaf,
-            source['SHA-256'],
-            source['原件链接'] + '#page=' + str(leaf),
-        )
 
     for qid, item in data['review'].items():
         old, r = previous[qid], review[qid]
@@ -81,7 +82,7 @@ def science(z, tables):
         )
         fields(r, '复核结果 直引条款编号 核验说明', '新增直引' if code else '依据不足', code, item['reason'])
         key, page = item['source'], item['page']
-        verify_page(r, key, page, '核对原页')
+        verify_page(sources, r, key, page, '核对原页')
         assert key == 'stm-science' or sources[key]['版本'] in t['book'][0]
         if code:
             assert old['题型'] == '基础题'
@@ -98,28 +99,28 @@ def science(z, tables):
         for source, n, reason in item['checks']:
             assert (source, n) != (key, page) and reason.strip()
             check = checks.pop((qid, sources[source]['版本'], str(n)))
-            verify_page(check, source, n, '补充对照页')
+            verify_page(sources, check, source, n, '补充对照页')
             assert check['对照说明'] == reason
     assert not checks
     cumulative(z, tables, bank, pending)
 
 
-def cumulative(z, tables, bank, pending):
+def cumulative(z, tables, bank, pending, *, previous='R843', added=ADDED):
     questions = unique(tables['questions'], '原题号')
     tasks = unique(tables['tasks'], '原任务编号')
     assert len(questions) == 1422 and len(tasks) == 711 and tasks.keys() == bank['tasks'].keys()
     assert {k for k, q in questions.items() if not q['直引条款编号']} == pending.keys()
-    for old in prior(z, 'R843科学原题'):
+    for old in prior(z, previous + '科学原题'):
         qid = old['原题号']
-        if qid in ADDED:
+        if qid in added:
             assert not old['直引条款编号']
-            old.update(课标直接登记='是', 直引条款编号=ADDED[qid], 本轮处理='新增直引')
+            old.update(课标直接登记='是', 直引条款编号=added[qid], 本轮处理='新增直引')
         elif old['直引条款编号']:
             old['本轮处理'] = '沿用原登记'
         assert questions[qid] == old, qid
 
     tally = Counter()
-    for old in prior(z, 'R843科学任务'):
+    for old in prior(z, previous + '科学任务'):
         tid = old['原任务编号']
         task = bank['tasks'][tid]
         refs = set(old['任务已有条款'].split())
@@ -147,15 +148,15 @@ def cumulative(z, tables, bank, pending):
         )
         old['任务已有条款'] = ' '.join(sorted(refs))
         assert tasks[tid] == old, tid
-    for old in prior(z, 'R843科学未直引原题'):
+    for old in prior(z, previous + '科学未直引原题'):
         if old['原题编号'] in pending:
             r = pending[old['原题编号']]
             assert r == old | {'说明': r['说明'], '任务已有条款': tasks[old['原任务编号']]['任务已有条款']}
     grades = unique(tables['grades'], '主年级')
     assert len(grades) == 9
-    for old in prior(z, 'R843科学分年级'):
+    for old in prior(z, previous + '科学分年级'):
         g = int(old['主年级'])
-        new = sum(questions[k]['主年级'] == str(g) for k in ADDED)
+        new = sum(questions[k]['主年级'] == str(g) for k in added)
         direct, left = tally[g, True], tally[g, False]
         assert int(old['累计直引']) + new == direct
         fields(
@@ -239,25 +240,29 @@ def authored(questions, lesson, item, prompts):
         )
 
 
-def humanities(z, tables):
-    old = unique(prior(z, 'R843文科要点'), '示例编号')
+def humanities(z, tables, *, version='R844', previous_version='R843', counts=None):
+    counts = counts or {'geography': 100, 'history': 111, 'civics': 103}
+    old = unique(prior(z, previous_version + '文科要点'), '示例编号')
     lessons = unique(tables['lessons'], '示例编号')
-    previous = unique(prior(z, 'R843文科课标与例题'), '登记编号')
+    previous = unique(prior(z, previous_version + '文科课标与例题'), '登记编号')
     linked = unique(tables['humanities'], '登记编号')
     practice = unique(tables['practice'], '题号')
-    data, earlier = read('r844-humanities'), read('r843-humanities')
+    data = read(version.lower() + '-humanities')
+    earlier = [read(f'r{index}-humanities') for index in range(843, int(version[1:]))]
     new_pairs = sum(len(x['practice']) for x in data.values())
-    assert len(old) == 386 and len(lessons) == len(old) + 314 + new_pairs
-    assert {name: len(items['practice']) for name, items in data.items()} == {
-        'geography': 7,
-        'history': 22,
-        'civics': 5,
-    }
+    assert len(lessons) == len(old) + sum(counts.values()) + new_pairs
+    if version == 'R844':
+        assert len(old) == 386
+        assert {name: len(items['practice']) for name, items in data.items()} == {
+            'geography': 7,
+            'history': 22,
+            'civics': 5,
+        }
     assert len(practice) == 2 * new_pairs
     assert linked.keys() == previous.keys() and len(linked) == sum(HUMANITIES.values())
     assert data.keys() == HUMANITIES.keys()
     assert all(lessons[k] == r for k, r in old.items())
-    claimed = {r['对应条款'] for r in old.values()}
+    claimed = {r['对应条款'] for r in old.values() if not r['版本'].endswith('新编')}
     used = {r[role] for r in old.values() for role in ('基础题', '迁移题')}
     defaults = {ref: row['示例编号'] for ref, row in previous.items()}
     for name, count in HUMANITIES.items():
@@ -266,15 +271,22 @@ def humanities(z, tables):
         tasks = d['tasks'] | d['more']
         assert len(d['standards']) == count
         cards = {t['card'] for t in tasks.values() if t['card']}
-        for c in earlier[name]['cards'] + content['cards']:
-            card = d['subject'] + '/' + c['title']
-            assert c['title'].strip() and c['rule'].strip() and card not in cards
-            cards.add(card)
+        for layer in [*earlier, data]:
+            for c in layer[name]['cards']:
+                card = d['subject'] + '/' + c['title']
+                assert c['title'].strip() and c['rule'].strip() and card not in cards
+                cards.add(card)
         prompts = {q['prompt'].strip() for t in tasks.values() for q in t['pair']}
+        prompts.update(
+            q['prompt'].strip()
+            for layer in earlier
+            for item in layer[name].get('practice', [])
+            for q in item['pair']
+        )
         titles = {r['要点'] for r in old.values() if r['学科'] == d['subject']}
         originals = unique(content['lessons'], 'topic')
-        new = {f'{name}.r844.{i:03d}': x for i, x in enumerate(content['practice'], 1)}
-        assert len(originals) == {'geography': 100, 'history': 111, 'civics': 103}[name]
+        new = {f'{name}.{version.lower()}.{i:03d}': x for i, x in enumerate(content['practice'], 1)}
+        assert len(originals) == counts[name]
         assert not originals.keys() & old.keys() and not new.keys() & tasks.keys()
         for tid, item in (originals | new).items():
             code, title, number = item['ref'], item['title'], item['page']
@@ -300,7 +312,7 @@ def humanities(z, tables):
                 assert row[role] not in used, tid
                 used.add(row[role])
             if tid in originals:
-                assert row['版本'] == 'R844'
+                assert row['版本'] == version
                 proof(row, d, code, tid, clause, item.get('card'))
                 if code not in claimed:
                     defaults[code] = tid
@@ -308,7 +320,7 @@ def humanities(z, tables):
             else:
                 low, high = grade_range(name, clause['section'])
                 assert low <= item['grade'] <= high
-                fields(row, '版本 主年级 知识卡', 'R844新编', item['grade'], item['card'])
+                fields(row, '版本 主年级 知识卡', version + '新编', item['grade'], item['card'])
                 authored(practice, row, item, prompts)
 
         for code in d['standards']:
@@ -324,11 +336,13 @@ def humanities(z, tables):
                 assert r[key] == lessons[tid][key], (code, key)
             proof(r, d, code, tid, clause, r['知识卡'])
     assert not practice
-    assert len(used) == 1465 and len({r['对应条款'] for r in lessons.values()}) == 424
-    assert sum(row['示例编号'] != previous[k]['示例编号'] for k, row in linked.items()) == 48
+    if version == 'R844':
+        assert len(used) == 1465 and len({r['对应条款'] for r in lessons.values()}) == 424
+        assert sum(row['示例编号'] != previous[k]['示例编号'] for k, row in linked.items()) == 48
 
 
-def archive(base, z):
+def archive(base, z, *, here=HERE, previous='R843'):
+    version = here.name
     reports = {
         'review': '科学复核',
         'checks': '科学补充对照',
@@ -343,7 +357,7 @@ def archive(base, z):
     }
     assert len(z.namelist()) == len(set(z.namelist()))
     assert set(z.namelist()) == set(base.namelist()) | {
-        f'核验/R844{label}.csv' for label in reports.values()
+        f'核验/{version}{label}.csv' for label in reports.values()
     }
     # Check the inherited readers, all prior tables, original math and English exercises and audio byte for byte.
     for name in base.namelist():
@@ -352,36 +366,44 @@ def archive(base, z):
     page = z.read('index.html')
     api = (ROOT / 'src/api.rs').read_text()
     js, science_data, humanities_data = (
-        HERE / 'register.js',
-        STANDARDS / 'r844.json',
-        STANDARDS / 'r844-humanities.json',
+        here / 'register.js',
+        STANDARDS / (version.lower() + '.json'),
+        STANDARDS / (version.lower() + '-humanities.json'),
     )
     for path in (js, science_data, humanities_data):
         assert page.count(path.read_bytes()) == 1 and str(path.relative_to(ROOT)) in api, path
-    assert ', true, registerR844(registerR843(' in api
-    assert b', false, registerR844(registerR843(' in page
-    # Removing the new layer should recover the exact R843 reader.
+    nested = f'register{version}(register{previous}('
+    assert re.search(r', true, (?:registerR[0-9]+\()*' + re.escape(nested), api)
+    call = (', false, ' + nested).encode()
+    assert page.count(call) == 1
+    # Removing only this layer must recover the previous reader byte for byte.
     page = page.replace(b'\n' + js.read_bytes(), b'')
-    page = page.replace(b', false, registerR844(registerR843(', b', false, registerR843(')
+    page = page.replace(call, f', false, register{previous}('.encode())
     page = page.replace(b', ' + science_data.read_bytes() + b', ' + humanities_data.read_bytes() + b')', b'')
     assert page == base.read('index.html')
-    assert {p.stem for p in HERE.glob('*.csv')} == reports.keys()
+    assert {p.stem for p in here.glob('*.csv')} == reports.keys()
     tables = {}
     for key, name in reports.items():
-        body = z.read(f'核验/R844{name}.csv')
-        assert body.startswith(b'\xef\xbb\xbf') and body == (HERE / (key + '.csv')).read_bytes(), key
+        body = z.read(f'核验/{version}{name}.csv')
+        assert body.startswith(b'\xef\xbb\xbf') and body == (here / (key + '.csv')).read_bytes(), key
         tables[key] = rows(body)
     return tables
 
 
-def documentation(tables):
-    download = 'https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R844/' + BUNDLE.name
-    for path in (ROOT / 'README.md', ROOT / 'README.en.md', HERE / 'README.md'):
+def documentation(tables, *, here=HERE, previous='R843'):
+    version = here.name
+    download = (
+        f'https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/{version}/Knowhow-{version}.zip'
+    )
+    for path in (ROOT / 'README.md', ROOT / 'README.en.md', here / 'README.md'):
         doc = path.read_text()
-        assert '](' + download + ')' in doc[:2200], path
+        latest = re.search(r'/handoff/R([0-9]+)/Knowhow-R\1\.zip', doc[:2200])
+        current = path.parent == here or not latest or int(latest[1]) <= int(version[1:])
+        if current:
+            assert '](' + download + ')' in doc[:2200], path
         if path.parent == ROOT:
-            summary = doc.split('**R844 ', 1)[1].split('**R843 ', 1)[0]
-            additions = [r for r in tables['lessons'] if r['版本'].startswith('R844')]
+            summary = doc.split('**' + version + ' ', 1)[1].split('**' + previous + ' ', 1)[0]
+            additions = [r for r in tables['lessons'] if r['版本'].startswith(version)]
             for count in (
                 len(tables['review']),
                 len(tables['pending']) - 2,
@@ -392,19 +414,20 @@ def documentation(tables):
                 len(tables['humanities']),
                 len(tables['practice']),
                 len(tables['practice']) // 2,
-                sum(r['版本'] == 'R844' for r in additions),
+                sum(r['版本'] == version for r in additions),
                 *Counter(r['学科'] for r in additions).values(),
             ):
                 assert re.search(rf'(?<![0-9]){count:,}(?![0-9])', summary), (path, count)
             for url in (
                 'https://github.com/MkaliezZ/Knowhow/releases/latest',
-                'handoff/R844/README.md',
-                'handoff/R844/SHA256SUMS.txt',
+                f'handoff/{version}/README.md',
+                f'handoff/{version}/SHA256SUMS.txt',
             ):
-                assert '](' + url + ')' in doc[:2200], (path, url)
+                if current or 'releases/latest' in url:
+                    assert '](' + url + ')' in doc[:2200], (path, url)
         for href in re.findall(r'\]\(([^)]+)\)', doc):
             relative = href.split('#', 1)[0]
-            if relative and '://' not in relative and ('R844' in relative or path.parent == HERE):
+            if relative and '://' not in relative and (version in relative or path.parent == here):
                 assert (path.parent / relative).is_file(), (path, href)
 
 

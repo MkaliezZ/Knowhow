@@ -4,8 +4,12 @@ const assert = require('node:assert/strict');
 const {pathToFileURL} = require('node:url');
 const {chromium} = require('playwright');
 const details = require('../content/standards/r841-humanities.json');
-const extension = process.argv.includes('--r844') ? require('../content/standards/r844-humanities.json') : null;
-const arg = process.argv.slice(2).find(x=>x!=='--r844');
+const versions = ['r844','r845'];
+const revision = versions.findLastIndex(v=>process.argv.includes('--'+v));
+const layers = versions.slice(0,revision+1).map(version=>({
+  version,data:require('../content/standards/'+version+'-humanities.json')
+}));
+const arg = process.argv.slice(2).find(x=>!versions.some(v=>x==='--'+v));
 if (!arg) throw Error('Pass an extracted index.html or the local server URL');
 const url = /^https?:/i.test(arg) ? new URL(arg) : pathToFileURL(arg);
 
@@ -18,8 +22,8 @@ async function check(browser) {
   assert.deepEqual(await page.locator('.humanities-links button').allTextContents(),['地理','历史','道德与法治']);
   const r843 = await page.evaluate(()=>typeof registerR843==='function');
   const additions = r843 ? require('../content/standards/r843-humanities.json') : null;
-  if (extension) assert.ok(r843,'R844 requires the R843 lessons');
-  const counts = await page.evaluate(({expected,additions,extension})=>{
+  if (layers.length) assert.ok(r843,'Expected the R843 lessons');
+  const counts = await page.evaluate(({expected,additions,layers})=>{
     const find = sel=>document.querySelector(sel);
     const expect = (ok,msg)=>{ if (!ok) throw Error(msg); };
     const visit = params=>{
@@ -32,21 +36,31 @@ async function check(browser) {
       const task = id=>tasks[id] || more[id];
       const examples = new Map(details.map(r=>[r.topic,r]));
       const previous = additions ? expected[name].concat(additions[name].lessons) : expected[name];
-      const delta = extension?.[name] || {lessons:[],cards:[],practice:[]};
-      const originals = previous.concat(delta.lessons);
-      const practice = delta.practice.map((x,i)=>({...x,topic:name+'.r844.'+String(i+1).padStart(3,'0')}));
-      const rows = originals.concat(practice);
-      expect(examples.size===rows.length && details.length===rows.length &&
-        JSON.stringify(details.slice(0,originals.length))===JSON.stringify(originals),'Details '+name);
+      // Each release appends its original examples followed by its own authored pairs.
+      // Only original examples can become the default for a clause.
+      const rows = previous.slice(), cards = [], practice = [];
       const primary = new Map();
       const priorRefs = new Set(previous.map(x=>x.ref));
-      for (const x of delta.lessons) {
-        if (!priorRefs.has(x.ref) && !primary.has(x.ref)) primary.set(x.ref,x.topic);
+      for (const {version,data} of layers) {
+        const delta=data[name];
+        cards.push(...delta.cards);
+        rows.push(...delta.lessons);
+        for (const x of delta.lessons) {
+          if (!priorRefs.has(x.ref)) primary.set(x.ref,x.topic);
+          priorRefs.add(x.ref);
+        }
+        delta.practice.forEach((x,i)=>{
+          const topic=name+'.'+version+'.'+String(i+1).padStart(3,'0');
+          const {title,rule,ref,page}=x;
+          rows.push({topic,title,rule,ref,page});
+          practice.push({...x,topic,status:version.toUpperCase()+' 原创双题'});
+        });
       }
+      expect(examples.size===rows.length && JSON.stringify(details)===JSON.stringify(rows),'Details '+name);
       for (const x of practice) {
         const id=x.topic, t=more[id], detail=examples.get(id);
         expect(!tasks[id] && t && t.title===x.title && t.grade===x.grade && t.card===x.card &&
-          t.status==='R844 原创双题' && JSON.stringify(t.refs)===JSON.stringify([[x.ref,'新编两题']]) &&
+          t.status===x.status && JSON.stringify(t.refs)===JSON.stringify([[x.ref,'新编两题']]) &&
           detail?.title===x.title && detail.rule===x.rule && detail.ref===x.ref && detail.page===x.page &&
           t.goal===x.why && t.pair.length===2 && x.pair.length===2,'New lesson '+id);
         const entry=standards[x.ref];
@@ -68,7 +82,7 @@ async function check(browser) {
       const picker=find('[aria-label="按年级选学"]');
       expect(picker && picker.options.length===details.length+1,'Grade chooser '+subject);
       if (additions) {
-        expect(JSON.stringify(d.cards)===JSON.stringify(additions[name].cards.concat(delta.cards)),'Cards '+name);
+        expect(JSON.stringify(d.cards)===JSON.stringify(additions[name].cards.concat(cards)),'Cards '+name);
         const grades=[...new Set(rows.map(x=>task(x.topic).grade))].sort((a,b)=>a-b);
         const groups=picker.querySelectorAll('optgroup');
         expect(groups.length===grades.length,'Grade groups '+name);
@@ -125,13 +139,13 @@ async function check(browser) {
         for (const q of more[x.topic].pair) {
           visit({tab:'reference',subject,q:q.id});
           expect(find('.match-count')?.textContent==='1 条' &&
-            find('.source-row small')?.textContent.includes('R844 原创双题'),'Find question '+q.id);
+            find('.source-row small')?.textContent.includes(x.status),'Find question '+q.id);
           find('.source-actions .study-primary').click();
           expect(find('.mini-quiz')?.dataset.question===q.id &&
             find('.detail-rule')?.textContent.includes(x.rule),'Reverse lookup '+q.id);
         }
       }
-      for (const x of delta.lessons.concat(practice)) {
+      for (const x of rows.slice(previous.length)) {
         const t=task(x.topic);
         visit({tab:'catalog',subject,grade:t.grade,q:x.title});
         const card=[...document.querySelectorAll('.study-card')].find(el=>el.dataset.key===t.card);
@@ -211,10 +225,11 @@ async function check(browser) {
       }
     }
     return total;
-  },{expected:details,additions,extension});
+  },{expected:details,additions,layers});
   assert.deepEqual(errors,[]);
-  const lessons=Object.values(extension||{}).flatMap(d=>d.lessons);
-  const practice=Object.values(extension||{}).flatMap(d=>d.practice);
+  const changes=layers.flatMap(({data})=>Object.values(data));
+  const lessons=changes.flatMap(d=>d.lessons);
+  const practice=changes.flatMap(d=>d.practice);
   assert.equal(counts.tasks,3699);
   assert.equal(counts.extra,17+practice.length);
   assert.equal(counts.clauses,561);
@@ -225,7 +240,7 @@ async function check(browser) {
     assert.equal(counts.extraDetails,15+lessons.filter(x=>x.topic.includes('@')).length);
     assert.equal(counts.questions,2*(counts.details+3));
   }
-  console.log(extension?'R844':r843?'R843':'R841',url.protocol,counts);
+  console.log(layers.at(-1)?.version.toUpperCase() || (r843?'R843':'R841'),url.protocol,counts);
 }
 
 (async()=>{

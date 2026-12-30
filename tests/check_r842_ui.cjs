@@ -6,12 +6,13 @@ const {join} = require('node:path');
 const {pathToFileURL} = require('node:url');
 const {chromium} = require('playwright');
 
-const arg = process.argv.slice(2).find(x=>!['--r843','--r844'].includes(x));
+const totals = {842:[98,33],843:[65,7],844:[58,2],845:[56,3]};
+const arg = process.argv.slice(2).find(x=>!/^--r\d+$/.test(x));
 if (!arg) throw Error('Pass an extracted index.html or the local server URL');
 const url = /^https?:/i.test(arg) ? new URL(arg) : pathToFileURL(arg);
 const read = rev=>require('../content/standards/r'+rev+'.json');
-const revision = process.argv.includes('--r844') ? 844 : process.argv.includes('--r843') ? 843 : 842;
-const totals = {842:[98,33],843:[65,7],844:[58,2]};
+const revision = Number(process.argv.find(x=>/^--r\d+$/.test(x))?.slice(3) || 842);
+assert.ok(totals[revision],'Unsupported science review R'+revision);
 const {sources} = read(842);
 const clauses = {};
 let review = read(842).review;

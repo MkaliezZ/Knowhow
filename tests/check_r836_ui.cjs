@@ -6,7 +6,7 @@ const {join} = require('node:path');
 const {pathToFileURL} = require('node:url');
 const {chromium} = require('playwright');
 
-const arg = process.argv.slice(2).find(x=>x!=='--r844');
+const arg = process.argv.slice(2).find(x=>!['--r844','--r845'].includes(x));
 if (!arg) throw Error('Pass an extracted index.html or the local server URL');
 const url = /^https?:/i.test(arg) ? new URL(arg) : pathToFileURL(arg);
 const offline = url.protocol==='file:';
@@ -238,12 +238,13 @@ async function check(browser) {
   const page = await browser.newPage({offline,viewport:{width:1280,height:880},reducedMotion:'reduce'});
   page.on('pageerror',err=>errors.push(err.message));
   await page.goto(url.href,{timeout:60000});
-  const [isR837,isR838,isR839,isR841,isR842,isR843,isR844] = await page.evaluate(()=>[
+  const [isR837,isR838,isR839,isR841,isR842,isR843,isR844,isR845] = await page.evaluate(()=>[
     typeof registerR837==='function',typeof registerR838==='function',typeof registerR839==='function',
     typeof registerR841==='function',typeof registerR842==='function',typeof registerR843==='function',
-    typeof registerR844==='function'
+    typeof registerR844==='function',typeof registerR845==='function'
   ]);
   if (process.argv.includes('--r844')) assert.ok(isR844,'Expected R844 reader');
+  if (process.argv.includes('--r845')) assert.ok(isR845,'Expected R845 reader');
   assert.ok(!isR839 || (isR838 && isR837),'R839 reader lacks earlier registrations');
   if (isR837) expectR837();
   if (isR838) expectR838();
@@ -264,6 +265,21 @@ async function check(browser) {
   if (isR844) {
     assert.ok(isR843,'R844 reader lacks R843 registration');
     expectOriginalReview(844);
+  }
+  if (isR845) {
+    assert.ok(isR844,'R845 reader lacks R844 registration');
+    expectOriginalReview(845);
+    // An existing task-only citation may stay, gain a question, or coexist
+    // with a new reference. Only the selected original ID changes scope.
+    const cases = {
+      'science.food-nutrients-and-balanced-meals':[['r824/science-2022/0','基础题']],
+      'science.aircraft-types-and-lift-principles':[['r824/stm-science/38','仅任务'],['science/moe-science-2025/183','迁移题']],
+      'science.natural-resources-renewable-and-coal':[['r824/stm-science/22','基础题'],['science/moe-science-2025/158','迁移题']]
+    };
+    for (const [id,refs] of Object.entries(cases)) {
+      assert.deepEqual(expected[id].refs,refs,id);
+      assert.match(expected[id].note,/^R845 · /,id);
+    }
   }
   const pendingIds = Object.keys(_pending).filter(id=>!expected[id].ref);
   if (isR837) assert.equal(pendingIds.length,isR839?1:isR838?2:3);
@@ -298,7 +314,7 @@ async function check(browser) {
         check(extra.note.includes('R837'),'R837 origin note '+id);
       if (expected[origin]?.note.startsWith('R839 · '))
         check(extra.note.includes('R839'),'R839 origin note '+id);
-      const round = expected[origin]?.note.match(/^R84[1234] · /)?.[0].slice(0,4);
+      const round = expected[origin]?.note.match(/^R84[1-5] · /)?.[0].slice(0,4);
       if (round) {
         check(extra.note.includes(round),round+' origin note '+id);
         for (const [code,role] of expected[origin].refs)
@@ -464,11 +480,14 @@ async function check(browser) {
   if (isR841) mobileIds.push(Object.keys(expected).find(id=>expected[id].status==='分条直引'));
   if (isR842) mobileIds.push(Object.keys(expected).find(id=>expected[id].refs?.some(([code])=>code.startsWith('r842/'))));
   const mobileReview = new Map();
-  if (isR844) {
-    const {review} = JSON.parse(read('content/standards/r844.json'));
-    for (const [qid,{topic,ref}] of Object.entries(review)) if (ref) mobileReview.set(topic,qid);
-    assert.equal(mobileReview.size,2);
-    mobileIds.push(...mobileReview.keys());
+  for (const rev of isR845 ? [844,845] : isR844 ? [844] : []) {
+    const {review} = JSON.parse(read('content/standards/r'+rev+'.json'));
+    const cited = Object.entries(review).filter(([,row])=>row.ref);
+    assert.equal(cited.length,rev===845?3:2);
+    for (const [qid,{topic}] of cited) {
+      mobileReview.set(topic,qid);
+      mobileIds.push(topic);
+    }
   }
   for (const id of new Set(mobileIds.filter(Boolean))) {
     const qid = mobileReview.get(id) || originals[id].pair[1].id;
@@ -487,7 +506,7 @@ async function check(browser) {
     assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),id);
   }
   assert.deepEqual(errors,[]);
-  console.log(isR844?'R844':isR843?'R843':isR842?'R842':isR841?'R841':isR839?'R839':isR838?'R838':isR837?'R837':'R836',offline?'offline':'hosted',counts,newClauses,'new clauses passed');
+  console.log(isR845?'R845':isR844?'R844':isR843?'R843':isR842?'R842':isR841?'R841':isR839?'R839':isR838?'R838':isR837?'R837':'R836',offline?'offline':'hosted',counts,newClauses,'new clauses passed');
 }
 
 (async()=>{

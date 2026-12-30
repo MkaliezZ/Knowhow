@@ -89,7 +89,7 @@ def books(base, review):
     return result
 
 
-def authored(base, data, lessons):
+def authored(base, data, lessons, *, version='R844', earlier=()):
     questions = [
         [
             '学科',
@@ -116,13 +116,14 @@ def authored(base, data, lessons):
         d = audit.reader(base, name)
         ts = d['tasks'] | d['more']
         cards = {x['card'] for x in ts.values() if x['card']}
-        for layer in [json.loads(raw('r843-humanities'))[name], data[name]]:
+        for layer in [json.loads(raw('r843-humanities'))[name], *(r[name] for r in earlier), data[name]]:
             cards.update(subject + '/' + item['title'] for item in layer['cards'])
         prompts = {q['prompt'] for t in ts.values() for q in t['pair']}
+        prompts.update(q['prompt'] for r in earlier for x in r[name]['practice'] for q in x['pair'])
         titles = {r[3] for r in lessons if r[0] == subject}
         clauses = audit.read('standards/' + name)[edition]
         for i, item in enumerate(data[name]['practice'], 1):
-            tid = f'{name}.r844.{i:03d}'
+            tid = f'{name}.{version.lower()}.{i:03d}'
             g, card, title, rule, ref, page, why = (
                 item[k] for k in ('grade', 'card', 'title', 'rule', 'ref', 'page', 'why')
             )
@@ -140,7 +141,7 @@ def authored(base, data, lessons):
             titles.add(title)
             link = url.split('#')[0] + '#page=' + str(page + 3)
             ids = [tid + '.basic', tid + '.transfer']
-            lessons.append([subject, g, card, title, rule, tid, *ids, ref, page, link, 'R844新编'])
+            lessons.append([subject, g, card, title, rule, tid, *ids, ref, page, link, version + '新编'])
             for qid, role, q in zip(ids, ['基础题', '迁移题'], item['pair'], strict=True):
                 prompt, opts, answer, hint, feedback = (
                     q[k] for k in ('prompt', 'options', 'answer', 'hint', 'feedback')
@@ -204,33 +205,38 @@ def build(write, originals):
             base, json.loads(raw('r843-humanities')), originals, expansion=humanities
         )
         result['practice'] = authored(base, humanities, result['lessons'])
-        reports = {}
-        for key, rows in result.items():
-            out = io.StringIO(newline='')
-            csv.writer(out, lineterminator='\n').writerows(rows)
-            body = out.getvalue().encode('utf-8-sig')
-            save(key + '.csv', body)
-            reports['核验/R844' + TABLES[key] + '.csv'] = body
+        package(base, page, result, write, save, BUNDLE, 'R844')
 
-        def members():
-            for name in base.namelist():
-                yield name, page if name == 'index.html' else base.read(name)
-            yield from reports.items()
 
-        if write:
-            with ZipFile(BUNDLE, 'w') as z:
-                for name, body in members():
-                    info = ZipInfo(name)
-                    info.create_system = 3
-                    info.external_attr = 0o100644 << 16
-                    z.writestr(info, body, compress_type=ZIP_DEFLATED, compresslevel=7)
-        with ZipFile(BUNDLE) as z:
-            check(z.namelist() == base.namelist() + list(reports), 'ZIP inventory')
+def package(base, page, result, write, save, bundle, version):
+    """Keep all earlier files and append this round's UTF-8 evidence reports."""
+    reports = {}
+    for key, rows in result.items():
+        out = io.StringIO(newline='')
+        csv.writer(out, lineterminator='\n').writerows(rows)
+        body = out.getvalue().encode('utf-8-sig')
+        save(key + '.csv', body)
+        reports['核验/' + version + TABLES[key] + '.csv'] = body
+
+    def members():
+        for name in base.namelist():
+            yield name, page if name == 'index.html' else base.read(name)
+        yield from reports.items()
+
+    if write:
+        with ZipFile(bundle, 'w') as z:
             for name, body in members():
-                check(z.read(name) == body, name)
-    digest = sha256(BUNDLE.read_bytes()).hexdigest()
-    save('SHA256SUMS.txt', f'{digest}  {BUNDLE.name}\n'.encode())
-    print(BUNDLE.name, digest, {k: len(v) - 1 for k, v in result.items()})
+                info = ZipInfo(name)
+                info.create_system = 3
+                info.external_attr = 0o100644 << 16
+                z.writestr(info, body, compress_type=ZIP_DEFLATED, compresslevel=7)
+    with ZipFile(bundle) as z:
+        check(z.namelist() == base.namelist() + list(reports), 'ZIP inventory')
+        for name, body in members():
+            check(z.read(name) == body, name)
+    digest = sha256(bundle.read_bytes()).hexdigest()
+    save('SHA256SUMS.txt', f'{digest}  {bundle.name}\n'.encode())
+    print(bundle.name, digest, {k: len(v) - 1 for k, v in result.items()})
 
 
 if __name__ == '__main__':

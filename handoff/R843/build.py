@@ -137,8 +137,16 @@ def science(base, data, originals, *, prior='R842', current='r843', expected=65)
                 section = clause['section']
             else:
                 section, url, *_ = bank['standards'][code]
-                check(code.startswith('science/moe-science-2025/') and url == location(book, page)[3], qid)
-            check(section.startswith('第' + '一二三四'[stage - 1] + '学段'), qid)
+                check(url == location(book, page)[3], qid)
+                if code.startswith('r824/' + book + '/'):
+                    entry = json.loads(raw('r824'))[book][int(code.split('/')[-1])]
+                    check(entry['section'] == section and str(page) == entry['printed_pages'], qid)
+                else:
+                    check(code.startswith('science/moe-science-2025/') and book == 'stm-science', qid)
+            if code.startswith('r824/'):
+                check(['一至二', '三至四', '五至六', '七至九'][stage - 1] + '年级' in section, qid)
+            else:
+                check(section.startswith('第' + '一二三四'[stage - 1] + '学段'), qid)
             new[grade] += 1
             ids[qid].update(课标直接登记='是', 直引条款编号=code, 本轮处理='新增直引')
         for source, n, text in item['checks']:
