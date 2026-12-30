@@ -1,0 +1,18 @@
+.project-lab.it-plus {
+  --it-deep:#234870;
+  --it-active:#176c61;
+}
+.project-lab.it-plus .project-stage {
+  background:#edf5fa; border:1px solid #cfdfe7;
+  box-shadow:0 5px 18px #1935520d; isolation:isolate;
+}
+.it-plus .project-stage svg {font-family:inherit;font-variant-numeric:tabular-nums}
+.it-plus .project-legends {padding:3px 11px;border-inline-start:3px solid #649ebc;color:#284360}
+.it-plus .project-stage [data-tap]:hover {filter:brightness(.95)}
+.it-plus .project-row strong {color:#234870}
+.it-plus .project-choices button[aria-pressed=true] {background:var(--it-deep);color:white}
+.it-plus .project-row input {accent-color:var(--it-deep)}
+.it-plus .project-check {background:var(--it-active)}
+@media(forced-colors:active) {
+  .it-plus .project-choices button[aria-pressed=true] {outline:2px solid Highlight}
+}

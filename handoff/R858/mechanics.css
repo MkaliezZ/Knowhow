@@ -1,0 +1,6 @@
+.mechanics858 .project-stage{background:#eaf2f0}
+.mechanics858 .project-stage svg{display:block;font-family:inherit}
+.mechanics858 [data-tap]{cursor:pointer}
+.mechanics858 [data-control]{cursor:grab;touch-action:none}
+.mechanics858 .project-stage:has([data-control]){touch-action:none}
+.mechanics858 [data-control]:active{cursor:grabbing}

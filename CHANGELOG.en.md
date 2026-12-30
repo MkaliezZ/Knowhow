@@ -6,6 +6,10 @@ Counts, downloads and outstanding checks refer to the versions listed below.
 
 ## Version history
 
+**R858 Buoyancy, levers, sensor readings and sports measurements** · [Study guide](handoff/R858/README.md) · [Coverage](handoff/R858/interaction-coverage.csv)
+
+Explore 76 physics tasks, 203 information technology tasks and 152 physical education tasks. Grades 7–9 add 27 labor topics, 54 original questions and 27 links. Of 18,192 source tasks, 3,753 have task or question support and 14,439 use a shared card model.
+
 **R857 Passing lanes, landscapes, block prints and common denominators** · [Study guide](handoff/R857/README.md) · [Coverage](handoff/R857/interaction-coverage.csv)
 
 Move a receiver, change the viewpoint of a landscape or check a print against its block. The reader adds 24 primary labor topics and one grade 5 math topic with 50 original questions and 25 links. The new activities cover 412 existing primary-source tasks, 132 supplementary records and all 25 new topics. Of 18,192 source tasks, 3,322 have task or question support and 14,870 use a shared card model.

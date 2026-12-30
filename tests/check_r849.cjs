@@ -13,6 +13,7 @@ assert.equal(code.split(hook).length,2);
 const context=vm.createContext({window:{},URL,URLSearchParams,console});
 try{
   vm.runInContext(code.replace(hook,hook+`window.capture={model,grades,workshops,studyR849,remapR849,
+    r858:typeof expandTopics==='undefined'?null:{expandTopics,expandLabs,itPlusLabs,sportMoreLabs,mechanicsLabs,expand858Key},
     r857:typeof primaryMoreTopics==='undefined'?null:{primaryMoreTopics,primaryMoreLabs,artsPlusLabs,sportPlusLabs,laborPlusLabs,primary857Key},
     r856:typeof earthMoreTopics==='undefined'?null:{opticLabs,chemPlusLabs,historyPlusLabs,earthMoreTopics,earthMoreLabs},
     r855:typeof deepTopics==='undefined'?null:{mathPlusLabs,geometryLabs,englishPlusLabs,deepLabs,deepTopics},
@@ -55,7 +56,7 @@ for(const d of data.courses) {
     themes+=Object.values(t.activities||{}).filter(a=>a.length===5).length;
     for(const [i,q] of t.pair.entries()) {
       assert(q.prompt&&q.answer&&q.feedback&&actual[i].id===q.id,q.id);
-      if(id.includes('.r849.')||id.includes('.r857.'))extra++;
+      if(id.includes('.r849.')||id.includes('.r857.')||id.includes('.r858.'))extra++;
       else {assert(expected.delete(q.id),q.id);originals++}
       if(q.audio){assert(fs.existsSync(path.join(dir,'audio',q.audio)),q.audio);audio++}
       if(q.image)images++;
@@ -64,7 +65,7 @@ for(const d of data.courses) {
   }
 }
 assert.equal(expected.size,0);
-assert.equal(extra,54+(context.window.capture.r857?48:0));
+assert.equal(extra,54+(context.window.capture.r857?48:0)+(context.window.capture.r858?54:0));
 assert.equal(themes,125);
 const geographic=context.window.humanities.find(d=>d.name==='geography');
 for(let i=1;i<=26;i++){
@@ -407,6 +408,47 @@ if(context.window.capture.r857){
     }
   }
   console.log('R857',seen.size,'individual models,',primaryMoreTopics.length,'new topics');
+}
+if(context.window.capture.r858){
+  const {expandTopics,expandLabs,itPlusLabs,sportMoreLabs,mechanicsLabs,expand858Key}=context.window.capture.r858;
+  const seen=new Set(),models=new Set(),prompts=new Set(),titles=new Set();
+  for(const [bank,subject,total] of [[itPlusLabs,'信息科技',203],[sportMoreLabs,'体育与健康',152],[mechanicsLabs,'物理',76],[expandLabs,'劳动',27]]){
+    assert.equal(Object.keys(bank).length,total);
+    for(const [id,entry] of Object.entries(bank)){
+      assert(!seen.has(id)&&entry.title&&entry.model&&typeof entry.run==='function',id);
+      assert(!models.has(entry.model),entry.model);models.add(entry.model);
+      assert(w.has(id)&&w.focused(id),id);
+      if(subject)assert.equal(m.byKey.get(m.owners.get(id))?.subject,subject,id);
+      seen.add(id);
+    }
+  }
+  assert.equal(expandTopics.length,27);
+  for(const d of [data.courses.find(x=>x.name==='labor')]){
+    for(const [id,t] of Object.entries({...d.tasks,...d.more}))if(!id.includes('.r858.')){
+      titles.add(t.title);
+      for(const q of t.pair)prompts.add(q.prompt);
+    }
+  }
+  for(const [n,grade,page,clause,card,title,rule,peer] of expandTopics){
+    const id=expand858Key(n),name='labor',to=name+'.'+peer;
+    const d=data.courses.find(x=>x.name===name),t=d.more[id];
+    assert(m.examples.has(id)&&t.grade===grade&&t.title===title&&!titles.has(title),id);
+    titles.add(title);
+    assert(m.owners.get(id)===t.card&&t.card===d.subject+'/'+card&&expandLabs[id],id);
+    assert(t.ref===name+'/moe-'+name+'-2025/'+clause&&d.standards[t.ref][3].filter(x=>x===id).length===1,id);
+    assert(t.book[1].includes('印刷第'+page+'页')&&t.book[2].endsWith('#page='+(page+8)),id);
+    assert(m.byKey.get(t.card).details.some(x=>x.topic===id&&x.rule===rule),id);
+    for(const [a,b] of [[id,to],[to,id]])assert(m.relations.get(m.owners.get(a)).some(x=>x.start===a&&x.example===b&&x.why&&x.to===m.owners.get(b)),a);
+    const qs=m.exercises(m.examples.get(id));
+    assert.equal(qs.length,2);
+    for(const [i,q] of qs.entries()){
+      assert(q.id===id+(i?'.transfer':'.basic')&&q.prompt&&!prompts.has(q.prompt)&&q.feedback&&q.hint,q.id);
+      assert.equal(new Set(q.options).size,3);
+      assert.equal(q.answer.slice(4),q.options['ABC'.indexOf(q.answer[0])]);
+      prompts.add(q.prompt);
+    }
+  }
+  console.log('R858',seen.size,'individual models,',expandTopics.length,'new topics');
 }
 const bySubject={};
 const version=w.version||(w.media?'R850':'R849');

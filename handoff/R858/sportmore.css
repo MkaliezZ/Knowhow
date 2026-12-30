@@ -1,0 +1,14 @@
+.sportmore-lab .project-question{font-size:15px;line-height:1.7;margin:5px 0 10px}
+.sportmore-lab .project-stage{background-color:#f5f9f7;background-image:radial-gradient(#7cabac33 .85px,transparent 1px);background-size:16px 16px;border:1px solid #d2e5df;max-width:620px}
+.sportmore-lab .project-tools{gap:7px;min-width:0}
+.sportmore-lab .project-row,.sportmore-lab .project-choices{min-width:0}
+.sportmore-lab .project-row input{max-width:100%;min-width:0}
+.sportmore-lab .project-choices button{min-height:42px;white-space:normal}
+.sportmore-lab .project-check{min-height:44px;white-space:normal;padding-block:9px}
+.topic-lab[data-model^="spt-"] .topic-head strong{flex:1 1 186px;min-width:0}
+@media(max-width:500px){.sportmore-lab .project-stage{margin-inline:-8px}.sportmore-lab .project-choices button{min-height:44px}}
+.sportmore-lab svg text{font-weight:600;font-family:inherit;font-variant-numeric:tabular-nums}
+.sportmore-lab svg [data-tap]{cursor:pointer}
+.sportmore-lab svg [data-tap]:hover{filter:brightness(.95)}
+.sportmore-lab .project-stage:has([data-control]){touch-action:none}
+.sportmore-lab .project-legends{line-height:1.6}
