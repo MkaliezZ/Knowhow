@@ -23,7 +23,9 @@ async function check(browser, width) {
       if (/^https?:/.test(req.url()) && (!hosted || new URL(req.url()).origin!==url.origin)) errors.push(req.url());
     });
     await page.goto(url.href, {timeout:40000});
-    const reviewed = await page.evaluate(()=>typeof registerR836==='function');
+    const [reviewed,isR838] = await page.evaluate(()=>[
+      typeof registerR836==='function',typeof registerR838==='function'
+    ]);
     const find = s=>page.locator(s);
     const tab = async name=>{
       if (!await find('.rail-body').isVisible()) await find('.mobile-menu').click();
@@ -69,7 +71,7 @@ async function check(browser, width) {
     const mode = find('[aria-label="资料类型"]');
     const search = find('.study-search');
     const count = ()=>find('.match-count').innerText();
-    assert.equal(await count(),reviewed?'3550 条':'3515 条');
+    assert.equal(await count(),isR838?'3551 条':reviewed?'3550 条':'3515 条');
     await search.fill('english.regular-plural-word-endings.q2');
     await find('.source-actions .study-primary').first().click();
     assert.equal(await find('.mini-quiz').getAttribute('data-question'),'english.regular-plural-word-endings.q2');
@@ -80,7 +82,7 @@ async function check(browser, width) {
     assert.equal(await find('.mini-quiz').getAttribute('data-question'),'english.food-offer-polite-choice.q3');
     await tab('reference');
     await mode.selectOption('部分');
-    assert.equal(await count(),reviewed?'36 条':'31 条');
+    assert.equal(await count(),isR838?'37 条':reviewed?'36 条':'31 条');
     await find('.source-actions .study-primary').first().click();
     assert.match(await find('.lesson-task .study-fold').textContent(),/直引|仅条目/);
     await tab('reference');

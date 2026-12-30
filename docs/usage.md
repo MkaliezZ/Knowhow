@@ -2,13 +2,15 @@
 
 [返回首页](../README.md)
 
-## R837 查看科学课标与原题
+## R838 查看科学课标与原题
 
-解压[最新版离线学习包](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R837/Knowhow-R837.zip)，打开 `index.html`。进入“课标与原题”并选“科学”。输入 `r836/stm-science/14`，在“选取登记任务”之间切换脉搏和肺活量两组练习。打开练习，展开“教材与课标依据”，可以看到原例的年级、登记范围、判定理由和原件链接。
+解压[最新版离线学习包](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R838/Knowhow-R838.zip)，打开 `index.html`。进入“课标与原题”并选“科学”。输入 `r836/stm-science/14`，在“选取登记任务”之间切换脉搏和肺活量两组练习。打开练习，展开“教材与课标依据”，可以看到原例的年级、登记范围、判定理由和原件链接。
 
-反查题目时，直接粘贴[逐题登记表](../handoff/R836/questions.csv)中的原题号，例如 `science.leaf-bud-seed-spread-plant-part.q2`。“仅任务”只说明任务目标与课标有对应，原题号不计入该条。“非双题登记”按条款统计科学课标中缺少同条两道原题的 36 条记录。另有 [3 个原任务](../handoff/R837/pending.csv)没有足够依据，可按任务编号查原例。旧版表格保留各自发布时的统计。
+反查题目时，直接粘贴[逐题登记表](../handoff/R836/questions.csv)中的原题号，例如 `science.leaf-bud-seed-spread-plant-part.q2`。“仅任务”只说明任务目标与课标有对应，原题号不计入该条。“非双题登记”按条款统计科学课标中缺少同条两道原题的 37 条记录。另有 [2 个原任务](../handoff/R838/pending.csv)没有足够依据，可按任务编号查原例。旧版表格保留各自发布时的统计。
 
-[R837 逐题登记](../handoff/R837/questions.csv)只列上轮暂缓的 5 项。输入 `science.inhaled-exhaled-gas-evidence.z-pep-3a-gas-02` 可查看三年级的气体占比比较题，输入 `science.mars-environment-and-settlement-plan.z-pep-6b-mars-03` 可查看六年级的生存条件迁移题。两组仅登记迁移题。切换到基础题后，仍可查看题目和解析。
+[R838 三项复核](../handoff/R838/review.csv)中，搜索 `r838/stm-science/1` 可查看齿轮转向的演绎推理目标。展开依据，可查粤教粤科版六上第 29–30 页的组装活动和苏教版二下第 39 页的观察记录。两道原题仍可作答，[逐题依据](../handoff/R838/evidence.md)解释了为何未登记题号。
+
+[R837 逐题登记](../handoff/R837/questions.csv)只列当时复核的 5 项。输入 `science.inhaled-exhaled-gas-evidence.z-pep-3a-gas-02` 可查看三年级的气体占比比较题，输入 `science.mars-environment-and-settlement-plan.z-pep-6b-mars-03` 可查看六年级的生存条件迁移题。两组仅登记迁移题。切换到基础题后，仍可查看题目和解析。
 
 ## R835 按知识卡和年级选理科题
 

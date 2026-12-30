@@ -38,7 +38,9 @@ async function check(browser) {
   await page.goto(url.href,{timeout:60000});
   // Three formerly unpaired R824 entries gain a direct pair in R836.
   // Their R835 authored exercises must remain separately selectable.
-  const reviewed = await page.evaluate(()=>typeof registerR836==='function');
+  const [reviewed,isR838] = await page.evaluate(()=>[
+    typeof registerR836==='function',typeof registerR838==='function'
+  ]);
   const defaults = reviewed ? {
     'r824/stm-science/1':'science.plant-leaf-water-loss-record',
     'r824/stm-science/41':'science.electromagnet-vs-magnet-and-application',
@@ -52,7 +54,7 @@ async function check(browser) {
   }
   await page.setViewportSize({width:360,height:780});
   // Exercise the real routing and grading handlers without a browser round trip per click.
-  const counts = await page.evaluate(({additions,links,defaults,reviewed})=>{
+  const counts = await page.evaluate(({additions,links,defaults,reviewed,isR838})=>{
     const data = new Map(window.studyData.map(d=>[d.name,d]));
     const task = id=>{
       const d = data.get(id.split('.')[0]);
@@ -100,7 +102,12 @@ async function check(browser) {
       }
     }
     visit({tab:'reference',band:'部分'});
-    expect(find('.match-count')?.textContent===(reviewed?'36 条':'31 条'),'Unpaired registration count');
+    expect(find('.match-count')?.textContent===(isR838?'37 条':reviewed?'36 条':'31 条'),'Unpaired registration count');
+    if (isR838) {
+      visit({tab:'reference',band:'部分',q:'r838/stm-science/1'});
+      expect(find('.match-count')?.textContent==='1 条' && find('.source-row')?.textContent.includes('仅任务'),
+        'R838 task-only registration');
+    }
     for (const {id,ref,origin} of additions.filter(row=>row.legacy)) {
       // Exact code matching avoids mistaking "/10" for "/1".
       for (const original of [false,true]) {
@@ -130,7 +137,7 @@ async function check(browser) {
       counts.links++;
     }
     return counts;
-  },{additions,links,defaults,reviewed});
+  },{additions,links,defaults,reviewed,isR838});
   assert.deepEqual(counts,{questions:494, legacy:31, links:35});
   if (process.argv.includes('--index')) {
     const routes = execFileSync(process.env.PYTHON || 'python3',

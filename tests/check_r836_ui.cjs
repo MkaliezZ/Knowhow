@@ -1,4 +1,4 @@
-// Verify the original science questions and their evidence in R836 and R837 readers.
+// Verify the original science questions and their evidence in R836–R838 readers.
 'use strict';
 const assert = require('node:assert/strict');
 const {readFileSync} = require('node:fs');
@@ -82,15 +82,59 @@ function expectR837() {
   }
 }
 
+const turns = 'science.gear-drive-speed-count-mesh';
+const directions = 'science.gear-mesh-direction-sequence';
+// This original has an older evidence panel. The newer comparison pages
+// must follow the R830 exercise, R829 review and earlier comparison links.
+function previousTurnLinks() {
+  const supplement = JSON.parse(read('content/practice/concept-supplement.json'));
+  const audit = JSON.parse(read('content/standards/r829.json'));
+  const {slug} = JSON.parse(read('content/standards/r830.json')).review[turns];
+  const links = audit.review[turns].checks.map(name=>{
+    const [key,,page] = audit._checks[name];
+    const source = audit._sources[key] || supplement.originals[key];
+    return source.url+(page?'#page='+page:'');
+  });
+  return ['review-r830.html#'+slug,...links,...supplement.review[turns].checks.map(row=>row[1])];
+}
+
+function expectR838() {
+  const {sources,clause,review} = JSON.parse(read('content/standards/r838.json'));
+  const pageUrl = (key,page)=>sources[key].url+'#page='+page;
+  assert.deepEqual(Object.keys(review).sort(),Object.keys(_pending).filter(id=>!expected[id].ref).sort());
+  assert.deepEqual([clause.ref,clause.source,clause.printed,clause.page],['r838/stm-science/1','stm-science',115,118]);
+  assert.ok(!clauses[clause.ref]);
+  clauses[clause.ref] = [clause.section,pageUrl(clause.source,clause.page),clause.outcome,[directions],null];
+  for (const [id,{ref,questions,reason,book,checks}] of Object.entries(review)) {
+    assert.deepEqual(questions,[],id);
+    assert.equal(ref,id===directions?clause.ref:'',id);
+    assert.ok(reason.trim() && checks.length,id);
+    const task = expected[id];
+    task.checks = checks.map(([key,page,label,why])=>[label,pageUrl(key,page),why]);
+    task.note = (ref?'R838 · ':'R838 暂缓 · ')+reason;
+    if (id===directions) {
+      const [key,page,label,location] = book;
+      assert.ok(task.checks.some(([,url])=>url===originals[id].book[2]),'Previous textbook '+id);
+      Object.assign(task,{ref,role:'仅任务',status:'仅条目',book:[label,location,pageUrl(key,page)],
+        scope:'同年级教材活动对照'});
+    } else assert.equal(book,undefined,id);
+    if (id===turns) task.previousLinks = previousTurnLinks();
+  }
+  assert.equal(Object.keys(clauses).length,602);
+}
+
 async function check(browser) {
   const errors = [];
   const page = await browser.newPage({offline,viewport:{width:1280,height:880},reducedMotion:'reduce'});
   page.on('pageerror',err=>errors.push(err.message));
   await page.goto(url.href,{timeout:60000});
-  const isR837 = await page.evaluate(()=>typeof registerR837==='function');
+  const [isR837,isR838] = await page.evaluate(()=>[
+    typeof registerR837==='function',typeof registerR838==='function'
+  ]);
   if (isR837) expectR837();
+  if (isR838) expectR838();
   const pendingIds = Object.keys(_pending).filter(id=>!expected[id].ref);
-  if (isR837) assert.equal(pendingIds.length,3);
+  if (isR837) assert.equal(pendingIds.length,isR838?2:3);
   const counts = await page.evaluate(({originals,expected,clauses,extras})=>{
     const d = window.studyData.find(row=>row.name==='science');
     const find = sel=>document.querySelector(sel);
@@ -122,11 +166,12 @@ async function check(browser) {
     }
     let questions=0, reverse=0, pending=0;
     for (const [id,old] of Object.entries(originals)) {
-      const {ref,role,status,note} = expected[id];
+      const {ref,role,status,note,book=old.book,scope=old.scope,checks=[],previousLinks} = expected[id];
       const t = d.tasks[id];
       check(t.card===old.card && t.grade===old.grade && t.status===status && t.note===note,'Task '+id);
       equal(t.refs,ref?[[ref,role]]:[],'Roles '+id);
-      equal(t.book,old.book,'Book '+id);
+      equal(t.book,book,'Book '+id);
+      check(t.scope===scope,'Book scope '+id);
       // Select each reviewed original through its clause, including transfer-only links.
       // Look up pending tasks by ID since they have no clause.
       reference(ref||id);
@@ -154,18 +199,26 @@ async function check(browser) {
         check(quiz?.dataset.question===q.id && quiz.querySelector('.question-text')?.textContent===q.prompt &&
           find('.task-title')?.textContent===old.title,'Original question '+q.id);
         const links = proof.querySelectorAll('a');
-        check(links[0]?.getAttribute('href')===old.book[2] &&
+        check(links[0]?.getAttribute('href')===book[2] &&
           proof.textContent.includes(old.pair.map(q=>q.id).join(' / ')),'Textbook and pair '+q.id);
         if (id==='science.gear-drive-speed-count-mesh') {
           // R829 retains the detailed edition review and unregistered comparison links.
           check(!ref && links[0].textContent.includes('苏教版') && links[0].textContent.includes('第 44 页') &&
             proof.textContent.includes('课标暂缓') && links[1]?.textContent.includes('对照页（未登记）'),
             'R829 review '+id);
+          if (previousLinks)
+            equal([...links].slice(2,links.length-checks.length).map(link=>link.getAttribute('href')),
+              previousLinks,'Previous comparison pages '+id);
         } else {
-          check(proof.textContent.includes(old.book[0]) && links[0].textContent===old.book[1] &&
-            proof.textContent.includes(old.scope+' · '+status) && proof.textContent.includes(note),
+          check(proof.textContent.includes(book[0]) && links[0].textContent===book[1] &&
+            proof.textContent.includes(scope+' · '+status) && proof.textContent.includes(note),
             'Textbook evidence '+q.id);
-          check(links.length===(ref?2:1),'Unexpected evidence '+id);
+          check(links.length===(ref?2:1)+checks.length,'Unexpected evidence '+id);
+        }
+        for (const [index,[label,url,why]] of checks.entries()) {
+          const link = links[links.length-checks.length+index];
+          check(link?.textContent===label && link.getAttribute('href')===url &&
+            proof.textContent.includes(why),'Comparison '+index+' '+q.id);
         }
         if (ref) {
           const [section,link,outcome] = clauses[ref];
@@ -190,23 +243,27 @@ async function check(browser) {
     }
     return {questions,reverse,pending,total};
   },{originals,expected,clauses,extras});
+  const newClauses = added+Number(isR838);
   assert.deepEqual(counts,{questions:336,reverse:168-pendingIds.length,
-    pending:pendingIds.length,total:oldCount+added});
+    pending:pendingIds.length,total:oldCount+newClauses});
   await page.setViewportSize({width:360,height:780});
   const pendingId = pendingIds.find(id=>id!=='science.gear-drive-speed-count-mesh');
   const mobileIds = [Object.keys(expected).find(k=>expected[k].role==='迁移题'),pendingId];
   if (isR837) mobileIds.push(...Object.keys(transfers));
+  if (isR838) mobileIds.push(directions,turns);
   for (const id of new Set(mobileIds.filter(Boolean))) {
     const q = originals[id].pair[1];
     await page.locator('.study-search').fill(q.id);
     await page.locator('.source-actions .study-primary').first().click();
     assert.equal(await page.locator('.mini-quiz').getAttribute('data-question'),q.id);
     await page.locator('.lesson-task .study-fold summary').click();
-    assert.ok((await page.locator('.lesson-task .study-fold').innerText()).includes(expected[id].note));
+    const proof = await page.locator('.lesson-task .study-fold').innerText();
+    assert.ok(proof.includes(id===turns?'课标暂缓':expected[id].note),id);
+    for (const [label] of expected[id].checks||[]) assert.ok(proof.includes(label),id);
     assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),id);
   }
   assert.deepEqual(errors,[]);
-  console.log(isR837?'R837':'R836',offline?'offline':'hosted',counts,added,'new clauses passed');
+  console.log(isR838?'R838':isR837?'R837':'R836',offline?'offline':'hosted',counts,newClauses,'new clauses passed');
 }
 
 (async()=>{

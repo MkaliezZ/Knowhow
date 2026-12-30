@@ -7,6 +7,30 @@ use std::collections::{BTreeMap, BTreeSet};
 
 pub(crate) const REGISTER: &str = include_str!("../../content/standards/r836.json");
 const RECHECK: &str = include_str!("../../content/standards/r837.json");
+const OBJECTIVES: &str = include_str!("../../content/standards/r838.json");
+
+#[derive(Deserialize)]
+struct ObjectiveReview {
+    clause: ObjectiveClause,
+    review: BTreeMap<String, Objective>,
+}
+
+#[derive(Deserialize)]
+struct ObjectiveClause {
+    #[serde(rename = "ref")]
+    code: String,
+    source: String,
+    printed: u16,
+    page: u16,
+}
+
+#[derive(Deserialize)]
+struct Objective {
+    #[serde(rename = "ref")]
+    clause: String,
+    questions: Vec<String>,
+    reason: String,
+}
 
 #[derive(Deserialize)]
 struct Recheck {
@@ -105,7 +129,7 @@ pub(crate) fn check(graph: &Catalog) -> Result<(usize, usize, usize)> {
         review.keys().eq(data._pending.keys()),
         "科学复查与上次暂缓清单不符"
     );
-    let mut pending = 0;
+    let mut pending = BTreeSet::new();
     for (id, decision) in &review {
         ensure!(
             !decision.reason.trim().is_empty()
@@ -113,7 +137,7 @@ pub(crate) fn check(graph: &Catalog) -> Result<(usize, usize, usize)> {
             "科学复查 {id} 缺少理由或题号与条款不配对"
         );
         if decision.clause.is_empty() {
-            pending += 1;
+            pending.insert(id);
             continue;
         }
         let q = graph
@@ -132,5 +156,32 @@ pub(crate) fn check(graph: &Catalog) -> Result<(usize, usize, usize)> {
             "科学复查 {id} 的原题、学段或条款不符"
         );
     }
-    Ok((registered.len(), cited.len(), pending))
+    // The stated premise in the task goal is absent from both standalone questions.
+    let objectives: ObjectiveReview = serde_json::from_str(OBJECTIVES)?;
+    let clause = &objectives.clause;
+    ensure!(
+        objectives.review.keys().eq(pending.iter().copied())
+            && clause.source == "stm-science"
+            && clause.code == "r838/stm-science/1"
+            && (clause.printed, clause.page) == (115, 118),
+        "科学任务复核范围或课标定位不符"
+    );
+    for (id, objective) in &objectives.review {
+        let direction = id == "science.gear-mesh-direction-sequence";
+        ensure!(
+            objective.questions.is_empty()
+                && !objective.reason.trim().is_empty()
+                && if direction {
+                    objective.clause == clause.code && graph.topics[id].grade == 6
+                } else {
+                    objective.clause.is_empty()
+                },
+            "科学复核 {id} 仅允许有依据的目标登记"
+        );
+        if direction {
+            pending.remove(id);
+            registered.insert(id);
+        }
+    }
+    Ok((registered.len(), cited.len(), pending.len()))
 }

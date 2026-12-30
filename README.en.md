@@ -8,7 +8,7 @@
 
 > **Grades 1–9 English and math corrections · R828** · [Workbook](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R828/Knowhow-R828-handoff.zip) · [Grade worksheets](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R828/Knowhow-R828-grades-1-9.zip) · [Five R744 corrections including Grade 6 English Q04732](handoff/R828/README.md#r744-题包勘误) · Audio requires internet access
 
-> **Grades 1–9 science study edition · R837** · [Download the study space, exercises and offline audio](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R837/Knowhow-R837.zip) · [Scope and checks](handoff/R837/README.md) · [Preview](handoff/R833/interaction.md) · [Checksums](handoff/R837/SHA256SUMS.txt)
+> **Grades 1–9 science study edition · R838** · [Download the study space, exercises and offline audio](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R838/Knowhow-R838.zip) · [Scope and checks](handoff/R838/README.md) · [Preview](handoff/R833/interaction.md) · [Checksums](handoff/R838/SHA256SUMS.txt)
 
 > **Concise edition · R818** · [Download the nine-subject guide](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R812/Knowhow-R812.zip) · [Scope and checks](handoff/R818/README.md)
 
@@ -25,13 +25,19 @@ cargo run --release --locked -- serve knowhow.sqlite 8799
 
 Open the [local learning interface](http://127.0.0.1:8799/). Sessions are stored locally in `knowhow.sqlite`. See the [API and setup guide in Chinese](docs/usage.md).
 
-## Current status · R837 (development)
+## Current status · R838 (development)
+
+**R838 Review of three science tasks** · [Task decisions](handoff/R838/review.csv) · [Six original questions](handoff/R838/questions.csv) · [Evidence](handoff/R838/evidence.md) · [Source pages](handoff/R838/sources.csv) · [Deferred tasks](handoff/R838/pending.csv) · [Usage and checks](handoff/R838/README.md)
+
+**One task objective now has a standards link. None of the six questions gained a direct link.** Search for `r838/stm-science/1` in 课标与原题 to see how Grade 6 students apply a given rule to predict the direction of a gear train. Only deductive reasoning is covered. The reader links to a Grade 6 assembly activity on pages 29–30 of the 2021 Guangdong edition and retains the Grade 2 comparison.
+
+**709 of 711 science tasks** now have at least one objective on record. Of the original 168 tasks under review, 166 have a record and 261 of 336 questions have a direct link. Matching row and seat numbers and calculating exact revolutions from tooth counts still lack direct support for their grade bands. English and mathematics are unchanged.
 
 **R837 Science follow-up** · [Five tasks](handoff/R837/review.csv) · [Ten original questions](handoff/R837/questions.csv) · [Textbook and standards pages](handoff/R837/evidence.md) · [Deferred tasks](handoff/R837/pending.csv) · [Usage and checks](handoff/R837/README.md)
 
 Two transfer questions now link to existing grade-band standards. Grade 3 students compare gas percentages and draw a conclusion. Grade 6 students apply basic survival needs to a hypothetical settlement on Mars. These links cover only those skills. The questions on the limewater test and landing protection remain unlinked.
 
-**708 of 711 science tasks** now have at least one objective on record. Of the original 168 tasks under review, 165 have a record and 261 of 336 questions have a direct link. Three tasks still lack direct support for their grade band — matching row and seat numbers, calculating revolutions from tooth counts and predicting the direction of meshing gears. English and mathematics are unchanged.
+At R837, **708 of 711 science tasks** had at least one objective on record. Of the original 168 tasks under review, 165 had a record and 261 of 336 questions had a direct link. Three tasks still lacked direct support for their grade band — matching row and seat numbers, calculating revolutions from tooth counts and predicting the direction of meshing gears. English and mathematics are unchanged.
 
 **R836 Science standards review** · [Task decisions](handoff/R836/review.csv) · [Question records](handoff/R836/questions.csv) · [By grade](handoff/R836/grades.csv) · [Science standards](handoff/R836/standards.csv) · [Deferred tasks](handoff/R836/pending.csv) · [Usage and checks](handoff/R836/README.md)
 
@@ -880,6 +886,7 @@ R686 added **60 topics and 120 questions** for 20 senior biology textbooks, 15 g
 
 ## Development and handoff
 
+- [R838 Review of three science tasks](handoff/R838/README.md) · [Task decisions](handoff/R838/review.csv) · [Six original questions](handoff/R838/questions.csv) · [Evidence](handoff/R838/evidence.md) · [Source pages](handoff/R838/sources.csv) · [Deferred tasks](handoff/R838/pending.csv)
 - [R837 Five science tasks revisited](handoff/R837/README.md) · [Task decisions](handoff/R837/review.csv) · [Questions](handoff/R837/questions.csv) · [Evidence](handoff/R837/evidence.md) · [Deferred](handoff/R837/pending.csv)
 - [R836 Science standards review](handoff/R836/README.md) · [By grade](handoff/R836/grades.csv) · [Task decisions](handoff/R836/review.csv) · [Question records](handoff/R836/questions.csv) · [Standards](handoff/R836/standards.csv) · [Sources](handoff/R836/sources.csv) · [Deferred](handoff/R836/pending.csv)
 - [R835 Science practice by grade](handoff/R835/README.md) · [Subjects](handoff/R835/subjects.csv) · [Card and grade index](handoff/R835/coverage.csv) · [Catalogue](handoff/R835/catalogue.csv) · [New explanations](handoff/R835/details.csv) · [Questions](handoff/R835/exercises.csv) · [Answer key](handoff/R835/answers.csv) · [Standards](handoff/R835/standards.csv) · [Links](handoff/R835/links.csv)
