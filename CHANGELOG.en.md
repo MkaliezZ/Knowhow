@@ -6,6 +6,10 @@ Counts, downloads and outstanding checks refer to the versions listed below.
 
 ## Version history
 
+**R864 Animal anatomy, transformations and reading evidence** · [Study guide](handoff/R864/README.md) · [Coverage](handoff/R864/interaction-coverage.csv)
+
+Explore 642 biology, 273 math and 450 English tasks. The 84 primary science lessons include 168 new exercises and 84 links. Of 18,192 original tasks, 11,381 have task or question support and 6,811 use a shared card model.
+
 **R863 Motors, measurements and English conversations** · [Study guide](handoff/R863/README.md) · [Coverage](handoff/R863/interaction-coverage.csv)
 
 Explore 621 science, 312 chemistry, 437 math and 519 English tasks. All 708 original science tasks and 784 chemistry tasks now have task or question support. Each of the 81 new science lessons has two graded exercises and a link to an earlier topic. Of 18,192 source tasks, 10,016 have task or question support and 8,176 use a shared card model.

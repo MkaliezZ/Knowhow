@@ -4,7 +4,7 @@
 
 Knowhow 是面向一至九年级的离线学习工具。按年级和学科查找知识点，用互动教具试一试，再做基础题和迁移题，看看换个情境还能不能用上。
 
-**[下载 R863 离线学习包（开发版，23 科，约 82 MB）](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R863/Knowhow-R863.zip)** · [使用说明](handoff/R863/README.md) · [SHA-256](handoff/R863/SHA256SUMS.txt) · [最新正式版 R744（数学与英语）](https://github.com/MkaliezZ/Knowhow/releases/latest)
+**[下载 R864 离线学习包（开发版，23 科，约 82 MB）](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R864/Knowhow-R864.zip)** · [使用说明](handoff/R864/README.md) · [SHA-256](handoff/R864/SHA256SUMS.txt) · [最新正式版 R744（数学与英语）](https://github.com/MkaliezZ/Knowhow/releases/latest)
 
 完整解压 ZIP，用浏览器打开 `index.html`。讲解、习题、教具和录音都能离线使用，查看外部教材和课标原页需要联网。
 
@@ -25,29 +25,31 @@ Knowhow 是面向一至九年级的离线学习工具。按年级和学科查找
 
 ![学习首页，可按学科选课、搜索知识点或打开互动课堂](docs/screenshots/home.png)
 
-拖动卫星，找出它在椭圆轨道上飞得最快的位置。再让蜜蜂从花药飞向另一株同种花，观察花粉有没有落到柱头上。
+点选鱼鳍，切到内部，看看摆尾时脊柱在哪里。再把六箱货物分到船的两侧，试着让船身恢复水平。
 
 <p align="center">
-  <a href="docs/screenshots/ellipse-velocity.png"><img src="docs/screenshots/ellipse-velocity.png" alt="轨道位置与速度" width="380"></a>
-  <a href="docs/screenshots/pollen-flight.png"><img src="docs/screenshots/pollen-flight.png" alt="在两朵花之间追踪花粉" width="380"></a>
+  <a href="docs/screenshots/fish-spine.png"><img src="docs/screenshots/fish-spine.png" alt="鱼体内部与脊柱" width="380"></a>
+  <a href="docs/screenshots/cargo-deck.png"><img src="docs/screenshots/cargo-deck.png" alt="调节船舱两侧的货物" width="380"></a>
 </p>
 
-[电动机](docs/screenshots/motor-spin.png) · [英语接话](docs/screenshots/reply-orbit.png) · [双曲线读数](docs/screenshots/two-curves.png) · [帆的面积](docs/screenshots/sail-share.png) · [4℃的水](docs/screenshots/density-turn.png)
+[鱼鳍](docs/screenshots/fish-fins.png) · [打开蚕茧](docs/screenshots/cocoon-inside.png) · [折纸与剪孔](docs/screenshots/paper-holes.png) · [英语今昔对照](docs/screenshots/then-now.png) · [蚂蚁的足](docs/screenshots/ant-legs.png)
 
 <details>
 <summary>更多互动截图</summary>
 
-[人物分工](docs/screenshots/swap-duties.png) · [英语原句](docs/screenshots/find-dishes.png) · [天气对话](docs/screenshots/reply-weather.png) · [两种钠盐](docs/screenshots/soda-formula.png) · [冰的熔化](docs/screenshots/ice-plateau.png) · [滑轮组](docs/screenshots/pulley-lift.png) · [移走磁铁](docs/screenshots/motor-removed.png)
+[三角形旋转](docs/screenshots/triangle-turn.png) · [两次反射](docs/screenshots/double-mirror.png) · [英语推断](docs/screenshots/clue-caps.png) · [表格对读](docs/screenshots/reading-gap.png) · [蜗牛路线](docs/screenshots/snail-trace.png)
+
+[卫星轨道](docs/screenshots/ellipse-velocity.png) · [传粉](docs/screenshots/pollen-flight.png) · [电动机](docs/screenshots/motor-spin.png) · [英语接话](docs/screenshots/reply-orbit.png)
 
 [打开细胞](docs/screenshots/cell-cutaway.png) · [打开子房](docs/screenshots/flower-ovules.png) · [板块挤压](docs/screenshots/plates-push.png) · [电流](docs/screenshots/voltage-ratio.png) · [电路图](docs/screenshots/flashlight-wiring.png)
 
 [山脊通视](docs/screenshots/line-of-sight.png) · [地轴倾角](docs/screenshots/tilt-orbit.png) · [英语图注](docs/screenshots/moon-caption.png) · [史料对读](docs/screenshots/archive.png) · [表决规则](docs/screenshots/vote.png)
 
-[本版 44 张截图与操作说明](handoff/R863/README.md) · [往期示例](CHANGELOG.md)
+[本版 55 张截图与操作说明](handoff/R864/README.md) · [往期示例](CHANGELOG.md)
 
 </details>
 
-**定制互动**　在支持的知识点打开「定制互动 → 离线编排对照」，每次只改一个条件，记下两至四组，保存后可断网导入。有两套教具时，可用「编排教具」切换。想让模型帮忙编排，可在解压目录运行 `python3 coach.py` 接入自己的 API。[使用说明](handoff/R854/README.md#定制互动) · [逐卡覆盖](handoff/R863/interaction-coverage.csv)
+**定制互动**　在支持的知识点打开「定制互动 → 离线编排对照」，每次只改一个条件，记下两至四组，保存后可断网导入。有两套教具时，可用「编排教具」切换。想让模型帮忙编排，可在解压目录运行 `python3 coach.py` 接入自己的 API。[使用说明](handoff/R854/README.md#定制互动) · [逐卡覆盖](handoff/R864/interaction-coverage.csv) · [分年级清单](handoff/R864/grade-coverage.csv)
 
 ## 数据与开发
 

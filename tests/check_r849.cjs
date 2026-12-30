@@ -13,6 +13,7 @@ assert.equal(code.split(hook).length,2);
 const context=vm.createContext({window:{},URL,URLSearchParams,console});
 try{
   vm.runInContext(code.replace(hook,hook+`window.capture={model,grades,workshops,studyR849,remapR849,
+    r864:typeof topics864==='undefined'?null:{topics864,labs864,topic864Key,biology864Labs,maths864Labs,reading864Labs},
     r863:typeof topics863==='undefined'?null:{topics863,labs863,topic863Key,chemistry863Labs,maths863Labs,reading863Labs,discovery863Labs},
     r862:typeof topics862==='undefined'?null:{topics862,labs862,topic862Key,physical862Labs,geometry862Labs,plantsLabs,chem862Labs},
     r861:typeof topics861==='undefined'?null:{topics861,topics861Labs,topic861Key,itExtra861Topics,itExtra861Labs,itExtra861Key,physics861Labs,maths861Labs,humanLabs},
@@ -696,6 +697,54 @@ if(context.window.capture.r863){
     }
   }
   console.log('R863',seen.size,'individual models,',topics863.length,'new topics,',pages.size,'textbook pages,',clauses.size,'stage references');
+}
+if(context.window.capture.r864){
+  const {topics864,labs864,topic864Key,biology864Labs,maths864Labs,reading864Labs}=context.window.capture.r864;
+  const seen=new Set(),models=new Set(),prompts=new Set(),titles=new Set(),pages=new Set(),clauses=new Set();
+  for(const [bank,subject,total] of [[biology864Labs,'生物',642],[maths864Labs,'数学',273],[reading864Labs,'英语',450],[labs864,'科学',84]]){
+    assert.equal(Object.keys(bank).length,total);
+    for(const [id,entry] of Object.entries(bank)){
+      assert(!seen.has(id)&&entry.title&&entry.model&&typeof entry.run==='function',id);
+      assert(!models.has(entry.model),entry.model);models.add(entry.model);
+      assert(w.has(id)&&w.focused(id),id);
+      assert.equal(m.byKey.get(m.owners.get(id))?.subject,subject,id);
+      seen.add(id);
+    }
+  }
+  const d=context.window.studyData.find(x=>x.name==='science');
+  for(const [id,t] of Object.entries({...d.tasks,...d.more}))if(!/\.r864\./.test(id)){
+    titles.add(t.title);
+    for(const q of t.pair)prompts.add(q.prompt);
+  }
+  for(const [rows,bank,key] of [[topics864,labs864,topic864Key]]){
+    assert.equal(rows.length,Object.keys(bank).length);
+    for(const [n,grade,volume,page,clause,card,title,rule,goal,peer,why] of rows){
+      const id=key(n),to='science.'+peer,t=d.more[id];
+      assert(m.examples.has(id)&&t.grade===grade&&t.title===title&&!titles.has(title),id);
+      assert.equal(m.owners.get(id),'科学/'+card);
+      titles.add(title);
+      assert.equal(t.ref,'science/moe-science-2025/'+clause);
+      assert.equal(t.refs[0][1],'学段对照');
+      assert.equal(grade,Number(volume[0]),id);
+      assert(d.standards[t.ref][0].startsWith('第'+'一二三'[Math.floor((grade-1)/2)]+'学段'),id);
+      const fig=page+({'1a':5,'1b':5,'2a':5,'2b':5,'3a':5,'3b':5,'4a':5,'4b':3,'5a':5,'5b':3,'6a':5,'6b':3})[volume];
+      assert(t.book[1]==='印刷第'+page+'页（PDF 第'+fig+'页）',id);
+      assert(t.book[2].startsWith('https://jks-ai.bdfz.net/pdf/')&&t.book[2].endsWith('#page='+fig),id);
+      pages.add(t.book[2]);clauses.add(t.ref);
+      assert(d.standards[t.ref][3].filter(x=>x===id).length===1,id);
+      assert(m.byKey.get(t.card).details.some(x=>x.topic===id&&x.rule===rule&&x.page>0),id);
+      for(const [a,b] of [[id,to],[to,id]])assert(m.relations.get(m.owners.get(a)).some(x=>x.start===a&&x.example===b&&x.why&&x.to===m.owners.get(b)),a);
+      const qs=m.exercises(m.examples.get(id));
+      assert.equal(qs.length,2);
+      for(const [i,q] of qs.entries()){
+        assert(q.id===id+(i?'.transfer':'.basic')&&q.prompt&&!prompts.has(q.prompt)&&q.feedback&&q.hint,q.id);
+        assert.equal(new Set(q.options).size,3);
+        assert.equal(q.answer.slice(4),q.options['ABC'.indexOf(q.answer[0])]);
+        prompts.add(q.prompt);
+      }
+    }
+  }
+  console.log('R864',seen.size,'individual models,',topics864.length,'new topics,',pages.size,'textbook pages,',clauses.size,'stage references');
 }
 const bySubject={};
 const version=w.version||(w.media?'R850':'R849');
