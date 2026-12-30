@@ -1,0 +1,18 @@
+.project-lab.geo-plus {
+  --atlas-sea:#135775;
+  --atlas-leaf:#176754;
+}
+.project-lab.geo-plus .project-stage {
+  border:1px solid #b9d4d6;
+  background:#f3f7f5;
+  box-shadow:0 4px 12px #10506a0d;
+  isolation:isolate;
+}
+.geo-plus .project-stage svg {font-family:inherit;font-variant-numeric:tabular-nums}
+.geo-plus .project-legends {padding:6px 10px;border-inline-start:3px solid #34a18f;color:#234a58}
+.geo-plus .project-stage [data-tap]:hover {filter:brightness(.95)}
+.geo-plus .project-row strong {color:#284958}
+.geo-plus .project-choices button[aria-pressed=true] {background:var(--atlas-sea);color:#fff}
+.geo-plus .project-row input {accent-color:var(--atlas-sea)}
+.geo-plus .project-check {background:var(--atlas-leaf)}
+@media(forced-colors:active) {.geo-plus .project-choices button[aria-pressed=true] {outline:2px solid Highlight}}

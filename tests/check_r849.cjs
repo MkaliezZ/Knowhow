@@ -13,6 +13,7 @@ assert.equal(code.split(hook).length,2);
 const context=vm.createContext({window:{},URL,URLSearchParams,console});
 try{
   vm.runInContext(code.replace(hook,hook+`window.capture={model,grades,workshops,studyR849,remapR849,
+    r860:typeof practiceMoreTopics==='undefined'?null:{practiceMoreTopics,practiceMoreLabs,geoPlusLabs,numbersLabs,englishMoreLabs,practice860Key},
     r859:typeof learnTopics==='undefined'?null:{learnTopics,learnLabs,artsMoreLabs,algebraLabs,timetableLabs,learn859Key},
     r858:typeof expandTopics==='undefined'?null:{expandTopics,expandLabs,itPlusLabs,sportMoreLabs,mechanicsLabs,expand858Key},
     r857:typeof primaryMoreTopics==='undefined'?null:{primaryMoreTopics,primaryMoreLabs,artsPlusLabs,sportPlusLabs,laborPlusLabs,primary857Key},
@@ -57,7 +58,7 @@ for(const d of data.courses) {
     themes+=Object.values(t.activities||{}).filter(a=>a.length===5).length;
     for(const [i,q] of t.pair.entries()) {
       assert(q.prompt&&q.answer&&q.feedback&&actual[i].id===q.id,q.id);
-      if(id.includes('.r849.')||id.includes('.r857.')||id.includes('.r858.')||id.includes('.r859.'))extra++;
+      if(id.includes('.r849.')||id.includes('.r857.')||id.includes('.r858.')||id.includes('.r859.')||id.includes('.r860.'))extra++;
       else {assert(expected.delete(q.id),q.id);originals++}
       if(q.audio){assert(fs.existsSync(path.join(dir,'audio',q.audio)),q.audio);audio++}
       if(q.image)images++;
@@ -66,8 +67,8 @@ for(const d of data.courses) {
   }
 }
 assert.equal(expected.size,0);
-assert.equal(extra,54+(context.window.capture.r857?48:0)+(context.window.capture.r858?54:0)+(context.window.capture.r859?72:0));
-assert.equal(themes,125+(context.window.capture.r859?36:0));
+assert.equal(extra,54+(context.window.capture.r857?48:0)+(context.window.capture.r858?54:0)+(context.window.capture.r859?72:0)+(context.window.capture.r860?124:0));
+assert.equal(themes,125+(context.window.capture.r859?36:0)+(context.window.capture.r860?62:0));
 const geographic=context.window.humanities.find(d=>d.name==='geography');
 for(let i=1;i<=26;i++){
   const id='geography.r849.'+String(i).padStart(3,'0'),t=geographic.more[id];
@@ -502,6 +503,58 @@ if(context.window.capture.r859){
   assert.equal(record.feedback,fs.readFileSync(path.join(root,'handoff/R859/quadratic.txt'),'utf8').trim());
   assert(record.answer.includes('4x²−3x=7')&&!record.feedback.includes('第一式'),record.id);
   console.log('R859',seen.size,'individual models,',learnTopics.length,'new topics');
+}
+if(context.window.capture.r860){
+  const {practiceMoreTopics,practiceMoreLabs,geoPlusLabs,numbersLabs,englishMoreLabs,practice860Key}=context.window.capture.r860;
+  const seen=new Set(),models=new Set(),prompts=new Set(),titles=new Set();
+  for(const [bank,subject,total] of [[geoPlusLabs,'地理',733],[numbersLabs,'数学',459],[englishMoreLabs,'英语',470],[practiceMoreLabs,'综合实践活动',62]]){
+    assert.equal(Object.keys(bank).length,total);
+    for(const [id,entry] of Object.entries(bank)){
+      assert(!seen.has(id)&&entry.title&&entry.model&&typeof entry.run==='function',id);
+      assert(!models.has(entry.model),entry.model);models.add(entry.model);
+      assert(w.has(id)&&w.focused(id),id);
+      assert.equal(m.byKey.get(m.owners.get(id))?.subject,subject,id);
+      seen.add(id);
+    }
+  }
+  const d=data.courses.find(x=>x.name==='practice');
+  const catalog=JSON.parse(fs.readFileSync(path.join(root,'content/standards/integrated-practice.json'))).themes;
+  const used=new Set();
+  for(const [id,t] of Object.entries({...d.tasks,...d.more}))if(!id.includes('.r860.')){
+    titles.add(t.title);
+    for(const q of t.pair)prompts.add(q.prompt);
+    for(const [ref] of t.refs)if(ref.startsWith('integrated-practice/themes/'))used.add(ref);
+  }
+  assert.equal(practiceMoreTopics.length,62);
+  for(const [n,grade,index,title,rule,goal,peer,why] of practiceMoreTopics){
+    const id=practice860Key(n),to='practice.'+peer,t=d.more[id],row=catalog[index];
+    assert(m.examples.has(id)&&t.grade===grade&&t.title===title&&!titles.has(title),id);
+    assert(row.grade_range.includes(grade)||row.grade_range[0]<=grade&&grade<=row.grade_range[1],id);
+    titles.add(title);
+    assert(m.owners.get(id)===t.card&&practiceMoreLabs[id]&&t.origin===row.topic,id);
+    assert(t.ref==='integrated-practice/themes/'+index&&!used.has(t.ref),id);
+    used.add(t.ref);
+    assert.equal(t.book[2],row.reference);
+    assert.equal(t.book[1],row.locator);
+    assert.equal(t.activities[row.id].length,5);
+    assert(t.activities[row.id].every(Boolean)&&t.book[0].endsWith(t.activities[row.id][0]),id);
+    assert(d.standards[t.ref][3].filter(x=>x===id).length===1,id);
+    assert(m.byKey.get(t.card).details.some(x=>x.topic===id&&x.rule===rule),id);
+    for(const [a,b] of [[id,to],[to,id]])assert(m.relations.get(m.owners.get(a)).some(x=>x.start===a&&x.example===b&&x.why&&x.to===m.owners.get(b)),a);
+    const qs=m.exercises(m.examples.get(id));
+    assert.equal(qs.length,2);
+    for(const [i,q] of qs.entries()){
+      assert(q.id===id+(i?'.transfer':'.basic')&&q.prompt&&!prompts.has(q.prompt)&&q.feedback&&q.hint,q.id);
+      assert.equal(new Set(q.options).size,3);
+      assert.equal(q.answer.slice(4),q.options['ABC'.indexOf(q.answer[0])]);
+      prompts.add(q.prompt);
+    }
+  }
+  const targets=catalog.flatMap((row,j)=>row.grade_range[0]<=9?['integrated-practice/themes/'+j]:[]);
+  assert.equal(targets.length,125);
+  assert.equal(used.size,125);
+  for(const ref of targets)assert(used.has(ref),ref);
+  console.log('R860',seen.size,'individual models,',practiceMoreTopics.length,'new topics,',used.size,'distinct recommended themes');
 }
 const bySubject={};
 const version=w.version||(w.media?'R850':'R849');

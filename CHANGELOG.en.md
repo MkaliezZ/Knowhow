@@ -6,6 +6,10 @@ Counts, downloads and outstanding checks refer to the versions listed below.
 
 ## Version history
 
+**R860 Geography, algebra, illustrated English and integrated practice** · [Study guide](handoff/R860/README.md) · [Coverage](handoff/R860/interaction-coverage.csv)
+
+Explore 733 geography, 459 math and 470 English tasks. The 62 additional lessons bring independent practice to all 125 recommended integrated practice themes for grades 1–9, with 124 new questions and 62 links. Of 18,192 source tasks, 5,952 have task or question support and 12,240 use a shared card model.
+
 **R859 Completing squares, time, art and integrated practice** · [Study guide](handoff/R859/README.md) · [Coverage](handoff/R859/interaction-coverage.csv)
 
 Explore 254 math, 133 English and 150 arts tasks. The 36 newly covered practice themes include 72 original questions and 36 links. The explanation for one quadratic equation question now refers to the equations directly. Of 18,192 source tasks, 4,290 have task or question support and 13,902 use a shared card model.

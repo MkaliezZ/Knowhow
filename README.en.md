@@ -4,7 +4,7 @@
 
 Knowhow is an offline study app in Chinese for grades 1–9. Find a topic by grade and subject, explore it with an interactive model, then try a question and apply the idea to a new situation.
 
-**[Download R859 for offline study (development build, 23 subjects, 76 MB)](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R859/Knowhow-R859.zip)** · [Study guide](handoff/R859/README.md) · [SHA-256](handoff/R859/SHA256SUMS.txt) · [Latest release R744 (math and English)](https://github.com/MkaliezZ/Knowhow/releases/latest)
+**[Download R860 for offline study (development build, 23 subjects, 76 MB)](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R860/Knowhow-R860.zip)** · [Study guide](handoff/R860/README.md) · [SHA-256](handoff/R860/SHA256SUMS.txt) · [Latest release R744 (math and English)](https://github.com/MkaliezZ/Knowhow/releases/latest)
 
 Extract the entire ZIP and open `index.html` in a browser. Lessons, exercises, interactive tools and audio work offline. External textbook and curriculum links require internet access.
 
@@ -25,17 +25,25 @@ Extract the entire ZIP and open `index.html` in a browser. Lessons, exercises, i
 
 ![Home screen with subject cards, search and interactive lessons](docs/screenshots/home.png)
 
-Change the side length and tap the missing corner to complete a square. On the clock, tap a number to set the minutes and watch the hour hand move.
+Why does the axis make two different angles? Move the handle and check both reference lines. Then try to shear a frame before and after fitting a diagonal brace.
 
 <p align="center">
-  <a href="docs/screenshots/complete-square.png"><img src="docs/screenshots/complete-square.png" alt="Complete a square with a missing corner" width="380"></a>
-  <a href="docs/screenshots/read-clock.png"><img src="docs/screenshots/read-clock.png" alt="Set an analog clock and read the time in English" width="380"></a>
+  <a href="docs/screenshots/tilt-orbit.png"><img src="docs/screenshots/tilt-orbit.png" alt="Compare the tilt of Earth’s axis against two references" width="380"></a>
+  <a href="docs/screenshots/frame-shear.png"><img src="docs/screenshots/frame-shear.png" alt="Move the top of a hinged frame" width="380"></a>
 </p>
 
-[Rolling penguin](docs/screenshots/penguin.png) · [Two-wheel cart](docs/screenshots/turning-wheels.png) · [Buoyancy](docs/screenshots/buoyancy-plot.png) · [Moment arm](docs/screenshots/moment-arm.png) · [Cell nucleus](docs/screenshots/cell-cutaway.png)
+[Braced frame](docs/screenshots/braced-frame.png) · [Temperature and rainfall](docs/screenshots/rainfall-month.png) · [Algebraic fractions](docs/screenshots/cancelled-hole.png) · [Picture captions](docs/screenshots/moon-caption.png) · [Scale reference](docs/screenshots/album-scale.png)
 
 <details>
 <summary>More activity screenshots</summary>
+
+[Yellow River](docs/screenshots/river-sections.png) · [Watersheds](docs/screenshots/rain-basin.png) · [Terraces](docs/screenshots/terraced-slope.png) · [Slope cover](docs/screenshots/hillside-cover.png) · [Fossil evidence](docs/screenshots/rock-drift.png)
+
+[Uplift](docs/screenshots/upslope.png) · [Fronts](docs/screenshots/weather-front.png) · [Fish colours](docs/screenshots/fish-colour.png) · [Stamp prices](docs/screenshots/stamp-price.png) · [Temperature scales](docs/screenshots/english-thermometer.png)
+
+[Multiplying by a negative](docs/screenshots/multiply-negative.png) · [Cut corners](docs/screenshots/cut-corners.png) · [Pavilion dates](docs/screenshots/pavilion-year.png) · [Timelines](docs/screenshots/spaced-years.png)
+
+[Complete a square](docs/screenshots/complete-square.png) · [Read a clock](docs/screenshots/read-clock.png) · [Buoyancy](docs/screenshots/buoyancy-plot.png) · [Cell nucleus](docs/screenshots/cell-cutaway.png) · [Rolling penguin](docs/screenshots/penguin.png)
 
 [Two roots](docs/screenshots/both-roots.png) · [Balance](docs/screenshots/equal-pans.png) · [Calendar](docs/screenshots/first-monday.png) · [Free time](docs/screenshots/free-slot.png) · [Seating](docs/screenshots/class-seats.png)
 
@@ -77,7 +85,7 @@ Change the side length and tap the missing corner to complete a square. On the c
 
 </details>
 
-**Custom activities.** On supported topics, open 定制互动 → 离线编排对照. Record two to four settings, changing one control at a time. Save and import the JSON offline. Where both models are available, switch between them in 编排教具. For optional AI generation, run `python3 coach.py` and configure your own API. [Instructions](handoff/R854/README.md#定制互动) · [Coverage by card](handoff/R859/interaction-coverage.csv)
+**Custom activities.** On supported topics, open 定制互动 → 离线编排对照. Record two to four settings, changing one control at a time. Save and import the JSON offline. Where both models are available, switch between them in 编排教具. For optional AI generation, run `python3 coach.py` and configure your own API. [Instructions](handoff/R854/README.md#定制互动) · [Coverage by card](handoff/R860/interaction-coverage.csv)
 
 ## Data and development
 
