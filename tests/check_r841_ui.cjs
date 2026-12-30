@@ -4,7 +4,8 @@ const assert = require('node:assert/strict');
 const {pathToFileURL} = require('node:url');
 const {chromium} = require('playwright');
 const details = require('../content/standards/r841-humanities.json');
-const arg = process.argv[2];
+const extension = process.argv.includes('--r844') ? require('../content/standards/r844-humanities.json') : null;
+const arg = process.argv.slice(2).find(x=>x!=='--r844');
 if (!arg) throw Error('Pass an extracted index.html or the local server URL');
 const url = /^https?:/i.test(arg) ? new URL(arg) : pathToFileURL(arg);
 
@@ -17,27 +18,57 @@ async function check(browser) {
   assert.deepEqual(await page.locator('.humanities-links button').allTextContents(),['地理','历史','道德与法治']);
   const r843 = await page.evaluate(()=>typeof registerR843==='function');
   const additions = r843 ? require('../content/standards/r843-humanities.json') : null;
-  const counts = await page.evaluate(({expected,additions})=>{
+  if (extension) assert.ok(r843,'R844 requires the R843 lessons');
+  const counts = await page.evaluate(({expected,additions,extension})=>{
     const find = sel=>document.querySelector(sel);
     const expect = (ok,msg)=>{ if (!ok) throw Error(msg); };
     const visit = params=>{
       history.replaceState(null,'','#'+new URLSearchParams(params));
       dispatchEvent(new PopStateEvent('popstate'));
     };
-    const total = {tasks:0, extra:0, clauses:0, questions:0, details:0, extraDetails:0};
+    const total = {tasks:0, extra:0, clauses:0, questions:0, details:0, extraDetails:0, searched:0, practice:0};
     for (const d of window.humanities) {
       const {subject,name,standards,tasks,more,details} = d;
       const task = id=>tasks[id] || more[id];
       const examples = new Map(details.map(r=>[r.topic,r]));
-      const rows = additions ? expected[name].concat(additions[name].lessons) : expected[name];
-      expect(examples.size===rows.length && JSON.stringify(details)===JSON.stringify(rows),'Details '+name);
+      const previous = additions ? expected[name].concat(additions[name].lessons) : expected[name];
+      const delta = extension?.[name] || {lessons:[],cards:[],practice:[]};
+      const originals = previous.concat(delta.lessons);
+      const practice = delta.practice.map((x,i)=>({...x,topic:name+'.r844.'+String(i+1).padStart(3,'0')}));
+      const rows = originals.concat(practice);
+      expect(examples.size===rows.length && details.length===rows.length &&
+        JSON.stringify(details.slice(0,originals.length))===JSON.stringify(originals),'Details '+name);
+      const primary = new Map();
+      const priorRefs = new Set(previous.map(x=>x.ref));
+      for (const x of delta.lessons) {
+        if (!priorRefs.has(x.ref) && !primary.has(x.ref)) primary.set(x.ref,x.topic);
+      }
+      for (const x of practice) {
+        const id=x.topic, t=more[id], detail=examples.get(id);
+        expect(!tasks[id] && t && t.title===x.title && t.grade===x.grade && t.card===x.card &&
+          t.status==='R844 原创双题' && JSON.stringify(t.refs)===JSON.stringify([[x.ref,'新编两题']]) &&
+          detail?.title===x.title && detail.rule===x.rule && detail.ref===x.ref && detail.page===x.page &&
+          t.goal===x.why && t.pair.length===2 && x.pair.length===2,'New lesson '+id);
+        const entry=standards[x.ref];
+        expect(entry && entry[3].filter(k=>k===id).length===1 && entry[4]!==id,'Practice registration '+id);
+        expect(t.book[1]==='课标印刷第'+x.page+'页' && t.book[2].split('#')[0]===entry[1].split('#')[0],
+          'Practice source '+id);
+        for (const [i,q] of x.pair.entries()) {
+          const actual=t.pair[i];
+          expect(actual.id===id+(i?'.transfer':'.basic') && actual.prompt===q.prompt &&
+            actual.answer==='ABC'[q.answer]+' · '+q.options[q.answer] &&
+            actual.feedback===q.feedback && actual.hint===q.hint &&
+            JSON.stringify(actual.options)===JSON.stringify(q.options),'Practice pair '+actual.id);
+        }
+        total.practice++;
+      }
       const ids = new Set();
       visit({tab:'home'});
       Array.from(document.querySelectorAll('.humanities-links button')).find(b=>b.textContent===subject).click();
       const picker=find('[aria-label="按年级选学"]');
       expect(picker && picker.options.length===details.length+1,'Grade chooser '+subject);
       if (additions) {
-        expect(JSON.stringify(d.cards)===JSON.stringify(additions[name].cards),'Cards '+name);
+        expect(JSON.stringify(d.cards)===JSON.stringify(additions[name].cards.concat(delta.cards)),'Cards '+name);
         const grades=[...new Set(rows.map(x=>task(x.topic).grade))].sort((a,b)=>a-b);
         const groups=picker.querySelectorAll('optgroup');
         expect(groups.length===grades.length,'Grade groups '+name);
@@ -61,14 +92,18 @@ async function check(browser) {
       visit({tab:'reference',subject});
       expect(find('[aria-label="学科"]').value===subject &&
         find('.match-count').textContent===Object.keys(standards).length+' 条',subject);
+      const sourceRow=ref=>{
+        visit({tab:'reference',subject,q:ref});
+        return [...document.querySelectorAll('.source-row')].find(el=>el.querySelector('small').textContent===ref);
+      };
       for (const [ref,[,url,,all,selected]] of Object.entries(standards)) {
         const t=task(selected);
         expect(t && url.startsWith('https://') && all.includes(selected) &&
           t.refs.some(([k,r])=>k===ref&&r==='两题'),ref);
         if (additions) {
           expect(t.card && examples.has(selected),'Default lesson '+ref);
-          visit({tab:'reference',subject,q:ref});
-          const row=[...document.querySelectorAll('.source-row')].find(el=>el.querySelector('small').textContent===ref);
+          if (primary.has(ref)) expect(selected===primary.get(ref),'First new primary lesson '+ref);
+          const row=sourceRow(ref);
           expect(row?.querySelector('.source-actions a')?.href===url,'Source link '+ref);
           row.querySelector('.source-actions .study-primary').click();
           expect(find('.detail-rule')?.textContent.includes(examples.get(selected).rule) &&
@@ -77,6 +112,48 @@ async function check(browser) {
         for (const k of all) expect(task(k).refs.some(([code])=>code===ref),ref+' '+k);
         total.clauses++;
         ids.add(selected);
+      }
+      for (const x of practice) {
+        const row=sourceRow(x.ref);
+        const select=row.querySelector('[aria-label="选取登记任务"]');
+        expect(select?.value===standards[x.ref][4],'Default original '+x.ref);
+        select.value=x.topic;
+        expect(select.selectedOptions[0]?.textContent.includes('新编两题'),'Practice option '+x.topic);
+        select.dispatchEvent(new Event('change',{bubbles:true}));
+        row.querySelector('.source-actions .study-primary').click();
+        expect(find('.mini-quiz')?.dataset.question===more[x.topic].pair[0].id,'Choose practice '+x.topic);
+        for (const q of more[x.topic].pair) {
+          visit({tab:'reference',subject,q:q.id});
+          expect(find('.match-count')?.textContent==='1 条' &&
+            find('.source-row small')?.textContent.includes('R844 原创双题'),'Find question '+q.id);
+          find('.source-actions .study-primary').click();
+          expect(find('.mini-quiz')?.dataset.question===q.id &&
+            find('.detail-rule')?.textContent.includes(x.rule),'Reverse lookup '+q.id);
+        }
+      }
+      for (const x of delta.lessons.concat(practice)) {
+        const t=task(x.topic);
+        visit({tab:'catalog',subject,grade:t.grade,q:x.title});
+        const card=[...document.querySelectorAll('.study-card')].find(el=>el.dataset.key===t.card);
+        expect(card?.querySelector('.study-summary')?.textContent.includes(x.rule),'Search '+x.topic);
+        card.querySelector('.open-card').click();
+        const buttons=()=>{
+          const group=find('[aria-label="卡内要点"]');
+          const fold=group.closest('details');
+          if (fold && !fold.open) fold.querySelector('summary').click();
+          return [...group.querySelectorAll('button')];
+        };
+        const active=()=>buttons().find(b=>b.getAttribute('aria-pressed')==='true')?.textContent;
+        expect(active()===x.title,'Open search hit '+x.topic);
+        const other=buttons().find(b=>b.textContent!==x.title);
+        if (other) {
+          other.click();
+          expect(active()===other.textContent,'Switch away '+x.topic);
+          buttons().find(b=>b.textContent===x.title).click();
+          expect(active()===x.title && find('.mini-quiz')?.dataset.question===t.pair[0].id &&
+            find('.detail-rule')?.textContent.includes(x.rule),'Switch back '+x.topic);
+        }
+        total.searched++;
       }
       for (const [id,t] of Object.entries(tasks)) {
         expect(t.grade>=1 && t.grade<=9 && t.pair.length===2 && t.refs.length>0,id);
@@ -98,9 +175,10 @@ async function check(browser) {
         }
         visit({tab:'catalog',course,example:id});
         if (examples.has(id)) {
-          const x=examples.get(id);
+          const fresh=practice.find(x=>x.topic===id);
+          const x=fresh || examples.get(id);
           expect(t.card && (!x.card || t.card===x.card) &&
-             t.refs.some(([k,r])=>k===x.ref&&r==='两题') &&
+             t.refs.some(([k,r])=>k===x.ref&&r===(fresh?'新编两题':'两题')) &&
              find('.detail-rule')?.textContent.includes(x.rule) &&
              find('.lesson-task .study-fold')?.textContent.includes(x.ref),'Lesson '+id);
           if (additions) {
@@ -133,17 +211,21 @@ async function check(browser) {
       }
     }
     return total;
-  },{expected:details,additions});
+  },{expected:details,additions,extension});
   assert.deepEqual(errors,[]);
+  const lessons=Object.values(extension||{}).flatMap(d=>d.lessons);
+  const practice=Object.values(extension||{}).flatMap(d=>d.practice);
   assert.equal(counts.tasks,3699);
-  assert.equal(counts.extra,17);
+  assert.equal(counts.extra,17+practice.length);
   assert.equal(counts.clauses,561);
-  assert.equal(counts.details,r843 ? 386 : Object.values(details).flat().length);
+  assert.equal(counts.practice,practice.length);
+  assert.equal(counts.searched,lessons.length+practice.length);
+  assert.equal(counts.details,r843 ? 386+counts.searched : Object.values(details).flat().length);
   if (r843) {
-    assert.equal(counts.extraDetails,15);
+    assert.equal(counts.extraDetails,15+lessons.filter(x=>x.topic.includes('@')).length);
     assert.equal(counts.questions,2*(counts.details+3));
   }
-  console.log(r843?'R843':'R841',url.protocol,counts);
+  console.log(extension?'R844':r843?'R843':'R841',url.protocol,counts);
 }
 
 (async()=>{

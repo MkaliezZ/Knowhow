@@ -6,7 +6,7 @@ const {join} = require('node:path');
 const {pathToFileURL} = require('node:url');
 const {chromium} = require('playwright');
 
-const arg = process.argv[2];
+const arg = process.argv.slice(2).find(x=>x!=='--r844');
 if (!arg) throw Error('Pass an extracted index.html or the local server URL');
 const url = /^https?:/i.test(arg) ? new URL(arg) : pathToFileURL(arg);
 const offline = url.protocol==='file:';
@@ -238,10 +238,12 @@ async function check(browser) {
   const page = await browser.newPage({offline,viewport:{width:1280,height:880},reducedMotion:'reduce'});
   page.on('pageerror',err=>errors.push(err.message));
   await page.goto(url.href,{timeout:60000});
-  const [isR837,isR838,isR839,isR841,isR842,isR843] = await page.evaluate(()=>[
+  const [isR837,isR838,isR839,isR841,isR842,isR843,isR844] = await page.evaluate(()=>[
     typeof registerR837==='function',typeof registerR838==='function',typeof registerR839==='function',
-    typeof registerR841==='function',typeof registerR842==='function',typeof registerR843==='function'
+    typeof registerR841==='function',typeof registerR842==='function',typeof registerR843==='function',
+    typeof registerR844==='function'
   ]);
+  if (process.argv.includes('--r844')) assert.ok(isR844,'Expected R844 reader');
   assert.ok(!isR839 || (isR838 && isR837),'R839 reader lacks earlier registrations');
   if (isR837) expectR837();
   if (isR838) expectR838();
@@ -258,6 +260,10 @@ async function check(browser) {
       authored.push({...row,id,name});
       if (name==='science') clauses[row.ref][3].push(id);
     });
+  }
+  if (isR844) {
+    assert.ok(isR843,'R844 reader lacks R843 registration');
+    expectOriginalReview(844);
   }
   const pendingIds = Object.keys(_pending).filter(id=>!expected[id].ref);
   if (isR837) assert.equal(pendingIds.length,isR839?1:isR838?2:3);
@@ -292,7 +298,7 @@ async function check(browser) {
         check(extra.note.includes('R837'),'R837 origin note '+id);
       if (expected[origin]?.note.startsWith('R839 · '))
         check(extra.note.includes('R839'),'R839 origin note '+id);
-      const round = expected[origin]?.note.match(/^R84[123] · /)?.[0].slice(0,4);
+      const round = expected[origin]?.note.match(/^R84[1234] · /)?.[0].slice(0,4);
       if (round) {
         check(extra.note.includes(round),round+' origin note '+id);
         for (const [code,role] of expected[origin].refs)
@@ -457,11 +463,18 @@ async function check(browser) {
   if (isR838) mobileIds.push(directions,turns);
   if (isR841) mobileIds.push(Object.keys(expected).find(id=>expected[id].status==='分条直引'));
   if (isR842) mobileIds.push(Object.keys(expected).find(id=>expected[id].refs?.some(([code])=>code.startsWith('r842/'))));
+  const mobileReview = new Map();
+  if (isR844) {
+    const {review} = JSON.parse(read('content/standards/r844.json'));
+    for (const [qid,{topic,ref}] of Object.entries(review)) if (ref) mobileReview.set(topic,qid);
+    assert.equal(mobileReview.size,2);
+    mobileIds.push(...mobileReview.keys());
+  }
   for (const id of new Set(mobileIds.filter(Boolean))) {
-    const q = originals[id].pair[1];
-    await page.locator('.study-search').fill(q.id);
+    const qid = mobileReview.get(id) || originals[id].pair[1].id;
+    await page.locator('.study-search').fill(qid);
     await page.locator('.source-actions .study-primary').first().click();
-    assert.equal(await page.locator('.mini-quiz').getAttribute('data-question'),q.id);
+    assert.equal(await page.locator('.mini-quiz').getAttribute('data-question'),qid);
     if (id===turns && isR839) {
       const rule = page.locator('.lesson-rule > p').first();
       assert.ok(await rule.isVisible(),'Mobile gear rule');
@@ -474,7 +487,7 @@ async function check(browser) {
     assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),id);
   }
   assert.deepEqual(errors,[]);
-  console.log(isR843?'R843':isR842?'R842':isR841?'R841':isR839?'R839':isR838?'R838':isR837?'R837':'R836',offline?'offline':'hosted',counts,newClauses,'new clauses passed');
+  console.log(isR844?'R844':isR843?'R843':isR842?'R842':isR841?'R841':isR839?'R839':isR838?'R838':isR837?'R837':'R836',offline?'offline':'hosted',counts,newClauses,'new clauses passed');
 }
 
 (async()=>{

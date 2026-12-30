@@ -37,24 +37,28 @@ def raw(name):
     return (ROOT / f'content/standards/{name}.json').read_bytes()
 
 
-def old(base, name):
-    table = base.read('核验/R842' + TABLES[name] + '.csv').decode('utf-8-sig')
+def old(base, name, prior='R842'):
+    table = base.read('核验/' + prior + TABLES[name] + '.csv').decode('utf-8-sig')
     return list(csv.DictReader(io.StringIO(table), strict=True))
 
 
-def science(base, data, originals):
-    tasks = old(base, 'tasks')
-    questions = old(base, 'questions')
-    outstanding = {x['原题编号']: x for x in old(base, 'pending')}
+def science(base, data, originals, *, prior='R842', current='r843', expected=65):
+    """Replay a round against a complete previous register, preserving both seat questions."""
+    tasks = old(base, 'tasks', prior)
+    questions = old(base, 'questions', prior)
+    outstanding = {x['原题编号']: x for x in old(base, 'pending', prior)}
     bank = reader(base, 'science')
     sources, clauses, review = data['sources'], data['clauses'], data['review']
     check(sources == json.loads(raw('r842'))['sources'], 'Editions')
     check(
-        len(review) == 65
+        len(review) == expected
         and review.keys() == {k for k, v in outstanding.items() if v['原任务编号'] != SEAT},
         'Open science questions',
     )
-    check(clauses.keys() == {r['ref'] for r in review.values() if r['ref'].startswith('r843/')}, 'New codes')
+    check(
+        clauses.keys() == {r['ref'] for r in review.values() if r['ref'].startswith(current + '/')},
+        'New codes',
+    )
     for key, s in sources.items():
         if originals:
             check(sha256((originals / (key + '.pdf')).read_bytes()).hexdigest() == s['sha256'], key)
@@ -123,7 +127,7 @@ def science(base, data, originals):
             if code in clauses:
                 clause = clauses[code]
                 check(
-                    code.startswith('r843/' + book + '/')
+                    code.startswith(current + '/' + book + '/')
                     and clause['source'] == book
                     and clause['printed'] == page
                     and clause['stage'] == stage
@@ -197,7 +201,7 @@ def science(base, data, originals):
                 row = outstanding[qid]
                 row.update(说明=review[qid]['reason'], 任务已有条款=t['任务已有条款'])
                 pending.append(list(row.values()))
-    grades = old(base, 'grades')
+    grades = old(base, 'grades', prior)
     for row in grades:
         g = int(row['主年级'])
         check(stats[g] == int(row['累计直引']) + new[g], g)
@@ -205,7 +209,7 @@ def science(base, data, originals):
             原有直引=row['累计直引'], 新增直引=new[g], 累计直引=stats[g], 未直引=int(row['原题']) - stats[g]
         )
     check(
-        len(ids) == 1422 and len(tasks) == 711 and len(pending) == 68 - sum(new.values()),
+        len(ids) == 1422 and len(tasks) == 711 and len(pending) == expected + 3 - sum(new.values()),
         'Science inventory',
     )
 

@@ -109,6 +109,11 @@ pub(super) fn check(
             include_str!("../../../content/standards/r843.json"),
             65,
         ),
+        (
+            "r844",
+            include_str!("../../../content/standards/r844.json"),
+            58,
+        ),
     ] {
         let data: Register = serde_json::from_str(raw)?;
         ensure!(
@@ -133,7 +138,7 @@ pub(super) fn check(
                     ),
                 "科学复核 {id} 题号或原件不符"
             );
-            if revision == "r843" {
+            if revision != "r842" {
                 ensure!(
                     !d.checks.is_empty()
                         && d.checks.iter().all(|(book, page, note)| {

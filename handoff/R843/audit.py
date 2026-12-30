@@ -180,7 +180,7 @@ def grades(previous, science, practice):
     return rows
 
 
-def humanities(base, content, originals):
+def humanities(base, content, originals, expansion=None):
     from humanities import collect
 
     files, _ = collect(base, originals)
@@ -230,18 +230,25 @@ def humanities(base, content, originals):
         ts = d['tasks'] | d['more']
         lookup = read('standards/' + name)[edition]
         cards = {t['card'] for t in ts.values() if t['card']}
-        for card in content[name]['cards']:
+        layers = [('R841', d['details']), ('R843', content[name]['lessons'])]
+        added_cards = list(content[name]['cards'])
+        if expansion is not None:
+            layers.append(('R844', expansion[name]['lessons']))
+            added_cards.extend(expansion[name]['cards'])
+        for card in added_cards:
             key = subject + '/' + card['title']
             check(card['rule'].strip() and key not in cards, key)
             cards.add(key)
         selected = {}
         seen = set()
         titles = set()
-        for rev, items in [('R841', d['details']), ('R843', content[name]['lessons'])]:
+        primary = set()
+        exercised = set()
+        for rev, items in layers:
             for item in items:
                 tid, ref, title = item['topic'], item['ref'], item['title']
                 t = ts[tid]
-                if rev == 'R843' and item.get('card'):
+                if rev != 'R841' and item.get('card'):
                     check(t['card'] != item['card'] and item['card'] in cards, tid)
                     t['card'] = item['card']
                 check(
@@ -269,6 +276,14 @@ def humanities(base, content, originals):
                         rev,
                     ]
                 )
+                ids = {q['id'] for q in t['pair']}
+                if rev == 'R844':
+                    low, high = stage(name, section)
+                    check(not exercised.intersection(ids) and low <= t['grade'] <= high, tid)
+                    if ref not in primary:
+                        selected[ref] = (tid, title)
+                exercised.update(ids)
+                primary.add(ref)
                 for code, role in t['refs']:
                     if role == '两题':
                         selected.setdefault(code, (tid, title))

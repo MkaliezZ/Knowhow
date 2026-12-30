@@ -8,7 +8,7 @@
 
 > **Grades 1–9 English and math corrections · R828** · [Workbook](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R828/Knowhow-R828-handoff.zip) · [Grade worksheets](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R828/Knowhow-R828-grades-1-9.zip) · [Five R744 corrections including Grade 6 English Q04732](handoff/R828/README.md#r744-题包勘误) · Audio requires internet access
 
-> **Grades 1–9 study edition · R843** · [Download the study space, exercises and offline audio](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R843/Knowhow-R843.zip) · [Scope and checks](handoff/R843/README.md) · [Preview](handoff/R833/interaction.md) · [Checksums](handoff/R843/SHA256SUMS.txt)
+> **Grades 1–9 study edition · R844** · [Download the study space, exercises and offline audio](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R844/Knowhow-R844.zip) · [Scope and checks](handoff/R844/README.md) · [Preview](handoff/R833/interaction.md) · [Checksums](handoff/R844/SHA256SUMS.txt)
 
 > **Concise edition · R818** · [Download the nine-subject guide](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R812/Knowhow-R812.zip) · [Scope and checks](handoff/R818/README.md)
 
@@ -25,7 +25,13 @@ cargo run --release --locked -- serve knowhow.sqlite 8799
 
 Open the [local learning interface](http://127.0.0.1:8799/). Sessions are stored locally in `knowhow.sqlite`. See the [API and setup guide in Chinese](docs/usage.md).
 
-## Current status · R843 (development)
+## Current status · R844 (development)
+
+**R844 Science evidence and humanities lessons** · [Scope and checks](handoff/R844/README.md) · [58 decisions](handoff/R844/review.csv) · [Textbook pages](handoff/R844/books.csv) · [Humanities lessons](handoff/R844/lessons.csv) · [New exercises](handoff/R844/practice.csv)
+
+**Two of the 58 science questions reviewed gained direct citations, bringing the total to 1,364 of 1,422.** The grade 3 item asks what to measure in a toy car test. The grade 6 item distinguishes water as an input and nutrients as an output of photosynthesis. The [open list](handoff/R844/pending.csv) explains why 56 questions still lack direct support at their grade level. Two seat-number questions remain on hold.
+
+**Humanities gained 348 explanations, for a total of 734.** Geography gained 107, history 133 and civics 108. Of these, 314 use existing question pairs and 34 come with 68 newly written questions. Select a lesson by grade for an explanation and two exercises. All [561 registered requirements](handoff/R844/humanities.csv) retain links to original examples. English and math are unchanged. Items missing source documents and additional foreign languages remain deferred.
 
 **R843 Science review, six-subject audit and humanities lessons** · [Scope and checks](handoff/R843/README.md) · [65 decisions](handoff/R843/review.csv) · [Six-subject index](handoff/R843/core.csv) · [New exercises](handoff/R843/practice.csv) · [Humanities lessons](handoff/R843/lessons.csv)
 
@@ -922,6 +928,7 @@ R686 added **60 topics and 120 questions** for 20 senior biology textbooks, 15 g
 
 ## Development and handoff
 
+- [R844 Science evidence and humanities lessons](handoff/R844/README.md) · [58 decisions](handoff/R844/review.csv) · [Textbook pages](handoff/R844/books.csv) · [Humanities lessons](handoff/R844/lessons.csv) · [New exercises](handoff/R844/practice.csv)
 - [R843 Science review, six-subject audit and humanities lessons](handoff/R843/README.md) · [65 decisions](handoff/R843/review.csv) · [Six-subject index](handoff/R843/core.csv) · [New exercises](handoff/R843/practice.csv) · [Humanities lessons](handoff/R843/lessons.csv)
 - [R842 Review of 98 original science questions](handoff/R842/README.md) · [98 decisions](handoff/R842/review.csv) · [All 1,422 questions](handoff/R842/questions.csv) · [By grade](handoff/R842/grades.csv) · [Remaining 67](handoff/R842/pending.csv)
 - [R841 Science questions, six-subject audit and humanities lessons](handoff/R841/README.md) · [75 questions](handoff/R841/review.csv) · [Grades 1–9](handoff/R841/grades.csv) · [148 lessons](handoff/R841/lessons.csv)

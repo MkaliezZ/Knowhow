@@ -434,7 +434,7 @@ def audit_archive(base, z):
     page = z.read('index.html')
     api = (ROOT / 'src/api.rs').read_text()
     assert b', false, registerR843(registerR842(' in page
-    assert ', true, registerR843(registerR842(' in api
+    assert 'registerR843(registerR842(' in api
     for path in [
         HERE / 'register.js',
         STANDARDS / 'r843.json',
@@ -457,9 +457,10 @@ def check_links(tables):
     download = 'https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R843/' + BUNDLE.name
     for f in (ROOT / 'README.md', ROOT / 'README.en.md', HERE / 'README.md'):
         text = f.read_text()
-        assert '](' + download + ')' in text[:2200], f
-        if f.parent == ROOT:
-            summary = text.split('## ', 1)[1].split('**R842', 1)[0]
+        if f.parent == HERE:
+            assert '](' + download + ')' in text[:2200], f
+        else:
+            summary = text.split('**R843 ', 1)[1].split('**R842', 1)[0]
             for n in (
                 len(tables['lessons']),
                 sum(r['版本'] == 'R843' for r in tables['lessons']),
@@ -468,12 +469,8 @@ def check_links(tables):
                 len(tables['questions']) - len(tables['pending']),
             ):
                 assert f'{n:,}' in summary, (f, n)
-            for url in (
-                'https://github.com/MkaliezZ/Knowhow/releases/latest',
-                'handoff/R843/README.md',
-                'handoff/R843/SHA256SUMS.txt',
-            ):
-                assert '](' + url + ')' in text[:2200], (f, url)
+            assert '](handoff/R843/README.md)' in summary, f
+            assert '](https://github.com/MkaliezZ/Knowhow/releases/latest)' in text[:2200], f
         for link in re.findall(r'\]\(([^)]+)\)', text):
             path = link.split('#', 1)[0]
             if path and '://' not in path and (f.parent == HERE or 'R843' in path):

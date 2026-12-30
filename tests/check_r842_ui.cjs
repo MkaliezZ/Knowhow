@@ -1,4 +1,4 @@
-// Check every R842 question ID and the reverse links from each affected clause.
+// Check the selected review's question IDs and all accumulated reverse links.
 'use strict';
 const assert = require('node:assert/strict');
 const {readFileSync} = require('node:fs');
@@ -6,17 +6,19 @@ const {join} = require('node:path');
 const {pathToFileURL} = require('node:url');
 const {chromium} = require('playwright');
 
-const arg = process.argv[2];
+const arg = process.argv.slice(2).find(x=>!['--r843','--r844'].includes(x));
 if (!arg) throw Error('Pass an extracted index.html or the local server URL');
 const url = /^https?:/i.test(arg) ? new URL(arg) : pathToFileURL(arg);
 const read = rev=>require('../content/standards/r'+rev+'.json');
-const {sources,clauses,review} = read(842);
-const revision = process.argv.includes('--r843') ? 843 : 842;
+const revision = process.argv.includes('--r844') ? 844 : process.argv.includes('--r843') ? 843 : 842;
+const totals = {842:[98,33],843:[65,7],844:[58,2]};
+const {sources} = read(842);
+const clauses = {};
+let review = read(842).review;
 const source = readFileSync(join(__dirname,'../handoff/R833/study/science.js'),'utf8');
 const {tasks} = JSON.parse(source.slice(source.indexOf('{'),source.lastIndexOf('}')+1));
 const roles = ['基础题','迁移题'];
 const expected = {};
-assert.equal(Object.keys(review).length,98);
 
 // Retain sets of original IDs per clause. Two clauses on one question still
 // count as one question, and two different clauses are not a same-clause pair.
@@ -37,23 +39,23 @@ for (const [topic,{ref,question}] of Object.entries(read(837))) add(topic,ref,[q
 for (const rev of [838,839])
   for (const [topic,{ref,questions}] of Object.entries(read(rev).review)) add(topic,ref,questions);
 for (const [id,{topic,ref}] of Object.entries(read(841).review)) add(topic,ref,[id]);
-for (const [id,{topic,ref,reason,page,source}] of Object.entries(review)) {
-  const {pair,groups} = expected[topic];
-  const step = pair.findIndex(q=>q.id===id);
-  assert.ok(step>=0 && !Object.values(groups).some(set=>set.has(id)),id);
-  assert.ok(reason.trim() && sources[source].year && page>0,id);
-  add(topic,ref,[id]);
-}
-if (revision===843) {
-  const next = read(843);
-  assert.equal(Object.keys(next.review).length,65);
-  Object.assign(clauses,next.clauses);
-  for (const [id,decision] of Object.entries(next.review)) {
-    assert.equal(review[id].ref,'',id);
-    assert.equal(review[id].topic,decision.topic,id);
-    add(decision.topic,decision.ref,[id]);
-    review[id]=decision;
+for (let rev=842;rev<=revision;rev++) {
+  const next = read(rev);
+  assert.deepEqual(next.sources,sources);
+  if (rev>842) {
+    const pending = Object.keys(review).filter(id=>!review[id].ref);
+    assert.deepEqual(Object.keys(next.review).sort(),pending.sort(),'R'+rev+' pending IDs');
   }
+  assert.deepEqual([Object.keys(next.review).length,Object.values(next.review).filter(x=>x.ref).length],totals[rev]);
+  Object.assign(clauses,next.clauses);
+  for (const [id,{topic,ref,reason,page,source}] of Object.entries(next.review)) {
+    assert.equal(review[id].topic,topic,id);
+    const {pair,groups} = expected[topic];
+    assert.ok(pair.some(q=>q.id===id) && !Object.values(groups).some(set=>set.has(id)),id);
+    assert.ok(reason.trim() && sources[source].year && page>0,id);
+    add(topic,ref,[id]);
+  }
+  review = next.review;
 }
 for (const task of Object.values(expected)) {
   const {groups,pair} = task;
@@ -81,7 +83,6 @@ async function check(browser) {
     };
     const total = {questions:0,cited:0,reverse:0};
     for (const [id,{topic,ref,reason,page,source}] of Object.entries(review)) {
-      if (revision===843 && !review[id].checks) continue;
       const {pair,grade,title,status} = expected[topic];
       const step = pair.findIndex(q=>q.id===id), q = pair[step];
       reference(id);
@@ -98,7 +99,7 @@ async function check(browser) {
       const proof = find('.lesson-task .study-fold');
       proof.open=true;
       const note = roles[step]+(ref?'':'暂缓')+'（'+sources[source].year+' 版第'+page+'页）'+reason;
-      expect(proof.textContent.includes('R'+(revision===843&&review[id].checks?843:842)+' · ') && proof.textContent.includes(note) &&
+      expect(proof.textContent.includes('R'+revision+' · ') && proof.textContent.includes(note) &&
         proof.textContent.includes(' · '+status) && proof.textContent.includes(pair.map(x=>x.id).join(' / ')),'Evidence '+id);
       const quiz = find('.mini-quiz'), choices = quiz.querySelectorAll('.option-row');
       expect(quiz.querySelector('.question-text').textContent===q.prompt && choices.length===q.options.length &&
@@ -143,7 +144,8 @@ async function check(browser) {
     return total;
   },{expected,review,sources,clauses,roles,revision});
   assert.deepEqual(errors,[]);
-  assert.deepEqual(counts,{questions:revision===843?65:98,cited:revision===843?7:33,
+  const [questions,cited] = totals[revision];
+  assert.deepEqual(counts,{questions,cited,
     reverse:Object.values(expected).reduce((sum,t)=>sum+t.refs.length,0)});
   console.log('R'+revision,url.protocol,counts);
 }
