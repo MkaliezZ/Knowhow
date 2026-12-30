@@ -6,6 +6,10 @@ Counts, downloads and outstanding checks refer to the versions listed below.
 
 ## Version history
 
+**R863 Motors, measurements and English conversations** · [Study guide](handoff/R863/README.md) · [Coverage](handoff/R863/interaction-coverage.csv)
+
+Explore 621 science, 312 chemistry, 437 math and 519 English tasks. All 708 original science tasks and 784 chemistry tasks now have task or question support. Each of the 81 new science lessons has two graded exercises and a link to an earlier topic. Of 18,192 source tasks, 10,016 have task or question support and 8,176 use a shared card model.
+
 **R862 Flowers, solutions, geometry and earth science** · [Study guide](handoff/R862/README.md) · [Coverage](handoff/R862/interaction-coverage.csv)
 
 Explore 165 physics, 247 math, 212 biology and 271 chemistry tasks. All 1,177 original physics tasks have task or question support. The 86 new science lessons include 172 graded exercises and 86 links. Of 18,192 source tasks, 8,127 have task or question support and 10,065 use a shared card model.

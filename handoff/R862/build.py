@@ -28,8 +28,8 @@ def page(source):
     assert b'</script' not in scripts.lower() and b'</style' not in styles.lower()
     old = (BASE/'human.css').read_bytes()
     replace(old,old+b'\n'+styles)
-    replace((BASE/'workshops.js').read_bytes(),scripts+b'\n'+(ROOT/'ui/workshops.js').read_bytes())
-    replace((BASE/'study.js').read_bytes(),(ROOT/'ui/study.js').read_bytes())
+    replace((BASE/'workshops.js').read_bytes(),scripts+b'\n'+(HERE/'workshops.js').read_bytes())
+    replace((BASE/'study.js').read_bytes(),(HERE/'study.js').read_bytes())
     # Correct the stroke arguments of the original three observation windows.
     replace(b"b(3,y0,100,55,'none',j===i?coral:", b"b(3,y0,100,55,'none',0,j===i?coral:")
     return original

@@ -4,7 +4,7 @@
 
 Knowhow is an offline study app in Chinese for grades 1–9. Find a topic by grade and subject, explore it with an interactive model, then try a question and apply the idea to a new situation.
 
-**[Download R862 for offline study (development build, 23 subjects, 81 MB)](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R862/Knowhow-R862.zip)** · [Study guide](handoff/R862/README.md) · [SHA-256](handoff/R862/SHA256SUMS.txt) · [Latest release R744 (math and English)](https://github.com/MkaliezZ/Knowhow/releases/latest)
+**[Download R863 for offline study (development build, 23 subjects, 82 MB)](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R863/Knowhow-R863.zip)** · [Study guide](handoff/R863/README.md) · [SHA-256](handoff/R863/SHA256SUMS.txt) · [Latest release R744 (math and English)](https://github.com/MkaliezZ/Knowhow/releases/latest)
 
 Extract the entire ZIP and open `index.html` in a browser. Lessons, exercises, interactive tools and audio work offline. External textbook and curriculum links require internet access.
 
@@ -25,29 +25,29 @@ Extract the entire ZIP and open `index.html` in a browser. Lessons, exercises, i
 
 ![Home screen with subject cards, search and interactive lessons](docs/screenshots/home.png)
 
-Open the ovary of a flower, find an ovule and follow it to the seed. Then try a change of scale. Push two plates together and watch the layers bend.
+Move a satellite along its orbit and find where it travels fastest. Then guide a bee to a second flower and check whether any pollen reaches the stigma.
 
 <p align="center">
-  <a href="docs/screenshots/flower-ovules.png"><img src="docs/screenshots/flower-ovules.png" alt="Look inside a flower" width="380"></a>
-  <a href="docs/screenshots/plates-push.png"><img src="docs/screenshots/plates-push.png" alt="Compare layers as plates converge" width="380"></a>
+  <a href="docs/screenshots/ellipse-velocity.png"><img src="docs/screenshots/ellipse-velocity.png" alt="Compare orbital speed at different positions" width="380"></a>
+  <a href="docs/screenshots/pollen-flight.png"><img src="docs/screenshots/pollen-flight.png" alt="Track pollen between two flowers" width="380"></a>
 </p>
 
-[Flower exterior](docs/screenshots/flower-outside.png) · [Seed](docs/screenshots/ovule-seed.png) · [Saturation](docs/screenshots/saturation.png) · [Circle area](docs/screenshots/rearrange-circle.png) · [Plate separation](docs/screenshots/plates-split.png)
+[Electric motor](docs/screenshots/motor-spin.png) · [English conversation](docs/screenshots/reply-orbit.png) · [Two graphs](docs/screenshots/two-curves.png) · [Sail area](docs/screenshots/sail-share.png) · [Water at 4°C](docs/screenshots/density-turn.png)
 
 <details>
 <summary>More activity screenshots</summary>
 
-[Spring balance](docs/screenshots/force-angle.png) · [Solubility](docs/screenshots/solubility.png) · [Starlight](docs/screenshots/two-stars.png) · [Daylight](docs/screenshots/summer-light.png) · [Water transport](docs/screenshots/water-route.png)
+[Assign roles](docs/screenshots/swap-duties.png) · [Text evidence](docs/screenshots/find-dishes.png) · [Weather](docs/screenshots/reply-weather.png) · [Two salts](docs/screenshots/soda-formula.png) · [Melting](docs/screenshots/ice-plateau.png) · [Pulleys](docs/screenshots/pulley-lift.png) · [Magnet removed](docs/screenshots/motor-removed.png)
 
-[Open a cell](docs/screenshots/cell-cutaway.png) · [Circulation](docs/screenshots/blood-loop.png) · [Current](docs/screenshots/voltage-ratio.png) · [Circuit diagram](docs/screenshots/flashlight-wiring.png)
+[Open a cell](docs/screenshots/cell-cutaway.png) · [Inside a flower](docs/screenshots/flower-ovules.png) · [Plate collision](docs/screenshots/plates-push.png) · [Current](docs/screenshots/voltage-ratio.png) · [Circuit diagram](docs/screenshots/flashlight-wiring.png)
 
 [Ridge visibility](docs/screenshots/line-of-sight.png) · [Earth’s axis](docs/screenshots/tilt-orbit.png) · [English captions](docs/screenshots/moon-caption.png) · [Source comparison](docs/screenshots/archive.png) · [Ballot rules](docs/screenshots/vote.png)
 
-[All 30 new screenshots and activities](handoff/R862/README.md) · [Previous activities](CHANGELOG.en.md)
+[All 44 new screenshots and activities](handoff/R863/README.md) · [Previous activities](CHANGELOG.en.md)
 
 </details>
 
-**Custom activities.** On supported topics, open 定制互动 → 离线编排对照. Record two to four settings, changing one control at a time. Save and import the JSON offline. Where both models are available, switch between them in 编排教具. For optional AI generation, run `python3 coach.py` and configure your own API. [Instructions](handoff/R854/README.md#定制互动) · [Coverage by card](handoff/R862/interaction-coverage.csv)
+**Custom activities.** On supported topics, open 定制互动 → 离线编排对照. Record two to four settings, changing one control at a time. Save and import the JSON offline. Where both models are available, switch between them in 编排教具. For optional AI generation, run `python3 coach.py` and configure your own API. [Instructions](handoff/R854/README.md#定制互动) · [Coverage by card](handoff/R863/interaction-coverage.csv)
 
 ## Data and development
 

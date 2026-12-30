@@ -4,7 +4,7 @@
 
 Knowhow 是面向一至九年级的离线学习工具。按年级和学科查找知识点，用互动教具试一试，再做基础题和迁移题，看看换个情境还能不能用上。
 
-**[下载 R862 离线学习包（开发版，23 科，约 81 MB）](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R862/Knowhow-R862.zip)** · [使用说明](handoff/R862/README.md) · [SHA-256](handoff/R862/SHA256SUMS.txt) · [最新正式版 R744（数学与英语）](https://github.com/MkaliezZ/Knowhow/releases/latest)
+**[下载 R863 离线学习包（开发版，23 科，约 82 MB）](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R863/Knowhow-R863.zip)** · [使用说明](handoff/R863/README.md) · [SHA-256](handoff/R863/SHA256SUMS.txt) · [最新正式版 R744（数学与英语）](https://github.com/MkaliezZ/Knowhow/releases/latest)
 
 完整解压 ZIP，用浏览器打开 `index.html`。讲解、习题、教具和录音都能离线使用，查看外部教材和课标原页需要联网。
 
@@ -25,29 +25,29 @@ Knowhow 是面向一至九年级的离线学习工具。按年级和学科查找
 
 ![学习首页，可按学科选课、搜索知识点或打开互动课堂](docs/screenshots/home.png)
 
-打开子房，点一下胚珠，看看它怎样发育成种子。再换个尺度，推动板块相互挤压，观察岩层怎么弯曲。
+拖动卫星，找出它在椭圆轨道上飞得最快的位置。再让蜜蜂从花药飞向另一株同种花，观察花粉有没有落到柱头上。
 
 <p align="center">
-  <a href="docs/screenshots/flower-ovules.png"><img src="docs/screenshots/flower-ovules.png" alt="打开子房观察胚珠" width="380"></a>
-  <a href="docs/screenshots/plates-push.png"><img src="docs/screenshots/plates-push.png" alt="板块挤压与岩层弯曲" width="380"></a>
+  <a href="docs/screenshots/ellipse-velocity.png"><img src="docs/screenshots/ellipse-velocity.png" alt="轨道位置与速度" width="380"></a>
+  <a href="docs/screenshots/pollen-flight.png"><img src="docs/screenshots/pollen-flight.png" alt="在两朵花之间追踪花粉" width="380"></a>
 </p>
 
-[花朵外观](docs/screenshots/flower-outside.png) · [胚珠和种子](docs/screenshots/ovule-seed.png) · [溶液饱和](docs/screenshots/saturation.png) · [圆面积](docs/screenshots/rearrange-circle.png) · [板块张裂](docs/screenshots/plates-split.png)
+[电动机](docs/screenshots/motor-spin.png) · [英语接话](docs/screenshots/reply-orbit.png) · [双曲线读数](docs/screenshots/two-curves.png) · [帆的面积](docs/screenshots/sail-share.png) · [4℃的水](docs/screenshots/density-turn.png)
 
 <details>
 <summary>更多互动截图</summary>
 
-[测力计](docs/screenshots/force-angle.png) · [溶解度](docs/screenshots/solubility.png) · [星光](docs/screenshots/two-stars.png) · [昼长](docs/screenshots/summer-light.png) · [水分运输](docs/screenshots/water-route.png)
+[人物分工](docs/screenshots/swap-duties.png) · [英语原句](docs/screenshots/find-dishes.png) · [天气对话](docs/screenshots/reply-weather.png) · [两种钠盐](docs/screenshots/soda-formula.png) · [冰的熔化](docs/screenshots/ice-plateau.png) · [滑轮组](docs/screenshots/pulley-lift.png) · [移走磁铁](docs/screenshots/motor-removed.png)
 
-[打开细胞](docs/screenshots/cell-cutaway.png) · [血液循环](docs/screenshots/blood-loop.png) · [电流](docs/screenshots/voltage-ratio.png) · [电路图](docs/screenshots/flashlight-wiring.png)
+[打开细胞](docs/screenshots/cell-cutaway.png) · [打开子房](docs/screenshots/flower-ovules.png) · [板块挤压](docs/screenshots/plates-push.png) · [电流](docs/screenshots/voltage-ratio.png) · [电路图](docs/screenshots/flashlight-wiring.png)
 
 [山脊通视](docs/screenshots/line-of-sight.png) · [地轴倾角](docs/screenshots/tilt-orbit.png) · [英语图注](docs/screenshots/moon-caption.png) · [史料对读](docs/screenshots/archive.png) · [表决规则](docs/screenshots/vote.png)
 
-[本版 30 张截图与操作说明](handoff/R862/README.md) · [往期示例](CHANGELOG.md)
+[本版 44 张截图与操作说明](handoff/R863/README.md) · [往期示例](CHANGELOG.md)
 
 </details>
 
-**定制互动**　在支持的知识点打开「定制互动 → 离线编排对照」，每次只改一个条件，记下两至四组，保存后可断网导入。有两套教具时，可用「编排教具」切换。想让模型帮忙编排，可在解压目录运行 `python3 coach.py` 接入自己的 API。[使用说明](handoff/R854/README.md#定制互动) · [逐卡覆盖](handoff/R862/interaction-coverage.csv)
+**定制互动**　在支持的知识点打开「定制互动 → 离线编排对照」，每次只改一个条件，记下两至四组，保存后可断网导入。有两套教具时，可用「编排教具」切换。想让模型帮忙编排，可在解压目录运行 `python3 coach.py` 接入自己的 API。[使用说明](handoff/R854/README.md#定制互动) · [逐卡覆盖](handoff/R863/interaction-coverage.csv)
 
 ## 数据与开发
 

@@ -14,7 +14,7 @@ async function run(browser,width){
   page.on('request',r=>{if(/^https?:/.test(r.url())&&new URL(r.url()).origin!==url.origin)errors.push(r.url())});
   await page.goto(url.href,{timeout:90000});
   assert.deepEqual(errors,[]);
-  const counts=await page.evaluate(examples=>{
+  const counts=await page.evaluate(async examples=>{
     const check=(v,msg)=>{if(!v)throw Error(msg)};
     const courses=[...studyData,...humanities,...extendedCourses];
     const get=s=>document.querySelector(s);
@@ -53,6 +53,11 @@ async function run(browser,width){
       try{sceneCoach.valid(scene,scene.model);accepted=true}catch{}
       check(!accepted,'Invalid '+scene.model);
     }
+    // The reader disposes the previous diagram on navigation. Let Chrome
+    // release detached nodes between batches on memory-constrained machines.
+    const breathe=async n=>{
+      if(n%100===0)await new Promise(resolve=>setTimeout(resolve,0));
+    };
     for(const key of workshops.keys()){
       visit(key);
       const lab=get('.lab-widget,.lens-demo,.topic-lab');
@@ -68,6 +73,7 @@ async function run(browser,width){
         check(field.value===before,'Restore '+key);
       }
       stats.cards++;
+      await breathe(stats.cards);
     }
     for(const id of workshops.ids()){
       open(id);
@@ -85,6 +91,7 @@ async function run(browser,width){
       check(JSON.stringify(state().done)===before,'Progress '+id);
       check(get('.mini-quiz')?.dataset.question===task(id).pair[0].id,'Reset '+id);
       stats.points++;
+      await breathe(stats.points);
     }
     for(const d of extendedCourses){
       const id=Object.keys(d.tasks)[0];
