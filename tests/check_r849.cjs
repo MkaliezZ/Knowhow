@@ -13,6 +13,7 @@ assert.equal(code.split(hook).length,2);
 const context=vm.createContext({window:{},URL,URLSearchParams,console});
 try{
   vm.runInContext(code.replace(hook,hook+`window.capture={model,grades,workshops,studyR849,remapR849,
+    r862:typeof topics862==='undefined'?null:{topics862,labs862,topic862Key,physical862Labs,geometry862Labs,plantsLabs,chem862Labs},
     r861:typeof topics861==='undefined'?null:{topics861,topics861Labs,topic861Key,itExtra861Topics,itExtra861Labs,itExtra861Key,physics861Labs,maths861Labs,humanLabs},
     r860:typeof practiceMoreTopics==='undefined'?null:{practiceMoreTopics,practiceMoreLabs,geoPlusLabs,numbersLabs,englishMoreLabs,practice860Key},
     r859:typeof learnTopics==='undefined'?null:{learnTopics,learnLabs,artsMoreLabs,algebraLabs,timetableLabs,learn859Key},
@@ -602,6 +603,52 @@ if(context.window.capture.r861){
     }
   }
   console.log('R861',seen.size,'individual models,',topics861.length+itExtra861Topics.length,'new topics,',pages.size,'guide pages,',clauses.size,'stage references');
+}
+if(context.window.capture.r862){
+  const {topics862,labs862,topic862Key,chem862Labs,physical862Labs,geometry862Labs,plantsLabs}=context.window.capture.r862;
+  const seen=new Set(),models=new Set(),prompts=new Set(),titles=new Set(),pages=new Set(),clauses=new Set();
+  for(const [bank,subject,total] of [[physical862Labs,'物理',165],[geometry862Labs,'数学',247],[plantsLabs,'生物',212],[chem862Labs,'化学',271],[labs862,'科学',86]]){
+    assert.equal(Object.keys(bank).length,total);
+    for(const [id,entry] of Object.entries(bank)){
+      assert(!seen.has(id)&&entry.title&&entry.model&&typeof entry.run==='function',id);
+      assert(!models.has(entry.model),entry.model);models.add(entry.model);
+      assert(w.has(id)&&w.focused(id),id);
+      assert.equal(m.byKey.get(m.owners.get(id))?.subject,subject,id);
+      seen.add(id);
+    }
+  }
+  const d=context.window.studyData.find(x=>x.name==='science');
+  for(const [id,t] of Object.entries({...d.tasks,...d.more}))if(!/\.r862\./.test(id)){
+    titles.add(t.title);
+    for(const q of t.pair)prompts.add(q.prompt);
+  }
+  for(const [rows,bank,key] of [[topics862,labs862,topic862Key]]){
+    assert.equal(rows.length,Object.keys(bank).length);
+    for(const [n,grade,volume,page,clause,card,title,rule,goal,peer,why] of rows){
+      const id=key(n),to='science.'+peer,t=d.more[id];
+      assert(m.examples.has(id)&&t.grade===grade&&t.title===title&&!titles.has(title),id);
+      assert.equal(m.owners.get(id),'科学/'+card);
+      titles.add(title);
+      assert.equal(t.ref,'science/moe-science-2025/'+clause);
+      assert.equal(t.refs[0][1],'学段对照');
+      const fig=page+({'7a':7,'7b':7,'8a':6,'8b':7,'9a':6})[volume];
+      assert(t.book[1]==='印刷第'+page+'页（PDF 第'+fig+'页）',id);
+      assert(t.book[2].startsWith('https://jks-ai.bdfz.net/pdf/')&&t.book[2].endsWith('#page='+fig),id);
+      pages.add(t.book[2]);clauses.add(t.ref);
+      assert(d.standards[t.ref][3].filter(x=>x===id).length===1,id);
+      assert(m.byKey.get(t.card).details.some(x=>x.topic===id&&x.rule===rule&&x.page>0),id);
+      for(const [a,b] of [[id,to],[to,id]])assert(m.relations.get(m.owners.get(a)).some(x=>x.start===a&&x.example===b&&x.why&&x.to===m.owners.get(b)),a);
+      const qs=m.exercises(m.examples.get(id));
+      assert.equal(qs.length,2);
+      for(const [i,q] of qs.entries()){
+        assert(q.id===id+(i?'.transfer':'.basic')&&q.prompt&&!prompts.has(q.prompt)&&q.feedback&&q.hint,q.id);
+        assert.equal(new Set(q.options).size,3);
+        assert.equal(q.answer.slice(4),q.options['ABC'.indexOf(q.answer[0])]);
+        prompts.add(q.prompt);
+      }
+    }
+  }
+  console.log('R862',seen.size,'individual models,',topics862.length,'new topics,',pages.size,'textbook pages,',clauses.size,'stage references');
 }
 const bySubject={};
 const version=w.version||(w.media?'R850':'R849');

@@ -192,7 +192,7 @@ const matterScenes={},matterLabs={};
     const y0=k?88:33;
     const position=(j,h)=>j===0?37+h*13%91:j===1?132-(1-n/10)*(95-h*13%91):42+(1-n/10)*(h*13%91);
     const counts=[0,1,2].map(j=>Array.from({length:18},(_,h)=>position(j,h)).filter(y=>y>=y0&&y<y0+55).length);
-    return [r(3,j=>tap(0,j,at(12+j*114,0,pool(0,20,106,128)+r(18,h=>ball(14+h*17%79,position(j,h),[2.5,4.5,6][j],[blue,ochre,orange][j]))+b(3,y0,100,55,'none',j===i?coral:'#a6c0b8',j===i?3:1)+t(53,15,['溶液','悬浊液','乳浊液'][j]))))+foot('框内示踪点   '+counts.join('   /   ')),
+    return [r(3,j=>tap(0,j,at(12+j*114,0,pool(0,20,106,128)+r(18,h=>ball(14+h*17%79,position(j,h),[2.5,4.5,6][j],[blue,ochre,orange][j]))+b(3,y0,100,55,'none',0,j===i?coral:'#a6c0b8',j===i?3:1)+t(53,15,['溶液','悬浊液','乳浊液'][j]))))+foot('框内示踪点   '+counts.join('   /   ')),
       ['溶解的微粒保持分散。','这里较重的固体颗粒逐渐下沉。','这里较轻的液滴逐渐上浮。'][i]+'当前选中区域有 '+counts[i]+' 个点。',
       '在这个有限样本中，局部数量可以有波动。判断时看随时间的整体分布。沉降或上浮依赖密度差和稳定性，三种示意点的大小不按真实比例。'];
   });

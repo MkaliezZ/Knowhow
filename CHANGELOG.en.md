@@ -6,6 +6,10 @@ Counts, downloads and outstanding checks refer to the versions listed below.
 
 ## Version history
 
+**R862 Flowers, solutions, geometry and earth science** · [Study guide](handoff/R862/README.md) · [Coverage](handoff/R862/interaction-coverage.csv)
+
+Explore 165 physics, 247 math, 212 biology and 271 chemistry tasks. All 1,177 original physics tasks have task or question support. The 86 new science lessons include 172 graded exercises and 86 links. Of 18,192 source tasks, 8,127 have task or question support and 10,065 use a shared card model.
+
 **R861 Circuits, geometry, human biology and digital literacy** · [Study guide](handoff/R861/README.md) · [Coverage](handoff/R861/interaction-coverage.csv)
 
 Explore 700 physics, 363 math and 217 biology tasks. The 114 new information technology lessons include 228 graded exercises and 114 links. Of 18,192 source tasks, 7,232 have task or question support and 10,960 use a shared card model.

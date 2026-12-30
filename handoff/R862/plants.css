@@ -1,0 +1,9 @@
+.flora862 .project-stage{background:#e5f1ef}
+.flora862 .project-stage svg{font-family:inherit;display:block;font-variant-numeric:tabular-nums}
+.flora862 .project-stage:has([data-control]){touch-action:none}
+.flora862 [data-tap]{cursor:pointer}
+.flora862 [data-control]{cursor:grab;touch-action:none}
+@media(prefers-reduced-motion:no-preference){
+  .flora862 .flow-pulse{animation:water862 1.8s linear infinite}
+  @keyframes water862{to{stroke-dashoffset:-36}}
+}

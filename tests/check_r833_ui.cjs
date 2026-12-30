@@ -41,6 +41,7 @@ async function check(browser, width) {
           (typeof deepTopics==='undefined'?0:deepTopics.length)+
           (typeof geoNewTopics==='undefined'?0:geoNewTopics.length)+
           (typeof inquiries==='undefined'?0:inquiries.length)+
+          (typeof topics862==='undefined'?0:topics862.length)+
           (typeof sciencePoints==='undefined'?0:sciencePoints.length)+
           (typeof lifeLessons==='undefined'?0:lifeLessons.length)+
           (typeof studyR849==='undefined'?0:Object.values(studyR849.lessons).flat().length)};

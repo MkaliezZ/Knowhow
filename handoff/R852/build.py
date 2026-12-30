@@ -25,6 +25,8 @@ def page(source):
         original = original.replace(old,new)
     styles = b'\n'.join((HERE/(u+'.css')).read_bytes() for u in UNITS)
     scripts = b'\n'.join((HERE/(u+'.js')).read_bytes() for u in (*UNITS,'nature','newpoints'))
+    # Preserve the exact historical bytes before the R862 observation-window fix.
+    scripts = scripts.replace(b"b(3,y0,100,55,'none',0,j===i?coral:", b"b(3,y0,100,55,'none',j===i?coral:")
     assert b'</script' not in scripts.lower() and b'</style' not in styles.lower()
     old = (BASE/'life.css').read_bytes()
     replace(old,old+b'\n'+styles)
