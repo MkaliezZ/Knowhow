@@ -455,7 +455,7 @@ def audit_archive(base, z):
 
 def check_links(tables):
     download = 'https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R843/' + BUNDLE.name
-    for f in (ROOT / 'README.md', ROOT / 'README.en.md', HERE / 'README.md'):
+    for f in (ROOT / 'CHANGELOG.md', ROOT / 'CHANGELOG.en.md', HERE / 'README.md'):
         text = f.read_text()
         if f.parent == HERE:
             assert '](' + download + ')' in text[:2200], f
@@ -470,7 +470,8 @@ def check_links(tables):
             ):
                 assert f'{n:,}' in summary, (f, n)
             assert '](handoff/R843/README.md)' in summary, f
-            assert '](https://github.com/MkaliezZ/Knowhow/releases/latest)' in text[:2200], f
+            readme = f.with_name(f.name.replace('CHANGELOG', 'README'))
+            assert '](https://github.com/MkaliezZ/Knowhow/releases/latest)' in readme.read_text()[:2200], readme
         for link in re.findall(r'\]\(([^)]+)\)', text):
             path = link.split('#', 1)[0]
             if path and '://' not in path and (f.parent == HERE or 'R843' in path):

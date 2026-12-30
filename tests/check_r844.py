@@ -406,7 +406,9 @@ def documentation(tables, *, here=HERE, previous='R843'):
         if current:
             assert '](' + download + ')' in doc[:2200], path
         if path.parent == ROOT:
-            summary = doc.split('**' + version + ' ', 1)[1].split('**' + previous + ' ', 1)[0]
+            changelog = path.with_name(path.name.replace('README', 'CHANGELOG'))
+            history = changelog.read_text()
+            summary = history.split('**' + version + ' ', 1)[1].split('**' + previous + ' ', 1)[0]
             additions = [r for r in tables['lessons'] if r['版本'].startswith(version)]
             for count in (
                 len(tables['review']),
@@ -429,6 +431,7 @@ def documentation(tables, *, here=HERE, previous='R843'):
             ):
                 if current or 'releases/latest' in url:
                     assert '](' + url + ')' in doc[:2200], (path, url)
+            doc += '\n' + history
         for href in re.findall(r'\]\(([^)]+)\)', doc):
             relative = href.split('#', 1)[0]
             if relative and '://' not in relative and (version in relative or path.parent == here):

@@ -9,6 +9,21 @@ RELEASES = 'https://github.com/MkaliezZ/Knowhow/releases/'
 
 
 class ReadmeDownloads(unittest.TestCase):
+    def test_previews_and_history(self):
+        previews = []
+        for suffix in ('.md', '.en.md'):
+            readme = ROOT / ('README' + suffix)
+            changelog = ROOT / ('CHANGELOG' + suffix)
+            text = readme.read_text(encoding='utf-8')
+            self.assertIn(f']({changelog.name})', text)
+            self.assertIn(f']({readme.name})', changelog.read_text(encoding='utf-8'))
+            images = re.findall(r'(?:!\[[^\]]+\]\(|<img src=")(docs/screenshots/[^")]+)', text)
+            self.assertGreaterEqual(len(set(images)), 3, readme)
+            for image in images:
+                self.assertTrue((ROOT / image).is_file(), image)
+            previews.append(images)
+        self.assertEqual(*previews)
+
     def test_both_introductions_link_to_the_same_release_assets(self):
         notices = []
         for document in ('README.md', 'README.en.md'):

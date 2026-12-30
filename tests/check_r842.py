@@ -123,7 +123,7 @@ def check():
             archive.read(m) for m in archive.namelist() if m.startswith('核验/R842')
         )
         audit(archive)
-    for path in [ROOT / 'README.md', ROOT / 'README.en.md', HERE / 'README.md']:
+    for path in [ROOT / 'CHANGELOG.md', ROOT / 'CHANGELOG.en.md', HERE / 'README.md']:
         text = path.read_text()
         if path.parent == HERE:
             assert 'handoff/R842/Knowhow-R842.zip' in text[:2200]

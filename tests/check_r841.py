@@ -138,7 +138,7 @@ def check():
         grade_coverage(z)
         science(z)
         humanities(z)
-    for file in (ROOT/'README.md',ROOT/'README.en.md',HERE/'README.md'):
+    for file in (ROOT/'CHANGELOG.md',ROOT/'CHANGELOG.en.md',HERE/'README.md'):
         text = file.read_text()
         if file.parent==HERE:
             assert 'handoff/R841/Knowhow-R841.zip' in text[:2200]

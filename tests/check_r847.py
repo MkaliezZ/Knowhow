@@ -172,7 +172,7 @@ def check():
         humanities(z, tables, version='R847', previous_version='R846', counts=COUNTS)
         routes(z, tables)
     documentation(tables, here=HERE, previous='R846')
-    for path in (ROOT / 'README.md', ROOT / 'README.en.md'):
+    for path in (ROOT / 'CHANGELOG.md', ROOT / 'CHANGELOG.en.md'):
         summary = path.read_text().split('**R847 ', 1)[1].split('**R846 ', 1)[0]
         for value in ('1,985', '3,699', '66', '/drills.csv', '/routes.csv', '/pending.csv'):
             assert value in summary, (path, value)
