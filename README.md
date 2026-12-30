@@ -8,7 +8,7 @@
 
 > **一至九年级英数订正包 · R828**　[网页选练](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R828/Knowhow-R828-handoff.zip) · [分年级题包](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R828/Knowhow-R828-grades-1-9.zip) · [R744 五道题勘误，含六年级英语 Q04732](handoff/R828/README.md#r744-题包勘误)　｜　录音需联网
 
-> **一至九年级理科学习版 · R836**　[下载 23 科学习空间、例题与离线录音](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R836/Knowhow-R836.zip) · [使用与核验](handoff/R836/README.md) · [界面预览](handoff/R833/interaction.md) · [校验值](handoff/R836/SHA256SUMS.txt)
+> **一至九年级理科学习版 · R837**　[下载 23 科学习空间、例题与离线录音](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R837/Knowhow-R837.zip) · [使用与核验](handoff/R837/README.md) · [界面预览](handoff/R833/interaction.md) · [校验值](handoff/R837/SHA256SUMS.txt)
 
 > **九科精简版 · R818**　[下载九科知识提要](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R812/Knowhow-R812.zip) · [使用与核验](handoff/R818/README.md)
 
@@ -25,11 +25,17 @@ cargo run --release --locked -- serve knowhow.sqlite 8799
 
 打开 [本地学习页](http://127.0.0.1:8799/)。诊断记录保存在本机的 `knowhow.sqlite`。详见[运行与接口参考](docs/usage.md)。
 
-## 当前进度 · R836（开发版）
+## 当前进度 · R837（开发版）
+
+**R837 科学五项任务再核验**　[五项复核](handoff/R837/review.csv) · [十道原题](handoff/R837/questions.csv) · [教材与课标原页](handoff/R837/evidence.md) · [暂缓清单](handoff/R837/pending.csv) · [使用与核验](handoff/R837/README.md)
+
+补登 **2 项任务，各 1 道迁移题**。三年级按吸入与呼出气体的百分比比较并推断，六年级把基本生存条件用于假想的火星居所。登记只覆盖这两项能力，石灰水检验和着陆缓冲两道基础题仍未登记。
+
+科学原任务中至少有一个目标已登记的增至 **708 / 711 项**。原复核范围内，168 项已有 165 项登记，336 道原题中有 261 道直接对应。座位编号定位、按齿数计算转动圈数、相邻齿轮转向仍缺同学段直接依据。英语、数学保持原样。
 
 **R836 科学原任务课标复核**　[逐项结果](handoff/R836/review.csv) · [逐题登记](handoff/R836/questions.csv) · [分年级统计](handoff/R836/grades.csv) · [科学课标对照](handoff/R836/standards.csv) · [暂缓清单](handoff/R836/pending.csv) · [使用与核验](handoff/R836/README.md)
 
-复核此前没有课标直接登记的 **168 项科学原任务、336 道原题**，补登 **163 项任务、259 道原题**。其中 106 项登记两题，26 项仅登记基础题，21 项仅登记迁移题，10 项仅登记任务目标。另 5 项因同学段依据不足暂缓。科学原任务中已有登记的从 543 项增至 **706 / 711 项**，包括仅登记部分目标的任务。
+复核此前没有课标直接登记的 **168 项科学原任务、336 道原题**，补登 **163 项任务、259 道原题**。其中 106 项登记两题，26 项仅登记基础题，21 项仅登记迁移题，10 项仅登记任务目标。当时另有 5 项因同学段依据不足暂缓。科学原任务中已有登记的从 543 项增至 **706 / 711 项**，包括仅登记部分目标的任务。
 
 本次使用 93 条已有登记，另从课标正文、附录和活动建议补录 35 条，科学现有 601 条登记。打开“课标与原题”，搜索 `r836/stm-science/20` 可查看种子与茎段繁殖的原题及出处。保留 R835 的新编练习，原题登记单独核对。英语、数学、其他学科与前端界面保持原样。
 
@@ -874,6 +880,7 @@ R686 为高中生物学 20 条、地理 15 条和地理图册 25 条记录新增
 
 ## 开发与交接
 
+- [R837 科学五项任务再核验](handoff/R837/README.md) · [五项复核](handoff/R837/review.csv) · [十道原题](handoff/R837/questions.csv) · [原页依据](handoff/R837/evidence.md) · [暂缓](handoff/R837/pending.csv)
 - [R836 科学原任务课标复核](handoff/R836/README.md) · [分年级](handoff/R836/grades.csv) · [逐项复核](handoff/R836/review.csv) · [逐题登记](handoff/R836/questions.csv) · [课标对照](handoff/R836/standards.csv) · [原件](handoff/R836/sources.csv) · [暂缓](handoff/R836/pending.csv)
 - [R835 一至九年级理科分年级配题](handoff/R835/README.md) · [分科统计](handoff/R835/subjects.csv) · [逐卡分年级选题](handoff/R835/coverage.csv) · [知识卡总表](handoff/R835/catalogue.csv) · [新增要点](handoff/R835/details.csv) · [题目](handoff/R835/exercises.csv) · [答案与解析](handoff/R835/answers.csv) · [课标对照](handoff/R835/standards.csv) · [关联](handoff/R835/links.csv)
 - [R834 一至九年级理科知识点](handoff/R834/README.md) · [分科统计](handoff/R834/subjects.csv) · [年级分布](handoff/R834/grades.csv) · [知识卡总表](handoff/R834/catalogue.csv) · [学段内关联](handoff/R834/links.csv) · [要点与配题](handoff/R834/details.csv) · [课标对照](handoff/R834/standards.csv)

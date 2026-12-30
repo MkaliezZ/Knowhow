@@ -1,4 +1,4 @@
-// Verify the original science questions and their evidence in either R836 reader.
+// Verify the original science questions and their evidence in R836 and R837 readers.
 'use strict';
 const assert = require('node:assert/strict');
 const {readFileSync} = require('node:fs');
@@ -57,11 +57,40 @@ assert.deepEqual(Object.keys(expected).sort(),Object.keys(originals).sort());
 const added = Object.keys(clauses).length-oldCount;
 assert.ok(added>0);
 
+// Only these two transfer questions change the reverse index in R837.
+const transfers = {
+  'science.inhaled-exhaled-gas-evidence': ['science/moe-science-2025/243','z-pep-3a-gas-02'],
+  'science.mars-environment-and-settlement-plan': ['science/moe-science-2025/247','z-pep-6b-mars-03']
+};
+function expectR837() {
+  const review = JSON.parse(read('content/standards/r837.json'));
+  assert.deepEqual(Object.keys(review).sort(),Object.keys(_pending).sort());
+  assert.equal(Object.keys(review).length,5);
+  for (const [id,{ref,question,reason}] of Object.entries(review)) {
+    assert.ok(typeof reason==='string' && reason.trim(),id);
+    if (transfers[id]) {
+      const [code,suffix] = transfers[id];
+      assert.equal(ref,code,id);
+      assert.equal(question,id+'.'+suffix,id);
+      assert.equal(question,originals[id].pair[1].id,id);
+      expected[id] = {ref,role:'迁移题',status:'单题直引',note:'R837 · '+reason};
+      clauses[ref][3].push(id);
+    } else {
+      assert.deepEqual([ref,question],['',''],id);
+      expected[id] = {status:originals[id].status,note:'R837 暂缓 · '+reason};
+    }
+  }
+}
+
 async function check(browser) {
   const errors = [];
   const page = await browser.newPage({offline,viewport:{width:1280,height:880},reducedMotion:'reduce'});
   page.on('pageerror',err=>errors.push(err.message));
   await page.goto(url.href,{timeout:60000});
+  const isR837 = await page.evaluate(()=>typeof registerR837==='function');
+  if (isR837) expectR837();
+  const pendingIds = Object.keys(_pending).filter(id=>!expected[id].ref);
+  if (isR837) assert.equal(pendingIds.length,3);
   const counts = await page.evaluate(({originals,expected,clauses,extras})=>{
     const d = window.studyData.find(row=>row.name==='science');
     const find = sel=>document.querySelector(sel);
@@ -88,6 +117,8 @@ async function check(browser) {
       if (expected[origin]?.ref)
         check(extra.note.includes('新编') && extra.note.includes(expected[origin].ref) &&
           !extra.note.includes('未见本任务的直接登记'),'Stale note '+id);
+      if (expected[origin]?.note.startsWith('R837 · '))
+        check(extra.note.includes('R837'),'R837 origin note '+id);
     }
     let questions=0, reverse=0, pending=0;
     for (const [id,old] of Object.entries(originals)) {
@@ -159,11 +190,13 @@ async function check(browser) {
     }
     return {questions,reverse,pending,total};
   },{originals,expected,clauses,extras});
-  assert.deepEqual(counts,{questions:336,reverse:168-Object.keys(_pending).length,
-    pending:Object.keys(_pending).length,total:oldCount+added});
+  assert.deepEqual(counts,{questions:336,reverse:168-pendingIds.length,
+    pending:pendingIds.length,total:oldCount+added});
   await page.setViewportSize({width:360,height:780});
-  const pendingId = Object.keys(_pending).find(id=>id!=='science.gear-drive-speed-count-mesh');
-  for (const id of [Object.keys(expected).find(k=>expected[k].role==='迁移题'),pendingId].filter(Boolean)) {
+  const pendingId = pendingIds.find(id=>id!=='science.gear-drive-speed-count-mesh');
+  const mobileIds = [Object.keys(expected).find(k=>expected[k].role==='迁移题'),pendingId];
+  if (isR837) mobileIds.push(...Object.keys(transfers));
+  for (const id of new Set(mobileIds.filter(Boolean))) {
     const q = originals[id].pair[1];
     await page.locator('.study-search').fill(q.id);
     await page.locator('.source-actions .study-primary').first().click();
@@ -173,7 +206,7 @@ async function check(browser) {
     assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),id);
   }
   assert.deepEqual(errors,[]);
-  console.log('R836',offline?'offline':'hosted',counts,added,'new clauses passed');
+  console.log(isR837?'R837':'R836',offline?'offline':'hosted',counts,added,'new clauses passed');
 }
 
 (async()=>{

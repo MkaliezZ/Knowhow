@@ -6,6 +6,15 @@ use serde::Deserialize;
 use std::collections::{BTreeMap, BTreeSet};
 
 pub(crate) const REGISTER: &str = include_str!("../../content/standards/r836.json");
+const RECHECK: &str = include_str!("../../content/standards/r837.json");
+
+#[derive(Deserialize)]
+struct Recheck {
+    #[serde(rename = "ref")]
+    clause: String,
+    question: String,
+    reason: String,
+}
 
 #[derive(Deserialize)]
 struct Review {
@@ -90,5 +99,38 @@ pub(crate) fn check(graph: &Catalog) -> Result<(usize, usize, usize)> {
         registered.len() + data._pending.len() == 168,
         "科学复核任务清单不完整"
     );
-    Ok((registered.len(), cited.len(), data._pending.len()))
+    // R837 can only promote a transfer question from R836's pending set.
+    let review: BTreeMap<String, Recheck> = serde_json::from_str(RECHECK)?;
+    ensure!(
+        review.keys().eq(data._pending.keys()),
+        "科学复查与上次暂缓清单不符"
+    );
+    let mut pending = 0;
+    for (id, decision) in &review {
+        ensure!(
+            !decision.reason.trim().is_empty()
+                && decision.clause.is_empty() == decision.question.is_empty(),
+            "科学复查 {id} 缺少理由或题号与条款不配对"
+        );
+        if decision.clause.is_empty() {
+            pending += 1;
+            continue;
+        }
+        let q = graph
+            .questions
+            .get(&decision.question)
+            .with_context(|| format!("科学迁移题 {} 不存在", decision.question))?;
+        ensure!(
+            matches!(
+                (graph.topics[id].grade, decision.clause.as_str()),
+                (3, "science/moe-science-2025/243") | (6, "science/moe-science-2025/247")
+            ) && q.transfer
+                && !q.preview
+                && &q.topic == id
+                && registered.insert(id)
+                && cited.insert(&decision.question),
+            "科学复查 {id} 的原题、学段或条款不符"
+        );
+    }
+    Ok((registered.len(), cited.len(), pending))
 }
