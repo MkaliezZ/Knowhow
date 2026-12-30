@@ -4,7 +4,7 @@
 
 Knowhow is an offline study app in Chinese for grades 1–9. Find a topic by grade and subject, explore it with an interactive model, then try a question and apply the idea to a new situation.
 
-**[Download R856 for offline study (development build, 23 subjects, 76 MB)](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R856/Knowhow-R856.zip)** · [Study guide](handoff/R856/README.md) · [SHA-256](handoff/R856/SHA256SUMS.txt) · [Latest release R744 (math and English)](https://github.com/MkaliezZ/Knowhow/releases/latest)
+**[Download R857 for offline study (development build, 23 subjects, 76 MB)](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R857/Knowhow-R857.zip)** · [Study guide](handoff/R857/README.md) · [SHA-256](handoff/R857/SHA256SUMS.txt) · [Latest release R744 (math and English)](https://github.com/MkaliezZ/Knowhow/releases/latest)
 
 Extract the entire ZIP and open `index.html` in a browser. Lessons, exercises, interactive tools and audio work offline. External textbook and curriculum links require internet access.
 
@@ -25,17 +25,21 @@ Extract the entire ZIP and open `index.html` in a browser. Lessons, exercises, i
 
 ![Home screen with subject cards, search and interactive lessons](docs/screenshots/home.png)
 
-Drag an object through the focal point of a lens. Follow the rays to see when a screen can capture the image. Then turn a waterwheel to follow a scoop from the stream to the rice field.
+Drag the green receiver to find a clear path between two defenders. Then move the moon and turn the fish on a printing block. Predict where they will appear on the paper.
 
 <p align="center">
-  <a href="docs/screenshots/thin-lens.png"><img src="docs/screenshots/thin-lens.png" alt="Trace the rays of a converging lens" width="380"></a>
-  <a href="docs/screenshots/waterwheel.png"><img src="docs/screenshots/waterwheel.png" alt="Follow a scoop through a waterwheel rotation" width="380"></a>
+  <a href="docs/screenshots/passing-lane.png"><img src="docs/screenshots/passing-lane.png" alt="Pass between two defenders" width="380"></a>
+  <a href="docs/screenshots/fish-print.png"><img src="docs/screenshots/fish-print.png" alt="Compare a block with its print" width="380"></a>
 </p>
 
-[Magnesium ion](docs/screenshots/magnesium.png) · [Jingjiang meanders](docs/screenshots/jingjiang.png) · [Angle of a shot](docs/screenshots/tangent-shot.png) · [English in context](docs/screenshots/english-film.png) · [Cell nucleus](docs/screenshots/cell-cutaway.png)
+[Landscape depth](docs/screenshots/deep-distance.png) · [Common denominators](docs/screenshots/common-ruler.png) · [Converging lens](docs/screenshots/thin-lens.png) · [Waterwheel](docs/screenshots/waterwheel.png) · [Cell nucleus](docs/screenshots/cell-cutaway.png)
 
 <details>
 <summary>More activity screenshots</summary>
+
+[Bounce pass](docs/screenshots/bounce-pass.png) · [High distance](docs/screenshots/high-distance.png) · [Level distance](docs/screenshots/level-distance.png) · [Color wheel](docs/screenshots/wheel-leaf.png) · [Perspective](docs/screenshots/perspective.png) · [Frames](docs/screenshots/frames.png)
+
+[Loom](docs/screenshots/loom.png) · [Paper cut](docs/screenshots/paper-flower.png) · [Layers](docs/screenshots/step-layers.png) · [Axle](docs/screenshots/axle.png) · [Magnesium](docs/screenshots/magnesium.png) · [River bend](docs/screenshots/jingjiang.png)
 
 [Virtual image](docs/screenshots/virtual.png) · [Cover half a lens](docs/screenshots/aperture.png) · [Pinhole camera](docs/screenshots/pinhole.png) · [Refraction](docs/screenshots/refraction.png) · [Mirror distances](docs/screenshots/mirror-distance.png)
 
@@ -61,7 +65,7 @@ Drag an object through the focal point of a lens. Follow the rays to see when a 
 
 </details>
 
-**Custom activities.** On supported topics, open 定制互动 → 离线编排对照. Record two to four settings, changing one control at a time. Save and import the JSON offline. Where both models are available, switch between them in 编排教具. For optional AI generation, run `python3 coach.py` and configure your own API. [Instructions](handoff/R854/README.md#定制互动) · [Coverage by card](handoff/R856/interaction-coverage.csv)
+**Custom activities.** On supported topics, open 定制互动 → 离线编排对照. Record two to four settings, changing one control at a time. Save and import the JSON offline. Where both models are available, switch between them in 编排教具. For optional AI generation, run `python3 coach.py` and configure your own API. [Instructions](handoff/R854/README.md#定制互动) · [Coverage by card](handoff/R857/interaction-coverage.csv)
 
 ## Data and development
 

@@ -6,6 +6,10 @@ Counts, downloads and outstanding checks refer to the versions listed below.
 
 ## Version history
 
+**R857 Passing lanes, landscapes, block prints and common denominators** · [Study guide](handoff/R857/README.md) · [Coverage](handoff/R857/interaction-coverage.csv)
+
+Move a receiver, change the viewpoint of a landscape or check a print against its block. The reader adds 24 primary labor topics and one grade 5 math topic with 50 original questions and 25 links. The new activities cover 412 existing primary-source tasks, 132 supplementary records and all 25 new topics. Of 18,192 source tasks, 3,322 have task or question support and 14,870 use a shared card model.
+
 **R856 Optics, chemistry, history and regional geography** · [Study guide](handoff/R856/README.md) · [Coverage](handoff/R856/interaction-coverage.csv)
 
 Trace a pair of rays, remove an electron, turn a waterwheel or adjust the length of a river channel. The reader adds 22 grade 8 geography topics with 44 original questions and 22 links. It connects activities to 130 physics, 164 chemistry and 233 history tasks, including 48 supplementary records. Of 18,192 primary source tasks, 2,910 now have task or question activities and 15,282 share a model.

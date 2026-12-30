@@ -30,8 +30,8 @@ def page(source):
         replace((HERE.parent/'R854'/name).read_bytes(),(HERE/name).read_bytes())
     old = (BASE/'englishplus.css').read_bytes()
     replace(old,old+b'\n'+styles)
-    replace((BASE/'workshops.js').read_bytes(),scripts+b'\n'+(ROOT/'ui/workshops.js').read_bytes())
-    replace((BASE/'study.js').read_bytes(),(ROOT/'ui/study.js').read_bytes())
+    replace((BASE/'workshops.js').read_bytes(),scripts+b'\n'+(HERE/'workshops.js').read_bytes())
+    replace((BASE/'study.js').read_bytes(),(HERE/'study.js').read_bytes())
     return original
 
 
