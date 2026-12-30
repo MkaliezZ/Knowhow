@@ -25,6 +25,7 @@ async fn main() -> Result<()> {
             crate::book_pages::check_pairs(&graph)?;
             crate::book_pages::volumes::check(&graph)?;
             let requirements = standards::check(&graph)?;
+            let (registered, cited, pending) = standards::science_review::check(&graph)?;
             let (early_topics, early_observations) = early_learning::check(&graph)?;
             let (arts_modules, arts_topics) = arts_standalone::check(&graph)?;
             let (language_topics, language_listening) = languages::check(&graph)?;
@@ -168,6 +169,7 @@ async fn main() -> Result<()> {
             graph.check_pep_primary_appendices()?;
             println!("目录、来源、题目答案和先修关系校验通过");
             println!("课标对照中的 {requirements} 项要求及示例均有诊断题或课堂准备题");
+            println!("科学课标补登 {registered} 项原任务、{cited} 道原题，暂缓 {pending} 项");
             println!(
                 "日语与俄语：{language_topics} 个初高中知识点及课堂任务，{language_listening} 道听辨题"
             );

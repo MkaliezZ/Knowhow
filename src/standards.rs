@@ -1,4 +1,5 @@
 pub(crate) mod pages;
+pub(crate) mod science_review;
 
 use crate::catalog::{AnswerKey, Catalog, Edition, Topic};
 use crate::vocabulary::{

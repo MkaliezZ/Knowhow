@@ -8,7 +8,7 @@
 
 > **Grades 1–9 English and math corrections · R828** · [Workbook](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R828/Knowhow-R828-handoff.zip) · [Grade worksheets](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R828/Knowhow-R828-grades-1-9.zip) · [Five R744 corrections including Grade 6 English Q04732](handoff/R828/README.md#r744-题包勘误) · Audio requires internet access
 
-> **Grades 1–9 science study edition · R835** · [Download the study space, exercises and offline audio](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R835/Knowhow-R835.zip) · [Scope and checks](handoff/R835/README.md) · [Preview](handoff/R833/interaction.md) · [Checksums](handoff/R835/SHA256SUMS.txt)
+> **Grades 1–9 science study edition · R836** · [Download the study space, exercises and offline audio](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R836/Knowhow-R836.zip) · [Scope and checks](handoff/R836/README.md) · [Preview](handoff/R833/interaction.md) · [Checksums](handoff/R836/SHA256SUMS.txt)
 
 > **Concise edition · R818** · [Download the nine-subject guide](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R812/Knowhow-R812.zip) · [Scope and checks](handoff/R818/README.md)
 
@@ -25,7 +25,13 @@ cargo run --release --locked -- serve knowhow.sqlite 8799
 
 Open the [local learning interface](http://127.0.0.1:8799/). Sessions are stored locally in `knowhow.sqlite`. See the [API and setup guide in Chinese](docs/usage.md).
 
-## Current status · R835 (development)
+## Current status · R836 (development)
+
+**R836 Science standards review** · [Task decisions](handoff/R836/review.csv) · [Question records](handoff/R836/questions.csv) · [By grade](handoff/R836/grades.csv) · [Science standards](handoff/R836/standards.csv) · [Deferred tasks](handoff/R836/pending.csv) · [Usage and checks](handoff/R836/README.md)
+
+We reviewed **168 science tasks and 336 original questions** that had no direct standards record. The update links **163 tasks and 259 original questions** to the standards. Both questions qualify for 106 tasks, only the basic question for 26, only the transfer question for 21 and only the task objective for 10. Five tasks remain open because the grade band lacks sufficient evidence. Coverage rose from 543 to **706 of 711 original science tasks**, including partial objectives.
+
+The review uses 93 existing entries and adds 35 from standards text, appendices and suggested activities, bringing the science index to 601 entries. In 课标与原题, search for `r836/stm-science/20` to inspect the evidence for propagation from seeds and stems. R835 practice stays separate from citations to original questions. English, mathematics, the other subjects and the reader interface are unchanged.
 
 **R835 Grade-specific science practice for grades 1–9** · [Choose a grade and card](handoff/R835/coverage.csv) · [New explanations and evidence](handoff/R835/details.csv) · [Student questions](handoff/R835/exercises.csv) · [Answer key](handoff/R835/answers.csv) · [Standards](handoff/R835/standards.csv) · [Usage and checks](handoff/R835/README.md)
 
@@ -868,6 +874,7 @@ R686 added **60 topics and 120 questions** for 20 senior biology textbooks, 15 g
 
 ## Development and handoff
 
+- [R836 Science standards review](handoff/R836/README.md) · [By grade](handoff/R836/grades.csv) · [Task decisions](handoff/R836/review.csv) · [Question records](handoff/R836/questions.csv) · [Standards](handoff/R836/standards.csv) · [Sources](handoff/R836/sources.csv) · [Deferred](handoff/R836/pending.csv)
 - [R835 Science practice by grade](handoff/R835/README.md) · [Subjects](handoff/R835/subjects.csv) · [Card and grade index](handoff/R835/coverage.csv) · [Catalogue](handoff/R835/catalogue.csv) · [New explanations](handoff/R835/details.csv) · [Questions](handoff/R835/exercises.csv) · [Answer key](handoff/R835/answers.csv) · [Standards](handoff/R835/standards.csv) · [Links](handoff/R835/links.csv)
 - [R834 Grades 1–9 science concepts](handoff/R834/README.md) · [Subject counts](handoff/R834/subjects.csv) · [Grade coverage](handoff/R834/grades.csv) · [Card catalogue](handoff/R834/catalogue.csv) · [Related cards](handoff/R834/links.csv) · [Explanations and questions](handoff/R834/details.csv) · [Standards](handoff/R834/standards.csv)
 - [R833 Six core subjects and interactive lessons](handoff/R833/README.md) · [Interface research](handoff/R833/interaction.md) · [Concepts and exercises](handoff/R833/cards.csv) · [Task decisions](handoff/R833/review.csv)

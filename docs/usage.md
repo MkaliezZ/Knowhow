@@ -2,6 +2,12 @@
 
 [返回首页](../README.md)
 
+## R836 查看科学课标与原题
+
+解压[最新版离线学习包](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R836/Knowhow-R836.zip)，打开 `index.html`。进入“课标与原题”并选“科学”。输入 `r836/stm-science/14`，在“选取登记任务”之间切换脉搏和肺活量两组练习。打开练习，展开“教材与课标依据”，可以看到原例的年级、登记范围、判定理由和原件链接。
+
+反查题目时，直接粘贴[逐题登记表](../handoff/R836/questions.csv)中的原题号，例如 `science.leaf-bud-seed-spread-plant-part.q2`。“仅任务”只说明任务目标与课标有对应，原题号不计入该条。“非双题登记”按条款统计科学课标中缺少同条两道原题的 36 条记录。另有 [5 个原任务](../handoff/R836/pending.csv)没有足够依据，可按任务编号查原例。R835、R834 等旧版的表格保留各自发布时的统计。
+
 ## R835 按知识卡和年级选理科题
 
 解压[一至九年级理科学习版](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R835/Knowhow-R835.zip)，在浏览器打开 `index.html`。阅读器沿用 R833，“本次新增”仍指当时新建的知识卡。要查这次补充的内容，在“知识库”搜索[新增要点表](../handoff/R835/details.csv)里的名称。也可以在“课标与原题”输入完整题号，例如 `science.r835.003.transfer`，直接打开水钟的迁移题。

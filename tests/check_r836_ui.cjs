@@ -1,0 +1,183 @@
+// Verify the original science questions and their evidence in either R836 reader.
+'use strict';
+const assert = require('node:assert/strict');
+const {readFileSync} = require('node:fs');
+const {join} = require('node:path');
+const {pathToFileURL} = require('node:url');
+const {chromium} = require('playwright');
+
+const arg = process.argv[2];
+if (!arg) throw Error('Pass an extracted index.html or the local server URL');
+const url = /^https?:/i.test(arg) ? new URL(arg) : pathToFileURL(arg);
+const offline = url.protocol==='file:';
+const read = path=>readFileSync(join(__dirname,'..',path),'utf8');
+const source = read('handoff/R833/study/science.js');
+const bank = JSON.parse(source.slice(source.indexOf('{'),source.lastIndexOf('}')+1));
+const {entries,_sources,_pending} = JSON.parse(read('content/standards/r836.json'));
+const originals = Object.fromEntries(Object.entries(bank.tasks).filter(([,t])=>t.status==='未见直接登记'));
+assert.equal(Object.keys(originals).length,168);
+
+// Build the expected index independently, retaining the historical defaults.
+const clauses = bank.standards;
+const oldCount = Object.keys(clauses).length;
+const extras = {};
+for (const suffix of ['', '-legacy']) {
+  const rows = JSON.parse(read('content/standards/r835-science'+suffix+'.json'));
+  rows.forEach(({ref,origin},i)=>{
+    const id = (suffix?'science.r835-old.':'science.r835.')+String(i+1).padStart(3,'0');
+    extras[id] = {ref,origin};
+    const clause = clauses[ref];
+    if (suffix) clause[3].unshift(id);
+    else clause[3].push(id);
+  });
+}
+const expected = {};
+for (const [ref,row] of Object.entries(entries)) {
+  const link = _sources[row.source].url+'#page='+row.pdf_pages.split('–')[0];
+  const clause = clauses[ref] ??= [row.section,link,row.outcome,[],null];
+  assert.deepEqual(clause.slice(0,3),[row.section,link,row.outcome],ref);
+  const remaining = new Set(row.questions);
+  assert.equal(remaining.size,row.questions.length,ref);
+  for (const id of row.topics) {
+    assert.ok(originals[id] && !expected[id] && row.reasons[id],id);
+    const steps = originals[id].pair.map(q=>remaining.delete(q.id));
+    const direct = steps.filter(Boolean).length;
+    const role = direct===2?'两题':direct===0?'仅任务':steps[0]?'基础题':'迁移题';
+    expected[id] = {ref,role,status:['仅条目','单题直引','同条直引两题'][direct],note:'R836 · '+row.reasons[id]};
+    clause[3].push(id);
+    if (!clause[4] && direct===2) clause[4]=id;
+  }
+  assert.deepEqual([...remaining],[],'Non-bank question in '+ref);
+}
+for (const [id,reason] of Object.entries(_pending)) {
+  assert.ok(originals[id] && !expected[id] && reason,id);
+  expected[id] = {status:originals[id].status,note:'R836 暂缓 · '+reason};
+}
+assert.deepEqual(Object.keys(expected).sort(),Object.keys(originals).sort());
+const added = Object.keys(clauses).length-oldCount;
+assert.ok(added>0);
+
+async function check(browser) {
+  const errors = [];
+  const page = await browser.newPage({offline,viewport:{width:1280,height:880},reducedMotion:'reduce'});
+  page.on('pageerror',err=>errors.push(err.message));
+  await page.goto(url.href,{timeout:60000});
+  const counts = await page.evaluate(({originals,expected,clauses,extras})=>{
+    const d = window.studyData.find(row=>row.name==='science');
+    const find = sel=>document.querySelector(sel);
+    function check(ok,label) {
+      if (!ok) throw Error(label);
+    }
+    function equal(a,b,label) {
+      check(JSON.stringify(a)===JSON.stringify(b),label);
+    }
+    function reference(q='') {
+      history.replaceState(null,'','#'+new URLSearchParams({tab:'reference',subject:'科学',q}));
+      dispatchEvent(new PopStateEvent('popstate'));
+    }
+    reference();
+    const total = Object.keys(clauses).length;
+    check(find('.match-count')?.textContent===total+' 条','Science clause count');
+    equal(Object.keys(d.standards).sort(),Object.keys(clauses).sort(),'Science inventory');
+    for (const [ref,clause] of Object.entries(clauses)) equal(d.standards[ref],clause,'Index '+ref);
+    for (const [id,{ref,origin}] of Object.entries(extras)) {
+      const extra = d.more[id];
+      check(extra?.origin===origin && extra.status==='R835 原创双题','R835 origin '+id);
+      equal(extra.refs,[[ref,'新编两题']],'R835 role '+id);
+      equal(extra.pair.map(q=>q.id),[id+'.basic',id+'.transfer'],'R835 pair '+id);
+      if (expected[origin]?.ref)
+        check(extra.note.includes('新编') && extra.note.includes(expected[origin].ref) &&
+          !extra.note.includes('未见本任务的直接登记'),'Stale note '+id);
+    }
+    let questions=0, reverse=0, pending=0;
+    for (const [id,old] of Object.entries(originals)) {
+      const {ref,role,status,note} = expected[id];
+      const t = d.tasks[id];
+      check(t.card===old.card && t.grade===old.grade && t.status===status && t.note===note,'Task '+id);
+      equal(t.refs,ref?[[ref,role]]:[],'Roles '+id);
+      equal(t.book,old.book,'Book '+id);
+      // Select each reviewed original through its clause, including transfer-only links.
+      // Look up pending tasks by ID since they have no clause.
+      reference(ref||id);
+      const row = [...document.querySelectorAll('.source-row')].find(r=>ref?
+        r.querySelector('small').textContent===ref:r.querySelector('h3').textContent===old.title);
+      check(row,'Missing reference '+(ref||id));
+      if (ref) {
+        const [section,link,outcome,ids,selected] = clauses[ref];
+        check(row.querySelector('h3').textContent===section && row.querySelector('p').textContent===outcome &&
+          row.querySelector('.source-actions a')?.getAttribute('href')===link,'Source '+ref);
+        const picker = row.querySelector('[aria-label="选取登记任务"]');
+        if (picker) {
+          check(picker.value===(selected||ids[0]),'Default '+ref);
+          picker.value=id;
+          picker.dispatchEvent(new Event('change',{bubbles:true}));
+          check(picker.selectedOptions[0]?.textContent.includes(' · '+role+' · '+old.title),'Option '+id);
+        } else check(ids.length===1 && row.textContent.includes(' · '+role+' · '+old.title),'Single '+id);
+        reverse++;
+      } else pending++;
+      row.querySelector('.source-actions .study-primary').click();
+      const first = role==='迁移题'?1:0;
+      for (const step of [first,1-first]) {
+        if (step!==first) document.querySelectorAll('.task-tabs button')[step].click();
+        const q = old.pair[step], quiz = find('.mini-quiz'), proof = find('.lesson-task .study-fold');
+        check(quiz?.dataset.question===q.id && quiz.querySelector('.question-text')?.textContent===q.prompt &&
+          find('.task-title')?.textContent===old.title,'Original question '+q.id);
+        const links = proof.querySelectorAll('a');
+        check(links[0]?.getAttribute('href')===old.book[2] &&
+          proof.textContent.includes(old.pair.map(q=>q.id).join(' / ')),'Textbook and pair '+q.id);
+        if (id==='science.gear-drive-speed-count-mesh') {
+          // R829 retains the detailed edition review and unregistered comparison links.
+          check(!ref && links[0].textContent.includes('苏教版') && links[0].textContent.includes('第 44 页') &&
+            proof.textContent.includes('课标暂缓') && links[1]?.textContent.includes('对照页（未登记）'),
+            'R829 review '+id);
+        } else {
+          check(proof.textContent.includes(old.book[0]) && links[0].textContent===old.book[1] &&
+            proof.textContent.includes(old.scope+' · '+status) && proof.textContent.includes(note),
+            'Textbook evidence '+q.id);
+          check(links.length===(ref?2:1),'Unexpected evidence '+id);
+        }
+        if (ref) {
+          const [section,link,outcome] = clauses[ref];
+          check(links[1].textContent===role+' · '+section && links[1].getAttribute('href')===link &&
+            proof.textContent.includes(ref) && proof.textContent.includes(outcome),'Clause evidence '+id);
+        }
+        if (q.options) {
+          const choices = quiz.querySelectorAll('.option-row');
+          check(choices.length===q.options.length && q.options.every((v,i)=>
+            choices[i].textContent===String.fromCharCode(65+i)+v),'Options '+q.id);
+          choices[q.answer.charCodeAt(0)-65].click();
+        } else {
+          const input = quiz.querySelector('.number-entry input');
+          input.value=String(q.value);
+          input.dispatchEvent(new Event('input'));
+        }
+        quiz.querySelector('.study-primary').click();
+        const result = quiz.querySelector('.result.correct');
+        check(result?.textContent.includes(q.answer) && result.textContent.includes(q.feedback),'Grading '+q.id);
+        questions++;
+      }
+    }
+    return {questions,reverse,pending,total};
+  },{originals,expected,clauses,extras});
+  assert.deepEqual(counts,{questions:336,reverse:168-Object.keys(_pending).length,
+    pending:Object.keys(_pending).length,total:oldCount+added});
+  await page.setViewportSize({width:360,height:780});
+  const pendingId = Object.keys(_pending).find(id=>id!=='science.gear-drive-speed-count-mesh');
+  for (const id of [Object.keys(expected).find(k=>expected[k].role==='迁移题'),pendingId].filter(Boolean)) {
+    const q = originals[id].pair[1];
+    await page.locator('.study-search').fill(q.id);
+    await page.locator('.source-actions .study-primary').first().click();
+    assert.equal(await page.locator('.mini-quiz').getAttribute('data-question'),q.id);
+    await page.locator('.lesson-task .study-fold summary').click();
+    assert.ok((await page.locator('.lesson-task .study-fold').innerText()).includes(expected[id].note));
+    assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),id);
+  }
+  assert.deepEqual(errors,[]);
+  console.log('R836',offline?'offline':'hosted',counts,added,'new clauses passed');
+}
+
+(async()=>{
+  const browser = await chromium.launch({channel:'chrome',headless:true});
+  try {await check(browser);}
+  finally {await browser.close();}
+})().catch(err=>{console.error(err);process.exitCode=1;});

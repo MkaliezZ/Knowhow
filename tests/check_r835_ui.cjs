@@ -36,6 +36,14 @@ async function check(browser) {
   const page = await browser.newPage({viewport:{width:1280,height:880}, offline, reducedMotion:'reduce'});
   page.on('pageerror', err=>errors.push(err.message));
   await page.goto(url.href,{timeout:60000});
+  // Three formerly unpaired R824 entries gain a direct pair in R836.
+  // Their R835 authored exercises must remain separately selectable.
+  const reviewed = await page.evaluate(()=>typeof registerR836==='function');
+  const defaults = reviewed ? {
+    'r824/stm-science/1':'science.plant-leaf-water-loss-record',
+    'r824/stm-science/41':'science.electromagnet-vs-magnet-and-application',
+    'r824/stm-science/43':'science.nested-moon-earth-sun-path'
+  } : {};
   for (const term of searches) {
     await page.locator('[data-tab=catalog]').click();
     await page.locator('.study-search').fill(term);
@@ -44,7 +52,7 @@ async function check(browser) {
   }
   await page.setViewportSize({width:360,height:780});
   // Exercise the real routing and grading handlers without a browser round trip per click.
-  const counts = await page.evaluate(({additions,links})=>{
+  const counts = await page.evaluate(({additions,links,defaults,reviewed})=>{
     const data = new Map(window.studyData.map(d=>[d.name,d]));
     const task = id=>{
       const d = data.get(id.split('.')[0]);
@@ -68,7 +76,7 @@ async function check(browser) {
     for (const {name,id,ref,selected,title,rule,origin,grade,pair} of additions) {
       const d = data.get(name), entry = d.more[id], clause = d.standards[ref];
       expect(entry?.origin===origin && entry.grade===grade && entry.card===d.tasks[origin].card &&
-        clause[4]===selected && clause[3].includes(id),'Registration '+id+' '+ref);
+        clause[4]===(defaults[ref] || selected) && clause[3].includes(id),'Registration '+id+' '+ref);
       open(id);
       for (const [step,q] of pair.entries()) {
         if (step) document.querySelectorAll('.task-tabs button')[step].click();
@@ -92,17 +100,18 @@ async function check(browser) {
       }
     }
     visit({tab:'reference',band:'部分'});
-    expect(find('.match-count')?.textContent==='31 条','Historical registration count');
+    expect(find('.match-count')?.textContent===(reviewed?'36 条':'31 条'),'Unpaired registration count');
     for (const {id,ref,origin} of additions.filter(row=>row.legacy)) {
       // Exact code matching avoids mistaking "/10" for "/1".
       for (const original of [false,true]) {
-        visit({tab:'reference',band:'部分',q:ref});
+        visit({tab:'reference',band:defaults[ref]?'':'部分',q:ref});
         const row = [...document.querySelectorAll('.source-row')].find(r=>r.querySelector('small').textContent===ref);
         const select = row?.querySelector('[aria-label="选取登记任务"]');
-        expect(select?.value===id,'Default pair '+ref);
-        if (original) {
-          select.value=origin;
-          expect(select.value===origin,'Missing original '+ref);
+        expect(select?.value===(defaults[ref] || id),'Default pair '+ref);
+        const target = original ? origin : id;
+        if (select.value!==target) {
+          select.value=target;
+          expect(select.value===target,'Missing example '+ref);
           select.dispatchEvent(new Event('change',{bubbles:true}));
         }
         row.querySelector('.source-actions .study-primary').click();
@@ -121,12 +130,12 @@ async function check(browser) {
       counts.links++;
     }
     return counts;
-  },{additions,links});
+  },{additions,links,defaults,reviewed});
   assert.deepEqual(counts,{questions:494, legacy:31, links:35});
   if (process.argv.includes('--index')) {
     const routes = execFileSync(process.env.PYTHON || 'python3',
       ['-B', join(__dirname,'check_r835.py'), '--reader-index'], {encoding:'utf8', maxBuffer:4*1024*1024});
-    await page.evaluate(([cases, entries])=>{
+    await page.evaluate(([[cases, entries],defaults])=>{
       const tasks = new Map(), standards = new Map();
       for (const d of window.studyData) {
         for (const [k,v] of Object.entries({...d.tasks,...d.more})) tasks.set(k,v);
@@ -136,7 +145,8 @@ async function check(browser) {
         t.refs.some(([key,role])=>key===ref && ['两题','新编两题'].includes(role));
       for (const [ref,id,url] of entries) {
         const row = standards.get(ref);
-        if (!row || row[1]!==url || (row[4] || row[3][0])!==id || !paired(tasks.get(id),ref))
+        if (!row || row[1]!==url || (row[4] || row[3][0])!==(defaults[ref] || id) ||
+            ![row[4],...row[3]].includes(id) || !paired(tasks.get(id),ref))
           throw Error('Standard '+ref+' '+id);
       }
       for (const [course,grade,example,ref,...ids] of cases) {
@@ -151,7 +161,7 @@ async function check(browser) {
             throw Error('Coverage route '+course+' '+qid);
         }
       }
-    },JSON.parse(routes));
+    },[JSON.parse(routes),defaults]);
     console.log('Grade and card index passed for 990 pairs and 949 standards entries');
   }
   assert.deepEqual(errors,[]);

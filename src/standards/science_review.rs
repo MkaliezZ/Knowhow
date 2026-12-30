@@ -1,0 +1,94 @@
+// R836 is an additive register. A citation to a task alone must not grant
+// either question a direct reference.
+use crate::catalog::Catalog;
+use anyhow::{Context, Result, ensure};
+use serde::Deserialize;
+use std::collections::{BTreeMap, BTreeSet};
+
+pub(crate) const REGISTER: &str = include_str!("../../content/standards/r836.json");
+
+#[derive(Deserialize)]
+struct Review {
+    _sources: BTreeMap<String, Source>,
+    entries: BTreeMap<String, Entry>,
+    _pending: BTreeMap<String, String>,
+}
+
+#[derive(Deserialize)]
+struct Source {
+    url: String,
+    sha256: String,
+}
+
+#[derive(Deserialize)]
+struct Entry {
+    stage: u8,
+    section: String,
+    source: String,
+    outcome: String,
+    topics: Vec<String>,
+    questions: Vec<String>,
+    reasons: BTreeMap<String, String>,
+}
+
+pub(crate) fn check(graph: &Catalog) -> Result<(usize, usize, usize)> {
+    let data: Review = serde_json::from_str(REGISTER)?;
+    let mut registered = BTreeSet::new();
+    let mut cited = BTreeSet::new();
+    for (code, entry) in &data.entries {
+        let book = data
+            ._sources
+            .get(&entry.source)
+            .context("科学课标版本缺失")?;
+        ensure!(
+            book.url.starts_with("https://")
+                && book.sha256.len() == 64
+                && !entry.section.trim().is_empty()
+                && !entry.outcome.trim().is_empty()
+                && !entry.topics.is_empty()
+                && entry.reasons.len() == entry.topics.len(),
+            "科学登记 {code} 缺少原件定位或理由"
+        );
+        for id in &entry.topics {
+            let topic = graph
+                .topics
+                .get(id)
+                .with_context(|| format!("科学任务 {id} 不存在"))?;
+            ensure!(
+                topic.subject == "科学"
+                    && matches!(
+                        (entry.stage, topic.grade),
+                        (1, 1..=2) | (2, 3..=4) | (3, 5..=6) | (4, 7..=9)
+                    )
+                    && registered.insert(id)
+                    && !data._pending.contains_key(id)
+                    && entry
+                        .reasons
+                        .get(id)
+                        .is_some_and(|text| !text.trim().is_empty()),
+                "科学登记 {code} 的任务 {id} 学段、状态或依据不符"
+            );
+        }
+        for id in &entry.questions {
+            let q = graph
+                .questions
+                .get(id)
+                .with_context(|| format!("科学原题 {id} 不存在"))?;
+            ensure!(
+                !q.preview && entry.topics.contains(&q.topic) && cited.insert(id),
+                "科学登记 {code} 的原题 {id} 重复或归属不符"
+            );
+        }
+    }
+    for (id, reason) in &data._pending {
+        ensure!(
+            graph.topics.get(id).is_some_and(|t| t.subject == "科学") && !reason.trim().is_empty(),
+            "暂缓的科学任务 {id} 缺少原任务或理由"
+        );
+    }
+    ensure!(
+        registered.len() + data._pending.len() == 168,
+        "科学复核任务清单不完整"
+    );
+    Ok((registered.len(), cited.len(), data._pending.len()))
+}
