@@ -8,7 +8,7 @@
 
 > **Grades 1–9 English and math corrections · R828** · [Workbook](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R828/Knowhow-R828-handoff.zip) · [Grade worksheets](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R828/Knowhow-R828-grades-1-9.zip) · [Five R744 corrections including Grade 6 English Q04732](handoff/R828/README.md#r744-题包勘误) · Audio requires internet access
 
-> **Grades 1–9 study edition · R842** · [Download the study space, exercises and offline audio](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R842/Knowhow-R842.zip) · [Scope and checks](handoff/R842/README.md) · [Preview](handoff/R833/interaction.md) · [Checksums](handoff/R842/SHA256SUMS.txt)
+> **Grades 1–9 study edition · R843** · [Download the study space, exercises and offline audio](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R843/Knowhow-R843.zip) · [Scope and checks](handoff/R843/README.md) · [Preview](handoff/R833/interaction.md) · [Checksums](handoff/R843/SHA256SUMS.txt)
 
 > **Concise edition · R818** · [Download the nine-subject guide](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R812/Knowhow-R812.zip) · [Scope and checks](handoff/R818/README.md)
 
@@ -25,7 +25,15 @@ cargo run --release --locked -- serve knowhow.sqlite 8799
 
 Open the [local learning interface](http://127.0.0.1:8799/). Sessions are stored locally in `knowhow.sqlite`. See the [API and setup guide in Chinese](docs/usage.md).
 
-## Current status · R842 (development)
+## Current status · R843 (development)
+
+**R843 Science review, six-subject audit and humanities lessons** · [Scope and checks](handoff/R843/README.md) · [65 decisions](handoff/R843/review.csv) · [Six-subject index](handoff/R843/core.csv) · [New exercises](handoff/R843/practice.csv) · [Humanities lessons](handoff/R843/lessons.csv)
+
+**Seven more original science questions have direct citations, bringing the total to 1,362 of 1,422.** Of the 65 reviewed, 58 still lack direct support at the appropriate stage. Two seat-number questions remain on hold. The [open list](handoff/R843/pending.csv) explains each decision.
+
+The grades 1–9 audit checked 1,949 registered requirements, 13,535 original tasks and 27,070 questions across six subjects. Physics, chemistry, biology and science gained **15 explanations and 30 new exercises**. The audit flags grade and example mismatches in English and math. Both subjects remain unchanged.
+
+Geography, history and civics gained **238 explanations**, for a total of 386. Choose a lesson by grade to open its explanation and two existing questions. All [561 entries across the three subjects](handoff/R843/humanities.csv) now link to worked examples. Items lacking source documents and additional foreign languages remain deferred.
 
 **R842 Review of 98 original science questions** · [Scope and checks](handoff/R842/README.md) · [98 decisions](handoff/R842/review.csv) · [All 1,422 questions](handoff/R842/questions.csv) · [By grade](handoff/R842/grades.csv) · [Remaining 67](handoff/R842/pending.csv)
 
@@ -914,6 +922,7 @@ R686 added **60 topics and 120 questions** for 20 senior biology textbooks, 15 g
 
 ## Development and handoff
 
+- [R843 Science review, six-subject audit and humanities lessons](handoff/R843/README.md) · [65 decisions](handoff/R843/review.csv) · [Six-subject index](handoff/R843/core.csv) · [New exercises](handoff/R843/practice.csv) · [Humanities lessons](handoff/R843/lessons.csv)
 - [R842 Review of 98 original science questions](handoff/R842/README.md) · [98 decisions](handoff/R842/review.csv) · [All 1,422 questions](handoff/R842/questions.csv) · [By grade](handoff/R842/grades.csv) · [Remaining 67](handoff/R842/pending.csv)
 - [R841 Science questions, six-subject audit and humanities lessons](handoff/R841/README.md) · [75 questions](handoff/R841/review.csv) · [Grades 1–9](handoff/R841/grades.csv) · [148 lessons](handoff/R841/lessons.csv)
 - [R840 Grade 1 science seat-number review](handoff/R840/README.md) · [Two original questions](handoff/R840/questions.csv) · [Textbook and standards pages](handoff/R840/sources.csv)

@@ -238,9 +238,9 @@ async function check(browser) {
   const page = await browser.newPage({offline,viewport:{width:1280,height:880},reducedMotion:'reduce'});
   page.on('pageerror',err=>errors.push(err.message));
   await page.goto(url.href,{timeout:60000});
-  const [isR837,isR838,isR839,isR841,isR842] = await page.evaluate(()=>[
+  const [isR837,isR838,isR839,isR841,isR842,isR843] = await page.evaluate(()=>[
     typeof registerR837==='function',typeof registerR838==='function',typeof registerR839==='function',
-    typeof registerR841==='function',typeof registerR842==='function'
+    typeof registerR841==='function',typeof registerR842==='function',typeof registerR843==='function'
   ]);
   assert.ok(!isR839 || (isR838 && isR837),'R839 reader lacks earlier registrations');
   if (isR837) expectR837();
@@ -250,6 +250,15 @@ async function check(browser) {
   const authored = isR841?expectR841():[];
   assert.ok(!isR842 || isR841,'R842 reader lacks R841 registration');
   if (isR842) expectOriginalReview(842);
+  if (isR843) {
+    expectOriginalReview(843);
+    const practice = JSON.parse(read('content/standards/r843-practice.json'));
+    for (const [name,rows] of Object.entries(practice)) rows.forEach((row,i)=>{
+      const id=name+'.r843.'+String(i+1).padStart(3,'0');
+      authored.push({...row,id,name});
+      if (name==='science') clauses[row.ref][3].push(id);
+    });
+  }
   const pendingIds = Object.keys(_pending).filter(id=>!expected[id].ref);
   if (isR837) assert.equal(pendingIds.length,isR839?1:isR838?2:3);
   const counts = await page.evaluate(({originals,expected,clauses,extras,turns,authored,isR842})=>{
@@ -283,7 +292,7 @@ async function check(browser) {
         check(extra.note.includes('R837'),'R837 origin note '+id);
       if (expected[origin]?.note.startsWith('R839 · '))
         check(extra.note.includes('R839'),'R839 origin note '+id);
-      const round = expected[origin]?.note.match(/^R84[12] · /)?.[0].slice(0,4);
+      const round = expected[origin]?.note.match(/^R84[123] · /)?.[0].slice(0,4);
       if (round) {
         check(extra.note.includes(round),round+' origin note '+id);
         for (const [code,role] of expected[origin].refs)
@@ -308,7 +317,7 @@ async function check(browser) {
       const subject = window.studyData.find(row=>row.name===name);
       const t = subject.more[id];
       check(t?.origin===origin && t.grade===grade && t.card===subject.tasks[origin]?.card &&
-        t.status==='R841 原创双题' && t.goal===why && subject.standards[ref][3].includes(id),'New pair '+id);
+        t.status===(id.includes('.r843.')?'R843':'R841')+' 原创双题' && t.goal===why && subject.standards[ref][3].includes(id),'New pair '+id);
       equal(t.refs,[[ref,'新编两题']],'New pair role '+id);
       reference(id,subject.subject);
       find('.source-actions .study-primary').click();
@@ -465,7 +474,7 @@ async function check(browser) {
     assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),id);
   }
   assert.deepEqual(errors,[]);
-  console.log(isR842?'R842':isR841?'R841':isR839?'R839':isR838?'R838':isR837?'R837':'R836',offline?'offline':'hosted',counts,newClauses,'new clauses passed');
+  console.log(isR843?'R843':isR842?'R842':isR841?'R841':isR839?'R839':isR838?'R838':isR837?'R837':'R836',offline?'offline':'hosted',counts,newClauses,'new clauses passed');
 }
 
 (async()=>{

@@ -40,6 +40,8 @@ struct Decision {
     #[serde(flatten)]
     detail: super::Decision,
     source: String,
+    #[serde(default)]
+    checks: Vec<(String, u16, String)>,
 }
 
 fn page_in(pages: &str, page: u16) -> bool {
@@ -87,79 +89,111 @@ pub(super) fn check(
             }
         }
     }
-    let data: Register =
-        serde_json::from_str(include_str!("../../../content/standards/r842.json"))?;
     ensure!(
-        reader.tasks.len() == 711
-            && known == 1322
-            && remaining.len() == 98
-            && remaining
-                .into_iter()
-                .eq(data.review.keys().map(String::as_str)),
-        "科学未直引原题范围改变"
+        reader.tasks.len() == 711 && known == 1322 && remaining.len() == 98,
+        "R841 科学未直引原题范围改变"
     );
     let current: BTreeMap<String, Vec<super::super::Requirement>> =
         serde_json::from_str(include_str!("../../../content/standards/science.json"))?;
     let legacy: serde_json::Value =
         serde_json::from_str(include_str!("../../../content/standards/r824.json"))?;
-    let mut used = BTreeSet::new();
-    for (id, d) in &data.review {
-        let dec = &d.detail;
-        let topic = &graph.questions[id].topic;
+    // A later round may only cite questions left open by the previous round.
+    for (revision, raw, count) in [
+        (
+            "r842",
+            include_str!("../../../content/standards/r842.json"),
+            98,
+        ),
+        (
+            "r843",
+            include_str!("../../../content/standards/r843.json"),
+            65,
+        ),
+    ] {
+        let data: Register = serde_json::from_str(raw)?;
         ensure!(
-            *topic == dec.topic
-                && !dec.reason.trim().is_empty()
-                && dec.page > 0
-                && matches!(
-                    d.source.as_str(),
-                    "stm-science" | "science-2022" | "science-2017"
-                ),
-            "科学复核 {id} 题号或原件不符"
+            remaining.len() == count
+                && remaining
+                    .iter()
+                    .copied()
+                    .eq(data.review.keys().map(String::as_str)),
+            "{revision} 科学未直引原题范围改变"
         );
-        let code = &dec.clause;
-        if code.is_empty() {
-            continue;
+        let mut used = BTreeSet::new();
+        for (id, d) in &data.review {
+            let dec = &d.detail;
+            let topic = &graph.questions[id].topic;
+            ensure!(
+                *topic == dec.topic
+                    && !dec.reason.trim().is_empty()
+                    && dec.page > 0
+                    && matches!(
+                        d.source.as_str(),
+                        "stm-science" | "science-2022" | "science-2017"
+                    ),
+                "科学复核 {id} 题号或原件不符"
+            );
+            if revision == "r843" {
+                ensure!(
+                    !d.checks.is_empty()
+                        && d.checks.iter().all(|(book, page, note)| {
+                            matches!(
+                                book.as_str(),
+                                "stm-science" | "science-2022" | "science-2017"
+                            ) && *page > 0
+                                && !note.trim().is_empty()
+                        }),
+                    "科学原题 {id} 缺少补充对照"
+                );
+            }
+            let code = &dec.clause;
+            if code.is_empty() {
+                continue;
+            }
+            let stage = reader.tasks[topic].grade.div_ceil(2).min(4);
+            let index = usize::from(stage - 1);
+            let label = ["第一学段", "第二学段", "第三学段", "第四学段"][index];
+            let valid = if let Some(row) = data.clauses.get(code) {
+                used.insert(code);
+                row.source == d.source
+                    && code.starts_with(&format!("{revision}/{}/", d.source))
+                    && row.detail.stage == stage
+                    && row.detail.printed == dec.page
+                    && !row.detail.section.is_empty()
+                    && !row.detail.outcome.is_empty()
+            } else if let Some(row) = earlier
+                .entries
+                .get(code)
+                .filter(|_| code.starts_with("r836/"))
+            {
+                row.stage == stage
+                    && row.source == d.source
+                    && page_in(&row.printed_pages, dec.page)
+            } else if let Some(s) = code.strip_prefix(&format!("r824/{}/", d.source)) {
+                let row = &legacy[&d.source][s.parse::<usize>()?];
+                let section = row["section"].as_str().unwrap_or_default();
+                let grade = ["1—2", "3—4", "5—6", "7—9"][index];
+                let chinese = ["一至二", "三至四", "五至六", "七至九"][index];
+                (section.contains(grade) || section.contains(chinese))
+                    && page_in(row["printed_pages"].as_str().unwrap_or_default(), dec.page)
+            } else {
+                d.source == "stm-science"
+                    && code
+                        .strip_prefix("science/moe-science-2025/")
+                        .and_then(|i| i.parse::<usize>().ok())
+                        .and_then(|i| current["moe-science-2025"].get(i))
+                        .is_some_and(|r| {
+                            r.section.starts_with(label)
+                                && r.printed_pages
+                                    .as_ref()
+                                    .is_some_and(|v| v.contains(&dec.page))
+                        })
+            };
+            ensure!(valid, "科学原题 {id} 的版本、页码或学段不符");
+            remaining.remove(id.as_str());
+            known += 1;
         }
-        let stage = reader.tasks[topic].grade.div_ceil(2).min(4);
-        let index = usize::from(stage - 1);
-        let label = ["第一学段", "第二学段", "第三学段", "第四学段"][index];
-        let valid = if let Some(row) = data.clauses.get(code) {
-            used.insert(code);
-            row.source == d.source
-                && code.starts_with(&format!("r842/{}/", d.source))
-                && row.detail.stage == stage
-                && row.detail.printed == dec.page
-                && !row.detail.section.is_empty()
-                && !row.detail.outcome.is_empty()
-        } else if let Some(row) = earlier
-            .entries
-            .get(code)
-            .filter(|_| code.starts_with("r836/"))
-        {
-            row.stage == stage && row.source == d.source && page_in(&row.printed_pages, dec.page)
-        } else if let Some(s) = code.strip_prefix(&format!("r824/{}/", d.source)) {
-            let row = &legacy[&d.source][s.parse::<usize>()?];
-            let section = row["section"].as_str().unwrap_or_default();
-            let grade = ["1—2", "3—4", "5—6", "7—9"][index];
-            let chinese = ["一至二", "三至四", "五至六", "七至九"][index];
-            (section.contains(grade) || section.contains(chinese))
-                && page_in(row["printed_pages"].as_str().unwrap_or_default(), dec.page)
-        } else {
-            d.source == "stm-science"
-                && code
-                    .strip_prefix("science/moe-science-2025/")
-                    .and_then(|i| i.parse::<usize>().ok())
-                    .and_then(|i| current["moe-science-2025"].get(i))
-                    .is_some_and(|r| {
-                        r.section.starts_with(label)
-                            && r.printed_pages
-                                .as_ref()
-                                .is_some_and(|v| v.contains(&dec.page))
-                    })
-        };
-        ensure!(valid, "科学原题 {id} 的版本、页码或学段不符");
-        known += 1;
+        ensure!(used.len() == data.clauses.len(), "科学新增条款没有原题");
     }
-    ensure!(used.len() == data.clauses.len(), "科学新增条款没有原题");
     Ok((reader.tasks.len() - pending.len(), known, pending.len()))
 }

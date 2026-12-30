@@ -185,7 +185,7 @@ def build(write, originals):
         j = page.index(b'\n// Apply the six source checks', i)
         check(sha256(page[i:j]).hexdigest() ==
               '642f17f167b05b9b8062e3b37886f2d8a123063841d3081ae9534d5310140682', 'R839 study')
-        page = page[:i] + (ROOT / 'ui/study.js').read_bytes() + page[j:]
+        page = page[:i] + (HERE / 'study.js').read_bytes() + page[j:]
         reports = assets.copy()
         for name, rows in results.items():
             output = io.StringIO(newline='')

@@ -15,8 +15,17 @@ function startStudy(newCards, previous, core, hosted, supplement, grades, audit)
 function attachHumanities(byKey,grades,supplement,materials,owners,standards) {
   for (const d of window.humanities || []) {
     const subject=d.subject;
+    for (const {title,rule} of d.cards || []) {
+      const key=subject+'/'+title;
+      if (byKey.has(key)) throw Error('Duplicate lesson card '+key);
+      byKey.set(key,{subject,title,rule,examples:[]});
+    }
     for (const [ref,entry] of Object.entries(d.standards)) standards.set(ref,entry);
     for (const group of [d.tasks,d.more]) for (const [id,t] of Object.entries(group)) {
+      if (t.previousCard) {
+        const old=byKey.get(t.previousCard);
+        old.examples=old.examples.filter(e=>e[0]!==id);
+      }
       const quiz=supplement.practice[id];
       grades.lessons[id]={...t,usage:t.status,
         quiz:quiz && {prompt:quiz[0],answer:quiz[1],feedback:quiz[2]}};
@@ -321,6 +330,9 @@ function mountConcepts(core, hosted, supplement, grades) {
       q:args.get('q')||'',subject:args.get('subject')||'',grade:args.get('grade')||'',band:args.get('band')||'',
       page:Math.max(0,parseInt(args.get('page'),10)||0),step:Math.max(0,parseInt(args.get('step'),10)||0),
       example:args.get('example')||''});
+    // Old bookmarks retain their task ID when its lesson changes card.
+    if (state.course && grades.lessons[state.example]?.previousCard===state.course)
+      state.course=owners.get(state.example);
     if(!byKey.has(state.course)) state.course='';
     if(hosted) switchView('concepts');
     render();
@@ -480,11 +492,20 @@ function mountConcepts(core, hosted, supplement, grades) {
     filters.append(select,bands,btn('清除筛选',()=>filter({grade:'',band:'',subject:'',q:''}),'subtle','refresh'));
     const course=window.humanities?.find(d=>d.subject===state.subject);
     if (state.tab==='catalog' && course && !state.q) {
-      const options=course.details.filter(x=>matchesGrade(examples.get(x.topic)))
-        .sort((a,b)=>course.tasks[a.topic].grade-course.tasks[b.topic].grade)
-        .map(x=>[gradeText(course.tasks[x.topic].grade)+' · '+x.title,x.topic]);
-      if (options.length) filters.append(field('按年级选学',[['按年级选学',''],...options],'',
-        id=>{if(id) openCard(byKey.get(owners.get(id)),id,0);}));
+      // The selected pair may be a second pair on an existing task.
+      const lessons=course.details.filter(x=>matchesGrade(examples.get(x.topic)));
+      if (lessons.length) {
+        const picker=field('按年级选学',[['按年级选学','']],'',
+          id=>{if(id) openCard(byKey.get(owners.get(id)),id,0);});
+        for (let g=1;g<=9;g++) {
+          const group=node('optgroup');
+          group.label=gradeText(g);
+          for (const x of lessons) if (examples.get(x.topic)[1]===g)
+            group.append(new Option(gradeText(g)+' · '+x.title,x.topic));
+          if (group.children.length) picker.append(group);
+        }
+        filters.append(picker);
+      }
     }
     const count=node('span','match-count',items.length+' 个知识点');
     count.setAttribute('role','status');filters.append(count);
@@ -723,7 +744,12 @@ function mountConcepts(core, hosted, supplement, grades) {
         select.setAttribute('aria-pressed',String(item.topic===e[0]));
         group.append(select);
       }
-      summary.append(group);
+      const longList=c.details.length>8 && window.humanities?.some(d=>d.subject===c.subject);
+      if (longList) {
+        const chooser=fold('切换要点（'+c.details.length+'）');
+        chooser.append(group);
+        summary.append(chooser);
+      } else summary.append(group);
       for(const item of c.details) if(item.topic===e[0]) {
         const text=node('p','detail-rule',item.rule);
         text.prepend(node('strong','',item.title+'　'));

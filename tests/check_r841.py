@@ -124,7 +124,7 @@ def check():
             if file!='index.html':
                 assert before.read(file)==z.read(file), file
         page=z.read('index.html')
-        for file in [ROOT/'ui/study.js', HERE/'register.js', *(ROOT/'content/standards').glob('r841*.json')]:
+        for file in [HERE/'study.js', HERE/'register.js', *(ROOT/'content/standards').glob('r841*.json')]:
             if file.name!='r841-humanities.json':
                 assert page.count(file.read_bytes())==1, file
         for file in (HERE/'study').glob('*.js'):

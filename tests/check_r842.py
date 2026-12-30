@@ -125,7 +125,10 @@ def check():
         audit(archive)
     for path in [ROOT / 'README.md', ROOT / 'README.en.md', HERE / 'README.md']:
         text = path.read_text()
-        assert 'handoff/R842/Knowhow-R842.zip' in text[:2200]
+        if path.parent == HERE:
+            assert 'handoff/R842/Knowhow-R842.zip' in text[:2200]
+        else:
+            assert 'handoff/R842/README.md' in text
         for href in re.findall(r'\]\(([^)]+)\)', text):
             if '://' not in href and ('R842' in href or path.parent == HERE):
                 assert (path.parent / href.split('#')[0]).is_file(), href
