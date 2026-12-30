@@ -1,0 +1,262 @@
+// Every exercise here is ungraded and ephemeral. Only the original question
+// pane writes attempts. No learner input goes into markup or outbound URLs.
+const workshops = (() => {
+  const make=(tag,text='',cls='')=>{
+    const el=document.createElement(tag);
+    el.textContent=text;
+    el.className=cls;
+    return el;
+  };
+  const button=(text,click,cls='')=>{
+    const b=make('button',text,cls); b.type='button'; b.onclick=click; return b;
+  };
+  const routes=new Map();
+  function add(ids,model,title,run){
+    for(const id of ids) {
+      if(routes.has(id)) throw Error('Duplicate model '+id);
+      routes.set(id,{model,title,run});
+    }
+  }
+  // The topic catalog still owns the home menu. A sibling example on the same
+  // card must not inherit the simulation or a different grade's activity.
+  add(['geography.r848.010'],'terrain','越过山脊看通视',terrainLab);
+  add(['geography.contour-slope'],'terrain','同样爬高，哪段坡更陡',terrainLab);
+  add(['science.moon-shapes-and-lunar-dates','science.moon-phase-viewing-geometry',
+    'science.moon-visible-shape-by-date','science.month-phase-log-sequence',
+    'science.lunar-calendar-and-phase-cycle','geography.r848.004'],'moon','月相观察窗',moonLab);
+  add(['history.r847.001'],'layers','地层里的后来者',layersLab);
+
+  for(const bank of [projectLabs,itLabs,atlasLabs,artLabs,historyLabs,particleLabs,earthLabs,forcesLabs,matterLabs,sourceLabs,atlasPlusLabs,organismLabs,forumLabs,fieldLabs,physicsPlusLabs,cellPlusLabs,geoNewLabs,mathPlusLabs,geometryLabs,englishPlusLabs,deepLabs,opticLabs,chemPlusLabs,historyPlusLabs,earthMoreLabs,artsPlusLabs,sportPlusLabs,laborPlusLabs,primaryMoreLabs,itPlusLabs,sportMoreLabs,mechanicsLabs,expandLabs,artsMoreLabs,algebraLabs,timetableLabs,learnLabs,geoPlusLabs,numbersLabs,englishMoreLabs,practiceMoreLabs,physics861Labs,maths861Labs,humanLabs,topics861Labs,itExtra861Labs,physical862Labs,geometry862Labs,plantsLabs,chem862Labs,labs862,chemistry863Labs,maths863Labs,reading863Labs,discovery863Labs,labs863,biology864Labs,maths864Labs,reading864Labs,labs864,history865Labs,maths865Labs,reading865Labs,labs865]){
+    for(const [id,{model,title,run}] of Object.entries(bank))add([id],model,title,run);
+  }
+  const orderCases = [
+    ['math.median-ordered','找到队伍中间的数','把 5 个数从小到大排列，看看中位数落在哪一格。',
+      ['3','6','8','12','21'],'从两端各拿走两个数，留下的 8 就是中位数。最大数改成 100，中间仍是 8。'],
+    ['english.give-landmark-route-in-order','带同学走到图书馆','学校门口 → 公园左转 → 过桥 → 图书馆。把这条路线讲给同学听。',
+      ['Start at the school gate.','Turn left at the park.','Cross the bridge.','The library is on your right.'],'先说出发点，再依次用地标描述转弯和过桥，最后说明目的地在哪一侧。'],
+    ['english.family-before-after-routine-sequence','Read the note','Pack your bag after dinner. Read a book before bed, but after packing.',
+      ['Have dinner.','Pack my bag.','Read a book.','Go to bed.'],'after 说明整理书包在晚饭之后，before 说明读书在睡觉之前。'],
+    ['english.plant-care-read-and-do-sequence','照料卡上的先后顺序','First check the soil. If it is dry, water it. Then write down the date. 今天土壤是干的。',
+      ['Check the soil.','Water the plant.','Write down the date.'],'First 标出起点，If 说明浇水的条件，Then 把记录排在后面。'],
+    ['it.protocol-encode-order-reassemble','复原乱序消息','发送端给每个小包标了序号。按从 01 到 04 的约定还原消息。',
+      ['01　蓝','02　色','03　星','04　球'],'接收顺序可能不同。相同的编号规则让双方能按原顺序拼出“蓝色星球”。'],
+    ['labor.run-a-community-service-task-from-checklist-to-feedback','整理图书角的服务单','先确认需求，按对方约定完成服务，再请对方验收。',
+      ['询问低年级同学找书时遇到的困难','根据回答设计分类标签','按标签整理图书','请同学试着找书并记录反馈'],'用真实的找书结果检查分类办法，再决定哪些标记需要调整。'],
+    ['labor.read-a-craft-diagram-before-choosing-a-process','纸盒制作工序','按照展开图做一个纸盒。先核对尺寸，再加工和检查。',
+      ['对照图纸核对盒底尺寸','在纸上标出裁剪线与折线','按标记折成盒子','试放物品并检查尺寸'],'先核对要装的物品与底面大小，制作后再用同一件物品试装。'],
+    ['practice.junior-inquiry','调查校园候车时间','为解释放学后排队多久，按先设计、后取样、再分析的顺序完成调查。',
+      ['确定候车时间从何时算起','按照同一规则记录一周','整理每天的等待时长','说明这一周的结果及适用范围'],'仅凭这一周的记录不能断言全年都是如此。'],
+    ['pe.pause-name-a-feeling-and-reset-a-team-task','重新开始合作','两位队友都想传最后一球。按“暂停、表达、协商、再试”的约定处理。',
+      ['暂停争论','说出自己没接到球时的感受','商量轮换接应的办法','按约定再试一轮'],'先说具体感受，再提出能执行的分工，下一轮看是否都有参与机会。'],
+    ['history.r848.019','从建金到灭辽','把事件放回时间顺序。',['阿骨打建立金政权','金灭辽'],'1115 年建金，1125 年灭辽。两个事件相隔十年。'],
+    ['history.r844.017','从访问到建交','先判断公报发布和正式建交的顺序。',['尼克松访华','中美发表建交公报','中美正式建交'],'1972 年访华，1978 年发表建交公报，1979 年 1 月 1 日正式建交。'],
+    ['history.wwi-rivalry-and-prewar-alliance-structure','战前结盟与参战','按意大利在不同时期的行动排列事件。',['三国同盟形成','三国协约形成','意大利宣布中立','意大利加入协约国一方参战'],'依次为 1882、1907、1914、1915 年。战前的盟友未必在战争中一起参战。']
+  ];
+  const sequences=new Map(orderCases.map(([id,...args])=>[id,args]));
+  function order(root,out,[title,question,cards,why]){
+    const list=make('ol','','lab-sequence');
+    list.setAttribute('aria-label',title);
+    const rows=[];
+    const report=check=>{
+      const order=[...list.children];
+      order.forEach((row,i)=>{
+        const [up,down]=row.querySelectorAll('button');
+        up.disabled=!i;
+        down.disabled=i===order.length-1;
+        row.querySelector('small').textContent=String(i+1);
+        row.classList.toggle('lab-median',check&&title==='找到队伍中间的数'&&i===2&&order.every((v,j)=>v===rows[j]));
+      });
+      const first=order.findIndex((v,i)=>v!==rows[i]);
+      out.textContent=!check?'拖动词条或用上下箭头调整顺序，再核对。':
+        first<0?'顺序正确。'+why:'从第 '+(first+1)+' 步开始再想一想。这里应先发生什么？';
+    };
+    for(const text of cards){
+      const li=make('li'),handle=make('span',text,'order-handle');
+      const shift=direction=>{
+        const neighbor=direction<0?li.previousElementSibling:li.nextElementSibling;
+        if(!neighbor)return;
+        if(direction<0) list.insertBefore(li,neighbor);
+        else list.insertBefore(neighbor,li);
+        report(false);
+        const buttons=li.querySelectorAll('button');
+        const focus=buttons[direction<0?0:1];
+        (focus.disabled?buttons[direction<0?1:0]:focus).focus({preventScroll:true});
+      };
+      const up=button('↑',()=>shift(-1)),down=button('↓',()=>shift(1));
+      up.setAttribute('aria-label','上移 '+text);down.setAttribute('aria-label','下移 '+text);
+      li.append(make('small'),handle,up,down); rows.push(li);
+    }
+    list.append(...rows.slice(1).reverse(),rows[0]); // deterministic reset
+    root.append(make('p',question),list,button('核对顺序',()=>report(true),'order-check'));
+    report(false);
+    Sortable.create(list,{animation:matchMedia('(prefers-reduced-motion: reduce)').matches?0:150,
+      handle:'.order-handle',ghostClass:'order-drag',onEnd:()=>report(false)});
+  }
+  function dispose(parent){
+    parent.querySelectorAll('audio').forEach(player=>player.pause());
+    parent.querySelectorAll('.scene-coach').forEach(section=>section.cancelGeneration?.());
+    parent.querySelectorAll('.lab-sequence,.language-sort').forEach(list=>Sortable.get(list)?.destroy());
+  }
+  for (const [id,args] of sequences) {
+    if(!topicLabs.has(id)&&!routes.has(id))add([id],'order',args[0],(root,out)=>order(root,out,args));
+  }
+  // A drawing is stored in row order. Changing the reader's convention does
+  // not change the bits, which is the central distinction in this activity.
+  add(['it.encode-and-reconstruct-an-image-with-a-shared-scan-order'],'pixels','用 16 位传一幅图',(root,out)=>{
+    const wrap=make('div','','pixel-stage'), buttons=[],copy=[];
+    const input=make('div','','pixel-grid'),receiver=make('div','','pixel-grid'),code=make('code');
+    let columns=false;
+    const modes=make('div','','topic-input');
+    function paint(){
+      const bits=buttons.map(b=>Number(b.getAttribute('aria-pressed')==='true'));
+      const read=bits.map((_,i)=>bits[columns?i%4*4+Math.floor(i/4):i]);
+      code.textContent=bits.join('').match(/.{4}/g).join(' ');
+      copy.forEach((v,i)=>v.dataset.on=String(read[i]));
+      const delta=bits.reduce((n,v,i)=>n+Number(v!==read[i]),0);
+      out.textContent=columns?(delta? '有 '+delta+' 格不同。发送端按行读取，接收端按列填入，同一串数字成了另一幅图。':'这幅图沿主对角线对称，两种顺序恰好相同。试着只改右上角。'):'两边都按行，从上到下、从左到右，每 4 位换一行。1 表示涂色，0 表示留白。';
+      [...modes.children].forEach((m,i)=>m.setAttribute('aria-pressed',String(i===Number(columns))));
+    }
+    for(let i=0;i<16;i++){
+      const b=button('',()=>{b.setAttribute('aria-pressed',String(b.getAttribute('aria-pressed')!=='true'));paint()});
+      b.setAttribute('aria-label','第 '+(1+Math.floor(i/4))+' 行第 '+(1+i%4)+' 列');
+      b.setAttribute('aria-pressed',String('1000100010001111'[i]==='1'));
+      const spot=make('span');
+      buttons.push(b);input.append(b);copy.push(spot);receiver.append(spot);
+    }
+    for(const [title,grid] of [['发送端 · 点击方格',input],['接收端',receiver]]){
+      const part=make('div');part.append(make('strong',title),grid);wrap.append(part);
+    }
+    for (const [i,name] of ['按行接收','按列接收'].entries())
+      modes.append(button(name,()=>{columns=!!i;paint()}));
+    root.append(wrap,code,modes);paint();
+  });
+  function create(id){
+    const route=routes.get(id);
+    if (!route) {
+      const box=topicLabs.create(id);
+      if(sequences.has(id)){
+        const details=make('details','','order-challenge');
+        const content=make('div'),out=make('p','','topic-result');
+        out.setAttribute('role','status');
+        details.append(make('summary','挑战 · 排一排先后顺序'),content,out);
+        details.ontoggle=()=>{
+          if(details.open && !content.children.length)order(content,out,sequences.get(id));
+        };
+        box.append(details);
+        const reset=box.querySelector('.topic-head button');
+        reset.onclick=()=>replace(box,id);
+      }
+      return box;
+    }
+    const box=make('section','','topic-lab');
+    box.dataset.model=route.model;
+    box.setAttribute('aria-label',route.title);
+    const head=make('div','','topic-head'),out=make('output','','topic-result');
+    out.setAttribute('role','status');
+    head.append(make('strong',route.title),button('重置',()=>replace(box,id)));
+    box.append(head);
+    route.run(box,out,id);
+    box.append(out);
+    if(route.model==='moon')box.append(make('small','月相估算 · SunCalc 1.9.0 © Vladimir Agafonkin'));
+    return box;
+  }
+  function replace(box,id){
+    dispose(box);
+    const fresh=create(id);
+    box.replaceWith(fresh);
+    fresh.querySelector('button').focus({preventScroll:true});
+  }
+  function enhance(key,box){
+    const fields=[...box.querySelectorAll('input[type=range],select')];
+    const output=box.querySelector('output');
+    if(!fields.length||!output||!box.querySelector('svg'))return box;
+    const panel=make('div','','experiment-log'),record=make('div','','experiment-reading');
+    record.hidden=true;
+    let previous;
+    const snapshot=button('记下这一组',()=>{
+      previous=fields.map(f=>f.value);
+      const caption=fields.map(f=>f.tagName==='SELECT'?f.selectedOptions[0].textContent:
+        (f.getAttribute('aria-label')||f.parentNode.querySelector('span')?.textContent||'物距')+' '+(f.getAttribute('aria-valuetext')||f.value)).join(' · ');
+      const svg=box.querySelector('svg').cloneNode(true);
+      svg.removeAttribute('id');
+      svg.querySelectorAll('[id]').forEach(el=>el.removeAttribute('id'));
+      record.replaceChildren(make('strong','上次记录 · '+caption),svg,make('p',output.textContent),restore);
+      record.hidden=false;
+      snapshot.textContent='用当前结果更新记录';
+      dismiss.hidden=false;
+    });
+    const restore=button('恢复这组条件',()=>{
+      fields.forEach((f,i)=>{
+        f.value=previous[i];
+        f.dispatchEvent(new Event('input',{bubbles:true}));
+        f.dispatchEvent(new Event('change',{bubbles:true}));
+      });
+    });
+    const dismiss=button('清除记录',()=>{
+      record.replaceChildren();
+      dismiss.hidden=record.hidden=true;
+      snapshot.textContent='记下这一组';
+    });
+    dismiss.hidden=true;
+    panel.append(snapshot,dismiss,record);
+    box.append(panel);
+    return box;
+  }
+  const replacements={...mathScenes,...compareLabs,...mechanicsScenes,...physicsScenes,...numberScenes,...earthScenes,...scienceEarthScenes,...forcesScenes};
+  const special=new Map([
+    ['物理/电阻与欧姆定律','circuit'],['科学/电阻与欧姆定律','circuit'],
+    ['生物/细胞结构与功能','cell'],['科学/细胞结构与功能','cell']
+  ]);
+  const guided={...lifeCards,...civicCards,...studioCards,...natureCards};
+  const independent={...matterScenes,...sourceScenes,...organismScenes,...forumScenes};
+  const hasCard=k=>special.has(k)||Object.hasOwn(guided,k)||Object.hasOwn(independent,k)||Object.hasOwn(languageScenes,k)||Object.hasOwn(replacements,k)||studyLabs.has(k);
+  function card(k,id){
+    if(Object.hasOwn(independent,k))return independent[k](id);
+    if(Object.hasOwn(languageScenes,k)){
+      const current=languageScenes[k](id);
+      if(!studyLabs.has(k))return current;
+      // Keep the original seven practice widgets available alongside the
+      // new activity. Resetting either one leaves the other intact.
+      const group=make('div','','language-pair'),extra=make('details','','study-fold language-extra');
+      extra.append(make('summary','再练一次 · 原有练习'));
+      extra.ontoggle=()=>{
+        if(extra.open&&extra.children.length===1)extra.append(studyLabs.create(k));
+      };
+      group.append(current,extra);
+      return group;
+    }
+    const scene=guided[k];
+    if(!scene&&!special.has(k))return enhance(k,replacements[k]?.(id)||studyLabs.create(k));
+    const model=scene?.model||special.get(k);
+    const box=make('section','','topic-lab');
+    box.dataset.model=model;
+    const title=scene?scene.title:model==='cell'?'打开细胞 · 从整体到内部':'欧姆定律 · 改变电压与电阻';
+    box.setAttribute('aria-label',title);
+    const head=make('div','','topic-head'),out=make('output','','topic-result');
+    out.setAttribute('role','status');
+    head.append(make('strong',title),button('重置',()=>{
+      const fresh=card(k,id);
+      box.replaceWith(fresh);
+      fresh.querySelector('button').focus({preventScroll:true});
+    }));
+    box.append(head);
+    if(scene)scene.run(box,out,id);
+    else if(model==='cell'){
+      const focus=[[/membrane|boundary/,'membrane'],[/wall/,'wall'],[/vacuole/,'vacuole'],
+        [/mitochondrion|energy-maps/,'mitochondrion'],[/chloroplast|green-granules|leaf-color/,'chloroplast']];
+      cellLab(box,out,{kind:/animal-cell/.test(id)&&!/plant/.test(id)?'animal':'plant',
+        focus:focus.find(([pat])=>pat.test(id))?.[1]});
+    }else circuitLab(box,out);
+    box.append(out);
+    return box;
+  }
+  const questionMedia=q=>Object.hasOwn(listeningPeaks,q.audio)||pictures.has(q.id);
+  function media(lesson) {
+    return !!lesson && lesson.grade>=1 && lesson.grade<=9 &&
+      lesson.pair.some(questionMedia);
+  }
+  const prefersFocused=k=>Object.hasOwn(organismScenes,k)||Object.hasOwn(forumScenes,k)||Object.hasOwn(forcesScenes,k)||Object.hasOwn(sourceScenes,k)||Object.hasOwn(studioCards,k)||Object.hasOwn(matterScenes,k);
+  const focusedBanks=[physicsPlusLabs,cellPlusLabs,geoNewLabs,mathPlusLabs,geometryLabs,englishPlusLabs,deepLabs,opticLabs,chemPlusLabs,historyPlusLabs,earthMoreLabs,artsPlusLabs,sportPlusLabs,laborPlusLabs,primaryMoreLabs,itPlusLabs,sportMoreLabs,mechanicsLabs,expandLabs,artsMoreLabs,algebraLabs,timetableLabs,learnLabs,geoPlusLabs,numbersLabs,englishMoreLabs,practiceMoreLabs,physics861Labs,maths861Labs,humanLabs,topics861Labs,itExtra861Labs,physical862Labs,geometry862Labs,plantsLabs,chem862Labs,labs862,chemistry863Labs,maths863Labs,reading863Labs,discovery863Labs,labs863,biology864Labs,maths864Labs,reading864Labs,labs864,history865Labs,maths865Labs,reading865Labs,labs865];
+  return {version:'R865',focused:id=>focusedBanks.some(bank=>Object.hasOwn(bank,id)),prefersFocused,paired:id=>languagePairs.has(id),media,questionMedia,has:id=>topicLabs.has(id)||routes.has(id),create,hasCard,card,dispose,
+    ids:()=>[...routes.keys()],keys:()=>[...new Set([...studyLabs.keys(),...special.keys(),...Object.keys(replacements),...Object.keys(languageScenes),...Object.keys(guided),...Object.keys(independent)])]};
+})();

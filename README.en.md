@@ -4,7 +4,7 @@
 
 Knowhow is an offline study app in Chinese for grades 1–9. Find a topic by grade and subject, explore it with an interactive model, then try a question and apply the idea to a new situation.
 
-**[Download R865 for offline study (development build, 23 subjects, 82 MB)](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R865/Knowhow-R865.zip)** · [Study guide](handoff/R865/README.md) · [SHA-256](handoff/R865/SHA256SUMS.txt) · [Latest release R744 (math and English)](https://github.com/MkaliezZ/Knowhow/releases/latest)
+**[Download R866 for offline study (development build, 23 subjects, 83 MB)](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R866/Knowhow-R866.zip)** · [Study guide](handoff/R866/README.md) · [SHA-256](handoff/R866/SHA256SUMS.txt) · [Latest release R744 (math and English)](https://github.com/MkaliezZ/Knowhow/releases/latest)
 
 Extract the entire ZIP and open `index.html` in a browser. Lessons, exercises, interactive tools and audio work offline. External textbook and curriculum links require internet access.
 
@@ -25,19 +25,19 @@ Extract the entire ZIP and open `index.html` in a browser. Lessons, exercises, i
 
 ![Home screen with subject cards, search and interactive lessons](docs/screenshots/home.png)
 
-Change the flow into the inner channel at Dujiangyan and follow the remaining water. Then build a pavilion layer by layer and extend its eaves.
+Raise the roof ridge and follow the rain. On the pitch, move the ball sideways and see how much of the goal is open.
 
 <p align="center">
-  <a href="docs/screenshots/dujiang-flow.png"><img src="docs/screenshots/dujiang-flow.png" alt="Water diversion at Dujiangyan" width="380"></a>
-  <a href="docs/screenshots/roof-beams.png"><img src="docs/screenshots/roof-beams.png" alt="Wooden pavilion and eaves" width="380"></a>
+  <a href="docs/screenshots/roof-rain.png"><img src="docs/screenshots/roof-rain.png" alt="Roof pitch and rain" width="380"></a>
+  <a href="docs/screenshots/goal-angle.png"><img src="docs/screenshots/goal-angle.png" alt="Angle between the goalposts" width="380"></a>
 </p>
 
-[Data spread](docs/screenshots/spread-new.png) · [Local listening](docs/screenshots/speech-replay.png) · [Ink wash](docs/screenshots/distant-mist.png) · [Fish anatomy](docs/screenshots/fish-spine.png) · [Circuit lab](docs/screenshots/flashlight-wiring.png)
+[Water transfer](docs/screenshots/transfer-water.png) · [Probability](docs/screenshots/merge-tickets.png) · [Interview](docs/screenshots/ask-place.png) · [Writing desk](docs/screenshots/my-evidence.png) · [Cell anatomy](docs/screenshots/cell-cutaway.png)
 
 <details>
 <summary>More activity screenshots</summary>
 
-[Bridge arch](docs/screenshots/bridge-flood.png) · [Assembly vote](docs/screenshots/vote-basis.png) · [Compare shares](docs/screenshots/survey-shares.png) · [Check two conditions](docs/screenshots/shirt-criteria.png) · [Light the lantern](docs/screenshots/lamp-face.png)
+[Dujiangyan](docs/screenshots/dujiang-flow.png) · [Pavilion](docs/screenshots/roof-beams.png) · [Door choices](docs/screenshots/door-swap.png) · [Ball paths](docs/screenshots/drop-flight.png) · [Looking for evidence](docs/screenshots/space-clues.png)
 
 [Triangle rotation](docs/screenshots/triangle-turn.png) · [Two reflections](docs/screenshots/double-mirror.png) · [English clues](docs/screenshots/clue-caps.png) · [Compare columns](docs/screenshots/reading-gap.png) · [Snail path](docs/screenshots/snail-trace.png)
 
@@ -47,11 +47,11 @@ Change the flow into the inner channel at Dujiangyan and follow the remaining wa
 
 [Ridge visibility](docs/screenshots/line-of-sight.png) · [Earth’s axis](docs/screenshots/tilt-orbit.png) · [English captions](docs/screenshots/moon-caption.png) · [Source comparison](docs/screenshots/archive.png) · [Ballot rules](docs/screenshots/vote.png)
 
-[All 77 new screenshots and activities](handoff/R865/README.md) · [Previous activities](CHANGELOG.en.md)
+[All 153 new screenshots and activities](handoff/R866/README.md) · [Previous activities](CHANGELOG.en.md)
 
 </details>
 
-**Custom activities.** On supported topics, open 定制互动 → 离线编排对照. Record two to four settings, changing one control at a time. Save and import the JSON offline. Where both models are available, switch between them in 编排教具. For optional AI generation, run `python3 coach.py` and configure your own API. [Instructions](handoff/R854/README.md#定制互动) · [Coverage by card](handoff/R865/interaction-coverage.csv) · [By grade and subject](handoff/R865/grade-coverage.csv)
+**Custom activities.** On supported topics, open 定制互动 → 离线编排对照. Record two to four settings, changing one control at a time. Save and import the JSON offline. Where both models are available, switch between them in 编排教具. For optional AI generation, run `python3 coach.py` and configure your own API. [Instructions](handoff/R854/README.md#定制互动) · [Coverage by card](handoff/R866/interaction-coverage.csv) · [By grade and subject](handoff/R866/grade-coverage.csv)
 
 ## Data and development
 

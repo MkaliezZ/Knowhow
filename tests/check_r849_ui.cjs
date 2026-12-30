@@ -132,6 +132,10 @@ async function run(browser,width){
 }
 (async()=>{
   const browser=await chromium.launch({channel:'chrome'});
-  try{for(const w of [360,1280])await run(browser,w)}
+  try{
+    const widths=[360,1280];
+    if(process.argv.includes('--parallel'))await Promise.all(widths.map(w=>run(browser,w)));
+    else for(const w of widths)await run(browser,w);
+  }
   finally{await browser.close()}
 })().catch(e=>{console.error(e);process.exitCode=1});
