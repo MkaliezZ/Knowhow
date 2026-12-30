@@ -6,6 +6,10 @@ Counts, downloads and outstanding checks refer to the versions listed below.
 
 ## Version history
 
+**R867 Lunar relays, moving trains and hands-on tasks** · [Study guide](handoff/R867/README.md) · [By grade and subject](handoff/R867/grade-coverage.csv)
+
+Adds 247 math and 468 English activities, plus 443 activities for existing geography, history and civics supplements. The 79 new labor education lessons include 158 exercises and 79 links. Grade assignments are suggestions within each curriculum stage. Of 18,192 original tasks, 15,630 have task or question support and 2,562 use a shared activity. Separately, 975 matching practice sets can open their parent activity.
+
 **R866 Roofs, probability, interviews and ball paths** · [Study guide](handoff/R866/README.md) · [By grade and subject](handoff/R866/grade-coverage.csv)
 
 Adds 1,210 civics, 353 math and 572 English activities. The 77 new PE lessons include 154 exercises and 77 links. Grades assigned to lessons from sport-specific teacher guides are scheduling suggestions. Of 18,192 original tasks, 14,915 have task or question support and 3,277 use a shared activity. Separately, 950 matching practice sets can open their parent activity.

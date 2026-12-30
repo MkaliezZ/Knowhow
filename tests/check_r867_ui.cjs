@@ -1,0 +1,332 @@
+// node tests/check_r867_ui.cjs <offline index.html or local service URL> [screenshot directory]
+'use strict';
+const assert=require('node:assert/strict');
+const {chromium}=require('playwright');
+const {pathToFileURL}=require('node:url');
+const path=require('node:path');
+const url=/^https?:/.test(process.argv[2])?new URL(process.argv[2]):pathToFileURL(process.argv[2]);
+
+async function run(browser,width){
+  const capture=width>1000&&process.argv[3],narrow=width<600;
+  const p=await browser.newPage({offline:url.protocol==='file:',hasTouch:narrow,isMobile:narrow,
+    reducedMotion:'reduce',viewport:{width,height:980},deviceScaleFactor:capture?1.5:1});
+  const errors=[];
+  p.on('pageerror',e=>errors.push(e.message));
+  p.on('console',m=>{if(m.type()==='error'&&m.text().includes('<'))errors.push(m.text().slice(0,180))});
+  p.on('request',r=>{if(/^https?:/.test(r.url())&&new URL(r.url()).origin!==url.origin)errors.push(r.url())});
+  p.setDefaultTimeout(45000);
+  await p.goto(url.href,{timeout:90000});
+  assert.deepEqual(errors,[]);
+  const find=s=>p.locator(s);
+  const open=async(course,example='')=>p.evaluate(([course,example])=>{
+    history.replaceState(null,'','#'+new URLSearchParams({tab:'catalog',course,example,step:0}));
+    dispatchEvent(new PopStateEvent('popstate'));
+  },[course,example]);
+  async function shot(selector,name){
+    assert(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),name+' overflows');
+    if(capture){
+      await p.mouse.move(1,1);await p.evaluate(()=>document.activeElement.blur());
+      await find(selector).first().screenshot({animations:'disabled',path:path.join(capture,name+'.png')});
+    }
+  }
+  const visit=async id=>{
+    const card=await p.evaluate(id=>{
+      for(const d of [...studyData,...humanities,...extendedCourses]){
+        const item=d.tasks[id]||d.more[id];
+        if(item)return item.card||d.subject+'/资料/'+id;
+      }
+      throw Error('Unknown lesson '+id);
+    },id);
+    await open(card,id);
+  };
+  const lab='.lesson-rule > .topic-lab',active=find(lab).first(),stage=active.locator('.project-stage');
+  const push=async name=>{
+    const option=active.getByRole('button',{name,exact:true});
+    if(narrow)await option.tap();else await option.click();
+  };
+  const change=async(n,k=0)=>active.locator('input').nth(k).evaluate((bar,value)=>{
+    bar.value=value;bar.dispatchEvent(new Event('input',{bubbles:true}));
+  },n);
+  const check=async()=>active.locator('.project-check').click();
+  const chooseDiagram=async(i,n)=>{
+    const target=stage.locator('[data-tap="'+i+'"][data-value="'+n+'"]').first();
+    if(narrow)await target.tap();else await target.click();
+  };
+  await visit('geography.map-scale');await change(4.5);await push('1∶50 000');await shot(lab,'scale-route');
+  await visit('geography.r845.001');await change(55);await push('夏至');await shot(lab,'season-rays');
+  await visit('geography.r845.006');await change(80);await push('冬至');await shot(lab,'pole-seasons');
+  await visit('geography.r846.001');await change(8);await push('南极上空');await shot(lab,'south-view');
+  await visit('geography.r846.002');await change(30);await change(-150,1);await shot(lab,'meridian-circle');
+  await visit('geography.r846.003');await push('冬至');await change(3);await change(40,1);await shot(lab,'winter-pole');
+  await visit('geography.r847.005');await change(31);await change(7,1);await shot(lab,'sailing-away');
+  await visit('geography.r847.006');await change(55);await push('五带');await shot(lab,'zones-five');
+  await visit('geography.r847.007');await change(60);await push('经差1°');await shot(lab,'degree-east');
+  await visit('geography.r847.010');await change(8);await change(-5,1);await change(9,2);await shot(lab,'date-clock');
+  await visit('geography.r847.041');await change(10);await push('随地面');await shot(lab,'pendulum-floor');
+  await visit('geography.r847.042');await change(4);await push('远距接收');await shot(lab,'remote-lens');
+  await visit('geography.r848.001');await change(5);await push('朝外');await shot(lab,'north-star');
+  await visit('geography.r848.002');await change(95);await change(68,1);await push('中继转发');await shot(lab,'relay-moon');
+  await visit('geography.r848.003');await change(6);await push('观测乙');await shot(lab,'pulse-lines');
+  await visit('geography.r848.006');await change(135);await change(90,1);await shot(lab,'earth-position');
+  await visit('geography.r848.007');await change(18);await push('夏至');await shot(lab,'twice-sun');
+  await visit('geography.r848.052');await push('冬至');await change(3);await change(7,1);await shot(lab,'courtyard-sun');
+  await visit('geography.r844.003');await change(7);await push('水道');await shot(lab,'malacca-water');
+  await visit('geography.r844.004');await change(9);await push('两岸');await shot(lab,'gulf-out');
+  await visit('geography.r845.008');await change(2);await push('联系');await shot(lab,'american-plain');
+  await visit('geography.r846.016');await change(8);await push('叶尼塞河');await push('去向');await shot(lab,'river-north');
+  await visit('geography.r846.031');await change(90);await change(9,1);await push('走环线');await shot(lab,'ring-road');
+  await visit('geography.r847.013');await push('断开');await push('增加三座');await shot(lab,'island-link');
+  await visit('geography.r845.018');await push('华北平原');await push('生产');await shot(lab,'northern-farms');
+  await visit('math.bnu-four-upper-meeting-rate');await change(6.5);await shot(lab,'meet-rail');
+  await visit('math.linear-model-meeting-and-catching-up-same-clock');await change(80);await shot(lab,'meet-sum');
+  await visit('math.share-the-distance-at-a-meeting-by-the-speed-ratio-after-checking-equal-times');await change(1.6);await shot(lab,'ratio-road');
+  await visit('math.predict-first-circular-meeting-or-lapping-time-from-known-lap-times');await change(3.2);await shot(lab,'laps-two');
+  await visit('math.bnu-seven-upper-circuit');await change(32);await shot(lab,'run-apart');
+  await visit('math.uniform-speed-distance-time-roles');await change(3.2);await shot(lab,'four-minutes');
+  await visit('math.compute-distance-for-decimal-hours');await change(0.5);await shot(lab,'half-hour');
+  await visit('math.delayed-start-gap');await change(2.2);await shot(lab,'early-lead');
+  await visit('math.shared-route-finish-gap');await change(5);await shot(lab,'same-way');
+  await visit('math.bnu-eight-upper-tunnel');await change(820);await shot(lab,'train-tunnel');
+  await visit('english.sh9-leisure-distinguish-a-phrasal-verb-from-its-compound-noun');await push('动作');await push('对读');await change(1);await shot(lab,'set-up-words');
+  await visit('english.jieli5b-route-read-a-compound-place-label-as-the-turn-landmark-not-as-an-action');await push('地点栏');await push('对读');await change(2);await shot(lab,'bus-word');
+  await visit('english.fltrp-eight-lower-distinct-heading-back');await push('身体');await push('对读');await change(2);await shot(lab,'head-position');
+  await visit('english.sh8-heritage-use-a-measurement-compound-to-label-the-right-object');await push('放在名前');await change(1);await push('对读');await shot(lab,'metre-words');
+  await visit('english.beijing-five-lower-combine-every-day-except-with-a-tuesday-to-sunday-sign');await push('Mon 10 am');await push('标出条件');await change(1);await shot(lab,'opening-days');
+  await visit('english.she54-seven-upper-distinct-user-comment');await push('Quiet room');await push('两条都看');await change(2);await shot(lab,'voice-room');
+  await visit('english.interpret-local-sorting-instructions-and-reduction');await push('Wet paper');await push('标出条件');await change(2);await shot(lab,'wet-sheet');
+  await visit('english.ing-activity-as-sentence-subject');await push('活动作主语');await push('对读');await change(2);await shot(lab,'reading-subject');
+  await visit('labor.r867.001');await push('扫地');await change(2);await check();await shot(lab,'crumb-order');
+  await visit('labor.r867.002');await push('移到右边');await push('擦露出的地方');await shot(lab,'wipe-under');
+  await visit('labor.r867.003');await change(2);await change(4,1);await shot(lab,'clean-rows');
+  await visit('labor.r867.004');await push('四格宽的画纸');await change(5);await shot(lab,'paper-space');
+  await visit('labor.r867.006');await push('花心');await push('叠起来');await shot(lab,'flower-layers');
+  await visit('labor.r867.007');await change(11);await push('十二段一圈');await shot(lab,'clay-ring');
+  await visit('geography.weather-climate');await push('江南');await change(6);await shot(lab,'monthly-weather');
+  await visit('geography.r846.007');await push('温带内陆');await change(1);await push('全年');await shot(lab,'winter-range');
+  await visit('geography.r847.017');await push('南半球沿海');await change(1);await shot(lab,'south-coast');
+  await visit('geography.r847.030');await push('华北');await change(7);await shot(lab,'rain-month');
+  await visit('geography.r848.044');await change(5);await push('西侧来风');await push('东坡');await shot(lab,'slope-rain');
+  await visit('geography.r846.021');await change(15);await push('水汽丰富');await shot(lab,'island-rain');
+  await visit('geography.r848.021');await change(3200);await change(30,1);await shot(lab,'height-cooling');
+  await visit('geography.r848.016');await change(2);await push('上方暖层');await shot(lab,'mixing-height');
+  await visit('math.track-full-kilometres-after-laps');await change(3.6);await shot(lab,'lap-distance');
+  await visit('math.calibrate-personal-pace-before-estimating-a-walking-distance');await change(120);await shot(lab,'pace-ruler');
+  await visit('math.compare-a-connecting-route-with-a-direct-route-between-the-same-places');await push('比差');await shot(lab,'flight-route');
+  await visit('math.plane-straight-lines-extend-before-classify');await change(4);await shot(lab,'rail-gap');
+  await visit('math.bnu-eight-lower-routes');await push('求平均速度');await shot(lab,'trip-speed');
+  await visit('math.pep4b-speeds');await change(0.8);await shot(lab,'different-units');
+  await visit('math.pep5a-train-parts');await change(3);await change(5,1);await shot(lab,'rail-parts');
+  await visit('math.two-path-fraction-difference');await push('比较总长');await shot(lab,'library-route');
+  await visit('english.follow-an-english-craft-card-and-check-operation-order');await change(4);await change(2,1);await push('找衔接');await shot(lab,'paper-steps');
+  await visit('english.kepu8-money-infer-application-review-without-asserting-approval');await change(2);await change(3,1);await push('找衔接');await shot(lab,'join-progress');
+  await visit('english.jieli4-reference-go-to-an-alphabet-heading-before-comparing-word-spelling');await change(1);await push('线索甲');await push('打开释义');await shot(lab,'bear-pear');
+  await visit('english.yilin-seven-lower-distinct-unit-entry');await change(2);await push('线索乙');await push('对照线索');await shot(lab,'study-lookup');
+  await visit('english.yilin-eight-lower-office-meaning');await change(1);await push('线索甲');await push('对照线索');await shot(lab,'patient-lookup');
+  await visit('labor.r867.009');await change(2);await push('第一篮');await shot(lab,'open-pods');
+  await visit('labor.r867.010');await change(6);await change(3,1);await shot(lab,'full-cup');
+  await visit('labor.r867.011');await change(3);await push('小圆点');await shot(lab,'sock-pair');
+  await visit('labor.r867.012');await change(8);await push('有挡边');await shot(lab,'rolling-pencil');
+  await visit('labor.r867.013');await change(13);await push('五格');await shot(lab,'picture-scale');
+  await visit('labor.r867.014');await push('中枝');await push('第三天');await shot(lab,'leaf-growth');
+  await visit('labor.r867.016');await change(3);await push('背面');await shot(lab,'flip-note');
+  await visit('geography.r846.004');await change(4);await push('横穿山脊');await shot(lab,'saddle-path');
+  await visit('geography.r848.012');await change(7);await push('地质线索');await shot(lab,'trench-section');
+  await visit('geography.r846.030');await change(5);await push('保留覆盖');await push('较陡');await shot(lab,'soil-cover');
+  await visit('geography.r847.027');await push('陆地上');await change(6);await shot(lab,'land-ice');
+  await visit('geography.r846.019');await change(8);await change(6,1);await shot(lab,'dry-channel');
+  await visit('geography.r848.029');await change(9);await change(5,1);await push('下一段');await shot(lab,'river-silt');
+  await visit('geography.r844.007');await change(6);await change(2,1);await shot(lab,'south-north');
+  await visit('geography.r846.011');await push('企鹅');await push('外观');await shot(lab,'polar-animals');
+  await visit('geography.r847.004');await change(10);await change(9,1);await change(6,2);await shot(lab,'tour-groups');
+  await visit('geography.r847.039');await push('内陆');await change(6);await shot(lab,'storm-inland');
+  await visit('geography.r847.047');await change(14);await change(7,1);await push('早');await shot(lab,'morning-commute');
+  await visit('geography.r848.028');await push('佛寺');await push('外观');await shot(lab,'temple-detail');
+  await visit('geography.r848.042');await change(10);await change(6,1);await change(4,2);await shot(lab,'city-centres');
+  await visit('geography.r848.050');await change(8);await push('海流');await shot(lab,'feeding-current');
+  await visit('geography.r848.058');await change(4);await push('去除重复');await shot(lab,'map-cells');
+  await visit('english.check-your-paraphrase-to-repair-group-misunderstanding');await push('展开后续');await push('画出重点');await push('After lunch.');await shot(lab,'check-lunch');
+  await visit('english.beijing-three-lower-keep-two-weather-features-after-no');await push('展开后续');await push('Cold and windy.');await check();await shot(lab,'weather-call');
+  await visit('english.beijing-three-upper-keep-the-corrected-travel-count');await push('展开后续');await push('50 people');await push('画出重点');await push('慢速');await shot(lab,'fifty-people');
+  await visit('english.she54-seven-upper-distinct-film-decision');await push('展开后续');await push('Red Kite');await push('遮住原文');await shot(lab,'cover-dialogue');
+  await visit('english.oral-correction-and-check-intonation');await push('展开后续');await push('Four. Check the room.');await check();await shot(lab,'change-time');
+  await visit('english.likes-preference-turn-and-record');await push('Lee');await change(1);await push('圈出线索');await shot(lab,'food-friends');
+  await visit('english.jieli5b-hobby-read-really-as-strength-of-liking-without-inventing-frequency');await push('练习频率');await change(2);await push('圈出线索');await shot(lab,'really-frequency');
+  await visit('english.jieli6a-fill-an-animal-profile-using-good-at-plus-an-activity');await push('喜欢的食物');await change(2);await push('圈出线索');await shot(lab,'cat-skills');
+  await visit('labor.r867.017');await change(2);await push('前沿');await shot(lab,'desk-edges');
+  await visit('labor.r867.019');await change(2);await push('借走两册');await shot(lab,'book-end');
+  await visit('labor.r867.022');await change(5);await change(4,1);await shot(lab,'name-tag');
+  await visit('labor.r867.023');await change(2);await change(1,1);await shot(lab,'combo-count');
+  await visit('labor.r867.024');await change(4);await push('两类完整书');await shot(lab,'check-books');
+  await visit('labor.r867.025');await change(6);await change(2,1);await shot(lab,'bags-sale');
+  await visit('labor.r867.026');await change(2);await change(6,1);await shot(lab,'pear-slices');
+  await visit('labor.r867.027');await change(5);await push('六组');await shot(lab,'plate-gaps');
+  await visit('labor.r867.028');await change(6);await shot(lab,'under-cabinet');
+  await visit('labor.r867.030');await change(3);await change(2,1);await shot(lab,'stitch-gap');
+  await visit('labor.r867.031');await change(2);await push('挂起');await shot(lab,'lantern-tilt');
+  await visit('labor.r867.032');await change(3);await push('展开');await shot(lab,'fold-apertures');
+  await visit('labor.r867.033');await change(3);await push('接力甲组五号');await shot(lab,'number-tags');
+  await visit('labor.r867.034');await change(9);await change(4,1);await shot(lab,'visit-time');
+  await visit('history.r845.001');await push('治理');await push('第二份');await push('展开说明');await shot(lab,'laozi-notes');
+  await visit('history.r845.017');await push('外来侵略');await push('追求');await push('同一列');await shot(lab,'two-aims');
+  await visit('history.r846.009');await push('宋词');await push('形式');await push('同一行');await shot(lab,'poetry-form');
+  await visit('history.r846.025');await push('两河流域');await push('文字');await push('同一列');await shot(lab,'early-writing');
+  await visit('history.r847.007');await change(2);await push('对照前后');await shot(lab,'han-contact');
+  await visit('history.r847.030');await push('唐朝政府');await push('新修本草');await push('说明');await shot(lab,'tang-books');
+  await visit('math.pep6a-water-share');await change(5);await shot(lab,'water-six');
+  await visit('math.pulse-window-before-recovery');await push('换成每分钟');await shot(lab,'rate-per-minute');
+  await visit('math.check-a-cumulative-rail-distance-graph-against-a-speed-profile');await change(0.65);await shot(lab,'speed-falls');
+  await visit('math.update-a-truck-load-by-separating-unloaded-and-loaded-box-counts');await push('再装后');await shot(lab,'reload-cargo');
+  await visit('math.audit-a-route-load-ledger-for-impossible-unloads-and-final-conservation');await change(17);await shot(lab,'load-ledger');
+  await visit('math.clock-hand-meaning-half-hour');await change(9);await shot(lab,'dial-turn');
+  await visit('math.pep3a-clock-parts');await change(3);await shot(lab,'minute-gaps');
+  await visit('math.elapsed-across-midnight-use-next-date');await change(8);await shot(lab,'midnight-next');
+  await visit('math.compare-two-elapsed-durations-from-a-common-clock-window');await push('对齐起点');await shot(lab,'align-start');
+  await visit('math.pep3b-turn-cycle');await change(3);await shot(lab,'three-ticks');
+  await visit('math.fixed-break-schedule-repair');await push('15:00 开始');await shot(lab,'time-block');
+  await visit('math.bnu-five-lower-clock-span');await change(6);await shot(lab,'seven-records');
+  await visit('math.daylight-compare-duration-using-rise-set-changes-together');await push('傍晚晚 6 分');await shot(lab,'longer-day');
+  await visit('math.bnu-seven-upper-timezone');await change(7);await shot(lab,'previous-date');
+  await visit('english.story-resolve-conflict-from-two-perspectives');await change(2);await push('逐行对照');await push('乙稿');await shot(lab,'story-agree');
+  await visit('english.sh8-heritage-repair-one-unsupported-detail-in-an-otherwise-accurate-art-record');await change(3);await push('逐行对照');await push('甲稿');await shot(lab,'artist-name');
+  await visit('english.sflep-nine-upper-track-changes-of-place-through-a-personal-account');await change(2);await push('折起原文');await shot(lab,'fold-story');
+  await visit('english.beijing-five-lower-answer-why-with-a-job-goal-or-a-role-model');await push('我的愿望');await change(1);await push('双人展');await shot(lab,'career-goal');
+  await visit('english.jieli6a-identify-the-contribution-behind-each-job-in-a-caption');await push('编辑');await change(2);await push('标出动作');await shot(lab,'edit-draft');
+  await visit('english.she-eight-lower-distinct-art-course');await push('舞蹈课');await change(1);await push('双人展');await shot(lab,'two-artists');
+  await visit('labor.r867.036');await change(4);await change(3,1);await shot(lab,'label-places');
+  await visit('labor.r867.038');await change(7);await push('两人同时开始');await shot(lab,'parallel-chores');
+  await visit('labor.r867.039');await change(150);await change(3,1);await shot(lab,'use-energy');
+  await visit('labor.r867.040');await change(11);await push('预约完成');await change(2,1);await shot(lab,'timer-end');
+  await visit('labor.r867.041');await change(11);await push('总用水量');await shot(lab,'wash-load');
+  await visit('labor.r867.042');await change(3);await push('对齐各层轮廓');await shot(lab,'shelf-space');
+  await visit('labor.r867.043');await change(4);await change(1,1);await shot(lab,'kite-wings');
+  await visit('labor.r867.044');await change(45);await push('长');await shot(lab,'shadow-joint');
+  await visit('labor.r867.045');await change(1);await change(6,1);await shot(lab,'print-offset');
+  await visit('labor.r867.046');await push('斜边');await change(1);await shot(lab,'board-contour');
+  await visit('labor.r867.047');await change(2);await push('从侧面');await shot(lab,'rear-row');
+  await visit('labor.r867.048');await change(2);await change(4,1);await shot(lab,'align-holes');
+  await visit('labor.r867.049');await change(2);await change(5,1);await shot(lab,'pencil-bundle');
+  await visit('labor.r867.050');await change(6);await change(4,1);await shot(lab,'signal-delay');
+  await visit('labor.r867.051');await change(4);await push('厚箱');await push('有');await shot(lab,'pack-mass');
+  await visit('labor.r867.053');await change(3);await push('两项都选');await shot(lab,'check-many');
+  await visit('labor.r867.054');await push('第二架');await change(2);await change(4,1);await shot(lab,'find-shelf');
+  await visit('labor.r867.055');await change(4);await change(2,1);await shot(lab,'person-hours');
+  await visit('history.r847.101');await push('葡萄牙');await push('当地方式');await push('同一行');await shot(lab,'port-trade');
+  await visit('history.r848.018');await change(2);await push('对照前后');await shot(lab,'yanyun-view');
+  await visit('history.r848.065');await push('失业');await push('影响');await shot(lab,'insurance-new');
+  await visit('civics.r845.001');await push('我');await push('举手');await push('还没说完');await shot(lab,'speak-turn');
+  await visit('civics.r845.025');await push('感受');await change(4);await push('再表达');await shot(lab,'feeling-record');
+  await visit('math.bnu-three-upper-month-proof');await change(2024);await shot(lab,'leap-year-check');
+  await visit('math.calendar-nine-cell-sum-center-and-edge-conditions');await push('再横移');await shot(lab,'calendar-cross');
+  await visit('math.single-idler-rotation-and-final-speed');await change(0.375);await shot(lab,'gear-chain');
+  await visit('math.recover-usage-from-a-progressive-bill-by-comparing-the-charge-at-the-breakpoint');await change(11);await shot(lab,'water-bill');
+  await visit('math.percent-successive-changes-update-base');await push('复检');await shot(lab,'double-portion');
+  await visit('math.bnu-seven-upper-f-stacked-share');await change(55);await shot(lab,'middle-proportion');
+  await visit('math.reconcile-dry-mass-and-water-share-against-the-same-wet-mass');await change(55);await shot(lab,'dry-matter');
+  await visit('english.sh9-ideas-match-an-english-subheading-to-a-group-creativity-paragraph');await push('Thinking in new ways');await push('全文');await push('标出依据');await shot(lab,'creative-words');
+  await visit('english.sflep-eight-upper-distinguish-podcast-focus-from-an-opening-hook');await push('Sounds in a city');await push('全文');await push('标出依据');await shot(lab,'city-podcast');
+  await visit('english.good-read-contrast-a-characters-spoken-claim-with-the-stage-direction');await change(2);await push('Promise kept.');await push('标词');await shot(lab,'note-promise');
+  await visit('english.lujiao-pep-wusi-nine-whole-distinct-loss');await change(2);await push('With Max at the bus.');await push('标词');await shot(lab,'play-props');
+  await visit('english.pep-five-upper-original-letters-compare');await push('甲入选');await push('圈出处');await shot(lab,'two-letters');
+  await visit('english.adapt-two-environmental-texts-to-a-local-condition');await push('乙入选');await change(2);await push('圈出处');await shot(lab,'eco-records');
+  await visit('labor.r867.063');await change(5);await change(3,1);await shot(lab,'two-calendars');
+  await visit('labor.r867.067');await change(8);await push('距底 10 毫米');await shot(lab,'rim-height');
+  await visit('labor.r867.069');await change(21.5);await change(1,1);await shot(lab,'size-band');
+  await visit('labor.r867.072');await change(7);await change(2,1);await shot(lab,'two-inspections');
+  await visit('labor.r867.074');await push('四层');await push('核对后确认');await change(3);await shot(lab,'lift-return');
+  await visit('labor.r867.076');await change(13);await change(6,1);await shot(lab,'walk-to-stop');
+  await visit('labor.r867.079');await change(4);await push('最远一户');await shot(lab,'choose-station');
+  await visit('history.r847.003');await change(6);await change(0,1);await change(8,2);await shot(lab,'rod-numbers');
+  await visit('history.r847.026');await push('保留');await change(9);await shot(lab,'bridge-bypass');
+  await visit('history.r847.115');await change(40);await push('暖色');await change(4,1);await shot(lab,'paint-direction');
+  await visit('history.r848.036');await change(18);await change(6,1);await change(6,2);await shot(lab,'three-reps');
+  await visit('civics.r845.049');await push('圆瓣');await change(7);await push('贴窗透光');await shot(lab,'petal-cut');
+  await visit('civics.r846.020');await push('修宪表决');await change(20);await push('门槛');await shot(lab,'amendment-vote');
+  await visit('math.bnu-six-upper-receipt-choice');await push('比实付');await shot(lab,'two-backpacks');
+  await visit('math.threshold-before-or-after');await change(122);await shot(lab,'discount-level');
+  await visit('math.bnu-eight-lower-tourist');await push('其余八折');await shot(lab,'group-bill');
+  await visit('english.score-one-debate-behaviour-from-an-observable-turn-rather-than-side-preference');await change(3);await push('乙');await push('看词语');await shot(lab,'debate-clues');
+  await visit('english.yilin-nine-upper-distinct-art-argument-scope');await change(2);await push('甲');await push('看词语');await shot(lab,'art-argument');
+  await visit('english.jieli5b-review-answer-a-why-question-with-the-characters-stated-reason');await push('明说的原因');await change(2);await push('A train was due.');await shot(lab,'train-reason');
+  await visit('english.fltrp-eight-upper-distinct-negative-purpose');await push('想避免的事');await change(2);await push('Avoid waking Jo');await shot(lab,'sleep-quiet');
+  await visit('english.yilin-nine-upper-distinct-film-clause-self-check');await push('程度结果');await change(2);await push('It made me laugh.');await shot(lab,'film-result');
+  await visit('labor.r867.044');await change(45);await push('长');await shot(lab,'puppet-arc');
+  await visit('labor.r867.045');await change(-1);await change(6,1);await shot(lab,'print-rotate');
+  await visit('math.bnu-four-upper-meeting-rate');
+  await push('播放变化');
+  assert.match(await active.textContent(),/暂停播放/);
+  await change(5);
+  assert.match(await active.textContent(),/播放变化/);
+  await push('播放变化');
+  await push('暂停播放');
+  assert.match(await active.textContent(),/已暂停/);
+  await p.evaluate(()=>{
+    let speaking=false;
+    Object.defineProperty(window,'speechSynthesis',{configurable:true,value:{
+      getVoices(){return [{localService:false,lang:'zh-CN'},{localService:true,lang:'en-US'}].concat(window.hasChinese?[{localService:true,lang:'zh-CN'}]:[])},
+      get speaking(){return speaking},get pending(){return false},
+      speak(s){window.testSpeech=[s.voice.localService,s.voice.lang,s.text];speaking=true},
+      cancel(){window.stopped=true;speaking=false}
+    }});
+    Object.defineProperty(window,'SpeechSynthesisUtterance',{configurable:true,value:class {constructor(text){this.text=text}}});
+  });
+  await push('听当前讲解');
+  assert.match(await active.textContent(),/暂无可用的本机中文语音/);
+  assert.equal(await p.evaluate(()=>window.testSpeech),undefined);
+  await p.evaluate(()=>window.hasChinese=true);
+  await push('听当前讲解');
+  const [local,lang,line]=await p.evaluate(()=>window.testSpeech);
+  assert(local&&lang==='zh-CN'&&line.length>8);
+  await active.locator('.topic-head button').click();
+  await p.waitForFunction(()=>window.stopped);
+  assert.match(await active.textContent(),/听当前讲解/);
+  await visit('english.beijing-three-upper-keep-the-corrected-travel-count');
+  await push('展开后续');
+  await push('遮住原文');
+  assert(!await active.locator('.dictation-line').last().isVisible());
+  await p.evaluate(()=>{window.stopped=false;window.testSpeech=null;});
+  await push('慢速');
+  await push('读第二句');
+  const [isLocal,language,words]=await p.evaluate(()=>window.testSpeech);
+  assert(isLocal&&language==='en-US'&&words.includes('fifty')&&!words.includes('~'));
+  await active.locator('.topic-head button').click();
+  await p.waitForFunction(()=>window.stopped);
+  assert(await active.locator('.dictation-line').first().isVisible());
+  await p.evaluate(()=>{delete window.speechSynthesis;delete window.SpeechSynthesisUtterance});
+  const verified=await p.evaluate(()=>{
+    const check=(v,label)=>{if(!v)throw Error(label)};
+    const get=s=>document.querySelector(s);
+    const visit=(course,example='',step=0)=>{
+      history.replaceState(null,'','#'+new URLSearchParams({tab:'catalog',course,example,step}));
+      dispatchEvent(new PopStateEvent('popstate'));
+    };
+    let graded=0;
+    for(const [n] of topics867){
+      const cls='.terra867',key=topic867Key;
+      const id=key(n),t=[...studyData,...extendedCourses].find(d=>d.more[id]).more[id];
+      for(const [i,q] of t.pair.entries()){
+        visit(t.card,id,i);
+        const quiz=get('.mini-quiz');
+        check(quiz.dataset.question===q.id&&get('.lesson-task .study-fold').textContent.includes(t.ref),'Lesson '+id);
+        check(get('.detail-rule')&&get('.action-list [aria-pressed=true]').textContent===t.title,id);
+        check(get('.lesson-rule '+cls),'Activity '+id);
+        check(get('.lesson-rule .coach-compose'),'Controls '+id);
+        const choice=q.answer.charCodeAt(0)-65;
+        quiz.querySelectorAll('.option-row')[choice].click();
+        quiz.querySelector('.study-primary').click();
+        const result=quiz.querySelector('.result');
+        check(result&&!result.classList.contains('incorrect')&&result.textContent.includes(q.answer)&&result.textContent.includes(q.feedback),q.id);
+        graded++;
+      }
+    }
+    return {human:Object.keys(human867Labs).length,math:Object.keys(maths867Labs).length,english:Object.keys(reading867Labs).length,newLessons:topics867.length,graded};
+  });
+  assert.equal(verified.graded,verified.newLessons*2);
+  assert.deepEqual(errors,[]);
+  console.log('R867',url.protocol,width,verified);
+  await p.close();
+}
+(async()=>{
+  const browser=await chromium.launch({channel:'chrome'});
+  try{for(const w of [1280,360])await run(browser,w)}
+  finally{await browser.close()}
+})().catch(e=>{console.error(e);process.exitCode=1});
