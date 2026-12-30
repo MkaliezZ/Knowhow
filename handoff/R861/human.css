@@ -1,0 +1,9 @@
+.human861 .project-stage{background:#e5f1ef}
+.human861 .project-stage svg{font-family:inherit;display:block;font-variant-numeric:tabular-nums}
+.human861 .project-stage:has([data-control]){touch-action:none}
+.human861 [data-tap]{cursor:pointer}
+.human861 [data-control]{cursor:grab;touch-action:none}
+@media(prefers-reduced-motion:no-preference){
+  .human861 .flow-pulse{animation:flow861 1.8s linear infinite}
+  @keyframes flow861{to{stroke-dashoffset:-36}}
+}

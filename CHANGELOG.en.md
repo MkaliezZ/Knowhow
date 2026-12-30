@@ -6,6 +6,10 @@ Counts, downloads and outstanding checks refer to the versions listed below.
 
 ## Version history
 
+**R861 Circuits, geometry, human biology and digital literacy** · [Study guide](handoff/R861/README.md) · [Coverage](handoff/R861/interaction-coverage.csv)
+
+Explore 700 physics, 363 math and 217 biology tasks. The 114 new information technology lessons include 228 graded exercises and 114 links. Of 18,192 source tasks, 7,232 have task or question support and 10,960 use a shared card model.
+
 **R860 Geography, algebra, illustrated English and integrated practice** · [Study guide](handoff/R860/README.md) · [Coverage](handoff/R860/interaction-coverage.csv)
 
 Explore 733 geography, 459 math and 470 English tasks. The 62 additional lessons bring independent practice to all 125 recommended integrated practice themes for grades 1–9, with 124 new questions and 62 links. Of 18,192 source tasks, 5,952 have task or question support and 12,240 use a shared card model.

@@ -1,0 +1,18 @@
+.project-lab.physics-861 {
+  --bench-ink:#113c52;
+  --bench-active:#195285;
+}
+.project-lab.physics-861 .project-stage {
+  border:1px solid #b8d3dc;
+  background:#f5fafa;
+  box-shadow:0 4px 12px #16557012;
+  isolation:isolate;
+}
+.physics-861 .project-stage svg {font-family:inherit;font-variant-numeric:tabular-nums}
+.physics-861 .project-legends {padding:6px 10px;border-inline-start:3px solid #349d9a;color:var(--bench-ink)}
+.physics-861 .project-stage [data-tap]:hover {filter:brightness(.94)}
+.physics-861 .project-row strong {color:var(--bench-ink)}
+.physics-861 .project-choices button[aria-pressed=true] {background:var(--bench-active);color:#fff}
+.physics-861 .project-row input {accent-color:var(--bench-active)}
+.physics-861 .project-check {background:#126555}
+@media(forced-colors:active) {.physics-861 .project-choices button[aria-pressed=true] {outline:2px solid Highlight}}
