@@ -8,7 +8,7 @@
 
 > **Grades 1–9 English and math corrections · R828** · [Workbook](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R828/Knowhow-R828-handoff.zip) · [Grade worksheets](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R828/Knowhow-R828-grades-1-9.zip) · [Five R744 corrections including Grade 6 English Q04732](handoff/R828/README.md#r744-题包勘误) · Audio requires internet access
 
-> **Grades 1–9 science study edition · R839** · [Download the study space, exercises and offline audio](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R839/Knowhow-R839.zip) · [Scope and checks](handoff/R839/README.md) · [Preview](handoff/R833/interaction.md) · [Checksums](handoff/R839/SHA256SUMS.txt) · [R840 science review](handoff/R840/README.md)
+> **Grades 1–9 study edition · R841** · [Download the study space, exercises and offline audio](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R841/Knowhow-R841.zip) · [Scope and checks](handoff/R841/README.md) · [Preview](handoff/R833/interaction.md) · [Checksums](handoff/R841/SHA256SUMS.txt)
 
 > **Concise edition · R818** · [Download the nine-subject guide](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R812/Knowhow-R812.zip) · [Scope and checks](handoff/R818/README.md)
 
@@ -25,7 +25,15 @@ cargo run --release --locked -- serve knowhow.sqlite 8799
 
 Open the [local learning interface](http://127.0.0.1:8799/). Sessions are stored locally in `knowhow.sqlite`. See the [API and setup guide in Chinese](docs/usage.md).
 
-## Current status · R840 (development)
+## Current status · R841 (development)
+
+**R841 Science questions, six-subject audit and humanities lessons** · [Study guide](handoff/R841/README.md) · [75 questions](handoff/R841/review.csv) · [Grades 1–9](handoff/R841/grades.csv) · [148 lessons](handoff/R841/lessons.csv)
+
+**33 more science questions now have direct citations.** We reviewed 73 of the 75 outstanding questions. Evidence remains insufficient for 40. The two Grade 1 seat-number questions stay on hold. The [original review set](handoff/R841/questions.csv) now has **294 of 336** questions directly cited. The [full science inventory](handoff/R841/pending.csv) separates the remaining 42 from 58 outside this set.
+
+We checked 13,535 original tasks and 27,070 question IDs across English, mathematics, physics, chemistry, biology and science, then [sampled 238 topics](handoff/R841/sample.csv) against the standards. Physics, chemistry, biology and science gained [16 explanations and 32 new questions](handoff/R841/practice.csv). English and mathematics are unchanged.
+
+The **148 new lessons** cover geography (50), history (50), and ethics and the rule of law (48). Choose a subject on the home screen, then select a lesson by grade. The [561 standards entries](handoff/R841/register.csv) link to original examples. The [3,699 tasks](handoff/R841/humanities.csv) retain their individual citation limits. Missing originals and additional foreign languages remain deferred.
 
 **R840 Grade 1 science seat-number review** · [Findings](handoff/R840/README.md) · [Two original questions](handoff/R840/questions.csv) · [Textbook and standards pages](handoff/R840/sources.csv)
 
@@ -900,6 +908,7 @@ R686 added **60 topics and 120 questions** for 20 senior biology textbooks, 15 g
 
 ## Development and handoff
 
+- [R841 Science questions, six-subject audit and humanities lessons](handoff/R841/README.md) · [75 questions](handoff/R841/review.csv) · [Grades 1–9](handoff/R841/grades.csv) · [148 lessons](handoff/R841/lessons.csv)
 - [R840 Grade 1 science seat-number review](handoff/R840/README.md) · [Two original questions](handoff/R840/questions.csv) · [Textbook and standards pages](handoff/R840/sources.csv)
 - [R839 Review of two science tasks](handoff/R839/README.md) · [Task decisions](handoff/R839/review.csv) · [Four original questions](handoff/R839/questions.csv) · [Evidence](handoff/R839/evidence.md) · [Source pages](handoff/R839/sources.csv) · [Deferred task](handoff/R839/pending.csv)
 - [R838 Review of three science tasks](handoff/R838/README.md) · [Task decisions](handoff/R838/review.csv) · [Six original questions](handoff/R838/questions.csv) · [Evidence](handoff/R838/evidence.md) · [Source pages](handoff/R838/sources.csv) · [Deferred tasks](handoff/R838/pending.csv)

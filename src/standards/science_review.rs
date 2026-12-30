@@ -65,9 +65,115 @@ struct Entry {
     section: String,
     source: String,
     outcome: String,
+    printed_pages: String,
     topics: Vec<String>,
     questions: Vec<String>,
     reasons: BTreeMap<String, String>,
+}
+
+#[derive(Deserialize)]
+struct QuestionReview {
+    clauses: BTreeMap<String, Supplement>,
+    review: BTreeMap<String, Decision>,
+}
+
+#[derive(Deserialize)]
+struct Supplement {
+    stage: u8,
+    printed: u16,
+    section: String,
+    outcome: String,
+}
+
+#[derive(Deserialize)]
+struct Decision {
+    topic: String,
+    #[serde(rename = "ref")]
+    clause: String,
+    page: u16,
+    reason: String,
+}
+
+// The deferred task stays outside the review. Each new link must match the
+// original question, a requirement in the same stage and its printed page.
+fn check_questions<'a>(
+    graph: &Catalog,
+    data: &Review,
+    registered: &BTreeSet<&String>,
+    cited: &mut BTreeSet<&'a String>,
+    questions: &'a QuestionReview,
+) -> Result<()> {
+    let standards: BTreeMap<String, Vec<super::Requirement>> =
+        serde_json::from_str(include_str!("../../content/standards/science.json"))?;
+    let current = &standards["moe-science-2025"];
+    let stages = ["第一学段", "第二学段", "第三学段", "第四学段"];
+    ensure!(
+        questions.review.len() == 73 && cited.len() == 261,
+        "科学原题复核范围不符"
+    );
+    let mut used = BTreeSet::new();
+    for (id, decision) in &questions.review {
+        let q = graph
+            .questions
+            .get(id)
+            .with_context(|| format!("科学原题 {id} 不存在"))?;
+        ensure!(
+            !q.preview
+                && q.topic == decision.topic
+                && registered.contains(&q.topic)
+                && !cited.contains(id)
+                && !decision.reason.trim().is_empty()
+                && decision.page > 0,
+            "科学原题 {id} 重复、归属或核验记录不符"
+        );
+        let code = &decision.clause;
+        if code.is_empty() {
+            continue;
+        }
+        let stage = (graph.topics[&q.topic].grade.div_ceil(2)).min(4);
+        let label = stages[usize::from(stage - 1)];
+        let valid = if let Some(row) = questions.clauses.get(code) {
+            used.insert(code);
+            code.starts_with("r841/stm-science/")
+                && row.stage == stage
+                && row.printed == decision.page
+                && row.section.starts_with(label)
+                && !row.outcome.trim().is_empty()
+        } else if let Some(row) = data
+            .entries
+            .get(code)
+            .filter(|_| code.starts_with("r836/stm-science/"))
+        {
+            row.stage == stage
+                && row.source == "stm-science"
+                && row
+                    .printed_pages
+                    .split('–')
+                    .next()
+                    .and_then(|s| s.parse().ok())
+                    == Some(decision.page)
+        } else {
+            code.strip_prefix("science/moe-science-2025/")
+                .and_then(|i| i.parse::<usize>().ok())
+                .and_then(|i| current.get(i))
+                .is_some_and(|row| {
+                    row.section.starts_with(label)
+                        && row
+                            .printed_pages
+                            .as_ref()
+                            .is_some_and(|pages| pages.contains(&decision.page))
+                })
+        };
+        ensure!(
+            valid && cited.insert(id),
+            "科学原题 {id} 的条款、页码或学段不符"
+        );
+    }
+    ensure!(
+        used.len() == questions.clauses.len() && cited.len() == 294,
+        "科学原题登记数量不符"
+    );
+    Ok(())
 }
 
 pub(crate) fn check(graph: &Catalog) -> Result<(usize, usize, usize)> {
@@ -214,5 +320,7 @@ pub(crate) fn check(graph: &Catalog) -> Result<(usize, usize, usize)> {
             registered.insert(id);
         }
     }
+    let questions = serde_json::from_str(include_str!("../../content/standards/r841.json"))?;
+    check_questions(graph, &data, &registered, &mut cited, &questions)?;
     Ok((registered.len(), cited.len(), pending.len()))
 }

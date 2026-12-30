@@ -23,9 +23,16 @@ async function check(browser, width) {
       if (/^https?:/.test(req.url()) && (!hosted || new URL(req.url()).origin!==url.origin)) errors.push(req.url());
     });
     await page.goto(url.href, {timeout:40000});
-    const [reviewed,isR838,isR839] = await page.evaluate(()=>[
-      typeof registerR836==='function',typeof registerR838==='function',typeof registerR839==='function'
-    ]);
+    const {reviewed,isR838,isR839,isR841,partial} = await page.evaluate(()=>({
+      reviewed:typeof registerR836==='function',isR838:typeof registerR838==='function',
+      isR839:typeof registerR839==='function',isR841:typeof registerR841==='function',
+      partial:studyData.flatMap(d=>Object.values(d.standards)).filter(row=>!row[4]).length
+    }));
+    const additional = await page.evaluate(()=>window.humanities?.length===3);
+    const practice = isR841 ? require('../content/standards/r841-practice.json') : null;
+    const extraClauses = isR841 ? Object.keys(require('../content/standards/r841.json').clauses).length+
+      Object.keys(practice.clauses).length : 0;
+    if (!isR841) assert.equal(partial,isR838?37:reviewed?36:31);
     const find = s=>page.locator(s);
     const tab = async name=>{
       if (!await find('.rail-body').isVisible()) await find('.mobile-menu').click();
@@ -71,7 +78,7 @@ async function check(browser, width) {
     const mode = find('[aria-label="资料类型"]');
     const search = find('.study-search');
     const count = ()=>find('.match-count').innerText();
-    assert.equal(await count(),isR838?'3551 条':reviewed?'3550 条':'3515 条');
+    assert.equal(await count(),((isR838?3551:reviewed?3550:3515)+extraClauses+(additional?561:0))+' 条');
     await search.fill('english.regular-plural-word-endings.q2');
     await find('.source-actions .study-primary').first().click();
     assert.equal(await find('.mini-quiz').getAttribute('data-question'),'english.regular-plural-word-endings.q2');
@@ -82,12 +89,16 @@ async function check(browser, width) {
     assert.equal(await find('.mini-quiz').getAttribute('data-question'),'english.food-offer-polite-choice.q3');
     await tab('reference');
     await mode.selectOption('部分');
-    assert.equal(await count(),isR838?'37 条':reviewed?'36 条':'31 条');
+    assert.equal(await count(),partial+' 条');
     await find('.source-actions .study-primary').first().click();
     assert.match(await find('.lesson-task .study-fold').textContent(),/直引|仅条目/);
     await tab('reference');
     await mode.selectOption('任务');
-    assert.equal(await count(),'19594 条');
+    assert.equal(await count(),additional?'23293 条':'19594 条');
+    if (isR841) {
+      await mode.selectOption('补充');
+      assert.equal(await count(),(949+Object.values(practice.subjects).flat().length+(additional?17:0))+' 条');
+    }
     await mode.selectOption('资料');
     await find('.source-actions .study-primary').first().click();
     assert.match(await find('.lesson-rule .study-tag').innerText(),/资料任务/);

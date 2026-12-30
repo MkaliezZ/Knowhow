@@ -10,6 +10,31 @@ function startStudy(newCards, previous, core, hosted, supplement, grades, audit)
   mountReviewedConcepts(core, hosted, supplement, extended, audit);
 }
 
+// Keep the existing card order and senior examples. Material-only exercises
+// remain searchable by ID without adding a card for each textbook example.
+function attachHumanities(byKey,grades,supplement,materials,owners,standards) {
+  for (const d of window.humanities || []) {
+    const subject=d.subject;
+    for (const [ref,entry] of Object.entries(d.standards)) standards.set(ref,entry);
+    for (const group of [d.tasks,d.more]) for (const [id,t] of Object.entries(group)) {
+      const quiz=supplement.practice[id];
+      grades.lessons[id]={...t,usage:t.status,
+        quiz:quiz && {prompt:quiz[0],answer:quiz[1],feedback:quiz[2]}};
+      const k=t.card || subject+'/资料/'+id;
+      const row=[id,t.grade,t.band,t.title,null,null,t.goal];
+      if (t.card) {
+        const c=byKey.get(k);
+        if (!c.examples.some(e=>e[0]===id)) c.examples.push(row);
+      } else materials.push({subject,title:t.title,rule:t.goal,examples:[row],material:k});
+      owners.set(id,k);
+    }
+    for (const detail of d.details) {
+      const c=byKey.get(owners.get(detail.topic));
+      (c.details??=[]).push(detail);
+    }
+  }
+}
+
 function studyModel(core, supplement, grades) {
   const key = c => c.material || c.subject + '/' + c.title;
   const byKey = new Map(core.cards.map(c=>[key(c), c]));
@@ -20,6 +45,7 @@ function studyModel(core, supplement, grades) {
   for(const c of byKey.values()) for(const e of c.examples) previous.set(e[0],exercises(e));
   for(const e of Object.values({...core.linked,...supplement.linked})) previous.set(e[0],exercises(e));
   const {materials,owners,standards}=academy.attach(byKey,grades,supplement);
+  attachHumanities(byKey,grades,supplement,materials,owners,standards);
   const examples = new Map();
   const cards = [...byKey.values()];
   for(const c of materials) byKey.set(key(c),c);
@@ -235,7 +261,7 @@ function mountConcepts(core, hosted, supplement, grades) {
     dialog.append(tool('关闭',()=>dialog.close(),'close'),node('h2','','怎样使用 Knowhow'),
       node('p','','按 / 搜索，或在知识库里选学科和年级。点卡片读规律，先自己答题，再核对解析。'),
       node('p','','在知识库筛选互动演示，动手调参数或换词。答错的选择题和数值题进入复习清单，下次答对自动移出。其他题可对照参考答案自行判断。'),
-      node('p','','课标与原题可查六科的任务、题号、课标条款和来源。年级筛选依据例题，跨年级资料另有说明。'),
+      node('p','','课标与原题可查九科的任务、题号、课标条款和来源。年级筛选依据例题，跨年级资料另有说明。'),
       node('p','','收藏、最近学习和复习清单只保存在当前浏览器中。这里的练习独立于本地服务的诊断档案。查看外部教材与课标原页需要联网。'),
       btn('知道了',()=>dialog.close(),'study-primary'));
     dialog.onclose=()=>dialog.remove();
@@ -406,6 +432,12 @@ function mountConcepts(core, hosted, supplement, grades) {
       subjects.append(b);
     }
     body.append(subjects);
+    if (window.humanities?.length) {
+      const links=node('div','study-filters humanities-links');
+      for (const {subject} of window.humanities)
+        links.append(btn(subject,()=>navigate('catalog',{subject}),'subtle','book'));
+      body.append(links);
+    }
     const demos=node('div','quick-demo');
     for(const k of academy.sample) {
       const c=byKey.get(k);
@@ -446,6 +478,14 @@ function mountConcepts(core, hosted, supplement, grades) {
     const bands=field('学段',[['全部学段',''],'小学','初中','高中','学前', ...(state.tab==='catalog'?[['互动演示','互动'],['本次新增','新增']]:[])],
       state.band,b=>filter({band:b,grade:''}));
     filters.append(select,bands,btn('清除筛选',()=>filter({grade:'',band:'',subject:'',q:''}),'subtle','refresh'));
+    const course=window.humanities?.find(d=>d.subject===state.subject);
+    if (state.tab==='catalog' && course && !state.q) {
+      const options=course.details.filter(x=>matchesGrade(examples.get(x.topic)))
+        .sort((a,b)=>course.tasks[a.topic].grade-course.tasks[b.topic].grade)
+        .map(x=>[gradeText(course.tasks[x.topic].grade)+' · '+x.title,x.topic]);
+      if (options.length) filters.append(field('按年级选学',[['按年级选学',''],...options],'',
+        id=>{if(id) openCard(byKey.get(owners.get(id)),id,0);}));
+    }
     const count=node('span','match-count',items.length+' 个知识点');
     count.setAttribute('role','status');filters.append(count);
     body.append(filters);
@@ -478,7 +518,8 @@ function mountConcepts(core, hosted, supplement, grades) {
   function reference() {
     const mode=state.band;
     const controls=node('div','study-filters');
-    const filters=[['全部六科',''],...academy.subjects];
+    const courses=[...academy.data,...(window.humanities||[])];
+    const filters=[['全部学科',''],...courses.map(d=>d.subject)];
     const types=[['课标条目',''],['非双题登记','部分'],['全部原任务','任务'],['补充题组','补充'],['仅留资料','资料']];
     controls.append(field('学科',filters,state.subject,s=>filter({subject:s})),
       field('资料类型',types,mode,band=>filter({band})),
@@ -486,7 +527,7 @@ function mountConcepts(core, hosted, supplement, grades) {
     const found=[], q=norm(state.q);
     const lookup=!mode&&/^[a-z]+\./.test(q);
     const gradeOK=(id,t)=>!state.grade||academy.grade(id,t)===+state.grade;
-    for(const d of academy.data) {
+    for(const d of courses) {
       if(state.subject&&state.subject!==d.subject) continue;
       if(lookup||['资料','任务','补充'].includes(mode)) {
         const groups=lookup?[d.tasks,d.more]:[mode==='补充'?d.more:d.tasks];

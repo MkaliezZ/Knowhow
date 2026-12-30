@@ -335,8 +335,17 @@ def check_zip(old, archive, clips):
         require(archive.read(member) == (HERE / member).read_bytes(), member)
         require(page.count(f'<script src="{member}"></script>'.encode()) == 1, 'Script load ' + member)
         files.add(member)
-    for js in ('study-art', 'lens', 'academy', 'math-labs', 'english-labs', 'physics-labs',
-               'biology-labs', 'chemistry-labs', 'study', 'review', 'recheck'):
+    # R839 updated the live selector. Check the archived R833 selector against its own bytes.
+    start = page.index(b'// A lesson is assembled from the registered card')
+    stop = page.index(b'\n// The drawing and the written result', start)
+    require(sha256(page[start:stop]).hexdigest() ==
+            '783b76d794b07ca8deaecbb040de928df3b98d2f2bbdf16fadef1dc4d0668a44', 'R833 academy')
+    start = page.index(b'// Both the service and the self-contained download')
+    stop = page.index(b'\n// Apply the six source checks', start)
+    require(sha256(page[start:stop]).hexdigest() ==
+            '642f17f167b05b9b8062e3b37886f2d8a123063841d3081ae9534d5310140682', 'R833 study')
+    for js in ('study-art', 'lens', 'math-labs', 'english-labs', 'physics-labs',
+               'biology-labs', 'chemistry-labs', 'review', 'recheck'):
         require((ROOT / 'ui' / (js + '.js')).read_bytes() in page, 'Stale script ' + js)
     require((ROOT / 'ui/academy.css').read_bytes() in page, 'Stale reader CSS')
     recorded = unique(table('audio'), '原录音')

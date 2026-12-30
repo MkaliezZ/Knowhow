@@ -1,4 +1,4 @@
-// Check R835's authored questions against the rendered reader, offline or served.
+// Check the authored questions against the rendered reader, offline or served.
 'use strict';
 const assert = require('node:assert/strict');
 const {execFileSync} = require('node:child_process');
@@ -15,9 +15,11 @@ const read = path => readFileSync(join(__dirname, '..', path), 'utf8');
 const links = JSON.parse(read('handoff/R835/links.json'));
 const additions = [];
 const searches = [];
+const selections = new Map();
 for (const name of ['physics','chemistry','biology','science']) {
   const source = read('handoff/R833/study/'+name+'.js');
   const baseline = JSON.parse(source.slice(source.indexOf('{'), source.lastIndexOf('}')+1));
+  for (const [ref,row] of Object.entries(baseline.standards)) selections.set(ref,row[4]);
   for (const suffix of name==='science' ? ['', '-legacy'] : ['']) {
     const rows = JSON.parse(read('content/standards/r835-'+name+suffix+'.json'));
     searches.push(rows[0].title);
@@ -38,9 +40,20 @@ async function check(browser) {
   await page.goto(url.href,{timeout:60000});
   // Three formerly unpaired R824 entries gain a direct pair in R836.
   // Their R835 authored exercises must remain separately selectable.
-  const [reviewed,isR838] = await page.evaluate(()=>[
-    typeof registerR836==='function',typeof registerR838==='function'
+  const [reviewed,isR838,isR841] = await page.evaluate(()=>[
+    typeof registerR836==='function',typeof registerR838==='function',typeof registerR841==='function'
   ]);
+  if (isR841) {
+    const {subjects,clauses} = JSON.parse(read('content/standards/r841-practice.json'));
+    for (const [name,rows] of Object.entries(subjects)) {
+      searches.push(rows[0].title);
+      rows.forEach((row,i)=>{
+        const id = name+'.r841.'+String(i+1).padStart(3,'0');
+        const selected = clauses[row.ref] ? null : selections.get(row.ref);
+        additions.push({...row,id,name,selected});
+      });
+    }
+  }
   const defaults = reviewed ? {
     'r824/stm-science/1':'science.plant-leaf-water-loss-record',
     'r824/stm-science/41':'science.electromagnet-vs-magnet-and-application',
@@ -54,7 +67,7 @@ async function check(browser) {
   }
   await page.setViewportSize({width:360,height:780});
   // Exercise the real routing and grading handlers without a browser round trip per click.
-  const counts = await page.evaluate(({additions,links,defaults,reviewed,isR838})=>{
+  const counts = await page.evaluate(({additions,links,defaults,reviewed,isR838,isR841})=>{
     const data = new Map(window.studyData.map(d=>[d.name,d]));
     const task = id=>{
       const d = data.get(id.split('.')[0]);
@@ -78,6 +91,7 @@ async function check(browser) {
     for (const {name,id,ref,selected,title,rule,origin,grade,pair} of additions) {
       const d = data.get(name), entry = d.more[id], clause = d.standards[ref];
       expect(entry?.origin===origin && entry.grade===grade && entry.card===d.tasks[origin].card &&
+        entry.refs.length===1 && entry.refs[0][0]===ref && entry.refs[0][1]==='新编两题' &&
         clause[4]===(defaults[ref] || selected) && clause[3].includes(id),'Registration '+id+' '+ref);
       open(id);
       for (const [step,q] of pair.entries()) {
@@ -102,7 +116,9 @@ async function check(browser) {
       }
     }
     visit({tab:'reference',band:'部分'});
-    expect(find('.match-count')?.textContent===(isR838?'37 条':reviewed?'36 条':'31 条'),'Unpaired registration count');
+    const partial = window.studyData.flatMap(d=>Object.values(d.standards)).filter(row=>!row[4]).length;
+    if (!isR841) expect(partial===(isR838?37:reviewed?36:31),'Historical registration count');
+    expect(find('.match-count')?.textContent===partial+' 条','Unpaired registration count');
     if (isR838) {
       visit({tab:'reference',band:'部分',q:'r838/stm-science/1'});
       expect(find('.match-count')?.textContent==='1 条' && find('.source-row')?.textContent.includes('仅任务'),
@@ -137,8 +153,8 @@ async function check(browser) {
       counts.links++;
     }
     return counts;
-  },{additions,links,defaults,reviewed,isR838});
-  assert.deepEqual(counts,{questions:494, legacy:31, links:35});
+  },{additions,links,defaults,reviewed,isR838,isR841});
+  assert.deepEqual(counts,{questions:additions.length*2, legacy:31, links:35});
   if (process.argv.includes('--index')) {
     const routes = execFileSync(process.env.PYTHON || 'python3',
       ['-B', join(__dirname,'check_r835.py'), '--reader-index'], {encoding:'utf8', maxBuffer:4*1024*1024});
