@@ -13,6 +13,7 @@ assert.equal(code.split(hook).length,2);
 const context=vm.createContext({window:{},URL,URLSearchParams,console});
 try{
   vm.runInContext(code.replace(hook,hook+`window.capture={model,grades,workshops,studyR849,remapR849,
+    recent:typeof inquiries==='undefined'?null:{inquiries,inquiryEdges,atlasPlusLabs,forumLabs,organismScenes,organismLabs,fieldLabs},
     next:typeof sciencePoints==='undefined'?null:{sciencePoints,scienceConnections,studioCards,natureCards,forcesScenes,matterScenes,sourceScenes,scienceEarthScenes},
     current:typeof lifeLessons==='undefined'?null:{lifeLessons,lifeLinks,lifeStart,languagePairs,lifeCards,civicCards,languageScenes,numberScenes,earthScenes}};return;`),context);
 }catch(e){throw Error(e.message)}
@@ -177,6 +178,59 @@ if(context.window.capture.next){
   }
   console.log('R852',sizes,sciencePoints.length,'science points,',qids.size,'new questions,',scienceConnections.length,'new links');
 }
+if(context.window.capture.recent){
+  const {inquiries,inquiryEdges,atlasPlusLabs,forumLabs,organismScenes,organismLabs,fieldLabs}=context.window.capture.recent;
+  const sci=context.window.studyData.find(d=>d.name==='science'),used=new Set(),labels=new Set(),asked=new Set();
+  for(const [id,t] of Object.entries({...sci.tasks,...sci.more})){
+    if(id.includes('.r853.'))continue;
+    labels.add(t.title);
+    for(const q of t.pair)asked.add(q.prompt);
+  }
+  for(const k of Object.keys(organismScenes))assert(m.byKey.has(k)&&w.hasCard(k),k);
+  assert.equal(Object.keys(organismScenes).length,91);
+  for(const [obj,expected,subject] of [[atlasPlusLabs,364,'地理'],[forumLabs,189,'道德与法治'],[organismLabs,46,'生物'],[fieldLabs,70,'科学']]){
+    assert.equal(Object.keys(obj).filter(id=>source.has(id)).length,expected);
+    for(const [id,activity] of Object.entries(obj)){
+      const card=m.byKey.get(m.owners.get(id));
+      assert(!used.has(id)&&activity.model&&activity.title&&typeof activity.run==='function',id);
+      assert(card?.subject===subject&&w.has(id),id);used.add(id);
+    }
+  }
+  const key=i=>'science.r853.'+String(i).padStart(3,'0');
+  const years=new Set();
+  let added=0;
+  for(const [grade,from,point,title,rule] of inquiries){
+    const id=key(grade),t=sci.more[id],entry=sci.standards[t.ref];
+    assert(t.grade===grade&&m.examples.get(id)[1]===grade&&grade>=1&&grade<=9,id);
+    assert.equal(t.ref,typeof point==='number'?'science/moe-science-2025/'+point:point);
+    assert.equal(t.card,sci.tasks['science.'+from].card);
+    assert.equal(m.owners.get(id),t.card);
+    assert(w.has(id)&&t.title===title&&!labels.has(title),id+' '+title);
+    assert(t.book[2]===entry[1]&&entry[1].includes('#page='),id);
+    assert.equal(entry[3].filter(x=>x===id).length,1);
+    assert(m.byKey.get(t.card).details.some(d=>d.topic===id&&d.rule===rule&&d.page>0),id);
+    assert(m.relations.get(t.card).some(x=>x.start===id),id);
+    labels.add(title);years.add(grade);
+    const qs=m.exercises(m.examples.get(id));
+    assert.equal(qs.length,2);
+    for(const [i,q] of qs.entries()){
+      assert(q.id===id+(i?'.transfer':'.basic')&&!used.has(q.id),id);
+      assert(q.prompt&&q.feedback&&q.hint&&!asked.has(q.prompt),q.id);
+      assert.equal(new Set(q.options).size,3);
+      assert.equal(q.answer.slice(4),q.options['ABC'.indexOf(q.answer[0])]);
+      asked.add(q.prompt);used.add(q.id);added++;
+    }
+  }
+  assert.equal(years.size,9);
+  assert.equal(added,18);
+  for(const [a,b] of inquiryEdges){
+    const from=key(a),to=typeof b==='number'?key(b):b;
+    for(const [x,y] of [[from,to],[to,from]])
+      assert(m.relations.get(m.owners.get(x)).some(r=>r.start===x&&r.example===y&&r.to===m.owners.get(y)&&r.why),x);
+  }
+  console.log('R853',inquiries.length,'inquiries,',added,'new questions,',inquiryEdges.length,'links,',
+    new Set(Object.values(fieldLabs).map(x=>x.model)).size,'science models');
+}
 const bySubject={};
 const version=w.version||(w.media?'R850':'R849');
 const includesMedia=id=>w.media?.(grades.lessons[id]);
@@ -210,6 +264,7 @@ const report='\ufeff'+table.map(row=>row.map(x=>'"'+String(x).replaceAll('"','""
 const file=path.join(root,'handoff',version,'interaction-coverage.csv');
 if(process.argv.includes('--write'))fs.writeFileSync(file,report);
 assert(fs.readFileSync(file,'utf8')===report,'Regenerate interaction-coverage.csv with --write');
+if(context.window.capture.recent)for(const [subject,row] of Object.entries(bySubject))assert.equal(row[3],0,subject);
 console.table(bySubject);
 console.log({originals,extra,images,audio,themes,registered:w.ids().length,keys:w.keys().length,
   specific:Object.values(bySubject).reduce((n,r)=>n+r[1],0),

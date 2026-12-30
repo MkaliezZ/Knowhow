@@ -6,6 +6,10 @@ Counts, downloads and outstanding checks refer to the versions listed below.
 
 ## Version history
 
+**R853 Forces, living systems and map reading** · [Study guide](handoff/R853/README.md) · [Interaction coverage](handoff/R853/interaction-coverage.csv)
+
+Trace gill flow, move a toy’s center of mass or compare local solar times. This build adds nine science topics, 18 original questions and eight links. The 944 remaining tasks across geography, biology, civics and science now have access to built-in activities. Of the 18,192 source tasks, 1,865 use task or question activities and 16,327 rely on shared models. Review of each task and curriculum coverage continues.
+
 **R852 Mirrors, microscopes and historical sources** · [Study guide](handoff/R852/README.md) · [Interaction coverage](handoff/R852/interaction-coverage.csv)
 
 Change the length of a mirror, adjust the simulated microscope, compare electron shells and line up historical records. The offline reader adds 15 science topics across grades 1–9, 30 original questions and 11 links. Of 18,192 source tasks, 1,196 use task or question activities, 16,052 rely on shared models and 944 still lack a built-in activity. Each shared activity still needs review against its individual tasks.

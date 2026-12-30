@@ -36,6 +36,7 @@ async function check(browser, width) {
       return {clauses:clauses.length,partial:clauses.filter(row=>!row[4]).length,
         tasks:extra.flatMap(d=>Object.keys(d.tasks)).length,
         more:extra.flatMap(d=>Object.keys(d.more)).length+
+          (typeof inquiries==='undefined'?0:inquiries.length)+
           (typeof sciencePoints==='undefined'?0:sciencePoints.length)+
           (typeof lifeLessons==='undefined'?0:lifeLessons.length)+
           (typeof studyR849==='undefined'?0:Object.values(studyR849.lessons).flat().length)};

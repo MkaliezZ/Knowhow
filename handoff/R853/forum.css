@@ -1,0 +1,33 @@
+/* Reading workshops use the existing offline activity host and its reset. */
+.topic-lab[data-model^="forum-"] .topic-head{align-items:flex-start}
+.topic-lab[data-model^="forum-"] .topic-head strong{min-width:0;flex:1 1 175px;overflow-wrap:anywhere}
+.forum-scene .project-stage{background:#edf5f2;border:1px solid #d4e7e1}
+.forum-scene .project-question{margin-bottom:10px}
+.forum-scene .project-stage text{font-family:inherit;pointer-events:none}
+.forum-scene .project-stage [data-tap] text{pointer-events:auto}
+.forum-scene .project-stage [data-tap]:hover{filter:brightness(.95)}
+.forum-scene .project-stage [data-tap]:active{filter:brightness(.89)}
+.forum-scene .project-tools{min-width:0;gap:9px}
+.forum-scene .project-row{min-width:0}
+.forum-scene .project-row input[type="range"]{min-width:0}
+.forum-scene .project-choices{max-width:100%;min-width:0}
+.forum-scene .project-choices button{font-size:14px;line-height:1.48;min-height:42px;padding:8px 11px;white-space:normal;overflow-wrap:anywhere;min-width:0}
+.forum-scene .project-choices button[aria-pressed="true"]{background-color:#075e56;color:white}
+.forum-pair .project-tools{display:grid;grid-template-columns:minmax(0,1fr);gap:8px}
+.forum-pair .project-row:first-child{grid-column:1/-1}
+.forum-pair .project-row:first-child .project-choices{display:flex;width:auto}
+.forum-pair .project-row:first-child button{min-width:64px}
+.forum-pair .project-row:not(:first-child){padding:9px;border-radius:12px;background:#f1f7f7;align-self:start;gap:6px}
+.forum-pair .project-row:not(:first-child) .project-choices{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(195px,100%),1fr));width:100%;gap:5px}
+.forum-pair .project-row:not(:first-child) button{text-align:left;font-variant-numeric:tabular-nums}
+.forum-pair .project-row:not(:first-child) button:first-child[aria-pressed="true"]{background:#e1eeea;color:#325e58;border:1px dashed #75a299}
+.forum-pair .project-row:not(:first-child) strong{line-height:1.5}
+.forum-scene .project-check{min-height:44px;padding:9px}
+@media(max-width:500px){
+ .forum-scene .project-stage{margin-inline:-7px}
+ .forum-scene .project-choices button,.forum-scene .project-check{min-height:44px}
+}
+.forum-pair .project-row[hidden]{display:none!important}
+.forum-pair .project-row:first-child .project-choices button{min-width:72px}
+.forum-pair .project-row:not(:first-child) .project-choices button{justify-content:flex-start;text-align:left}
+.forum-pair .project-row:not(:first-child) .project-choices button:first-child{text-align:center;justify-content:center}

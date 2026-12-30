@@ -4,7 +4,7 @@
 
 Knowhow is an offline study app in Chinese for grades 1–9. Find a topic by grade and subject, explore it with an interactive model, then try a question and apply the idea to a new situation.
 
-**[Download R852 for offline study (development build, 23 subjects, 75 MB)](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R852/Knowhow-R852.zip)** · [Study guide](handoff/R852/README.md) · [SHA-256](handoff/R852/SHA256SUMS.txt) · [Latest release R744 (math and English)](https://github.com/MkaliezZ/Knowhow/releases/latest)
+**[Download R853 for offline study (development build, 23 subjects, 75 MB)](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R853/Knowhow-R853.zip)** · [Study guide](handoff/R853/README.md) · [SHA-256](handoff/R853/SHA256SUMS.txt) · [Latest release R744 (math and English)](https://github.com/MkaliezZ/Knowhow/releases/latest)
 
 Extract the entire ZIP and open `index.html` in a browser. Lessons, exercises, interactive tools and audio work offline. External textbook and curriculum links require internet access.
 
@@ -25,12 +25,14 @@ Extract the entire ZIP and open `index.html` in a browser. Lessons, exercises, i
 
 ![Home screen with subject cards, search and interactive lessons](docs/screenshots/home.png)
 
-Search for **平面镜成像** and switch between a short and a long mirror. When can the observer see the object? In **显微镜下的倒像**, center the star before switching objectives, then bring the cells back into focus.
+In **结构强度与稳定性**, open the beam activity (简支梁) and drag the center down. Which two marks move closer together? In **鱼的游泳与呼吸**, switch from propulsion to gill flow to follow the water.
 
 <p align="center">
-  <a href="docs/screenshots/mirror.png"><img src="docs/screenshots/mirror.png" alt="Change the mirror length and trace the reflected ray" width="380"></a>
-  <a href="docs/screenshots/microscope.png"><img src="docs/screenshots/microscope.png" alt="Center the marked cell and refocus at 200×" width="380"></a>
+  <a href="docs/screenshots/beam.png"><img src="docs/screenshots/beam.png" alt="Change the curvature of a beam and compare the marks" width="380"></a>
+  <a href="docs/screenshots/fish.png"><img src="docs/screenshots/fish.png" alt="Follow water from the mouth through the gills" width="380"></a>
 </p>
+
+[Self-righting toy](docs/screenshots/tumbler.png) · [Blood cells](docs/screenshots/blood.png) · [Local solar time](docs/screenshots/solar-noon.png) · [Along a stream](docs/screenshots/stream.png) · [Reflection](docs/screenshots/mirror.png) · [Microscope](docs/screenshots/microscope.png)
 
 [Electron shells](docs/screenshots/atomic-shells.png) · [Relative position](docs/screenshots/reference.png) · [Source comparison](docs/screenshots/archive.png) · [English prepositions](docs/screenshots/prepositions.png) · [Blood flow](docs/screenshots/blood-flow.png)
 
@@ -38,7 +40,7 @@ Search for **平面镜成像** and switch between a short and a long mirror. Whe
 
 [Ohm’s law](docs/screenshots/circuit.png) · [Explore a cell](docs/screenshots/cell.png) · [Nucleus](docs/screenshots/nucleus.png) · [Listen](docs/screenshots/listening.png) · [Directions](docs/screenshots/picture.png) · [Atoms](docs/screenshots/particles.png) · [Historical evidence](docs/screenshots/timeline.png) · [Practice](docs/screenshots/practice.png)
 
-**Optional custom activities.** Run `python3 coach.py` in the extracted folder, supply a compatible API endpoint, model and key, then open the local URL. Choose 定制互动 on a topic page to generate a scene. Save it as JSON for offline use. [Four examples](handoff/R849/examples/) work without an API. [Setup and limitations](handoff/R849/README.md#接入自己的模型) · [Interaction coverage by card](handoff/R852/interaction-coverage.csv)
+**Optional custom activities.** Run `python3 coach.py` in the extracted folder, supply a compatible API endpoint, model and key, then open the local URL. Choose 定制互动 on a topic page to generate a scene. Save it as JSON for offline use. [Four examples](handoff/R849/examples/) work without an API. [Setup and limitations](handoff/R849/README.md#接入自己的模型) · [Interaction coverage by card](handoff/R853/interaction-coverage.csv)
 
 ## Data and development
 
