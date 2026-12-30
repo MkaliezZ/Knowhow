@@ -127,7 +127,7 @@ def build(write, data_only=False):
         license_block=b'/*\n'+(HERE/'vendor/sortable/LICENSE').read_bytes()+b'*/\n'
         js=license_block+b'\n'.join((HERE/p).read_bytes() for p in SCRIPTS)+b'\nconst studyR849='+data+b';'
         assert b'</script' not in js.lower() and b'</style' not in css.lower()
-        replace((BASE/'study.js').read_bytes(),(ROOT/'ui/study.js').read_bytes())
+        replace((BASE/'study.js').read_bytes(),(HERE/'study.js').read_bytes())
         replace((ROOT/'ui/lens.js').read_bytes(),(HERE/'lens.js').read_bytes())
         previous=(ROOT/'ui/academy.css').read_bytes()
         replace(previous, previous+b'\n'+css)

@@ -4,7 +4,7 @@
 
 Knowhow is an offline study app in Chinese for grades 1–9. Find a topic by grade and subject, explore it with an interactive model, then try a question and apply the idea to a new situation.
 
-**[Download R849 for offline study (development build, 23 subjects, 75 MB)](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R849/Knowhow-R849.zip)** · [Study guide](handoff/R849/README.md) · [SHA-256](handoff/R849/SHA256SUMS.txt) · [Latest release R744 (math and English)](https://github.com/MkaliezZ/Knowhow/releases/latest)
+**[Download R850 for offline study (development build, 23 subjects, 75 MB)](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R850/Knowhow-R850.zip)** · [Study guide](handoff/R850/README.md) · [SHA-256](handoff/R850/SHA256SUMS.txt) · [Latest release R744 (math and English)](https://github.com/MkaliezZ/Knowhow/releases/latest)
 
 Extract the entire ZIP and open `index.html` in a browser. Lessons, exercises, interactive tools and audio work offline. External textbook and curriculum links require internet access.
 
@@ -25,7 +25,7 @@ Extract the entire ZIP and open `index.html` in a browser. Lessons, exercises, i
 
 ![Home screen with subject cards, search and interactive lessons](docs/screenshots/home.png)
 
-The R849 reader keeps the R833 label in the sidebar. In 课标与原题, search for `physics.ohm-test-fixed-resistor` to close the switch and change the resistance. Search for `biology.cell-nucleus-function` to open the nucleus and drag across its cutaway.
+The R850 reader keeps the R833 label in the sidebar. In 课标与原题, search for `physics.ohm-test-fixed-resistor` to close the switch and change the resistance. Search for `biology.cell-nucleus-function` to open the nucleus and drag across its cutaway.
 
 <p align="center">
   <a href="docs/screenshots/circuit.png"><img src="docs/screenshots/circuit.png" alt="A closed circuit with 6 V across 12 Ω and a current of 0.500 A" width="380"></a>
@@ -34,7 +34,9 @@ The R849 reader keeps the R833 label in the sidebar. In 课标与原题, search 
 
 [Inside the nucleus](docs/screenshots/nucleus.png) · [Ridge visibility](docs/screenshots/line-of-sight.png) · [Practice and feedback](docs/screenshots/practice.png)
 
-**Optional custom activities.** Run `python3 coach.py` in the extracted folder, supply a compatible API endpoint, model and key, then open the local URL. Choose 定制互动 on a topic page to generate a scene. Save it as JSON for offline use. [Four examples](handoff/R849/examples/) work without an API. [Setup and limitations](handoff/R849/README.md) · [Interaction coverage by card](handoff/R849/interaction-coverage.csv)
+[Listen to a clip](docs/screenshots/listening.png) · [Follow directions](docs/screenshots/picture.png) · [Track atoms](docs/screenshots/particles.png) · [Compare historical evidence](docs/screenshots/timeline.png)
+
+**Optional custom activities.** Run `python3 coach.py` in the extracted folder, supply a compatible API endpoint, model and key, then open the local URL. Choose 定制互动 on a topic page to generate a scene. Save it as JSON for offline use. [Four examples](handoff/R849/examples/) work without an API. [Setup and limitations](handoff/R850/README.md) · [Interaction coverage by card](handoff/R850/interaction-coverage.csv)
 
 ## Data and development
 

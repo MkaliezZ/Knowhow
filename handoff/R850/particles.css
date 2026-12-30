@@ -1,0 +1,15 @@
+.atom-stage{background:radial-gradient(ellipse at 60% 30%,#275a6a,#0c293c 92%);border-radius:14px}
+.atom-stage svg{display:block;width:100%;max-width:545px;margin:auto}
+.atom-stage [data-atom]{cursor:pointer}
+.atom-controls,.atom-trace,.atom-ledger,.atom-slide,.atom-term{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:8px}
+.atom-controls,.atom-ledger{margin:12px 0}
+.atom-ledger div{font-size:15px;background:#e0f6ee;color:#156356;border-radius:8px;padding:6px}
+.atom-ledger div[data-equal=false]{background:#ffe7d7;color:#933914}
+.atom-panel .atom-term{font-size:18px;font-weight:650;gap:2px;color:#204756}
+.atom-panel .atom-term select{min-height:42px;padding:3px 6px;width:auto;min-width:40px}
+.atom-panel .atom-term [hidden]{display:none}
+.atom-slide input[type=range]{flex:1;min-width:100px;width:auto;accent-color:#047362;height:45px}
+.atom-trace{margin:5px 0 12px}
+.atom-panel .atom-trace button{min-width:44px;min-height:44px;padding:4px}
+.atom-panel .atom-trace button[aria-pressed=true]{background:#145549;color:white}
+.atom-panel small{line-height:1.7}

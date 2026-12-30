@@ -4,7 +4,7 @@
 
 Knowhow 是面向一至九年级的离线学习工具。按年级和学科查找知识点，用互动教具试一试，再做基础题和迁移题，看看换个情境还能不能用上。
 
-**[下载 R849 离线学习包（开发版，23 科，约 75 MB）](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R849/Knowhow-R849.zip)** · [使用说明](handoff/R849/README.md) · [SHA-256](handoff/R849/SHA256SUMS.txt) · [最新正式版 R744（数学与英语）](https://github.com/MkaliezZ/Knowhow/releases/latest)
+**[下载 R850 离线学习包（开发版，23 科，约 75 MB）](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R850/Knowhow-R850.zip)** · [使用说明](handoff/R850/README.md) · [SHA-256](handoff/R850/SHA256SUMS.txt) · [最新正式版 R744（数学与英语）](https://github.com/MkaliezZ/Knowhow/releases/latest)
 
 完整解压 ZIP，用浏览器打开 `index.html`。讲解、习题、教具和录音都能离线使用，查看外部教材和课标原页需要联网。
 
@@ -25,7 +25,7 @@ Knowhow 是面向一至九年级的离线学习工具。按年级和学科查找
 
 ![学习首页，可按学科选课、搜索知识点或打开互动课堂](docs/screenshots/home.png)
 
-R849 保留侧栏中的 R833 界面标识。在「课标与原题」搜索 `physics.ohm-test-fixed-resistor`，合上开关，换电阻看电流。搜索 `biology.cell-nucleus-function`，点开细胞核，拖动分隔线查看内部。
+R850 保留侧栏中的 R833 界面标识。在「课标与原题」搜索 `physics.ohm-test-fixed-resistor`，合上开关，换电阻看电流。搜索 `biology.cell-nucleus-function`，点开细胞核，拖动分隔线查看内部。
 
 <p align="center">
   <a href="docs/screenshots/circuit.png"><img src="docs/screenshots/circuit.png" alt="闭合开关，6 伏电压下 12 欧电阻通过 0.500 安电流" width="380"></a>
@@ -34,7 +34,9 @@ R849 保留侧栏中的 R833 界面标识。在「课标与原题」搜索 `phys
 
 [细胞核剖面](docs/screenshots/nucleus.png) · [山脊通视](docs/screenshots/line-of-sight.png) · [做题与反馈](docs/screenshots/practice.png)
 
-**可选的定制互动**　在解压目录运行 `python3 coach.py`，输入兼容接口的地址、模型和密钥，打开本机网址。进入知识点，在「定制互动」生成活动，保存为 JSON 后可断网导入。包内[四个样例](handoff/R849/examples/)无需 API。[设置与限制](handoff/R849/README.md) · [逐卡互动覆盖](handoff/R849/interaction-coverage.csv)
+[听力选段](docs/screenshots/listening.png) · [听图走路线](docs/screenshots/picture.png) · [追踪原子](docs/screenshots/particles.png) · [历史证据对照](docs/screenshots/timeline.png)
+
+**可选的定制互动**　在解压目录运行 `python3 coach.py`，输入兼容接口的地址、模型和密钥，打开本机网址。进入知识点，在「定制互动」生成活动，保存为 JSON 后可断网导入。包内[四个样例](handoff/R849/examples/)无需 API。[设置与限制](handoff/R850/README.md) · [逐卡互动覆盖](handoff/R850/interaction-coverage.csv)
 
 ## 数据与开发
 

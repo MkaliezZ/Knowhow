@@ -6,6 +6,10 @@ Counts, downloads and outstanding checks refer to the versions listed below.
 
 ## Version history
 
+**R850 Offline science, listening and history** · [Study guide](handoff/R850/README.md) · [Interaction coverage](handoff/R850/interaction-coverage.csv)
+
+Manipulate 13 new physical science experiments across 45 lesson cards. Track atoms in 14 activities, compare 348 history entries, select audio in 644 English questions and explore 29 original figures. The built-in activities now reach 941 more original tasks. Of 18,192 tasks, 671 have a task or question activity, 1,963 only share a card tool and 15,558 have no built-in tool yet.
+
 **R849 Interactive science and optional generation** · [Guide and checks](handoff/R849/README.md) · [Source grades](handoff/R849/coverage.csv) · [Interactive coverage](handoff/R849/interaction-coverage.csv)
 
 Open a cell cutaway, change circuit components, compare moon phases or move a ridge. The offline reader and local Rust service share these tools. The optional Python helper can request an activity from a compatible model. It accepts validated scene data for circuits, cells, layered diagrams and variable plots. All four formats passed local mock tests. Live model quality remains unverified.

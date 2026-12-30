@@ -115,6 +115,7 @@ function studyModel(core, supplement, grades) {
 function mountConcepts(core, hosted, supplement, grades) {
   const model = studyModel(core,supplement,grades);
   const {byKey, cards, key, exercises, examples, relations,owners,standards} = model;
+  const supportsMedia=id=>workshops.media(grades.lessons[id]);
   const courses=[...academy.data,...window.humanities,...window.extendedCourses];
   const courseBySubject=new Map(courses.map(d=>[d.subject,d]));
   const {icon,sky,logo} = studyArt;
@@ -384,7 +385,7 @@ function mountConcepts(core, hosted, supplement, grades) {
   function selection(c) {
     const k=key(c);
     const interactive=state.band==='互动' && !workshops.hasCard(k);
-    const available=e=>matchesGrade(e)&&(!interactive||workshops.has(e[0]));
+    const available=e=>matchesGrade(e)&&(!interactive||workshops.has(e[0])||supportsMedia(e[0]));
     const detail=state.q&&c.details?.find(x=>norm(x.title).includes(norm(state.q))&&available(examples.get(x.topic)));
     const match=detail?examples.get(detail.topic):c.examples.find(e=>available(e)&&state.q&&exampleText.get(e[0]).includes(norm(state.q)));
     const last=state.tab==='review'?reviewItems(k)[0]:saved.last[k];
@@ -405,7 +406,7 @@ function mountConcepts(core, hosted, supplement, grades) {
       const tag=node('span','study-tag',c.subject);
       tag.dataset.subject=c.subject;
       bar.append(tag,node('span','',gradeText(current[1])));
-      if(workshops.hasCard(k)||workshops.has(current[0])||c.material) bar.append(node('span','demo-mark',c.material?'资料':'互动'));
+      if(workshops.hasCard(k)||workshops.has(current[0])||supportsMedia(current[0])||c.material) bar.append(node('span','demo-mark',c.material?'资料':'互动'));
       const hit=match && grades.lessons[match[0]];
       const rule=node('span','study-summary',detail?detail.title+' · '+detail.rule:
         hit?.focus?hit.focus+' · '+(hit.subrule||c.rule):c.rule);
@@ -495,7 +496,7 @@ function mountConcepts(core, hosted, supplement, grades) {
       if(state.band==='新增'&&!grades.updates.includes(key(c))) return false;
       const interactive=state.band==='互动'&&!workshops.hasCard(key(c));
       const general=searchData.get(key(c)).includes(q);
-      if(!c.examples.some(e=>matchesGrade(e)&&(!interactive||workshops.has(e[0]))&&(general||exampleText.get(e[0]).includes(q)))) return false;
+      if(!c.examples.some(e=>matchesGrade(e)&&(!interactive||workshops.has(e[0])||supportsMedia(e[0]))&&(general||exampleText.get(e[0]).includes(q)))) return false;
       if(!state.subject&&state.tab==='catalog'&&seen.has(c.rule)) return false;
       seen.add(c.rule);
       return true;
@@ -512,7 +513,7 @@ function mountConcepts(core, hosted, supplement, grades) {
     if (state.tab==='catalog' && course && !state.q && state.band!=='新增') {
       // The selected pair may be a second pair on an existing task.
       const lessons=(course.details||[]).filter(x=>matchesGrade(examples.get(x.topic)) &&
-        (state.band!=='互动'||workshops.has(x.topic)||workshops.hasCard(owners.get(x.topic))));
+        (state.band!=='互动'||workshops.has(x.topic)||supportsMedia(x.topic)||workshops.hasCard(owners.get(x.topic))));
       if (lessons.length) {
         const picker=field('按年级选学',[['按年级选学','']],'',
           id=>{if(id) openCard(byKey.get(owners.get(id)),id,0);});
@@ -915,6 +916,10 @@ function mountConcepts(core, hosted, supplement, grades) {
         buttons.append(b);
       });
       work.append(buttons);
+      if(supportsMedia(e[0])&&!workshops.questionMedia(task)){
+        const media=tasks.findIndex(workshops.questionMedia);
+        if(media>=0) work.append(btn('打开'+tasks[media].label+'的听读互动',()=>choose(media),'subtle'));
+      }
     }
     const rail=node('aside','lesson-side');
     const actions=node('div','lesson-buttons');
@@ -947,6 +952,7 @@ function mountConcepts(core, hosted, supplement, grades) {
         player.src=(hosted?'/audio/':'audio/')+encodeURIComponent(file);
         player.setAttribute('aria-label','播放题目录音');
         quiz.append(player);
+        if(e[1]>=1&&e[1]<=9) listening.mount(quiz,player,task);
       }
       if(!observed&&tasks.length===1 && task.label!=='例题') quiz.append(node('small','',task.label));
       quiz.append(node('p','question-text',task.prompt));
@@ -954,6 +960,7 @@ function mountConcepts(core, hosted, supplement, grades) {
         const picture=node('img');
         picture.src=task.image;picture.alt=task.caption||'题目配图';
         quiz.append(picture);
+        if(e[1]>=1&&e[1]<=9) pictures.mount(quiz,picture,task);
       }
       const options=task.options||[];
       let right=options.indexOf(task.answer);

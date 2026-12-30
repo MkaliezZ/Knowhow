@@ -1,0 +1,38 @@
+.mini-quiz .ear-source{display:none}
+.ear-lab{--ear:#194966;--ear-accent:#086d72;--ear-green:#073f47;--ear-line:#c2dade;color:var(--ear);border:1px solid var(--ear-line);border-radius:18px;padding:15px 16px 12px;background:linear-gradient(115deg,#f9fdfc,#f0f8fa);margin:12px 0;font-size:15px;line-height:1.5;min-width:0;font-variant-numeric:tabular-nums}
+.ear-head,.ear-options,.ear-speeds,.ear-actions,.ear-pieces{display:flex;align-items:center;flex-wrap:wrap;gap:6px}
+.ear-head,.ear-options{justify-content:space-between}
+.ear-heading{font-size:16px;font-weight:700;color:var(--ear-green)}
+.ear-time{font-size:14px}
+.ear-wave{margin:13px 15px 0;height:96px;position:relative;touch-action:pan-y pinch-zoom;user-select:none;-webkit-user-select:none;cursor:crosshair}
+.ear-wave svg{display:block;position:absolute;inset:12px 0;width:100%;height:72px;color:#9db6c8;pointer-events:none}
+.ear-wave .ear-ink{color:#087078}
+.ear-selection{position:absolute;inset:0;background:#7acec530;pointer-events:none}
+.ear-knob{position:absolute;top:0;height:100%;width:34px;margin-left:-17px;cursor:ew-resize;border-radius:9px;touch-action:none}
+.ear-knob:before,.ear-knob:after{content:"";position:absolute;left:50%;top:0;bottom:0;width:2px;margin-left:-1px;background:#115792}
+.ear-knob:after{top:27%;bottom:27%;width:21px;margin-left:-10px;border-radius:7px;background:linear-gradient(90deg,#115792 37%,#fff 37% 42%,#115792 42% 58%,#fff 58% 63%,#115792 63%);box-shadow:0 0 0 1px white}
+.ear-knob-0:after{top:6%;bottom:48%}
+.ear-knob-1:after{top:48%;bottom:6%}
+.ear-cursor{display:none;position:absolute;top:0;height:100%;width:3px;margin-left:-1px;background:#bd511a;box-shadow:0 0 0 1px #fff;pointer-events:none}
+.ear-cursor:before{content:"";display:block;background:inherit;width:11px;height:11px;border-radius:50%;margin:-1px 0 0 -4px}
+.ear-playing .ear-cursor{display:block}
+.ear-rest .ear-ink{opacity:.36}
+.ear-rest .ear-selection{background:#fce7b5}
+.ear-lab .ear-caption,.ear-lab .ear-feedback{font-size:14px;color:#375968;line-height:1.55;margin:7px 0 10px}
+.ear-lab .ear-feedback{margin:10px 0 0;border-top:1px solid var(--ear-line);padding:9px 0 0}
+.ear-lab button{box-sizing:border-box;display:inline-flex;align-items:center;justify-content:center;font:inherit;font-size:14px;font-weight:600;color:var(--ear);border-radius:10px;border:1px solid var(--ear-line);background:#fff;min-height:40px;line-height:1.3;padding:7px 11px;margin:0;flex:1 0 auto}
+.ear-lab button:hover{border-color:var(--ear-accent);color:var(--ear-green);background:#e8f4f1}
+.ear-lab button[aria-pressed=true]{border-color:#115792;color:#104974;background:#d9edfb}
+.ear-lab .ear-start,.ear-lab .ear-start:hover{color:#fff;background:var(--ear-accent);border-color:var(--ear-accent)}
+.ear-lab .ear-start:before{content:"";width:0;height:0;border:6px solid transparent;border-right:0;border-left:9px solid currentColor;margin-right:7px}
+.ear-lab.ear-playing .ear-start:before{width:11px;height:11px;background:currentColor;border:0;border-radius:2px}
+.ear-options{margin:10px 0 12px;font-size:14px}
+.ear-speeds{flex:1 0 auto;margin-left:6px}
+.ear-actions button{min-height:46px;font-size:15px;flex:1 0 auto}
+.ear-lab :focus-visible{outline:3px solid #9e4716;outline-offset:2px}
+@media(max-width:530px){
+ .ear-lab{padding:12px 10px 10px}
+ .ear-lab button{min-height:44px;padding-inline:8px}
+ .ear-lab .ear-actions .ear-start{flex-basis:100%}
+ .ear-lab .ear-caption,.ear-lab .ear-feedback{font-size:13px}
+}

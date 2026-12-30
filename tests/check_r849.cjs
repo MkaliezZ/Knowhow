@@ -74,17 +74,36 @@ for(const id of data.moved){
 for(const k of w.keys())assert(m.byKey.has(k),k);
 for(const id of w.ids())assert(m.examples.has(id)&&m.examples.get(id)[1]<=9,id);
 const bySubject={};
+const version=w.media?'R850':'R849';
+const includesMedia=id=>w.media?.(grades.lessons[id]);
+const bound=id=>w.has(id)||includesMedia(id);
+if(w.media){
+  const ear=[],pictures=[];
+  for(const [id,e] of m.examples)if(e[1]>=1&&e[1]<=9&&id.startsWith('english.')){
+    for(const q of m.exercises(e)){
+      if(q.audio)ear.push(q);
+      if(q.image)pictures.push(q);
+      if(q.audio||q.image)assert(includesMedia(id)&&w.questionMedia(q),q.id);
+    }
+  }
+  assert.equal(ear.filter(q=>q.id).length,644);
+  assert.equal(ear.filter(q=>!q.id).length,37);
+  assert.equal(new Set(ear.filter(q=>q.id).map(q=>q.audio)).size,642);
+  assert.equal(new Set(ear.map(q=>q.audio)).size,647);
+  assert.equal(pictures.length,29);
+  console.log('English with media',ear.length,pictures.length);
+}
 const table=[['学科','知识卡或资料','原库主任务','按要点接入','仅共享卡片教具','尚无内置教具']];
 for(const k of [...groups.keys()].sort()){
   const ids=groups.get(k),subject=source.get(ids[0]);
-  const specific=ids.filter(w.has).length, shared=w.hasCard(k)?ids.length-specific:0;
+  const specific=ids.filter(bound).length, shared=w.hasCard(k)?ids.length-specific:0;
   const row=[ids.length,specific,shared,ids.length-specific-shared];
   const sums=bySubject[subject]??=[0,0,0,0];
   row.forEach((v,i)=>sums[i]+=v);
   table.push([subject,k.slice(subject.length+1),...row]);
 }
 const report='\ufeff'+table.map(row=>row.map(x=>'"'+String(x).replaceAll('"','""')+'"').join(',')).join('\n')+'\n';
-const file=path.join(root,'handoff/R849/interaction-coverage.csv');
+const file=path.join(root,'handoff',version,'interaction-coverage.csv');
 if(process.argv.includes('--write'))fs.writeFileSync(file,report);
 assert(fs.readFileSync(file,'utf8')===report,'Regenerate interaction-coverage.csv with --write');
 console.table(bySubject);
