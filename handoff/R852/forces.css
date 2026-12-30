@@ -1,0 +1,36 @@
+.study .forces-scene {
+  min-width: 0;
+  container-type: inline-size;
+  font-variant-numeric: tabular-nums;
+}
+.forces-heading, .forces-actions {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+.study .forces-heading button { margin: 0; flex-shrink: 0; }
+.study .forces-actions button { margin: 0; flex: 1; }
+.study .forces-scene > svg {
+  max-width: 490px;
+  background: linear-gradient(150deg,#f0f9f6,#f6f8fb);
+  touch-action: none;
+  user-select: none;
+  -webkit-user-select: none;
+}
+.forces-scene > svg [data-move] { cursor: grab; }
+.forces-scene > svg:active { cursor: grabbing; }
+@container (max-width: 355px) {
+  .study .forces-scene label { gap: 5px; font-size: 14px; }
+  .study .forces-heading button { padding: 5px 10px; font-size: 14px; }
+}
+@media (max-width: 520px) {
+  .study .forces-scene { padding: 12px; margin-inline: -8px; }
+}
+.study .forces-scene .forces-actions button { padding-inline: 5px; font-size: 14px; }
+.study .forces-scene svg [data-move^="!"] { cursor: pointer; }
+.study .forces-scene input[type="range"] { min-width: 50px; }
+@container (max-width:325px) {
+  .study .forces-scene .forces-actions { flex-wrap: wrap; gap: 5px; }
+  .study .forces-scene .forces-actions button { min-width: 65px; }
+}

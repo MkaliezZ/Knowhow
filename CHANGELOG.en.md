@@ -6,6 +6,10 @@ Counts, downloads and outstanding checks refer to the versions listed below.
 
 ## Version history
 
+**R852 Mirrors, microscopes and historical sources** · [Study guide](handoff/R852/README.md) · [Interaction coverage](handoff/R852/interaction-coverage.csv)
+
+Change the length of a mirror, adjust the simulated microscope, compare electron shells and line up historical records. The offline reader adds 15 science topics across grades 1–9, 30 original questions and 11 links. Of 18,192 source tasks, 1,196 use task or question activities, 16,052 rely on shared models and 944 still lack a built-in activity. Each shared activity still needs review against its individual tasks.
+
 **R851 Explore a model and compare outcomes** · [Study guide](handoff/R851/README.md) · [Interaction coverage](handoff/R851/interaction-coverage.csv)
 
 Students can build block projections, change an English sentence by moving a schoolbag, switch hemispheres, follow blood circulation and compare voting rules. The reader adds 20 biology study points with 40 original questions and 18 links. Across 18,192 original tasks, 1,081 have a task or media link, 12,521 share a card activity and 4,590 still lack a built-in activity. Shared activities still need review against individual tasks.

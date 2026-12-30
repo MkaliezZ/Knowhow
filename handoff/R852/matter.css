@@ -1,0 +1,16 @@
+.study .matter-scene{display:flex;flex-direction:column;min-width:0;color:#153f50;overflow-wrap:anywhere}
+.matter-heading{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:6px}
+.matter-heading h3{margin:0;flex:1 1 170px}
+.study .matter-scene button{color:#154e55;background:#f5fbfa;border:1px solid #bed9d7;margin:0;min-height:40px;font-size:14px;padding:8px 11px;white-space:normal;line-height:1.4}
+.study .matter-scene button[aria-pressed=true],.study .matter-graphic .project-check{background:#08685e;color:white;border-color:#08685e}
+.study .matter-scene .matter-reset{font-size:13px;padding:6px 10px;min-height:35px}
+.study .matter-scene button:focus-visible,.study .matter-scene input:focus-visible{outline:3px solid #a54c12;outline-offset:2px}
+.study .matter-graphic .project-row{margin:0;flex-wrap:wrap;gap:8px}
+.study .matter-graphic .project-row input[type=range]{width:auto}
+.study .matter-graphic .project-row output{display:inline;padding:0;background:none;margin:0}
+.study .matter-scene>output{order:5}
+.matter-graphic .project-stage{background:linear-gradient(145deg,#e1f1ec,#eef7fb 70%,#fff6db);box-shadow:0 0 0 1px #d2e4e2 inset}
+.matter-graphic .project-stage text{font-weight:650}
+@media(pointer:coarse){.study .matter-scene button{min-height:44px}}
+
+@media(max-width:490px){.study .matter-graphic .project-stage{margin-inline:0}}

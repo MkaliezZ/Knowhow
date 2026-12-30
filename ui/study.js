@@ -1,6 +1,7 @@
 // Both the service and the self-contained download use the same ordered layers.
 function startStudy(newCards, previous, core, hosted, supplement, grades, audit) {
   registerR851();
+  registerR852();
   registerR849(core, supplement, grades);
   const extended = {
     ...grades,
@@ -838,8 +839,10 @@ function mountConcepts(core, hosted, supplement, grades) {
       aside.append(node('p','',note));
       summary.append(aside);
     }
-    if(workshops.hasCard(k)) summary.append(workshops.card(k,e[0]));
-    if(workshops.has(e[0])) summary.append(workshops.create(e[0]));
+    const hasDirect=workshops.has(e[0]);
+    if(workshops.hasCard(k)&&!(hasDirect&&workshops.prefersFocused(k)))
+      summary.append(workshops.card(k,e[0]));
+    if(hasDirect) summary.append(workshops.create(e[0]));
     const themes=Object.values(lesson?.activities||{}).filter(row=>row.length===5);
     if(themes.length) {
       const list=node('section','activity-deck');
@@ -1098,7 +1101,7 @@ function mountConcepts(core, hosted, supplement, grades) {
       box.append(...choices,result,ref(section,url),node('p','',drill.id+' · '+drill.ref));
       work.append(box);
     }
-    if(hosted&&(!/\.r(849|851)\./.test(e[0])||lesson?.origin)) work.append(btn('查看原任务与诊断练习',()=>run(async()=>{
+    if(hosted&&(!/\.r(849|851|852)\./.test(e[0])||lesson?.origin)) work.append(btn('查看原任务与诊断练习',()=>run(async()=>{
       const tid=grades.lessons[e[0]]?.origin||e[0];
       history.pushState(null,'','#topic='+encodeURIComponent(tid));
       await select(tid,false);

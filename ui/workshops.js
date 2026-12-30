@@ -26,7 +26,7 @@ const workshops = (() => {
     'science.lunar-calendar-and-phase-cycle','geography.r848.004'],'moon','月相观察窗',moonLab);
   add(['history.r847.001'],'layers','地层里的后来者',layersLab);
 
-  for(const bank of [projectLabs,itLabs,atlasLabs,artLabs,historyLabs,particleLabs,earthLabs]){
+  for(const bank of [projectLabs,itLabs,atlasLabs,artLabs,historyLabs,particleLabs,earthLabs,forcesLabs,matterLabs,sourceLabs]){
     for(const [id,{model,title,run}] of Object.entries(bank))add([id],model,title,run);
   }
   const orderCases = [
@@ -151,7 +151,7 @@ const workshops = (() => {
     const box=make('section','','topic-lab');
     box.dataset.model=route.model;
     box.setAttribute('aria-label',route.title);
-    const head=make('div','','topic-head'),out=make('p','','topic-result');
+    const head=make('div','','topic-head'),out=make('output','','topic-result');
     out.setAttribute('role','status');
     head.append(make('strong',route.title),button('重置',()=>replace(box,id)));
     box.append(head);
@@ -202,14 +202,16 @@ const workshops = (() => {
     box.append(panel);
     return box;
   }
-  const replacements={...mathScenes,...compareLabs,...mechanicsScenes,...physicsScenes,...numberScenes,...earthScenes};
+  const replacements={...mathScenes,...compareLabs,...mechanicsScenes,...physicsScenes,...numberScenes,...earthScenes,...scienceEarthScenes,...forcesScenes};
   const special=new Map([
     ['物理/电阻与欧姆定律','circuit'],['科学/电阻与欧姆定律','circuit'],
     ['生物/细胞结构与功能','cell'],['科学/细胞结构与功能','cell']
   ]);
-  const guided={...lifeCards,...civicCards};
-  const hasCard=k=>special.has(k)||Object.hasOwn(guided,k)||Object.hasOwn(languageScenes,k)||Object.hasOwn(replacements,k)||studyLabs.has(k);
+  const guided={...lifeCards,...civicCards,...studioCards,...natureCards};
+  const independent={...matterScenes,...sourceScenes};
+  const hasCard=k=>special.has(k)||Object.hasOwn(guided,k)||Object.hasOwn(independent,k)||Object.hasOwn(languageScenes,k)||Object.hasOwn(replacements,k)||studyLabs.has(k);
   function card(k,id){
+    if(Object.hasOwn(independent,k))return independent[k](id);
     if(Object.hasOwn(languageScenes,k)){
       const current=languageScenes[k](id);
       if(!studyLabs.has(k))return current;
@@ -253,6 +255,7 @@ const workshops = (() => {
     return !!lesson && lesson.grade>=1 && lesson.grade<=9 &&
       lesson.pair.some(questionMedia);
   }
-  return {version:'R851',paired:id=>languagePairs.has(id),media,questionMedia,has:id=>topicLabs.has(id)||routes.has(id),create,hasCard,card,dispose,
-    ids:()=>[...routes.keys()],keys:()=>[...new Set([...studyLabs.keys(),...special.keys(),...Object.keys(replacements),...Object.keys(languageScenes),...Object.keys(guided)])]};
+  const prefersFocused=k=>Object.hasOwn(forcesScenes,k)||Object.hasOwn(sourceScenes,k)||Object.hasOwn(studioCards,k)||Object.hasOwn(matterScenes,k);
+  return {version:'R852',prefersFocused,paired:id=>languagePairs.has(id),media,questionMedia,has:id=>topicLabs.has(id)||routes.has(id),create,hasCard,card,dispose,
+    ids:()=>[...routes.keys()],keys:()=>[...new Set([...studyLabs.keys(),...special.keys(),...Object.keys(replacements),...Object.keys(languageScenes),...Object.keys(guided),...Object.keys(independent)])]};
 })();

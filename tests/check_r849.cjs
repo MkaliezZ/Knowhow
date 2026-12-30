@@ -13,6 +13,7 @@ assert.equal(code.split(hook).length,2);
 const context=vm.createContext({window:{},URL,URLSearchParams,console});
 try{
   vm.runInContext(code.replace(hook,hook+`window.capture={model,grades,workshops,studyR849,remapR849,
+    next:typeof sciencePoints==='undefined'?null:{sciencePoints,scienceConnections,studioCards,natureCards,forcesScenes,matterScenes,sourceScenes,scienceEarthScenes},
     current:typeof lifeLessons==='undefined'?null:{lifeLessons,lifeLinks,lifeStart,languagePairs,lifeCards,civicCards,languageScenes,numberScenes,earthScenes}};return;`),context);
 }catch(e){throw Error(e.message)}
 const {model:m,grades,workshops:w,studyR849:data,remapR849}=context.window.capture;
@@ -126,6 +127,55 @@ if(context.window.capture.current){
   }
   console.log('R851',sizes,new Set(Object.values(lifeCards).map(v=>v.model)).size,'biology models,',
     Object.keys(lifeStart).length,'targeted starts,',ids.size,'new questions,',lifeLinks.length,'new links');
+}
+if(context.window.capture.next){
+  const {sciencePoints,scienceConnections,...buckets}=context.window.capture.next;
+  const sci=context.window.studyData.find(d=>d.name==='science');
+  const years=new Set(),labels=new Set(),qids=new Set(),asked=new Set(),used=new Set();
+  for(const [id,t] of Object.entries({...sci.tasks,...sci.more})){
+    if(id.includes('.r852.'))continue;
+    labels.add(t.title);
+    for(const q of t.pair)asked.add(q.prompt);
+  }
+  for(const [code,grade,point,topic,title,rule] of sciencePoints){
+    const id='science.r852.'+code,t=sci.more[id],entry=sci.standards[t.ref];
+    assert(t.grade===grade&&m.examples.get(id)[1]===grade&&grade>=1&&grade<=9,id);
+    assert.equal(t.ref,'science/moe-science-2025/'+point);
+    assert.equal(t.card,'科学/'+topic);
+    assert.equal(m.owners.get(id),t.card);
+    assert(w.hasCard(t.card)&&t.title===title&&!labels.has(title),id+' '+title);
+    assert(t.book[2]===entry[1]&&entry[1].includes('#page='),id);
+    assert.equal(entry[3].filter(x=>x===id).length,1);
+    assert(m.byKey.get(t.card).details.some(d=>d.topic===id&&d.rule===rule&&d.page>0),id);
+    assert(m.relations.get(t.card).some(x=>x.start===id),id);
+    labels.add(title);years.add(grade);
+    const qs=m.exercises(m.examples.get(id));
+    assert.equal(qs.length,2);
+    for(const [i,q] of qs.entries()){
+      assert(q.id===id+(i?'.transfer':'.basic')&&!qids.has(q.id),id);
+      assert(q.prompt&&q.feedback&&q.hint&&!asked.has(q.prompt),q.id);
+      assert.equal(new Set(q.options).size,3);
+      assert.equal(q.answer.slice(4),q.options['ABC'.indexOf(q.answer[0])]);
+      asked.add(q.prompt);qids.add(q.id);
+    }
+  }
+  assert.equal(years.size,9);
+  assert.equal(qids.size,30);
+  for(const [a,b] of scienceConnections){
+    const from='science.r852.'+a,to=b.length===3?'science.r852.'+b:b;
+    for(const [x,y] of [[from,to],[to,from]])
+      assert(m.relations.get(m.owners.get(x)).some(r=>r.start===x&&r.example===y&&r.to===m.owners.get(y)&&r.why),x);
+  }
+  const sizes={};
+  for(const [name,cards] of Object.entries(buckets)){
+    sizes[name]=Object.keys(cards).length;
+    for(const k of Object.keys(cards)){
+      assert(m.byKey.has(k)&&w.hasCard(k),name+' '+k);
+      assert(!used.has(k),'Duplicate R852 '+name+' '+k);
+      used.add(k);
+    }
+  }
+  console.log('R852',sizes,sciencePoints.length,'science points,',qids.size,'new questions,',scienceConnections.length,'new links');
 }
 const bySubject={};
 const version=w.version||(w.media?'R850':'R849');
