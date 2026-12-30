@@ -15,11 +15,13 @@ prior = runpy.run_path(str(HERE.parent / 'R844/build.py'))
 audit, check, raw = (prior[k] for k in ('audit', 'check', 'raw'))
 
 
-def evidence(base, data, originals):
-    result = prior['previous']['science'](base, data, originals, prior='R844', current='r845', expected=56)
-    old = json.loads(raw('r844'))['review']
+def evidence(base, data, originals, *, previous='R844', current='r845', expected=56):
+    result = prior['previous']['science'](
+        base, data, originals, prior=previous, current=current, expected=expected
+    )
+    old = json.loads(raw(previous.lower()))['review']
     review = data['review']
-    books = prior['books'](base, old)
+    books = prior['books'](base, json.loads(raw('r844'))['review'])
     result['books'] = [books[0], *(r for r in books[1:] if r[0] in review)]
     check({r[0] for r in result['books'][1:]} == review.keys(), 'Textbook coverage')
     # A narrow decision can be checked against all alternatives, without changing the prompt.

@@ -88,20 +88,20 @@ def limited(qid, item, row, bank):
     assert (clause['section'], clause['outcome']) == (section, outcome)
 
 
-def science(z, tables):
-    data, old = read('r845'), read('r844')
+def science(z, tables, *, version='R845', base='R844', added=ADDED, verify=limited, expected=56, books=64):
+    data, old = read(version.lower()), read(base.lower())
     bank = reader(z, 'science')
     sources = unique(prior(z, 'R842课标原件'), '原件编号')
-    previous = unique(prior(z, 'R844科学未直引原题'), '原题编号')
+    previous = unique(prior(z, base + '科学未直引原题'), '原题编号')
     review = unique(tables['review'], '原题编号')
     pending = unique(tables['pending'], '原题编号')
     comparisons = unique(tables['checks'], '原题编号', '版本', '印刷页')
     seat = {q['id'] for q in bank['tasks'][SEAT]['pair']}
-    assert len(previous) == 58 and len(seat) == 2 and len(review) == 56
+    assert len(previous) == expected + 2 and len(seat) == 2 and len(review) == expected
     assert review.keys() == data['review'].keys() == previous.keys() - seat
     assert data['sources'] == old['sources'] and not data['clauses']
-    assert {qid: r['ref'] for qid, r in data['review'].items() if r['ref']} == ADDED
-    assert pending.keys() == previous.keys() - ADDED.keys()
+    assert {qid: r['ref'] for qid, r in data['review'].items() if r['ref']} == added
+    assert pending.keys() == previous.keys() - added.keys()
     assert all(pending[qid] == previous[qid] for qid in seat)
     old_reasons = {r['reason'].strip() for r in old['review'].values()}
     reasons = set()
@@ -137,7 +137,7 @@ def science(z, tables):
         fields(
             row,
             '复核结果 核验说明 核验分类 直引限于',
-            '新增直引' if qid in ADDED else '依据不足',
+            '新增直引' if qid in added else '依据不足',
             reason,
             entry['boundary'],
             entry.get('focus', ''),
@@ -145,23 +145,23 @@ def science(z, tables):
         key, page = entry['source'], entry['page']
         verify_page(sources, row, key, page, '核对原页')
         assert key == 'stm-science' or sources[key]['版本'] in task['book'][0]
-        if qid in ADDED:
-            limited(qid, entry, row, bank)
+        if qid in added:
+            verify(qid, entry, row, bank)
         else:
             assert entry['boundary'] != '限定直引' and not row['直引限于']
             assert not row['条款'] and not row['直引条款编号'] and pending[qid]['说明'] == reason
-        assert {(src, n) for src, n, _ in earlier['checks']} <= {
-            (src, n) for src, n, _ in entry['checks']
-        }, qid
+        # A page used for comparison may now be the primary source.
+        old_pages = {(src, n) for src, n, _ in earlier['checks']} | {(earlier['source'], earlier['page'])}
+        assert old_pages <= {(src, n) for src, n, _ in entry['checks']} | {(key, page)}, qid
         for src, n, text in entry['checks']:
             assert (src, n) != (key, page) and text.strip()
             check = comparisons.pop((qid, sources[src]['版本'], str(n)))
             verify_page(sources, check, src, n, '补充对照页')
             assert check['对照说明'] == text
     assert not comparisons
-    cumulative(z, tables, bank, pending, previous='R844', added=ADDED)
-    expected_books = [r for r in prior(z, 'R844科学教材原页') if r['原题编号'] in review]
-    assert tables['books'] == expected_books and len(expected_books) == 64
+    cumulative(z, tables, bank, pending, previous=base, added=added)
+    expected_books = [r for r in prior(z, base + '科学教材原页') if r['原题编号'] in review]
+    assert tables['books'] == expected_books and len(expected_books) == books
     assert {r['原题编号'] for r in expected_books} == review.keys()
 
 

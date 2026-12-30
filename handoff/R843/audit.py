@@ -235,7 +235,11 @@ def humanities(base, content, originals, expansion=None, *, revisions=()):
         if expansion is not None:
             layers.append(('R844', expansion[name]['lessons']))
             added_cards.extend(expansion[name]['cards'])
+        authored_refs = {}
         for version, data in revisions:
+            # Match the reader: a supplementary lesson counts as a focus, but
+            # never replaces the original example in the standards register.
+            authored_refs[version] = {r['ref'] for r in data[name]['practice']}
             layers.append((version, data[name]['lessons']))
             added_cards.extend(data[name]['cards'])
         for card in added_cards:
@@ -290,6 +294,7 @@ def humanities(base, content, originals, expansion=None, *, revisions=()):
                 for code, role in t['refs']:
                     if role == '两题':
                         selected.setdefault(code, (tid, title))
+            primary.update(authored_refs.get(rev, ()))
         check(len(selected) == count and selected.keys() == d['standards'].keys(), name)
         for ref, (section, url, goal, ids, _) in d['standards'].items():
             tid, title = selected[ref]

@@ -6,7 +6,7 @@ const {join} = require('node:path');
 const {pathToFileURL} = require('node:url');
 const {chromium} = require('playwright');
 
-const arg = process.argv.slice(2).find(x=>!['--r844','--r845'].includes(x));
+const arg = process.argv.slice(2).find(x=>!['--r844','--r845','--r846'].includes(x));
 if (!arg) throw Error('Pass an extracted index.html or the local server URL');
 const url = /^https?:/i.test(arg) ? new URL(arg) : pathToFileURL(arg);
 const offline = url.protocol==='file:';
@@ -238,12 +238,13 @@ async function check(browser) {
   const page = await browser.newPage({offline,viewport:{width:1280,height:880},reducedMotion:'reduce'});
   page.on('pageerror',err=>errors.push(err.message));
   await page.goto(url.href,{timeout:60000});
-  const [isR837,isR838,isR839,isR841,isR842,isR843,isR844,isR845] = await page.evaluate(()=>[
+  const [isR837,isR838,isR839,isR841,isR842,isR843,isR844,isR845,isR846] = await page.evaluate(()=>[
     typeof registerR837==='function',typeof registerR838==='function',typeof registerR839==='function',
     typeof registerR841==='function',typeof registerR842==='function',typeof registerR843==='function',
-    typeof registerR844==='function',typeof registerR845==='function'
+    typeof registerR844==='function',typeof registerR845==='function',typeof registerR846==='function'
   ]);
   if (process.argv.includes('--r844')) assert.ok(isR844,'Expected R844 reader');
+  if (process.argv.includes('--r846')) assert.ok(isR846 && isR845,'Expected R846 and earlier registrations');
   if (process.argv.includes('--r845')) assert.ok(isR845,'Expected R845 reader');
   assert.ok(!isR839 || (isR838 && isR837),'R839 reader lacks earlier registrations');
   if (isR837) expectR837();
@@ -281,6 +282,7 @@ async function check(browser) {
       assert.match(expected[id].note,/^R845 · /,id);
     }
   }
+  if (isR846) expectOriginalReview(846);
   const pendingIds = Object.keys(_pending).filter(id=>!expected[id].ref);
   if (isR837) assert.equal(pendingIds.length,isR839?1:isR838?2:3);
   const counts = await page.evaluate(({originals,expected,clauses,extras,turns,authored,isR842})=>{
@@ -480,10 +482,10 @@ async function check(browser) {
   if (isR841) mobileIds.push(Object.keys(expected).find(id=>expected[id].status==='分条直引'));
   if (isR842) mobileIds.push(Object.keys(expected).find(id=>expected[id].refs?.some(([code])=>code.startsWith('r842/'))));
   const mobileReview = new Map();
-  for (const rev of isR845 ? [844,845] : isR844 ? [844] : []) {
+  for (const rev of isR846 ? [844,845,846] : isR845 ? [844,845] : isR844 ? [844] : []) {
     const {review} = JSON.parse(read('content/standards/r'+rev+'.json'));
     const cited = Object.entries(review).filter(([,row])=>row.ref);
-    assert.equal(cited.length,rev===845?3:2);
+    assert.equal(cited.length,({844:2,845:3,846:2})[rev]);
     for (const [qid,{topic}] of cited) {
       mobileReview.set(topic,qid);
       mobileIds.push(topic);
@@ -506,7 +508,7 @@ async function check(browser) {
     assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),id);
   }
   assert.deepEqual(errors,[]);
-  console.log(isR845?'R845':isR844?'R844':isR843?'R843':isR842?'R842':isR841?'R841':isR839?'R839':isR838?'R838':isR837?'R837':'R836',offline?'offline':'hosted',counts,newClauses,'new clauses passed');
+  console.log(isR846?'R846':isR845?'R845':isR844?'R844':isR843?'R843':isR842?'R842':isR841?'R841':isR839?'R839':isR838?'R838':isR837?'R837':'R836',offline?'offline':'hosted',counts,newClauses,'new clauses passed');
 }
 
 (async()=>{

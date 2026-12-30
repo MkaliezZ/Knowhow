@@ -1,0 +1,1419 @@
+{
+  "sources": {
+    "stm-science": {
+      "label": "教育部《义务教育科学课程标准日常修订版（2022年版2025年修订）》",
+      "url": "https://whty-ypt-public-source-1256736654-cdn.huijiaoyun.com/999999/uploads/ue/2025/12/19/694506ead1b32/1766131434_8588_36483.pdf",
+      "sha256": "32af97512980543a41e5c06a27892ee928d59c26a39232a233b27e217a7593b3",
+      "year": 2025,
+      "offset": 3
+    },
+    "science-2022": {
+      "label": "教育部《义务教育科学课程标准（2022年版）》初版",
+      "url": "https://www.moe.gov.cn/srcsite/A26/s8001/202204/W020220420582355009892.pdf",
+      "sha256": "630b2fb082aed2f0b6aaff1cd30cdea530c41459ee0ffd5847e3e07b7324546f",
+      "year": 2022,
+      "offset": 7
+    },
+    "science-2017": {
+      "label": "教育部《义务教育小学科学课程标准》（2017年版，仅对应当版教材）",
+      "url": "https://www.moe.gov.cn/srcsite/A26/s8001/201702/W020170215542129302110.pdf",
+      "sha256": "4c9ad9c14ac23cc82c57456497c01150f97fdc9f8da142650ab27042f4b48aa1",
+      "year": 2017,
+      "offset": 3
+    }
+  },
+  "clauses": {},
+  "review": {
+    "science.match-common-alloy-products-to-their-uses.z-pep-1b-mat-01": {
+      "topic": "science.match-common-alloy-products-to-their-uses",
+      "ref": "",
+      "source": "stm-science",
+      "page": 20,
+      "reason": "同样出现合金，支架题能根据称量记录比较轻重。这两张展签却要读出纯铜与铜锡材料的成分差别，还得知道合金怎样定义。仅凭低年级的材料分类无法选出青铜器。",
+      "checks": [
+        [
+          "stm-science",
+          23,
+          "一至二年级按外部特征比较、分类。两张展签提供的是成分，名称、年代都不能用来识别合金。"
+        ],
+        [
+          "stm-science",
+          21,
+          "合金组成及金属材料性能的要求列在七至九年级。"
+        ],
+        [
+          "stm-science",
+          142,
+          "附录3案例1把一至二年级的目标定为认识常见材料、列举金属和按材料分类。"
+        ],
+        [
+          "stm-science",
+          144,
+          "案例把铜和铝合金都列在金属一组，并未要求按成分区分纯金属与合金。"
+        ]
+      ],
+      "boundary": "材料组成",
+      "peer": "science.match-common-alloy-products-to-their-uses.z-pep-1b-mat-02"
+    },
+    "science.moon-shapes-and-lunar-dates.z-pep-2b-moon-01": {
+      "topic": "science.moon-shapes-and-lunar-dates",
+      "ref": "",
+      "source": "stm-science",
+      "page": 73,
+      "reason": "弯月到满月的两次记录能支持形状会变。本题已把变化作为前提，要求从月相、月食、星座中找专名。一至二年级要求描述观察结果，未要求区分这三个名称。",
+      "checks": [
+        [
+          "stm-science",
+          75,
+          "一至二年级通过观察或图片了解一个月内月亮的形状变化，未单列术语辨认。"
+        ],
+        [
+          "stm-science",
+          76,
+          "教学提示让低年级用口述或图画描述直接观察到的现象，三个名称无法显示观察结果。"
+        ],
+        [
+          "stm-science",
+          182,
+          "一至二年级第10项观察不同形状的月亮。原题不给观察记录，只要求辨名。"
+        ]
+      ],
+      "boundary": "名称数量",
+      "peer": "science.moon-shapes-and-lunar-dates.z-pep-2b-moon-03"
+    },
+    "science.crystallization-and-salt-sources.z-pep-3b-crystal-01": {
+      "topic": "science.crystallization-and-salt-sources",
+      "ref": "science/moe-science-2025/101",
+      "source": "stm-science",
+      "page": 29,
+      "reason": "水减少后又能看见盐，说明原先溶解的食盐可以留下。食盐变成水和水变成食盐都与这一判断不符，只有第二项认出留下的是原来的盐。仅登记依据回收现象解释溶解，不涉及饱和条件、结晶原理或操作。",
+      "checks": [
+        [
+          "stm-science",
+          32,
+          "教学提示以物体形状、大小的改变引入物理变化。盐水中原有的盐看不见仍留在水中，是另一项溶解学习。"
+        ],
+        [
+          "stm-science",
+          23,
+          "过滤、结晶等分离方法安排在七至九年级，不能直接套给三年级的析晶辨认。"
+        ],
+        [
+          "stm-science",
+          30,
+          "水量减少后还可见到原先的盐。这里只核对用观察解释溶解，不能把它当作掌握晶体析出条件。"
+        ],
+        [
+          "stm-science",
+          20,
+          "三至四年级第1.1项②按材料特点分离混合物。晒去水分可作背景，题目没有要求学生自己设计分离方案。"
+        ]
+      ],
+      "boundary": "限定直引",
+      "peer": "science.dissolve-vs-disappear.q2",
+      "focus": "用回收现象辨认盐原先溶在水中"
+    },
+    "science.crystallization-and-salt-sources.z-pep-3b-crystal-03": {
+      "topic": "science.crystallization-and-salt-sources",
+      "ref": "",
+      "source": "stm-science",
+      "page": 88,
+      "reason": "“全部来自海水”也包含海盐来自海水这一事实。要排除它须能举出另一种盐的非海洋来源。课标列举水体或指出矿产用途，均未建立池盐、岩盐、井盐与产地的对应。",
+      "checks": [
+        [
+          "stm-science",
+          81,
+          "认识海陆分布和主要水体类型不包括比较不同盐的产地。"
+        ],
+        [
+          "stm-science",
+          85,
+          "举例说明矿产怎样用于工业生产还要涉及利用过程，题目没有这一环节。"
+        ]
+      ],
+      "boundary": "教材实例"
+    },
+    "science.digestive-organs-and-chewing.z-pep-3a-digest-02": {
+      "topic": "science.digestive-organs-and-chewing",
+      "ref": "",
+      "source": "stm-science",
+      "page": 49,
+      "reason": "口中出现甜味的先后可排除滴碘液造成甜味。要在另外两项中认定唾液起作用，仍需有无唾液的对照及显色依据。题面也没有不同咀嚼时间的显色记录。",
+      "checks": [
+        [
+          "stm-science",
+          52,
+          "三至四年级要求描述摄取养分的器官。题目已经给出口腔情境，未要求辨认或描述器官。"
+        ],
+        [
+          "science-2022",
+          61,
+          "2022年版将以唾液和淀粉等材料验证酶的作用列入七至九年级实验探究。"
+        ]
+      ],
+      "boundary": "证据条件"
+    },
+    "science.food-nutrients-and-balanced-meals.z-pep-3a-food-02": {
+      "topic": "science.food-nutrients-and-balanced-meals",
+      "ref": "",
+      "source": "science-2022",
+      "page": 66,
+      "reason": "即使能指出食物含脂肪，也无法由这一例子推知任一种食物都不能提供全部所需营养。题目还要求解释吃饱和营养全面的区别，鉴别成分的活动不包含这一步。",
+      "checks": [
+        [
+          "science-2022",
+          59,
+          "分析自己的营养摄取情况是五至六年级的学业要求。"
+        ],
+        [
+          "science-2022",
+          64,
+          "按包装上的配料、营养成分等挑选食品，不能直接替代说明饮食多样化的理由。"
+        ],
+        [
+          "science-2022",
+          62,
+          "举例说出饮食等影响健康的因素列在五至六年级。"
+        ],
+        [
+          "science-2022",
+          183,
+          "初版三至四年级第19项涉及淀粉和脂肪等营养成分的鉴别，未给出单一食物能否满足全部营养需要的判断。"
+        ]
+      ],
+      "boundary": "年级范围",
+      "peer": "science.food-nutrients-and-balanced-meals.z-pep-3a-food-01"
+    },
+    "science.frame-shape-stability-and-load.z-pep-3a-frame-01": {
+      "topic": "science.frame-shape-stability-and-load",
+      "ref": "",
+      "source": "stm-science",
+      "page": 103,
+      "reason": "题干只列框架的边数，没有说明接头能否转动或展示同样推力下的变化。课标支持比较方案，不能据此推定所有接法下三种框架的稳定性次序。",
+      "checks": [
+        [
+          "stm-science",
+          106,
+          "工程教学建议考虑方案实施中的条件和缺陷，题目没有提供试做结果或具体连接图。"
+        ],
+        [
+          "stm-science",
+          104,
+          "初选方案需要可比较的方案信息，教材的示意图没有随题呈现。"
+        ],
+        [
+          "stm-science",
+          108,
+          "一至二年级纸桥案例涉及折纸横截面形状对承重的影响，不涉及三种铰接框架的稳定性比较。"
+        ]
+      ],
+      "boundary": "材料结构"
+    },
+    "science.inhaled-exhaled-gas-evidence.z-pep-3a-gas-01": {
+      "topic": "science.inhaled-exhaled-gas-evidence",
+      "ref": "",
+      "source": "stm-science",
+      "page": 113,
+      "reason": "呼气和空气使石灰水出现不同现象。要把浑浊差异解释为二氧化碳含量差异，需知道检验对象并控制通气量，还要排除呼气只含一种气体的说法。认识呼吸器官不能完成这些判断。",
+      "checks": [
+        [
+          "stm-science",
+          52,
+          "三至四年级描述用于呼吸的器官，无须根据不同气体的反应推算成分。"
+        ],
+        [
+          "stm-science",
+          51,
+          "人体呼吸系统和气体交换过程列在七至九年级。"
+        ]
+      ],
+      "boundary": "证据条件"
+    },
+    "science.kinetic-energy-mass-and-speed.z-pep-3b-energy-03": {
+      "topic": "science.kinetic-energy-mass-and-speed",
+      "ref": "",
+      "source": "stm-science",
+      "page": 47,
+      "reason": "把纸块推动能说明运动物体有能量。这里两车都在运动，必须进一步把碰撞损伤程度当作动能大小的指标，才能判断同速下质量与动能的关系。本学段缺乏这种大小比较的要求。",
+      "checks": [
+        [
+          "stm-science",
+          43,
+          "三至四年级认识运动物体有能量，未要求比较质量改变时动能怎样变化。"
+        ],
+        [
+          "stm-science",
+          45,
+          "识别运动过程中的能量变化，不能替代分析动能大小的决定因素。"
+        ],
+        [
+          "stm-science",
+          44,
+          "动能和势能的影响因素属于七至九年级。"
+        ],
+        [
+          "stm-science",
+          10,
+          "三至四年级要求以证据支持假设。题面没有提供碰撞损伤程度与动能大小的换算或判断依据。"
+        ]
+      ],
+      "boundary": "年级范围",
+      "peer": "science.kinetic-energy-mass-and-speed.z-pep-3b-energy-01"
+    },
+    "science.mineral-resources-and-products.z-pep-3b-mineral-01": {
+      "topic": "science.mineral-resources-and-products",
+      "ref": "",
+      "source": "stm-science",
+      "page": 86,
+      "reason": "能举出车身使用某种金属材料，只能说明一种矿产的用途。区分所有土壤、仅限金属和有利用价值的矿物岩石，需要判定矿产范围的标准。",
+      "checks": [
+        [
+          "stm-science",
+          88,
+          "列举自然资源需要说出具体实例。题目只在几个概括性定义中选择。"
+        ],
+        [
+          "stm-science",
+          85,
+          "工业利用示例需有矿产和生产活动的对应，题干和选项均未提供。"
+        ],
+        [
+          "stm-science",
+          113,
+          "按实例认识利用自然资源的重要性，与在多种矿产定义中选择适用范围不同。"
+        ]
+      ],
+      "boundary": "概念边界",
+      "peer": "science.mineral-resources-and-products.z-pep-3b-mineral-03"
+    },
+    "science.race-rules-and-speed-calculation.z-pep-3b-race-03": {
+      "topic": "science.race-rules-and-speed-calculation",
+      "ref": "",
+      "source": "stm-science",
+      "page": 35,
+      "reason": "测得三秒和一百五十厘米后，还要知道每秒路程等于总路程除以时间。原题要求求值，不能用比较两辆车在相同时间内的远近替代。",
+      "checks": [
+        [
+          "stm-science",
+          42,
+          "小学活动比较同时间的路程或同路程的用时。本题没有给另一组运动记录。"
+        ],
+        [
+          "stm-science",
+          36,
+          "明确使用速度公式计算列在七至九年级。"
+        ]
+      ],
+      "boundary": "年级范围"
+    },
+    "science.seed-selection-sowing-and-germination-record.z-pep-3b-seed-01": {
+      "topic": "science.seed-selection-sowing-and-germination-record",
+      "ref": "",
+      "source": "stm-science",
+      "page": 183,
+      "reason": "种植记录可显示哪粒种子萌发，却没有说明颗粒大小可否跨品种比较。教材示例的选种条件不能直接推广成所有种子播种前的外观标准。",
+      "checks": [
+        [
+          "stm-science",
+          57,
+          "植物生长需要水、光、空气和适宜温度，未由这些条件推出种子颗粒应较大。"
+        ],
+        [
+          "stm-science",
+          67,
+          "从种子萌发到开花结果属于生命周期，不能用于判定播种前的外观筛选条件。"
+        ]
+      ],
+      "boundary": "证据条件"
+    },
+    "science.capacity-scale-calibration-shape.q2": {
+      "topic": "science.capacity-scale-calibration-shape",
+      "ref": "",
+      "source": "stm-science",
+      "page": 20,
+      "reason": "等量加入只保证两段体积增量相同。要选较窄的一段，还须比较同一高度内可容纳的水量。液面保持水平与上升的高度是两种判断。",
+      "checks": [
+        [
+          "stm-science",
+          23,
+          "三至四年级的学业要求有用简单仪器测体积，没有要求根据容器横截面推算水位变化。"
+        ],
+        [
+          "stm-science",
+          29,
+          "静止液面一般保持水平说的是液面方向，无法回答相同加水量引起的高度差。"
+        ]
+      ],
+      "boundary": "材料结构"
+    },
+    "science.capillary-water-wick.q1": {
+      "topic": "science.capillary-water-wick",
+      "ref": "",
+      "source": "stm-science",
+      "page": 27,
+      "reason": "选吸水绳只需辨别材料能不能吸水。本题已经给出整条变湿的现象，要在三种成因中选择孔隙内移动，超出按吸水性选材的要求。",
+      "checks": [
+        [
+          "stm-science",
+          20,
+          "第1.1项借透光、导电等性质联系用途，没有规定解释纸张内部的吸水路径。"
+        ],
+        [
+          "stm-science",
+          23,
+          "按材料性能选用途，也无法反推出水从纸巾一端移到另一端的具体途径。"
+        ],
+        [
+          "stm-science",
+          25,
+          "本段的材料性能定量描述，不能替代解释水在细小孔隙里的运动。"
+        ]
+      ],
+      "boundary": "变化机理",
+      "peer": "science.capillary-water-wick.q2"
+    },
+    "science.ear-hearing-path-and-protection.z-pep-4a-ear-01": {
+      "topic": "science.ear-hearing-path-and-protection",
+      "ref": "",
+      "source": "stm-science",
+      "page": 36,
+      "reason": "三项都有耳部结构。能排除含大脑的一项后，还需区分三个区域和各区域中的部件。听力保护和发声实验均未列出这层解剖划分。",
+      "checks": [
+        [
+          "stm-science",
+          51,
+          "第5.5项把列举主要感觉器官结构与功能列在七至九年级。"
+        ],
+        [
+          "stm-science",
+          52,
+          "三至四年级学业要求中具体列出的是呼吸和摄取养分的器官。"
+        ]
+      ],
+      "boundary": "年级范围"
+    },
+    "science.ear-hearing-path-and-protection.z-pep-4a-ear-03": {
+      "topic": "science.ear-hearing-path-and-protection",
+      "ref": "",
+      "source": "stm-science",
+      "page": 38,
+      "reason": "两条路径都从耳郭开始，决定答案的是听小骨与耳蜗的相对先后。声音能在物质中传播并没有给出人体内部的结构顺序。",
+      "checks": [
+        [
+          "stm-science",
+          36,
+          "三至四年级声音内容包括振动与传播。辨别声波能在哪些物质中传播，不能给出耳内各结构的先后次序。"
+        ],
+        [
+          "stm-science",
+          51,
+          "主要感觉器官的结构与功能也列在七至九年级。"
+        ]
+      ],
+      "boundary": "年级范围"
+    },
+    "science.ocean-land-distribution-estimate.z-pep-4a-ocean-03": {
+      "topic": "science.ocean-land-distribution-estimate",
+      "ref": "",
+      "source": "stm-science",
+      "page": 113,
+      "reason": "地球仪抛接一百次是给定手段，题目问增加次数如何影响估计的稳定性。学生不必读统计表或判断海陆比例，课标中的整理信息要求无法直接覆盖取样误差。",
+      "checks": [
+        [
+          "stm-science",
+          81,
+          "说出海陆分布概况与解释取样次数有不同要求。知道海洋面积更大仍答不出为什么要抛接多次。"
+        ],
+        [
+          "stm-science",
+          12,
+          "用统计图表整理信息侧重记录与分析已有数据，题中没有各轮比例供比较。"
+        ],
+        [
+          "stm-science",
+          114,
+          "提出关键证据和设计控制变量实验不要求解释随机取样次数与比例估计的稳定性。"
+        ],
+        [
+          "stm-science",
+          10,
+          "控制变量与增加随机试验的次数是不同方法。学生要解释后者对估计的作用。"
+        ]
+      ],
+      "boundary": "证据条件"
+    },
+    "science.oviparous-viviparous-and-egg-structure.r32-4u-l4-c1-p18-basic": {
+      "topic": "science.oviparous-viviparous-and-egg-structure",
+      "ref": "",
+      "source": "stm-science",
+      "page": 67,
+      "reason": "另一题可以根据卵黄、卵白提供养分的功能配对。本题删去了供养功能，只问发育起点。识别卵生方式或描述动物一生，都没有给出胚盘的发育去向。",
+      "checks": [
+        [
+          "stm-science",
+          69,
+          "本学段要求记录和描述动物一生，题中没有不同阶段的发育记录。"
+        ],
+        [
+          "stm-science",
+          68,
+          "说明鸟类的生殖和发育过程属七至九年级。"
+        ],
+        [
+          "stm-science",
+          138,
+          "附录1描述结构、辨认构成要素的要求，不能代替对特定部位发育去向的判断。"
+        ],
+        [
+          "science-2022",
+          67,
+          "初版8.2同样要求描述和比较卵生、胎生，未要求辨认胚盘。"
+        ],
+        [
+          "stm-science",
+          59,
+          "学习生存需要及相关结构功能时可讨论供给养分，不能据此定位胚胎发育的起点。"
+        ]
+      ],
+      "boundary": "材料结构",
+      "peer": "science.oviparous-viviparous-and-egg-structure.r32-4u-l4-c1-p18-transfer"
+    },
+    "science.seed-and-vegetative-propagation.z-pep-4a-propagate-03": {
+      "topic": "science.seed-and-vegetative-propagation",
+      "ref": "",
+      "source": "stm-science",
+      "page": 67,
+      "reason": "识别根、茎、叶也能繁殖可以排除两种方式完全相同。要排除营养繁殖一定更慢，仍要比较繁殖速度或举出反例，不能只靠传播方式作答。",
+      "checks": [
+        [
+          "stm-science",
+          68,
+          "在生产生活中应用绿色开花植物的生殖方式列在七至九年级。"
+        ],
+        [
+          "stm-science",
+          70,
+          "三至四年级的盆栽观察关注生命过程，没有比较两种方式的繁殖效果。"
+        ],
+        [
+          "science-2022",
+          67,
+          "初版8.1列出种子繁殖和根、茎、叶繁殖，未比较各自的优势。"
+        ],
+        [
+          "stm-science",
+          57,
+          "三至四年级认识器官的相应功能，未给出两种繁殖方式的速度比较。"
+        ],
+        [
+          "stm-science",
+          183,
+          "三至四年级第21项种植一种植物并观察一生，没有给出两种繁殖方法的对比记录。"
+        ]
+      ],
+      "boundary": "概念边界",
+      "peer": "science.seed-and-vegetative-propagation.z-pep-4a-propagate-01"
+    },
+    "science.sound-needs-medium-to-travel.z-pep-4a-travel-03": {
+      "topic": "science.sound-needs-medium-to-travel",
+      "ref": "",
+      "source": "stm-science",
+      "page": 39,
+      "reason": "纸杯电话题能用两次通话记录判断棉线的作用。太空题没有有无介质的对照，还需将声音依赖介质推广到近真空环境。三至四年级的传播方向活动没有这个要求。",
+      "checks": [
+        [
+          "stm-science",
+          36,
+          "本学段3.3⑬要求举例说明声音在不同物质中的传播方向。"
+        ],
+        [
+          "stm-science",
+          38,
+          "声音传播条件及无线电波的相关知识分别见七至九年级㉘和㉗。"
+        ],
+        [
+          "science-2022",
+          38,
+          "初版同样把声音传播条件列在七至九年级。"
+        ],
+        [
+          "stm-science",
+          183,
+          "三至四年级第13项指向探究传播方向，原题没有让学生观察或判别传播方向。"
+        ]
+      ],
+      "boundary": "年级范围",
+      "peer": "science.string-telephone-taut-path.r701-p50-basic"
+    },
+    "science.sundial-design-angle-and-test.z-pep-4b-sundial-03": {
+      "topic": "science.sundial-design-angle-and-test",
+      "ref": "",
+      "source": "science-2017",
+      "page": 55,
+      "reason": "即使认识晷针和晷盘，也要先确定日晷类型和倾角从哪一面量起，才能在纬度与余角中选择。观察影长的要求不能给出所需的换算关系。",
+      "checks": [
+        [
+          "science-2017",
+          47,
+          "影子方向和长短的记录能说明变化规律，未给出晷面与地平面夹角的换算方法。"
+        ],
+        [
+          "stm-science",
+          99,
+          "日晷设计探究讨论晷面角度与地区差异，未规定三至四年级据纬度计算。"
+        ],
+        [
+          "stm-science",
+          98,
+          "本页标明五至六年级实践活动，后接第99页日晷探究。两页均不能作为四年级角度计算的直接要求。"
+        ]
+      ],
+      "boundary": "教材实例",
+      "peer": "science.sundial-design-angle-and-test.z-pep-4b-sundial-01"
+    },
+    "science.water-resources-and-conservation.z-pep-4a-water-03": {
+      "topic": "science.water-resources-and-conservation",
+      "ref": "",
+      "source": "stm-science",
+      "page": 79,
+      "reason": "冰川和湖泊都能储存淡水。按形态和位置识别水体可以给它们分类，要选储量最大的一类还缺各类淡水的比例资料。",
+      "checks": [
+        [
+          "stm-science",
+          81,
+          "三至四年级学业要求列出水体类型和海陆分布概况。"
+        ],
+        [
+          "stm-science",
+          85,
+          "本段强调节约用水，水体占比和淡水有限性另列于七至九年级。"
+        ],
+        [
+          "science-2022",
+          79,
+          "初版10.2只列主要水体类型，没有给出冰川的淡水储量占比。"
+        ]
+      ],
+      "boundary": "年级范围",
+      "peer": "science.waterbody-by-observed-location-and-flow.z-2025-02"
+    },
+    "science.acids-bases-indicators-and-gas.z-pep-5a-acid-01": {
+      "topic": "science.acids-bases-indicators-and-gas",
+      "ref": "",
+      "source": "stm-science",
+      "page": 27,
+      "reason": "只知道酸碱能引起颜色变化，最多排除都不变色。另两项恰好交换了红、绿两种颜色，必须另有紫甘蓝汁在已知酸碱溶液中的显色依据。",
+      "checks": [
+        [
+          "stm-science",
+          24,
+          "酸碱性质和酸碱度的判断在七至九年级。"
+        ],
+        [
+          "stm-science",
+          32,
+          "五至六年级观察生活中化学变化是否生成新物质，不能据此选出具体颜色。"
+        ]
+      ],
+      "boundary": "教材实例"
+    },
+    "science.air-column-length-low-volume-pitch.q1": {
+      "topic": "science.air-column-length-low-volume-pitch",
+      "ref": "",
+      "source": "stm-science",
+      "page": 39,
+      "reason": "控制管径与开口以后，题面给的是频率高低，问的是听到的音高。若不知道振动频率与音高的对应，无法把测量结果转成听感预测。",
+      "checks": [
+        [
+          "stm-science",
+          36,
+          "把声音高低、强弱与振动联系起来的要求属于三至四年级。"
+        ],
+        [
+          "stm-science",
+          38,
+          "七至九年级㉙涉及音调与声源振动的关系，不能移作五年级依据。"
+        ],
+        [
+          "stm-science",
+          115,
+          "本题没有让学生选出要保持不变的条件，不能据控制变量登记。"
+        ],
+        [
+          "stm-science",
+          183,
+          "探究声音高低、强弱变化原因列在三至四年级，活动名称没有明确频率与音高的关系。"
+        ]
+      ],
+      "boundary": "年级范围"
+    },
+    "science.brain-parts-and-functions.z-pep-5b-brain-02": {
+      "topic": "science.brain-parts-and-functions",
+      "ref": "",
+      "source": "science-2017",
+      "page": 39,
+      "reason": "三项都是神经系统参与的活动。判断平衡与协调属于小脑，需要专门的功能分区知识，不能从整个脑参与调节的要求推出。",
+      "checks": [
+        [
+          "science-2017",
+          40,
+          "本单元活动建议涉及人体组成与保健，没有区分脑区功能的要求。"
+        ],
+        [
+          "stm-science",
+          50,
+          "现行五至六年级5.5要求认识脑的整体作用。"
+        ]
+      ],
+      "boundary": "材料结构"
+    },
+    "science.burning-products-and-air-composition.z-pep-5a-burn-03": {
+      "topic": "science.burning-products-and-air-composition",
+      "ref": "",
+      "source": "stm-science",
+      "page": 33,
+      "reason": "有无新产物和火焰为何熄灭是两个问题。要选出罩杯后支持燃烧的气体不足，需将氧气的消耗与继续燃烧的条件联系起来。空气成分表也不足以说明这一点。",
+      "checks": [
+        [
+          "stm-science",
+          24,
+          "五至六年级学业要求列出空气是混合物及其主要成分，没有规定各成分对燃烧的作用。"
+        ],
+        [
+          "stm-science",
+          34,
+          "探究燃烧的条件在七至九年级的活动建议中明确列出。"
+        ],
+        [
+          "science-2022",
+          33,
+          "初版五至六年级燃烧观察同样着眼于有无新物质。"
+        ],
+        [
+          "stm-science",
+          183,
+          "五至六年级第4项以燃烧和生锈为例观察有新物质产生的变化，未列出反应条件判别。"
+        ],
+        [
+          "stm-science",
+          31,
+          "控制变量探究燃烧条件属于七至九年级。罩杯后氧气是否足够是对燃烧条件的判断。"
+        ]
+      ],
+      "boundary": "年级范围",
+      "peer": "science.burning-products-and-air-composition.z-pep-5a-burn-02"
+    },
+    "science.earth-material-weathering.q1": {
+      "topic": "science.earth-material-weathering",
+      "ref": "science/moe-science-2025/136",
+      "source": "stm-science",
+      "page": 10,
+      "reason": "题干同时给出裂缝和位置未变两项观察。被河流搬走与位置记录矛盾，绕日运动不能解释裂缝，只有第三项描述石块在原处受损。仅登记用证据区分原地破裂与搬运，不把风化术语、冷热破裂机理或跨年级教材列作直引。",
+      "checks": [
+        [
+          "stm-science",
+          82,
+          "教学建议用放大镜等比较岩石特征，没有给出破裂成因的分类判据。"
+        ],
+        [
+          "science-2017",
+          49,
+          "旧版14.4、14.5涉及岩石外观、组成及地壳结构，未列热胀冷缩引起的风化。"
+        ],
+        [
+          "stm-science",
+          78,
+          "风化形成土壤出现在概述中，不能确定本段应辨认冷热破裂过程。"
+        ],
+        [
+          "stm-science",
+          81,
+          "五至六年级描述岩石特征以及水改变地表的作用，不能仅凭这一页断言冷热作用是裂缝成因。"
+        ],
+        [
+          "stm-science",
+          115,
+          "学业质量要求建立证据与观点的联系。保留在原地的观察排除河流搬运，裂缝本身不能验证热应力。"
+        ]
+      ],
+      "boundary": "限定直引",
+      "peer": "science.rock-freeze-thaw-crack-model.q2",
+      "focus": "根据裂缝和位置记录区分原地破裂与搬运"
+    },
+    "science.electromagnet-magnetization-and-strength.z-pep-5b-emag-02": {
+      "topic": "science.electromagnet-magnetization-and-strength",
+      "ref": "",
+      "source": "stm-science",
+      "page": 48,
+      "reason": "通电和断电两种状态的比较能说明磁性与电流有关。原题问的是已通电时磁力强弱的影响因素，需要分别改变匝数、电池配置并比较结果。",
+      "checks": [
+        [
+          "science-2017",
+          32,
+          "旧版6.6.2关注设备中的能量形式和转化。"
+        ],
+        [
+          "stm-science",
+          37,
+          "探究通电螺线管周围磁场强弱的影响因素见七至九年级⑱。"
+        ],
+        [
+          "stm-science",
+          42,
+          "探究影响电磁铁磁性强弱的因素明确列于七至九年级的实验探究建议。"
+        ],
+        [
+          "stm-science",
+          183,
+          "五至六年级第5至9项涉及力的测量和多种力的表现，未将匝数或电池配置列为实验变量。"
+        ]
+      ],
+      "boundary": "证据条件",
+      "peer": "science.electromagnet-switch-temporary.q1"
+    },
+    "science.electromagnet-magnetization-and-strength.z-pep-5b-emag-03": {
+      "topic": "science.electromagnet-magnetization-and-strength",
+      "ref": "",
+      "source": "stm-science",
+      "page": 48,
+      "reason": "对调电池后电路仍然接通，原有通断记录没有比较两种电流方向。即使知道仍有吸引力，也不能靠吸引现象判定两极是否互换。",
+      "checks": [
+        [
+          "stm-science",
+          41,
+          "电磁相互作用教学建议将电流产生的磁场与磁感线示意图放在七至九年级。"
+        ],
+        [
+          "science-2017",
+          33,
+          "旧版制作活动只要求观察电磁铁产生磁力。"
+        ],
+        [
+          "stm-science",
+          115,
+          "题干已经固定绕向和铁芯，学生无需判断怎样控制变量。"
+        ]
+      ],
+      "boundary": "变化机理",
+      "peer": "science.electromagnet-switch-temporary.q1"
+    },
+    "science.iron-rust-conditions-and-prevention.z-pep-5a-rust-01": {
+      "topic": "science.iron-rust-conditions-and-prevention",
+      "ref": "",
+      "source": "stm-science",
+      "page": 33,
+      "reason": "凭锈迹证据辨认变化，与预测在哪种环境最易生锈不同。三个环境均未给出生锈记录，还需有水和有氧两项条件的依据。",
+      "checks": [
+        [
+          "stm-science",
+          31,
+          "本段要求依据变化前后的证据判断有无新物质。"
+        ],
+        [
+          "stm-science",
+          21,
+          "列举金属锈蚀条件另列于七至九年级。"
+        ],
+        [
+          "science-2022",
+          33,
+          "初版观察铁生锈的要求同样指向物质变化，未指定锈蚀条件。"
+        ],
+        [
+          "stm-science",
+          183,
+          "五至六年级第4项以燃烧和生锈为例观察有新物质产生的变化，未列出反应条件判别。"
+        ]
+      ],
+      "boundary": "年级范围",
+      "peer": "science.rust-marks-vs-surface-debris.q1"
+    },
+    "science.motor-structure-and-speed.z-pep-5b-motor-01": {
+      "topic": "science.motor-structure-and-speed",
+      "ref": "",
+      "source": "stm-science",
+      "page": 93,
+      "reason": "拆掉磁铁后线圈转动减弱的对照题给出了两个部件及结果。本题需要凭记忆从零件名称中找出这一组合，电能转化要求没有列出该装置的构造。",
+      "checks": [
+        [
+          "science-2017",
+          55,
+          "旧版17.2在一至二年级认识简单产品结构，五至六年级举例保温、防霉等技术。"
+        ],
+        [
+          "stm-science",
+          43,
+          "直流电动机模型安装列在七至九年级。"
+        ],
+        [
+          "stm-science",
+          91,
+          "五至六年级12.1②关注工程由多个系统组成，不列电动机零件。"
+        ],
+        [
+          "stm-science",
+          114,
+          "识别日常生活中的能量转化，与列出电动机的主要部件是不同要求。"
+        ]
+      ],
+      "boundary": "材料结构",
+      "peer": "science.motor-structure-and-speed.z-pep-5b-motor-03"
+    },
+    "science.sensory-organs-stimulus-response.z-r32-5l-8-basic": {
+      "topic": "science.sensory-organs-stimulus-response",
+      "ref": "",
+      "source": "science-2017",
+      "page": 39,
+      "reason": "连续图像题可用刺激与知觉反应的对应来判断。本题只有光源移开后的短时印象，三个备选项都是术语，仍须知道这种现象的专名。",
+      "checks": [
+        [
+          "science-2017",
+          26,
+          "旧版6.2.1说明光进入眼睛时能看见物体，没有涉及刺激结束后的短时视觉印象。"
+        ],
+        [
+          "stm-science",
+          39,
+          "现行五至六年级学业要求涉及看见物体的原因、反射和色散。"
+        ]
+      ],
+      "boundary": "名称数量",
+      "peer": "science.sensory-organs-stimulus-response.z-pep-5b-sense-04"
+    },
+    "science.separation-salt-sand-two-step.q1": {
+      "topic": "science.separation-salt-sand-two-step",
+      "ref": "",
+      "source": "stm-science",
+      "page": 24,
+      "reason": "另一题要求评价先加水能否拉开盐与沙的差异。这里方案已给定，须具体预测盐能否随水通过滤纸，既没有滤后观察记录，也没有同学段对滤液成分的明确要求。",
+      "checks": [
+        [
+          "stm-science",
+          20,
+          "按物质特点分开混合物在三至四年级。"
+        ],
+        [
+          "stm-science",
+          34,
+          "七至九年级的活动建议涉及粗盐除去不溶性杂质。"
+        ],
+        [
+          "stm-science",
+          115,
+          "题目直接给出加水和过滤步骤，不要求评价或改进分离方案。"
+        ],
+        [
+          "science-2022",
+          20,
+          "初版把按性质分离混合物列在三至四年级。"
+        ]
+      ],
+      "boundary": "年级范围",
+      "peer": "science.separation-salt-sand-two-step.q2"
+    },
+    "science.solar-collector-color-angle-reflector.z-pep-5a-solar-02": {
+      "topic": "science.solar-collector-color-angle-reflector",
+      "ref": "",
+      "source": "stm-science",
+      "page": 48,
+      "reason": "对照题限定我国大部分地区，本题没有给观察地点或日期。垂直接收阳光与固定朝南不是等价条件，不能把一处的安装方向作为普遍结论。",
+      "checks": [
+        [
+          "stm-science",
+          43,
+          "影响传热的主要因素不等于给出了集热面固定朝南的适用范围。"
+        ],
+        [
+          "stm-science",
+          73,
+          "不同季节正午影长的观察没有给出本题安装地的太阳方位。"
+        ],
+        [
+          "stm-science",
+          184,
+          "五至六年级第16项观察太阳能取暖器的热辐射现象。活动没有给出特定地点的安装朝向。"
+        ]
+      ],
+      "boundary": "证据条件",
+      "peer": "science.solar-collector-color-angle-reflector.z-pep-5a-solar-05"
+    },
+    "science.solar-terms-and-seasonal-cycle.z-pep-5b-season-02": {
+      "topic": "science.solar-terms-and-seasonal-cycle",
+      "ref": "",
+      "source": "stm-science",
+      "page": 75,
+      "reason": "解释农谚反映季节规律，不需要知道节气如何划分。本题却须区分昼夜周期、月相周期和节气在公转轨道上的位置，不能以认识四季替代。",
+      "checks": [
+        [
+          "stm-science",
+          74,
+          "节气和公转的对应在七至九年级9.3项明列。本题没有给出节气与四季关系的材料。"
+        ],
+        [
+          "stm-science",
+          76,
+          "教学策略提到长期观察节气的周期性，解释节气与公转关系的学业要求属于七至九年级。"
+        ],
+        [
+          "stm-science",
+          77,
+          "模拟实验按学段区分，五至六年级解释昼夜与四季，七至九年级解释节气成因。"
+        ],
+        [
+          "science-2017",
+          47,
+          "旧版观察影子、模拟地球运动的活动没有要求把节气与公转位置相联系。"
+        ],
+        [
+          "stm-science",
+          78,
+          "以节气和地球运动的关系为主题的项目研究明确列在七至九年级。"
+        ]
+      ],
+      "boundary": "年级范围",
+      "peer": "science.solar-terms-and-seasonal-cycle.z-pep-5b-season-04"
+    },
+    "science.sunlight-spectrum-and-color-mixing.z-pep-5a-light-03": {
+      "topic": "science.sunlight-spectrum-and-color-mixing",
+      "ref": "",
+      "source": "stm-science",
+      "page": 39,
+      "reason": "白光通过三棱镜出现彩色光带能说明白光含多种色光。本题需判断三束特定色光叠加后的结果，缺少混色实验和光强配比的依据。",
+      "checks": [
+        [
+          "stm-science",
+          38,
+          "3.3㉖明确将白光组成与不同色光混合的实验列在七至九年级。"
+        ],
+        [
+          "stm-science",
+          42,
+          "五至六年级实验建议用三棱镜观察太阳光色散。"
+        ],
+        [
+          "science-2022",
+          38,
+          "初版同样把不同色光的混合安排在七至九年级。"
+        ]
+      ],
+      "boundary": "年级范围",
+      "peer": "science.prism-white-light-spread.q2"
+    },
+    "science.air-release-direction-tethered-model.q1": {
+      "topic": "science.air-release-direction-tethered-model",
+      "ref": "",
+      "source": "stm-science",
+      "page": 41,
+      "reason": "相似示意题明示反冲并要求预测装置运动。本题只有气流方向与轨道，沿轨道的两个方向都可行，仍需补上排气与反冲方向相反的关系。不能借用装置设计的登记。",
+      "checks": [
+        [
+          "stm-science",
+          36,
+          "本段第3.1项提到力能使物体启动，没有给出气流方向与受力方向的关系。"
+        ],
+        [
+          "science-2017",
+          95,
+          "水火箭案例的相互作用目标对应三至四年级。"
+        ],
+        [
+          "science-2017",
+          96,
+          "图示讲解水流喷射方向与运动方向的关系，不能把该案例当作六年级要求。"
+        ],
+        [
+          "science-2017",
+          94,
+          "水火箭案例对应工程设计中对条件和限制的考虑，实际适用年级标在下一页。"
+        ],
+        [
+          "stm-science",
+          111,
+          "上页开始的七至九年级水火箭案例在此说明喷出物质产生反推力的原理，不能移作六年级的要求。"
+        ],
+        [
+          "stm-science",
+          13,
+          "从设计图挑选原理并改进装置需要设计任务。题目没有给出反冲原理，也未要求设计或改进。"
+        ]
+      ],
+      "boundary": "年级范围",
+      "peer": "science.rocket-design-test-and-improve.r689.basic"
+    },
+    "science.aircraft-types-and-lift-principles.z-pep-6b-flight-01": {
+      "topic": "science.aircraft-types-and-lift-principles",
+      "ref": "",
+      "source": "stm-science",
+      "page": 74,
+      "reason": "航天技术的发展实例可以帮助辨认航天器，但题目还要区分航空器的飞行环境和火箭在大气层内外的运行范围。单个航天实例未给出三者的分类条件。",
+      "checks": [
+        [
+          "science-2017",
+          46,
+          "第13.4项要求关注空间技术发展，未给出三种飞行器的分类依据。"
+        ],
+        [
+          "stm-science",
+          75,
+          "五至六年级的航天发展历程和进展不足以判别各类飞行器的运行范围。"
+        ]
+      ],
+      "boundary": "概念边界"
+    },
+    "science.eclipse-sun-earth-moon-alignment.q1": {
+      "topic": "science.eclipse-sun-earth-moon-alignment",
+      "ref": "",
+      "source": "stm-science",
+      "page": 75,
+      "reason": "灯、小球和大球的身份已经给定。要辨别日食和月食，还要知道月影落到地球上与地影落到月球上各对应哪种天象，这超出了读出三球位置的要求。",
+      "checks": [
+        [
+          "science-2017",
+          47,
+          "观察月相和模拟日地月运动未要求给日月食命名。"
+        ],
+        [
+          "stm-science",
+          77,
+          "用三球仪说明日食和月食成因的要求在七至九年级。"
+        ],
+        [
+          "stm-science",
+          74,
+          "按日地月的相对运动说明两种食的原因列在七至九年级9.4项。"
+        ]
+      ],
+      "boundary": "年级范围"
+    },
+    "science.eclipse-sun-earth-moon-alignment.q4": {
+      "topic": "science.eclipse-sun-earth-moon-alignment",
+      "ref": "",
+      "source": "stm-science",
+      "page": 39,
+      "reason": "光路畅通只能说明这个位置没有被地球遮住。要从这点断定不能发生月食，还需知道月食要求月球进入地影。识别月相变化没有给出这一必要条件。",
+      "checks": [
+        [
+          "stm-science",
+          75,
+          "用模型理解日地月相对运动和周期现象，未给月食的必要条件。"
+        ],
+        [
+          "stm-science",
+          74,
+          "月食成因列在七至九年级第9.4项。"
+        ],
+        [
+          "stm-science",
+          36,
+          "光沿直线传播能帮助判断光路，未规定从月球是否受光推出月食的必要条件。"
+        ]
+      ],
+      "boundary": "年级范围"
+    },
+    "science.gear-drive-speed-count-mesh.original-records-grade-6-p44-basic": {
+      "topic": "science.gear-drive-speed-count-mesh",
+      "ref": "",
+      "source": "stm-science",
+      "page": 115,
+      "reason": "不打滑说明链条和链轮配合，但要用三十六除以十二，还得建立同一段链条经过两轮的齿数相同这一关系。认识轮轴用途无法单独确定圈数。",
+      "checks": [
+        [
+          "science-2022",
+          43,
+          "第4.1项列出的轮轴等简单机械未涉及链轮的齿数换算。"
+        ],
+        [
+          "stm-science",
+          45,
+          "五至六年级学业要求是知道常见简单机械及应用，未规定链传动比。"
+        ]
+      ],
+      "boundary": "变化机理"
+    },
+    "science.gear-drive-speed-count-mesh.original-records-grade-6-p44-transfer": {
+      "topic": "science.gear-drive-speed-count-mesh",
+      "ref": "",
+      "source": "stm-science",
+      "page": 115,
+      "reason": "答三圈、六圈还是两圈，取决于怎样把主动轮转数换成通过的齿数。五至六年级简单机械的应用要求没有规定啮合传动的齿数关系。",
+      "checks": [
+        [
+          "stm-science",
+          48,
+          "观察工具的使用侧重认识简单机械的作用，未给齿数与圈数的关系。"
+        ],
+        [
+          "science-2022",
+          115,
+          "模型分析和推理需要有可用前提，不能由操作名称补出传动比。"
+        ],
+        [
+          "stm-science",
+          45,
+          "五至六年级的要求是认识简单机械及应用，轮轴一例不能提供本题的啮合或传动规则。"
+        ]
+      ],
+      "boundary": "变化机理"
+    },
+    "science.gear-mesh-direction-sequence.q1": {
+      "topic": "science.gear-mesh-direction-sequence",
+      "ref": "",
+      "source": "stm-science",
+      "page": 115,
+      "reason": "一个齿轮顺时针转动时，必须先确定两轮接触处齿的运动方向，再推出另一个齿轮的转向。这一约束没有由题图或同学段简单机械活动给出。",
+      "checks": [
+        [
+          "stm-science",
+          138,
+          "五至六年级提出解释简单模型的结构，但题中没有接触处的运动箭头可读。"
+        ],
+        [
+          "science-2022",
+          43,
+          "常见简单机械及应用未列相邻外齿轮的转向。"
+        ],
+        [
+          "stm-science",
+          45,
+          "五至六年级的要求是认识简单机械及应用，轮轴一例不能提供本题的啮合或传动规则。"
+        ]
+      ],
+      "boundary": "变化机理"
+    },
+    "science.gear-mesh-direction-sequence.q2": {
+      "topic": "science.gear-mesh-direction-sequence",
+      "ref": "",
+      "source": "stm-science",
+      "page": 115,
+      "reason": "从第一轮推到第三轮要先知道每一对外啮合齿轮都会反向。若缺少这条规则，两次接触并不能自行推出末轮与首轮同向。",
+      "checks": [
+        [
+          "stm-science",
+          43,
+          "第4.1项未规定连续外啮合传动的转向。"
+        ],
+        [
+          "stm-science",
+          184,
+          "本段第17至20项观察杠杆、轮轴、斜面、滑轮的应用，未涉及连续外啮合。"
+        ],
+        [
+          "stm-science",
+          45,
+          "五至六年级的要求是认识简单机械及应用，轮轴一例不能提供本题的啮合或传动规则。"
+        ]
+      ],
+      "boundary": "变化机理"
+    },
+    "science.lungs-to-blood-to-tissues-route.q1": {
+      "topic": "science.lungs-to-blood-to-tissues-route",
+      "ref": "",
+      "source": "stm-science",
+      "page": 50,
+      "reason": "对照题给出气道、血路图例和追踪起点，能按图读出路径。原题没有图例，须直接知道气体交换后氧由血液运输。低年级拓展材料不足以作本段的直接要求。",
+      "checks": [
+        [
+          "science-2017",
+          39,
+          "第10.2项在三至四年级要求简述呼吸器官，未要求追踪运氧途径。"
+        ],
+        [
+          "stm-science",
+          51,
+          "第5.5项在七至九年级明确列出气体交换和血液循环。"
+        ],
+        [
+          "stm-science",
+          10,
+          "模型解释需有可供分析的结构或过程信息。原题没有可循的气道与血流路径图。"
+        ]
+      ],
+      "boundary": "年级范围",
+      "peer": "science.lungs-to-blood-to-tissues-route.q2"
+    },
+    "science.paper-recycling-calculation-and-waste-sorting.z-pep-6a-recycle-01": {
+      "topic": "science.paper-recycling-calculation-and-waste-sorting",
+      "ref": "",
+      "source": "stm-science",
+      "page": 85,
+      "reason": "同组换算题把每吨产八百千克写在题干中，本题却要求自行给出这一产率。资源循环利用没有固定出纸率，仅凭一吨投入量无法区分一百与八百千克。",
+      "checks": [
+        [
+          "stm-science",
+          89,
+          "本段垃圾减量项目考察分类标准、回收意义与再利用，没有统一出纸率。"
+        ],
+        [
+          "stm-science",
+          115,
+          "只给回收质量，缺少计算时应依据的产出比例或对应质量。"
+        ],
+        [
+          "stm-science",
+          114,
+          "分析资源利用中的现象不提供生产产率。同组另一题明确给出每吨废纸的产出假设。"
+        ]
+      ],
+      "boundary": "教材实例",
+      "peer": "science.paper-recycling-calculation-and-waste-sorting.z-pep-6a-recycle-03"
+    },
+    "science.solar-lunar-eclipse-and-relative-motion.z-pep-6b-eclipse-02": {
+      "topic": "science.solar-lunar-eclipse-and-relative-motion",
+      "ref": "",
+      "source": "stm-science",
+      "page": 75,
+      "reason": "地球在中间是相对位置，月球进入地影才是识别月食的关键。仅描述日地月怎样运动，没有要求学生从月食名称还原这一遮挡条件。",
+      "checks": [
+        [
+          "science-2017",
+          46,
+          "五至六年级第13.4项要求描述日地月相对大小和运动方式。"
+        ],
+        [
+          "stm-science",
+          74,
+          "对月食成因的明确要求在七至九年级。"
+        ]
+      ],
+      "boundary": "年级范围"
+    },
+    "science.solar-lunar-eclipse-and-relative-motion.z-pep-6b-eclipse-03": {
+      "topic": "science.solar-lunar-eclipse-and-relative-motion",
+      "ref": "",
+      "source": "stm-science",
+      "page": 75,
+      "reason": "只知道月球绕地球运动，还不能在地球居中和月球居中之间选择。需要额外知道日食时从地球看太阳被月球遮挡，相关模拟解释列在更高学段。",
+      "checks": [
+        [
+          "science-2017",
+          47,
+          "模拟日地月运动只提供相对运动情境，未列由日食反推三者位置。"
+        ],
+        [
+          "stm-science",
+          77,
+          "模拟解释日食的活动属于七至九年级。"
+        ],
+        [
+          "stm-science",
+          74,
+          "同一模型要从遮挡关系识别日食的成因，明确要求属于七至九年级。"
+        ]
+      ],
+      "boundary": "年级范围"
+    },
+    "science.solar-system-members-and-dwarf-planets.z-pep-6b-solar-02": {
+      "topic": "science.solar-system-members-and-dwarf-planets",
+      "ref": "",
+      "source": "stm-science",
+      "page": 73,
+      "reason": "八颗行星的名单只能排除冥王星仍是大行星。其余选项要求区分矮行星、恒星和卫星，还涉及二〇〇六年的分类决定，缺少同段依据。",
+      "checks": [
+        [
+          "stm-science",
+          78,
+          "本段模型涉及恒星、行星、卫星的区别，未涉及矮行星及分类调整。"
+        ],
+        [
+          "science-2017",
+          46,
+          "第13.4项未给出冥王星分类史。"
+        ]
+      ],
+      "boundary": "名称数量"
+    },
+    "science.star-brightness-distance-and-constellations.z-pep-6b-star-01": {
+      "topic": "science.star-brightness-distance-and-constellations",
+      "ref": "",
+      "source": "stm-science",
+      "page": 73,
+      "reason": "星图中辨识大熊座等具体星座，不要求记住全天分区总数。题面也没有提供全天分区图或表格让学生数出八十八个。",
+      "checks": [
+        [
+          "science-2017",
+          46,
+          "第13.4项提及大熊座和猎户座等主要星座，未列总数。"
+        ],
+        [
+          "stm-science",
+          77,
+          "观察不同季节的星图并辨认星座，未要求记忆全天共划分多少个星座。"
+        ]
+      ],
+      "boundary": "名称数量"
+    },
+    "science.sustainable-resource-development.z-pep-6a-dev-02": {
+      "topic": "science.sustainable-resource-development",
+      "ref": "",
+      "source": "stm-science",
+      "page": 85,
+      "reason": "能从采矿实例讨论土地破坏和污染，不等于能辨认两种采掘方法。原题不含矿层深浅的资料，必须预先知道露天开采和地下挖掘这两个名称。",
+      "checks": [
+        [
+          "stm-science",
+          44,
+          "本段列了解化石能源，没有列采煤工艺。"
+        ],
+        [
+          "stm-science",
+          89,
+          "调查地区化石能源分布和利用列在七至九年级，未指定两类采煤方法。"
+        ]
+      ],
+      "boundary": "教材实例",
+      "peer": "science.sustainable-resource-development.z-pep-6a-dev-03"
+    },
+    "science.volcano-eruption-effects-and-benefits.z-pep-6b-volcano-03": {
+      "topic": "science.volcano-eruption-effects-and-benefits",
+      "ref": "",
+      "source": "science-2017",
+      "page": 51,
+      "reason": "危害题列举道路、航空等受到的影响。本题的硫黄形成与土壤肥力变化发生在自然环境中，未说明人怎样利用它们。仅辨别选项的褒贬不能作为掌握这两种作用的证据。",
+      "checks": [
+        [
+          "science-2017",
+          49,
+          "地壳运动与火山喷发说明火山的成因，未规定硫黄和土壤肥力的变化。"
+        ],
+        [
+          "stm-science",
+          114,
+          "五至六年级要求举例说明自然过程对人类活动的影响，题中缺少人类如何利用这些变化的环节。"
+        ]
+      ],
+      "boundary": "概念边界",
+      "peer": "science.volcano-eruption-effects-and-benefits.z-pep-6b-volcano-02"
+    },
+    "science.read-compression-and-extension-in-a-simply-supported-beam.zj8u-p196-basic": {
+      "topic": "science.read-compression-and-extension-in-a-simply-supported-beam",
+      "ref": "",
+      "source": "stm-science",
+      "page": 138,
+      "reason": "对照题给出上下两排标记，用间距变化检测压缩和拉伸。本题没有标记数据，要从支撑、载荷与下弯直接推出两侧形变，缺少该分层规律的课标依据。",
+      "checks": [
+        [
+          "stm-science",
+          41,
+          "相互作用可使物体形变，不能直接说明横梁哪一层缩短。"
+        ],
+        [
+          "stm-science",
+          103,
+          "题目不要求设计或评估梁的方案，不能按工程设计中的模拟分析登记。"
+        ],
+        [
+          "stm-science",
+          108,
+          "纸桥案例比较形状和承重，属于一至二年级，不能替代初中分层形变要求。"
+        ],
+        [
+          "stm-science",
+          9,
+          "第四学段的力和运动要求可用于分析受力结果，不能直接指定横梁内部不同位置的应变方向。"
+        ]
+      ],
+      "boundary": "材料结构",
+      "peer": "science.read-compression-and-extension-in-a-simply-supported-beam.zj8u-p196-transfer"
+    }
+  }
+}

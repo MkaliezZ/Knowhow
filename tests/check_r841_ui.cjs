@@ -4,7 +4,7 @@ const assert = require('node:assert/strict');
 const {pathToFileURL} = require('node:url');
 const {chromium} = require('playwright');
 const details = require('../content/standards/r841-humanities.json');
-const versions = ['r844','r845'];
+const versions = ['r844','r845','r846'];
 const revision = versions.findLastIndex(v=>process.argv.includes('--'+v));
 const layers = versions.slice(0,revision+1).map(version=>({
   version,data:require('../content/standards/'+version+'-humanities.json')
@@ -52,6 +52,7 @@ async function check(browser) {
         delta.practice.forEach((x,i)=>{
           const topic=name+'.'+version+'.'+String(i+1).padStart(3,'0');
           const {title,rule,ref,page}=x;
+          priorRefs.add(ref);
           rows.push({topic,title,rule,ref,page});
           practice.push({...x,topic,status:version.toUpperCase()+' 原创双题'});
         });

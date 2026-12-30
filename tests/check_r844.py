@@ -262,7 +262,7 @@ def humanities(z, tables, *, version='R844', previous_version='R843', counts=Non
     assert linked.keys() == previous.keys() and len(linked) == sum(HUMANITIES.values())
     assert data.keys() == HUMANITIES.keys()
     assert all(lessons[k] == r for k, r in old.items())
-    claimed = {r['对应条款'] for r in old.values() if not r['版本'].endswith('新编')}
+    claimed = {r['对应条款'] for r in old.values()}
     used = {r[role] for r in old.values() for role in ('基础题', '迁移题')}
     defaults = {ref: row['示例编号'] for ref, row in previous.items()}
     for name, count in HUMANITIES.items():
