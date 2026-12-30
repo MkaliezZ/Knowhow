@@ -1,0 +1,82 @@
+.circuit-panel {
+  container-type: inline-size;
+  font-variant-numeric: tabular-nums;
+  min-width: 0;
+}
+.circuit-board {
+  position: relative;
+  max-width: 610px;
+  margin: 10px auto;
+  border-radius: 15px;
+  background: radial-gradient(#6896a838 1px, transparent 1.3px) 0 0 / 17px 17px,
+    linear-gradient(132deg,#f7faf3,#dbefea);
+}
+.circuit-board svg { display: block; width: 100%; height: auto; }
+.circuit-panel .circuit-board button {
+  display: block;
+  position: absolute;
+  width: 35%;
+  padding: 0;
+  margin: 0;
+  min-height: 44px;
+  border-radius: 12px;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+}
+.circuit-panel .circuit-board button:hover {
+  background: #ffffff29;
+  box-shadow: inset 0 0 0 2px #117566;
+}
+.circuit-toggle { left: 28.5%; top: 0; height: 30%; }
+.circuit-swap { left: 30.5%; bottom: 0; height: 26%; }
+.circuit-dial {
+  position: absolute;
+  left: 4%;
+  top: 49%;
+  width: 22%;
+  height: 24%;
+  min-height: 44px;
+  border-radius: 12px;
+  cursor: ew-resize;
+  touch-action: pan-y;
+}
+.circuit-dial:hover { box-shadow: inset 0 0 0 2px #117566; }
+.circuit-readings, .circuit-options, .circuit-task {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+.circuit-panel .circuit-readings span {
+  flex: 1 0 105px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4px 8px;
+  flex-wrap: wrap;
+  color: #385550;
+  font-size: 13px;
+}
+.circuit-readings b { color: #076a5b; font-size: 16px; }
+.circuit-panel .topic-input { margin-block: 5px; }
+.circuit-panel .topic-input span { min-width: 115px; }
+.circuit-panel .topic-input input { min-height: 44px; border: none; }
+.circuit-options button, .circuit-task button { min-height: 44px; flex: 1 0 auto; }
+.circuit-panel .circuit-comparison { margin: 10px 0; color: #35575b; font-size: 14px; }
+.circuit-task {
+  margin: 12px 0;
+  padding: 12px;
+  background: #edf7f3;
+  border-radius: 12px;
+}
+.circuit-task strong { flex: 1 0 210px; font-size: 14px; line-height: 1.6; }
+.circuit-task .circuit-check { color: #fff; background: #086859; }
+.circuit-task p { width: 100%; }
+@container (max-width: 380px) {
+  .circuit-panel .circuit-readings span { flex-direction: column; }
+  .circuit-panel .topic-input span { min-width: 0; font-size: 13px; }
+  .circuit-panel .topic-input input { flex-basis: 80px; }
+  .circuit-panel .circuit-options button { padding-inline: 6px; }
+  .circuit-task strong { flex-basis: 100%; }
+}

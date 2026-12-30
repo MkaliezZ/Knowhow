@@ -1,0 +1,35 @@
+/* The canvas and keyboard controls share the same project state. */
+.project-lab{--project-ink:#123e46;margin-top:9px;color:var(--project-ink);min-width:0}
+.project-lab .project-question{font-size:15px;line-height:1.65;margin:4px 0 11px}
+.project-lab .project-stage{position:relative;overflow:hidden;isolation:isolate;background:#edf6f3;max-width:570px;margin-inline:auto;border-radius:14px;user-select:none;-webkit-user-select:none}
+.project-stage svg{display:block;width:100%;height:auto;font:600 14px system-ui,sans-serif;font-variant-numeric:tabular-nums}
+.project-stage:has([data-control]){touch-action:pan-y pinch-zoom}
+.project-stage:has([data-vertical]){touch-action:pinch-zoom}
+.project-stage [data-control]{cursor:ew-resize;touch-action:none}
+.project-stage [data-vertical]{cursor:ns-resize}
+.project-stage [data-tap]{cursor:pointer;touch-action:manipulation}
+.project-stage [data-control]:hover,.project-stage [data-tap]:hover{filter:brightness(1.06)}
+.project-lab .project-legends{margin:6px 0 10px;font-size:13px;line-height:1.55;color:#365955}
+.project-lab .project-tools{display:grid;gap:10px;align-items:center;margin-top:11px}
+.project-lab .project-row{display:flex;align-items:center;gap:7px;flex-wrap:wrap;margin:0}
+.project-lab .project-row strong{font-weight:600;font-size:14px}
+.project-lab .project-row output{font-size:14px;font-variant-numeric:tabular-nums;color:#075d53;margin-left:auto}
+.project-lab .project-row input{flex:1 1 125px;accent-color:#077768;height:38px;margin:0 4px;min-width:0}
+.project-lab .project-choices{display:flex;gap:6px;flex-wrap:wrap}
+.project-lab .project-choices button{padding:8px 11px;margin:0;font-size:14px}
+.project-lab .project-choices button[aria-pressed=true]{color:#fff;background:#075f55;border-color:#075f55}
+.project-lab .project-check{display:flex;align-items:center;justify-content:center;background:#086f64;border-color:#086f64;color:#fff;font-weight:600;width:100%;margin:12px 0 0;font-size:15px}
+.project-lab .project-check:hover{background:#0c5c55}
+.project-lab .project-check:disabled{opacity:.65}
+.project-lab :focus-visible{outline:3px solid #986016;outline-offset:3px}
+@media(max-width:490px){
+ .project-lab .project-row strong{flex-basis:auto}
+ .project-lab .project-row input{flex-basis:100%;height:32px}
+ .project-lab .project-choices{width:100%}
+ .project-lab .project-choices button{flex:1 1 auto;font-size:14px;padding-inline:8px}
+ .project-lab .project-stage{margin-inline:-5px}
+}
+@media(pointer:coarse){
+ .project-lab .project-check,.project-lab .project-choices button{min-height:44px}
+ .project-lab .project-row input{height:44px}
+}

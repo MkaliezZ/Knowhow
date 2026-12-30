@@ -184,7 +184,7 @@ def check():
             previous='R847',
             extra=TABLES,
             ui=[
-                ((OLDER / 'study.js').read_bytes(), (ROOT / 'ui/study.js').read_bytes()),
+                ((OLDER / 'study.js').read_bytes(), (HERE / 'study.js').read_bytes()),
                 (css, css + b'\n' + (HERE / 'labs.css').read_bytes()),
                 (old_js, b'\n'.join([old_js, js, (HERE / 'labs.js').read_bytes()])),
             ],

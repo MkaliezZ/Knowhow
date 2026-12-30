@@ -1,0 +1,70 @@
+.study .compare-lab { container-type: inline-size; min-width: 0; }
+.study .compare-lab > svg {
+  display: block;
+  width: 100%;
+  max-width: 540px;
+  height: auto;
+  border-radius: 14px;
+  background: linear-gradient(150deg,#edf8f8,#faf8ef);
+  user-select: none;
+  -webkit-user-select: none;
+  font-variant-numeric: tabular-nums;
+}
+.study .mixture-lab > svg { touch-action: pan-x; }
+.mixture-lab [data-mass] { cursor: ns-resize; }
+.scope-lenses {
+  display: grid;
+  grid-template-columns: repeat(3,minmax(0,1fr));
+  gap: 6px;
+  max-width: 540px;
+  margin: 10px auto;
+}
+.study .scope-lenses button {
+  margin: 0;
+  padding: 8px 4px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 9px;
+  background: #f8faf9;
+  font-weight: 600;
+  color: #234f52;
+  font-size: 14px;
+  min-width: 0;
+}
+.study .scope-lenses button[aria-pressed="true"],
+.study .scope-lenses button[aria-pressed="true"]:not(:disabled):hover {
+  color: white;
+  background: #076b5e;
+  border-color: #076b5e;
+}
+.scope-lenses button span {
+  --band: #d44040;
+  position: relative;
+  width: 22px;
+  height: 33px;
+  margin-bottom: 7px;
+  border-radius: 3px 3px 7px 7px;
+  background: linear-gradient(#425c6b 13%, transparent 13% 64%, var(--band) 64% 79%, transparent 79%),
+    linear-gradient(90deg,#71879a,#fbfdff 38%,#a5bac5 68%,#536776);
+  box-shadow: inset 0 0 0 1px #21445746;
+}
+.scope-lenses button span::after {
+  content: "";
+  position: absolute;
+  left: 4px;
+  bottom: -6px;
+  width: 14px;
+  height: 7px;
+  background: linear-gradient(90deg,#385060,#899fa7 45%,#234254);
+  border-radius: 0 0 5px 5px;
+}
+.scope-lenses [data-objective="10"] span { --band: #e4b022; }
+.scope-lenses [data-objective="40"] span { --band: #1474bb; }
+@container (max-width: 368px) {
+  .study .scope-lenses button { flex-direction: column; font-size: 13px; gap: 5px; }
+  .study .compare-lab label { gap: 6px; }
+  .study .compare-lab label b { font-size: 14px; }
+}
+@media (max-width: 520px) {
+  .study .compare-lab { padding: 12px; margin-inline: -8px; }
+}

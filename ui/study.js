@@ -1,5 +1,6 @@
 // Both the service and the self-contained download use the same ordered layers.
 function startStudy(newCards, previous, core, hosted, supplement, grades, audit) {
+  registerR849(core, supplement, grades);
   const extended = {
     ...grades,
     cards:grades.cards.concat(previous.cards, newCards.cards),
@@ -12,8 +13,8 @@ function startStudy(newCards, previous, core, hosted, supplement, grades, audit)
 
 // Keep the existing card order and senior examples. Material-only exercises
 // remain searchable by ID without adding a card for each textbook example.
-function attachHumanities(byKey,grades,supplement,materials,owners,standards) {
-  for (const d of window.humanities || []) {
+function attachCourses(byKey,grades,supplement,materials,owners,standards) {
+  for (const d of [...window.humanities,...window.extendedCourses]) {
     const subject=d.subject;
     for (const {title,rule} of d.cards || []) {
       const key=subject+'/'+title;
@@ -33,7 +34,9 @@ function attachHumanities(byKey,grades,supplement,materials,owners,standards) {
       const row=[id,t.grade,t.band,t.title,null,null,t.goal];
       if (t.card) {
         const c=byKey.get(k);
-        if (!c.examples.some(e=>e[0]===id)) c.examples.push(row);
+        const pos = c.examples.findIndex(e=>e[0]===id);
+        if (pos < 0) c.examples.push(row);
+        else if (window.extendedCourses.includes(d)) c.examples[pos]=row;
       } else materials.push({subject,title:t.title,rule:t.goal,examples:[row],material:k});
       owners.set(id,k);
     }
@@ -54,7 +57,7 @@ function studyModel(core, supplement, grades) {
   for(const c of byKey.values()) for(const e of c.examples) previous.set(e[0],exercises(e));
   for(const e of Object.values({...core.linked,...supplement.linked})) previous.set(e[0],exercises(e));
   const {materials,owners,standards}=academy.attach(byKey,grades,supplement);
-  attachHumanities(byKey,grades,supplement,materials,owners,standards);
+  attachCourses(byKey,grades,supplement,materials,owners,standards);
   const examples = new Map();
   const cards = [...byKey.values()];
   for(const c of materials) byKey.set(key(c),c);
@@ -74,7 +77,7 @@ function studyModel(core, supplement, grades) {
     const lesson = grades.lessons[id];
     if (lesson) {
       const labels = lesson.usage === '课堂观察' ? ['听说活动一','听说活动二'] : ['基础题','迁移题'];
-      const pair = lesson.pair.map((q,i)=>({...q,label:labels[i]}));
+      const pair = lesson.pair.map((q,i)=>({...q,label:q.label||labels[i]}));
       if (lesson.quiz) pair.push({...lesson.quiz,label:lesson.usage==='课堂观察'?'口头练习':'独立自测'});
       return pair;
     }
@@ -82,7 +85,7 @@ function studyModel(core, supplement, grades) {
       const [prompt,answer,feedback] = supplement.practice[id];
       return [{prompt,answer,feedback,label:'独立自测'}];
     }
-    if (observation) return [{prompt:observation.activity,answer:observation.look_for,label:'课堂观察'}];
+    if (observation) return [{prompt:observation.activity,answer:observation.look_for,feedback:observation.support,label:'课堂观察'}];
     if (!item) return [];
     const [qid,prompt,options,answer,feedback] = item;
     return [{id:qid,prompt,options,answer,feedback,label:'例题'}];
@@ -112,6 +115,8 @@ function studyModel(core, supplement, grades) {
 function mountConcepts(core, hosted, supplement, grades) {
   const model = studyModel(core,supplement,grades);
   const {byKey, cards, key, exercises, examples, relations,owners,standards} = model;
+  const courses=[...academy.data,...window.humanities,...window.extendedCourses];
+  const courseBySubject=new Map(courses.map(d=>[d.subject,d]));
   const {icon,sky,logo} = studyArt;
   const {badge}=academy;
   const $ = id => document.getElementById(id);
@@ -126,8 +131,12 @@ function mountConcepts(core, hosted, supplement, grades) {
       const old=JSON.parse(localStorage.getItem('knowhow.study.v1'));
       if(old) prior=model.migrate(old);
     }
-    if (prior && Array.isArray(prior.bookmarks) && Array.isArray(prior.recent)) saved = {...saved,...prior};
+    if (prior && Array.isArray(prior.bookmarks) && Array.isArray(prior.recent)) {
+      if (!prior.expanded849) remapR849(prior);
+      saved = {...saved,...prior};
+    }
   } catch { stored = false; }
+  saved.expanded849=true;
   const remember = () => {
     try { localStorage.setItem(storageKey,JSON.stringify(saved)); }
     catch { stored=false; }
@@ -374,8 +383,8 @@ function mountConcepts(core, hosted, supplement, grades) {
   }
   function selection(c) {
     const k=key(c);
-    const interactive=state.band==='互动' && !studyLabs.has(k);
-    const available=e=>matchesGrade(e)&&(!interactive||topicLabs.has(e[0]));
+    const interactive=state.band==='互动' && !workshops.hasCard(k);
+    const available=e=>matchesGrade(e)&&(!interactive||workshops.has(e[0]));
     const detail=state.q&&c.details?.find(x=>norm(x.title).includes(norm(state.q))&&available(examples.get(x.topic)));
     const match=detail?examples.get(detail.topic):c.examples.find(e=>available(e)&&state.q&&exampleText.get(e[0]).includes(norm(state.q)));
     const last=state.tab==='review'?reviewItems(k)[0]:saved.last[k];
@@ -396,7 +405,7 @@ function mountConcepts(core, hosted, supplement, grades) {
       const tag=node('span','study-tag',c.subject);
       tag.dataset.subject=c.subject;
       bar.append(tag,node('span','',gradeText(current[1])));
-      if(studyLabs.has(k)||topicLabs.has(current[0])||c.material) bar.append(node('span','demo-mark',c.material?'资料':'互动'));
+      if(workshops.hasCard(k)||workshops.has(current[0])||c.material) bar.append(node('span','demo-mark',c.material?'资料':'互动'));
       const hit=match && grades.lessons[match[0]];
       const rule=node('span','study-summary',detail?detail.title+' · '+detail.rule:
         hit?.focus?hit.focus+' · '+(hit.subrule||c.rule):c.rule);
@@ -484,9 +493,9 @@ function mountConcepts(core, hosted, supplement, grades) {
       if(!c||state.subject&&state.subject!==c.subject) return false;
       if(state.tab==='review') return reviewItems(key(c)).length>0;
       if(state.band==='新增'&&!grades.updates.includes(key(c))) return false;
-      const interactive=state.band==='互动'&&!studyLabs.has(key(c));
+      const interactive=state.band==='互动'&&!workshops.hasCard(key(c));
       const general=searchData.get(key(c)).includes(q);
-      if(!c.examples.some(e=>matchesGrade(e)&&(!interactive||topicLabs.has(e[0]))&&(general||exampleText.get(e[0]).includes(q)))) return false;
+      if(!c.examples.some(e=>matchesGrade(e)&&(!interactive||workshops.has(e[0]))&&(general||exampleText.get(e[0]).includes(q)))) return false;
       if(!state.subject&&state.tab==='catalog'&&seen.has(c.rule)) return false;
       seen.add(c.rule);
       return true;
@@ -499,10 +508,11 @@ function mountConcepts(core, hosted, supplement, grades) {
     const bands=field('学段',[['全部学段',''],'小学','初中','高中','学前', ...(state.tab==='catalog'?[['互动演示','互动'],['本次新增','新增']]:[])],
       state.band,b=>filter({band:b,grade:''}));
     filters.append(select,bands,btn('清除筛选',()=>filter({grade:'',band:'',subject:'',q:''}),'subtle','refresh'));
-    const course=window.humanities?.find(d=>d.subject===state.subject);
-    if (state.tab==='catalog' && course && !state.q) {
+    const course=courseBySubject.get(state.subject);
+    if (state.tab==='catalog' && course && !state.q && state.band!=='新增') {
       // The selected pair may be a second pair on an existing task.
-      const lessons=course.details.filter(x=>matchesGrade(examples.get(x.topic)));
+      const lessons=(course.details||[]).filter(x=>matchesGrade(examples.get(x.topic)) &&
+        (state.band!=='互动'||workshops.has(x.topic)||workshops.hasCard(owners.get(x.topic))));
       if (lessons.length) {
         const picker=field('按年级选学',[['按年级选学','']],'',
           id=>{if(id) openCard(byKey.get(owners.get(id)),id,0);});
@@ -548,7 +558,6 @@ function mountConcepts(core, hosted, supplement, grades) {
   function reference() {
     const mode=state.band;
     const controls=node('div','study-filters');
-    const courses=[...academy.data,...(window.humanities||[])];
     const filters=[['全部学科',''],...courses.map(d=>d.subject)];
     const types=[['课标条目',''],['非双题登记','部分'],['全部原任务','任务'],['补充题组','补充'],['仅留资料','资料']];
     controls.append(field('学科',filters,state.subject,s=>filter({subject:s})),
@@ -603,7 +612,8 @@ function mountConcepts(core, hosted, supplement, grades) {
         }
         const go=btn('',()=>{
           const c=byKey.get(owners.get(chosen));
-          openCard(c,chosen,hit===1||scope(chosen)==='迁移题'?1:0);
+          const transfer=hit===1 || ((hit??-1)<0 && task(chosen).pair.length>1 && scope(chosen)==='迁移题');
+          openCard(c,chosen,transfer?1:0);
         },'study-primary');
         const warning=node('p','evidence-warning');
         if((choices||[id]).some(i=>task(i).caution)) row.append(warning);
@@ -623,6 +633,7 @@ function mountConcepts(core, hosted, supplement, grades) {
     });
   }
   function render() {
+    workshops.dispose(body);
     body.replaceChildren();
     search.value=state.q;
     search.placeholder=state.tab==='reference'?'查课标、任务、题号…':'搜索知识点、例题…';
@@ -764,7 +775,7 @@ function mountConcepts(core, hosted, supplement, grades) {
         select.setAttribute('aria-pressed',String(item.topic===e[0]));
         group.append(select);
       }
-      const longList=c.details.length>8 && window.humanities?.some(d=>d.subject===c.subject);
+      const longList=c.details.length>8;
       if (longList) {
         const chooser=fold('切换要点（'+c.details.length+'）');
         chooser.append(group);
@@ -775,7 +786,7 @@ function mountConcepts(core, hosted, supplement, grades) {
         const body=node('span','',item.rule);
         text.append(node('strong','',item.title+'　'),body);
         summary.append(text);
-        if(window.humanities?.some(d=>d.subject===c.subject)) {
+        if(courseBySubject.has(c.subject) && e[1]>=1 && e[1]<=9) {
           const reveal=btn('',()=>{
             body.hidden=!body.hidden;
             reveal.textContent=body.hidden?'核对讲解':'遮住讲解';
@@ -818,8 +829,34 @@ function mountConcepts(core, hosted, supplement, grades) {
       label.append(field('拓展练习',[['选择原题组（'+rows.length+'）',''],...options],'',id=>{if(id) visit(id);}));
       summary.append(label);
     }
-    if(studyLabs.has(k)) summary.append(studyLabs.create(k));
-    if(topicLabs.has(e[0])) summary.append(topicLabs.create(e[0]));
+    const note=studyR849.notes[e[0]];
+    if(note && !c.details?.some(item=>item.topic===e[0]) && note!==c.rule) {
+      const aside=fold('回忆要点 · '+e[3]);
+      aside.classList.add('example-note');
+      aside.append(node('p','',note));
+      summary.append(aside);
+    }
+    if(workshops.hasCard(k)) summary.append(workshops.card(k,e[0]));
+    if(workshops.has(e[0])) summary.append(workshops.create(e[0]));
+    const themes=Object.values(lesson?.activities||{}).filter(row=>row.length===5);
+    if(themes.length) {
+      const list=node('section','activity-deck');
+      const label=node('label','','活动方案');
+      const choice=field('选择活动方案',themes.map(([title],i)=>[title,String(i)]),'0',draw);
+      const steps=node('div');
+      label.append(choice);
+      list.append(label,steps);
+      function draw() {
+        const [,url,task,product,lookFor]=themes[choice.selectedIndex];
+        const show=fold('自查作品');
+        show.append(node('p','',lookFor),ref('查看指导纲要附件',url));
+        steps.replaceChildren(node('p','',task),node('strong','','留下的作品'),node('p','',product),show);
+      }
+      draw();
+      summary.append(list);
+    }
+    const coach=sceneCoach.mount(c,e,c.details?.find(x=>x.topic===e[0])?.rule||note);
+    if(coach) summary.append(coach);
     const versions=c.material?[]:cards.filter(x=>x.rule===c.rule);
     if(versions.length>1) {
       const pick=node('label','switch-subject','同一规律的学科示例');
@@ -1053,14 +1090,21 @@ function mountConcepts(core, hosted, supplement, grades) {
       box.append(...choices,result,ref(section,url),node('p','',drill.id+' · '+drill.ref));
       work.append(box);
     }
-    if(hosted) work.append(btn('查看原任务与诊断练习',()=>run(async()=>{
+    if(hosted&&(!e[0].includes('.r849.')||lesson?.origin)) work.append(btn('查看原任务与诊断练习',()=>run(async()=>{
       const tid=grades.lessons[e[0]]?.origin||e[0];
       history.pushState(null,'','#topic='+encodeURIComponent(tid));
       await select(tid,false);
       for(const item of navButtons.values()) item.removeAttribute('aria-current');
     }),'subtle','book'));
     left.append(summary,work);
-    const peers=relations.get(k);
+    const relevant=relations.get(k).filter(r=>r.to!==k);
+    // Keep the selected example's evidence first, even on densely linked cards.
+    const peers=[], linked=new Set();
+    for(const r of [...relevant.filter(r=>r.start===e[0]),...relevant.filter(r=>r.start!==e[0])]) {
+      if(linked.has(r.to)) continue;
+      peers.push(r); linked.add(r.to);
+      if(peers.length===4) break;
+    }
     if(peers.length) {
       rail.append(node('h3','','关联知识点'));
       for(const route of peers) {

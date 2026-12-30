@@ -6,6 +6,12 @@ Counts, downloads and outstanding checks refer to the versions listed below.
 
 ## Version history
 
+**R849 Interactive science and optional generation** · [Guide and checks](handoff/R849/README.md) · [Source grades](handoff/R849/coverage.csv) · [Interactive coverage](handoff/R849/interaction-coverage.csv)
+
+Open a cell cutaway, change circuit components, compare moon phases or move a ridge. The offline reader and local Rust service share these tools. The optional Python helper can request an activity from a compatible model. It accepts validated scene data for circuits, cells, layered diagrams and variable plots. All four formats passed local mock tests. Live model quality remains unverified.
+
+Across 14 subjects, the reader includes 18,192 original tasks for grades 1–9. Of these, 116 link to an activity by ID, 1,577 only share a card-level tool and 16,499 still lack a built-in tool. The 758 previously missing original tasks and 243 expanded tasks come from five subject banks. Geography and integrated practice add 53 authored lessons and 106 questions.
+
 **R848 Interactive teaching tools and citation review** · [Scope and checks](handoff/R848/README.md) · [Tools and examples](handoff/R848/interaction.md) · [Humanities lessons](handoff/R848/lessons.csv) · [Practice](handoff/R848/practice.csv) · [Corrections](handoff/R848/corrections.csv) · [Science review](handoff/R848/review.csv)
 
 **24 new offline tools cover 45 topics.** Choose a tool on the home page or open a linked topic. Change the date to explore lunar phases, compare daylight at different latitudes, excavate a soil layer or respond to a suspicious message. All humanities lessons now support recall practice.

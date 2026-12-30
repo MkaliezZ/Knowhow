@@ -30,6 +30,14 @@ async function check(browser, width) {
       isR844:typeof registerR844==='function',isR845:typeof registerR845==='function',isR846:typeof registerR846==='function',isR847:typeof registerR847==='function',isR848:typeof registerR848==='function',
       partial:studyData.flatMap(d=>Object.values(d.standards)).filter(row=>!row[4]).length
     }));
+    const extended = await page.evaluate(()=>{
+      const extra=window.extendedCourses||[];
+      const clauses=extra.flatMap(d=>Object.values(d.standards));
+      return {clauses:clauses.length,partial:clauses.filter(row=>!row[4]).length,
+        tasks:extra.flatMap(d=>Object.keys(d.tasks)).length,
+        more:extra.flatMap(d=>Object.keys(d.more)).length+
+          (typeof studyR849==='undefined'?0:Object.values(studyR849.lessons).flat().length)};
+    });
     const additional = await page.evaluate(()=>window.humanities?.length===3);
     if (process.argv.includes('--r844')) assert.ok(isR844,'Expected R844 reader');
     if (process.argv.includes('--r846')) assert.ok(isR846 && isR845,'Expected R846 and earlier registrations');
@@ -98,7 +106,7 @@ async function check(browser, width) {
     const mode = find('[aria-label="资料类型"]');
     const search = find('.study-search');
     const count = ()=>find('.match-count').innerText();
-    assert.equal(await count(),((isR838?3551:reviewed?3550:3515)+extraClauses+(additional?561:0))+' 条');
+    assert.equal(await count(),((isR838?3551:reviewed?3550:3515)+extraClauses+extended.clauses+(additional?561:0))+' 条');
     await search.fill('english.regular-plural-word-endings.q2');
     await find('.source-actions .study-primary').first().click();
     assert.equal(await find('.mini-quiz').getAttribute('data-question'),'english.regular-plural-word-endings.q2');
@@ -109,15 +117,15 @@ async function check(browser, width) {
     assert.equal(await find('.mini-quiz').getAttribute('data-question'),'english.food-offer-polite-choice.q3');
     await tab('reference');
     await mode.selectOption('部分');
-    assert.equal(await count(),partial+' 条');
+    assert.equal(await count(),(partial+extended.partial)+' 条');
     await find('.source-actions .study-primary').first().click();
     assert.match(await find('.lesson-task .study-fold:not([data-drill])').textContent(),/直引|仅条目/);
     await tab('reference');
     await mode.selectOption('任务');
-    assert.equal(await count(),additional?'23293 条':'19594 条');
+    assert.equal(await count(),((additional?23293:19594)+extended.tasks)+' 条');
     if (isR841) {
       await mode.selectOption('补充');
-      assert.equal(await count(),(949+newPairs+Object.values(practice.subjects).flat().length+(additional?17:0)+humanitiesPairs)+' 条');
+      assert.equal(await count(),(949+newPairs+Object.values(practice.subjects).flat().length+(additional?17:0)+humanitiesPairs+extended.more)+' 条');
     }
     await mode.selectOption('资料');
     await find('.source-actions .study-primary').first().click();
@@ -250,7 +258,7 @@ async function check(browser, width) {
       const widgets=studyLabs.keys();
       for(const k of widgets) {
         visit(k,'');
-        const box=document.querySelector('.lab-widget,.lens-demo');
+        const box=document.querySelector('.lab-widget,.lens-demo,.topic-lab[data-model=circuit],.topic-lab[data-model=cell]');
         if(!box||!box.querySelector('output')?.textContent||document.documentElement.scrollWidth>innerWidth+1)
           throw Error('Missing or overflowing widget '+k);
       }

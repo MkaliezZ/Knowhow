@@ -1,0 +1,42 @@
+.art-lab {
+  container-type: inline-size;
+  min-width: 0;
+  font-variant-numeric: tabular-nums;
+}
+.art-stage {
+  max-width: 560px;
+  overflow: hidden;
+  margin: 12px auto;
+  border-radius: 14px;
+  background: #e9f1ef;
+  user-select: none;
+  -webkit-user-select: none;
+}
+.art-stage svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  cursor: grab;
+  touch-action: none;
+}
+.art-stage svg:active { cursor: grabbing; }
+.art-tools .topic-input { margin: 6px 0; }
+.art-tools .topic-input span { min-width: 68px; }
+.art-tools .topic-input input { min-height: 44px; border: 0; }
+.art-tools .topic-input button { flex: 1; min-height: 44px; }
+.art-lab .art-check {
+  display: block;
+  width: 100%;
+  min-height: 44px;
+  margin-top: 12px;
+  background: #076b5e;
+  color: #fff;
+  border-color: #076b5e;
+  font-weight: 600;
+}
+@container (max-width: 375px) {
+  .art-tools .topic-input button { padding-inline: 6px; flex-basis: auto; }
+  .art-tools .topic-input span { min-width: 0; font-size: 13px; }
+  .art-tools .topic-input input { flex-basis: 95px; }
+  .art-tools .topic-input[role="group"] span { flex-basis: 100%; }
+}

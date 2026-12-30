@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "topic": "geography.r848.010",
+  "grade": 7,
+  "scene": {
+    "model": "diagram",
+    "title": "调换高地，视线还能通过吗？",
+    "predict": "甲和乙在同一高度，向右的箭头表示两点之间的视线。切换两种地形，点选黄色区域。哪一次视线被挡住了？",
+    "settings": {
+      "states": [
+        {"name":"低地","detail":"侧视示意。两处台地不动，只改变中间高地的高度。","parts":[
+          {"shape":"box","x":45,"y":151,"w":50,"h":122,"tone":"teal","label":"甲","detail":"甲站在左侧台地顶端。"},
+          {"shape":"box","x":315,"y":151,"w":50,"h":122,"tone":"teal","label":"乙","detail":"乙站在右侧台地顶端。"},
+          {"shape":"box","x":180,"y":169,"w":90,"h":86,"tone":"gold","label":"中间高地","detail":"顶面低于视线。"},
+          {"shape":"arrow","x":45,"y":90,"w":270,"h":0,"tone":"blue","label":"视线","detail":"连线从高地上方经过。"}
+        ]},
+        {"name":"高地","detail":"端点不动。对照两幅图里黄色顶面和连线的位置。","parts":[
+          {"shape":"box","x":45,"y":151,"w":50,"h":122,"tone":"teal","label":"甲","detail":"甲的高度和位置都没有变化。"},
+          {"shape":"box","x":315,"y":151,"w":50,"h":122,"tone":"teal","label":"乙","detail":"乙和甲仍在同一高度。"},
+          {"shape":"box","x":180,"y":123,"w":90,"h":178,"tone":"gold","label":"中间高地","detail":"顶面超过了两点的连线。"},
+          {"shape":"arrow","x":45,"y":90,"w":270,"h":0,"tone":"blue","label":"视线","detail":"若要看见乙，视线必须穿过高地。"}
+        ]}
+      ]
+    },
+    "explain": "只考虑地形，两点的连线经过高地内部时就被遮挡。两点同高仍可能互相看不见。"
+  }
+}

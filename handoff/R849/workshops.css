@@ -1,0 +1,47 @@
+/* Scoped to the working area so catalog cards, navigation and home stay intact. */
+.study .lesson-rule .topic-lab,.study .lesson-rule .lab-widget,.study .lesson-rule .lens-demo{
+  box-shadow:0 3px 14px #194f4310;border:1px solid #c7dfd8;background:white;
+  padding:clamp(12px,2.5vw,19px);border-radius:18px;
+}
+.lesson-rule .example-note{margin-top:13px;border:0;padding-top:0}
+.lesson-rule .example-note p{font-size:15px;line-height:1.75}
+.study .experiment-log{display:block;border-top:1px solid #d7e5e2;margin-top:12px;padding-top:10px}
+.study .experiment-log button,.study .activity-deck button{
+  min-height:42px;padding:7px 11px;border:1px solid #bfd9d2;background:#eff8f4;
+  color:#096758;margin:2px 6px 2px 0;border-radius:10px;font:600 14px/1.4 system-ui,sans-serif
+}
+.study .experiment-reading{display:block;border-radius:12px;background:#f4f8f8;padding:13px;margin-top:10px}
+.study .experiment-reading p{font-size:14px;line-height:1.6}
+.study .experiment-reading svg{display:block;max-width:460px;width:100%;height:auto;margin:12px auto;pointer-events:none;touch-action:auto}
+.study .experiment-log [hidden],.study .activity-deck [hidden]{display:none}
+.lesson-rule .activity-deck{background:white;padding:15px;border-radius:12px;margin-top:12px}
+.lesson-rule .activity-deck label{display:grid;gap:8px;font-weight:600}
+.lesson-rule .activity-deck select{width:100%;max-width:100%;min-width:0}
+.lesson-rule .activity-deck ol{padding-left:20px;font-size:15px;line-height:1.65}
+.lesson-rule .activity-deck li+li{margin-top:6px}
+.lesson-rule .activity-deck summary{color:#056452}
+.order-challenge{margin-top:14px}
+.order-challenge summary{font-weight:650;color:#13685d;line-height:1.7}
+.study .lab-sequence{list-style:none;padding:0;display:grid;gap:9px;margin:14px 0}
+.study .lab-sequence li{display:grid;grid-template-columns:22px minmax(0,1fr) 42px 42px;gap:5px;align-items:center;
+  background:#f2f8f7;border:1px solid #c8dedb;padding:5px 6px;border-radius:12px}
+.study .lab-sequence li.lab-median{background:#fff2cb;border-color:#e8bd59}
+.lab-sequence .order-handle{display:flex;align-items:center;min-height:44px;cursor:grab;touch-action:none;
+  font-weight:600;color:#1b404a;line-height:1.45;overflow-wrap:anywhere;user-select:none}
+.study .lab-sequence li small{margin:0;font-weight:700;color:#11605a;font-size:15px;text-align:center}
+.study .lab-sequence button{width:100%;min-height:44px;padding:4px;background:#fff;font-weight:600;font-size:19px}
+.study .lab-sequence button:disabled{opacity:.36}
+.study .lab-sequence .order-drag{opacity:.38}
+.study .topic-lab .order-check{background:#076b5e;color:#fff}
+.lesson-rule .pixel-stage{display:flex;align-items:center;justify-content:center;gap:20px;flex-wrap:wrap;font-size:14px;padding:18px 0 12px}
+.pixel-grid{display:grid;grid-template-columns:repeat(4,44px);gap:2px;margin-top:8px}
+.study .topic-lab .pixel-grid>*{border-radius:6px;min-height:44px;border:1px solid #b2cfce;padding:0;background-color:#f3f7f6}
+.study .topic-lab .pixel-grid button[aria-pressed=true],.pixel-grid span[data-on="1"]{background:#096f64}
+.study .topic-lab .pixel-grid button:hover{box-shadow:inset 0 0 0 3px #edac43}
+.lesson-rule .pixel-stage+code{display:block;color:#f2fffc;background:#173d48;padding:9px;
+  text-align:center;letter-spacing:.08em;font-weight:600;border-radius:10px;font-size:clamp(13px,3vw,18px)}
+@media(max-width:520px){
+  .study .lesson-rule .topic-lab,.study .lesson-rule .lab-widget,.study .lesson-rule .lens-demo{margin-inline:-9px;padding:11px}
+  .study .lesson-rule .lab-widget label{flex-wrap:wrap}
+}
+.topic-lab output.topic-result{display:block;line-height:1.65;font-weight:550;background:#edf8f2;color:#115c4e;border-radius:10px;padding:12px 14px;margin-top:10px;font-size:15px}

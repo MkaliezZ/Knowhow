@@ -1,0 +1,9 @@
+/* The atlas shares the project's native controls, with extra room for station names. */
+.atlas-lab .project-stage {background:#e3f2f6;box-shadow:inset 0 0 0 1px #286c750d}
+.atlas-lab .project-choices button,.atlas-lab .project-check {min-height:44px}
+.atlas-lab .project-row input {min-height:44px}
+.atlas-lab .project-stage text {letter-spacing:0}
+@media (prefers-reduced-motion:no-preference) {
+  .atlas-lab .atlas-rain {animation:atlas-rain 1.15s linear infinite;stroke-dasharray:9 16}
+  @keyframes atlas-rain {to {stroke-dashoffset:-25}}
+}

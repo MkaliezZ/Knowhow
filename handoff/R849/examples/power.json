@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "topic": "physics.infer-a-steady-traction-force-from-mechanical-output-power-and-speed",
+  "grade": 8,
+  "scene": {
+    "model": "plot",
+    "title": "功率一定时，牵引力能有多大？",
+    "predict": "拉力与速度同向。保持机械输出功率 12 W，先记下 2 m/s 的点。若两个匀速阶段的速度分别为 2 m/s 和 4 m/s，第二次的力有多大？",
+    "settings": {"relation":"quotient","x":"速度 (m/s)","k":"功率 (W)","y":"牵引力 (N)","xStart":2,"kStart":12,"xMax":8,"kMax":24},
+    "explain": "同向时 P = Fv。输出功率不变，F = P / v。速度从 2 m/s 增至 4 m/s，力从 6 N 减为 3 N。改变功率会换一条曲线。"
+  }
+}

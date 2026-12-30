@@ -1,0 +1,59 @@
+.lens-demo.lens-bench {
+  background: white;
+  color: #163e3a;
+  border: 1px solid #d6e4e0;
+  border-radius: 16px;
+  margin-top: 16px;
+  min-width: 0;
+  container-type: inline-size;
+  font-variant-numeric: tabular-nums;
+}
+.lens-bench .lens-title, .lens-bench .lens-keys { flex-wrap: wrap; gap: 5px 14px; }
+.lens-bench .lens-title strong { font-size: 17px; }
+.lens-bench .lens-title span { color: #375b5a; font-size: 13px; }
+.lens-bench svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 13px;
+  margin-block: 12px 9px;
+  background:
+    linear-gradient(90deg,#d3e5e842 1px,transparent 1px) center / 22px 22px,
+    linear-gradient(#d3e5e842 1px,transparent 1px) center / 22px 22px,
+    linear-gradient(165deg,#eef8f9,#faf8ed);
+  user-select: none;
+  -webkit-user-select: none;
+  touch-action: pan-y;
+}
+.lens-bench .lens-handle { cursor: ew-resize; touch-action: none; }
+.lens-bench .lens-keys { justify-content: flex-start; }
+.lens-bench .lens-keys span {
+  display: inline-flex;
+  gap: 5px;
+  align-items: center;
+  color: #375559;
+  font-size: 13px;
+}
+.lens-keys span::before { content: ""; width: 16px; height: 3px; background: #007865; }
+.lens-keys span:nth-child(2)::before { background: #b95419; }
+.lens-bench label { margin: 9px 0 6px; }
+.lens-bench label input { min-height: 44px; border: 0; }
+.lens-bench label b { width: 3.5em; text-align: right; }
+.lens-bench .lens-presets { gap: 5px; }
+.lens-bench button {
+  min-height: 44px;
+  border-radius: 10px;
+  background: #f5faf8;
+  border: 1px solid #cfe2dd;
+  padding: 6px 10px;
+  color: #126658;
+}
+.lens-presets button { flex: 1; padding-inline: 1px; white-space: nowrap; }
+.lens-bench button[aria-pressed=true], .lens-bench button:hover { background: #086e60; color: white; }
+.lens-bench .lens-keys button { margin-left: auto; }
+.lens-bench output { padding: 11px 13px; margin-top: 12px; border-radius: 10px; color: #604316; background: #fff2d7; line-height: 1.7; }
+.lens-bench small { display: block; margin-top: 9px; font-size: 12px; line-height: 1.6; color: #486464; }
+@container (max-width: 370px) {
+  .lens-bench .lens-keys button { margin-left: 0; width: 100%; }
+  .lens-bench .lens-presets button { font-size: 13px; }
+}

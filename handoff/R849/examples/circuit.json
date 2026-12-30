@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "topic": "physics.ohm-test-fixed-resistor",
+  "grade": 9,
+  "scene": {
+    "model": "circuit",
+    "title": "电压加倍，电流也加倍吗？",
+    "predict": "电阻保持 12 Ω，先记录 3 V 时的电流，再把电源调到 6 V。预测电流表读数，再操作验证。",
+    "settings": {"voltage": 3, "resistance": 12, "closed": true},
+    "explain": "在这个理想电路中，电阻不变，I = U / R。第一次是 0.250 A，第二次是 0.500 A。若同时把电阻调到 24 Ω，电流会回到多少？"
+  }
+}

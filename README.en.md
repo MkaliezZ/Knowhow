@@ -4,7 +4,7 @@
 
 Knowhow is an offline study app in Chinese for grades 1–9. Find a topic by grade and subject, explore it with an interactive model, then try a question and apply the idea to a new situation.
 
-**[Download R848 for offline study (development build, 23 subjects, 75 MB)](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R848/Knowhow-R848.zip)** · [Study guide](handoff/R848/README.md) · [SHA-256](handoff/R848/SHA256SUMS.txt) · [Latest release R744 (math and English)](https://github.com/MkaliezZ/Knowhow/releases/latest)
+**[Download R849 for offline study (development build, 23 subjects, 75 MB)](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R849/Knowhow-R849.zip)** · [Study guide](handoff/R849/README.md) · [SHA-256](handoff/R849/SHA256SUMS.txt) · [Latest release R744 (math and English)](https://github.com/MkaliezZ/Knowhow/releases/latest)
 
 Extract the entire ZIP and open `index.html` in a browser. Lessons, exercises, interactive tools and audio work offline. External textbook and curriculum links require internet access.
 
@@ -25,16 +25,16 @@ Extract the entire ZIP and open `index.html` in a browser. Lessons, exercises, i
 
 ![Home screen with subject cards, search and interactive lessons](docs/screenshots/home.png)
 
-The R848 home screen still displays the older R833 label in the sidebar.
-
-Under 知识点教具 on the home screen, select 越过山脊看通视. Lower the ridge from 80 m to 50 m. Watch what happens to the line of sight. Answer the question, check the explanation and try the follow-up exercise.
+The R849 reader keeps the R833 label in the sidebar. In 课标与原题, search for `physics.ohm-test-fixed-resistor` to close the switch and change the resistance. Search for `biology.cell-nucleus-function` to open the nucleus and drag across its cutaway.
 
 <p align="center">
-  <a href="docs/screenshots/line-of-sight.png"><img src="docs/screenshots/line-of-sight.png" alt="An 80 m ridge blocks the line of sight between two observers at 60 m" width="380"></a>
-  <a href="docs/screenshots/practice.png"><img src="docs/screenshots/practice.png" alt="The practice question shows the correct answer, an explanation and a follow-up exercise" width="380"></a>
+  <a href="docs/screenshots/circuit.png"><img src="docs/screenshots/circuit.png" alt="A closed circuit with 6 V across 12 Ω and a current of 0.500 A" width="380"></a>
+  <a href="docs/screenshots/cell.png"><img src="docs/screenshots/cell.png" alt="A green leaf cell with seven selectable structures" width="380"></a>
 </p>
 
-[Index of 24 tools](handoff/R848/tools.csv) · [Interactive examples](handoff/R848/interaction.md) · [Humanities lessons](handoff/R848/lessons.csv) · [New exercises](handoff/R848/practice.csv)
+[Inside the nucleus](docs/screenshots/nucleus.png) · [Ridge visibility](docs/screenshots/line-of-sight.png) · [Practice and feedback](docs/screenshots/practice.png)
+
+**Optional custom activities.** Run `python3 coach.py` in the extracted folder, supply a compatible API endpoint, model and key, then open the local URL. Choose 定制互动 on a topic page to generate a scene. Save it as JSON for offline use. [Four examples](handoff/R849/examples/) work without an API. [Setup and limitations](handoff/R849/README.md) · [Interaction coverage by card](handoff/R849/interaction-coverage.csv)
 
 ## Data and development
 

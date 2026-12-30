@@ -226,7 +226,7 @@ def build(write, originals):
         page = page.replace(start, b'\n' + js + start).replace(call, b', false, registerR848(registerR847(')
         page = page.replace(end, end + b', ' + b', '.join(inputs) + b')')
         old_ui = (OLDER / 'study.js').read_bytes()
-        ui = (ROOT / 'ui/study.js').read_bytes()
+        ui = (HERE / 'study.js').read_bytes()
         css = (OLDER / 'practice.css').read_bytes()
         extra = (HERE / 'labs.css').read_bytes()
         check(

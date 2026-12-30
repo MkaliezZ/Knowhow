@@ -1,0 +1,16 @@
+.scene-coach{margin-top:16px;color:#143e3c;padding:10px 13px;border-radius:12px;background:#ffffffbd}
+.scene-coach>summary,.coach-explanation summary{font-weight:600;color:#086956;line-height:1.6;cursor:pointer}
+.study .lesson-rule .scene-coach>p{font-size:14px;line-height:1.7;margin:10px 0}
+.coach-actions{display:flex;gap:8px;flex-wrap:wrap}
+.coach-actions button{padding:7px 13px;font-size:14px;border:1px solid #b2cfc4;min-height:42px;background:#fff}
+.coach-actions [hidden]{display:none}
+.scene-coach>small{display:block;color:#3c5c55;line-height:1.6;padding-top:7px}
+.coach-figure{background:radial-gradient(#c5deda 1px,transparent 1px) 0 0/14px 14px #f5faf8;border-radius:12px}
+.coach-figure svg{width:100%;display:block;max-width:550px;margin:auto}
+.coach-figure [data-item]{cursor:pointer}
+.coach-explanation{margin-top:13px}
+.coach-plot{cursor:ew-resize;touch-action:pan-y}
+.coach-values label{display:flex;flex-wrap:wrap;align-items:center;gap:10px;font-size:15px;color:#164b44}
+.coach-values input[type=range]{flex:1;min-width:90px;width:auto;height:44px;accent-color:#127968}
+.coach-reading{overflow-wrap:anywhere}
+.scene-coach .topic-lab{overflow-wrap:anywhere}

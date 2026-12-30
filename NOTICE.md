@@ -10,6 +10,8 @@ Knowhow 的原创 Rust 服务、界面及随程序发布的原创资源采用 AG
 
 R848 的月相、昼长和影长计算使用 [SunCalc 1.9.0](https://github.com/mourner/suncalc/tree/v1.9.0)，作者为 Vladimir Agafonkin。项目保留其 [BSD 两条款许可和免责声明](handoff/R848/vendor/suncalc/LICENSE)，同时将全文嵌入服务端与离线包的脚本。[来源与使用范围](handoff/R848/interaction.md)
 
+R849 在排序活动中使用 [SortableJS 1.15.7](https://github.com/SortableJS/Sortable/tree/1.15.7)。Copyright (c) 2019 All contributors to Sortable. [MIT 许可全文](handoff/R849/vendor/sortable/LICENSE)随网页脚本与离线包提供。脚本来自 npm 的 `sortablejs@1.15.7`，仅统一换行。其他教具的[设计参考与适用范围](handoff/R849/README.md)另列。
+
 ## 历史版本与使用示例
 
 [许可变更提交](https://github.com/MkaliezZ/Knowhow/commit/4cbe9d7dbd99a4c7ff6491b271012f90f1b53b84)记录了从 MIT 到 AGPL 的变更。此前按 MIT 发布的版本保留[原许可](docs/licenses/MIT-historical.txt)。当前版本不提供 MIT 选项。

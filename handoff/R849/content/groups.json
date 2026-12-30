@@ -1,0 +1,551 @@
+{
+  "it": {
+    "设备、应用与输入方式": {
+      "ids": [
+        "it.match-reading-tool-to-language-task",
+        "it.repair-a-simple-device-conversation",
+        "it.explore-one-feature-and-report-what-changed",
+        "it.find-a-learning-item-by-device-platform-and-resource",
+        "it.distinguish-a-device-part-from-a-program-in-use",
+        "it.select-an-input-mode-that-fits-the-interaction",
+        "it.distinguish-speech-recognition-from-synthesis"
+      ],
+      "rule": "先想要完成什么，再选设备和应用。键入、触摸或说话都可传入要求，用设备的回应检查它收到了什么。"
+    },
+    "信息表达与媒体": {
+      "ids": [
+        "it.express-a-feeling-with-a-symbol-the-recipient-can-interpret",
+        "it.choose-devices-by-capture-and-presentation-constraints",
+        "it.frame-and-focus-on-the-intended-photo-subject",
+        "it.match-crop-rotate-or-brighten-to-a-photo-problem",
+        "it.trim-a-media-clip-between-checked-endpoints",
+        "it.improve-a-recording-by-checking-the-raw-sound",
+        "it.group-a-heading-caption-and-image-for-the-reader",
+        "it.choose-scenes-and-assets-that-support-a-video-theme",
+        "it.recognize-technical-limits-on-digital-media-use"
+      ]
+    },
+    "数字交流与协作": {
+      "ids": [
+        "it.review-own-digital-message-before-sharing",
+        "it.respond-to-a-classmate-with-a-specific-kind-comment",
+        "it.take-turns-and-respect-others-in-digital-conversation",
+        "it.coordinate-asynchronous-study-with-a-shared-note",
+        "it.share-a-learning-resource-with-access-and-purpose",
+        "it.assign-and-verify-deliverables-in-a-shared-project",
+        "it.reconcile-concurrent-edits-in-a-shared-document",
+        "it.weigh-an-account-record-when-trusting-a-commitment",
+        "it.respond-to-a-harmful-post-without-amplifying-it",
+        "it.distinguish-product-feedback-from-teamwork-feedback"
+      ],
+      "rule": "先商定谁在什么时间接手哪份内容。发送前核对对象和版本，回复时指出具体细节和下一步。"
+    },
+    "设备使用与日常安排": {
+      "ids": [
+        "it.set-up-a-comfortable-clear-viewing-position",
+        "it.plan-screen-time-with-a-real-stopping-point",
+        "it.adapt-device-sound-and-use-to-the-shared-space",
+        "it.use-a-device-activity-log-to-adjust-a-study-plan",
+        "it.compare-how-a-learning-task-works-online-and-in-person",
+        "it.evaluate-a-study-method-with-a-transfer-check"
+      ],
+      "rule": "结合环境、任务和自己的使用记录调整设备与时间。可以用是否能看清、按约定停下、独立完成学习来检查调整效果。"
+    },
+    "文件与备份": {
+      "ids": [
+        "it.sort-digital-items-for-a-retrieval-purpose",
+        "it.save-and-reopen-the-intended-digital-file",
+        "it.test-data-portability-before-retiring-a-tool",
+        "it.organize-personal-online-resources-for-reuse",
+        "it.retrieve-a-file-by-following-two-classification-levels",
+        "it.distinguish-a-data-file-snapshot-from-a-later-retrieval"
+      ]
+    },
+    "网络资料的使用与署名": {
+      "ids": [
+        "it.credit-the-maker-within-the-agreed-sharing-scope",
+        "it.select-an-online-collection-by-format-and-use-rights",
+        "it.match-media-clues-and-review-rights",
+        "it.curate-searchable-reusable-resources",
+        "it.assemble-a-traceable-evidence-set-for-a-group-inquiry"
+      ],
+      "rule": "选择符合用途和许可的资料，保留原作者、原始入口和使用条件。整理后的结论仍要能回查原始记录。"
+    },
+    "线上服务与信息流转": {
+      "ids": [
+        "it.trace-an-online-service-from-request-to-result",
+        "it.shared-state-online-service",
+        "it.distinguish-cloud-computation-from-file-storage",
+        "it.distinguish-integrated-services-from-media-and-interface-changes",
+        "it.match-a-mobile-service-to-a-changed-communication-condition"
+      ],
+      "rule": "沿一次操作追踪请求、处理、保存和返回结果，找出设备、网络与平台分别承担的工作。"
+    },
+    "核实信息来源": {
+      "ids": [
+        "it.refine-a-search-with-object-place-and-purpose",
+        "it.trace-and-correct-a-redistributed-update",
+        "it.check-qr-readability-and-destination",
+        "it.trace-independent-confirmation-before-sharing-a-claim",
+        "it.distinguish-a-generated-picture-from-an-observation-record",
+        "it.distinguish-search-index-from-live-page",
+        "it.compare-independent-views-outside-a-repeating-feed"
+      ]
+    },
+    "任务分解与执行顺序": {
+      "ids": [
+        "it.order-subtasks-by-what-each-step-needs",
+        "it.algorithm-make-each-step-executable",
+        "it.show-task-steps-with-picture-cards",
+        "it.trace-how-a-module-changes-a-whole-system-function"
+      ],
+      "rule": "把目标拆成能独立检查的小步骤。有的步骤必须等待前一步的结果，互不依赖的步骤可以分工进行。"
+    },
+    "账号、身份与权限": {
+      "ids": [
+        "it.distinguish-an-account-identifier-from-a-display-name",
+        "it.distinguish-independent-login-factors",
+        "it.maintain-account-registration-and-recovery",
+        "it.recognize-when-an-online-step-would-authorize-a-payment",
+        "it.explain-when-a-digital-persona-needs-an-identity-check",
+        "it.select-an-information-protection-rule-for-shared-equipment"
+      ],
+      "rule": "先区分显示名称与真实账号，再核对操作归属、授权范围和恢复渠道。看到页面不代表已经完成授权。"
+    },
+    "技术维护与责任": {
+      "ids": [
+        "it.recognize-maintenance-control-in-an-online-service",
+        "it.check-local-maintenance-and-recovery-options",
+        "it.validate-interoperable-iot-replacement",
+        "it.trace-dependencies-in-a-smart-service",
+        "it.explain-how-an-original-method-supports-long-term-development",
+        "it.distinguish-provider-remediation-from-user-prevention",
+        "it.trace-the-handoff-from-research-to-service-trial",
+        "it.distinguish-automating-a-task-from-replacing-a-role",
+        "it.classify-an-iot-incident-from-documented-effects",
+        "it.assess-maintenance-dependencies-and-permission-to-replace-a-module"
+      ],
+      "rule": "从依赖关系找出关键环节，再查谁能维护、替换或接手。用实际记录确认故障或服务变化影响了谁。"
+    },
+    "数据与字段": {
+      "ids": [
+        "it.assign-separate-copy-identifiers-for-circulation",
+        "it.join-two-record-tables-with-an-unchanging-identifier",
+        "it.sort-whole-records-and-average-a-range",
+        "it.turn-text-evidence-into-labeled-relations"
+      ]
+    },
+    "符号编码": {
+      "ids": [
+        "it.use-a-check-total-to-detect-a-transmission-error",
+        "it.reverse-a-wraparound-shift-on-the-designated-symbols"
+      ]
+    },
+    "图表的读法与适用范围": {
+      "ids": [
+        "it.choose-a-chart-and-cite-the-underlying-values",
+        "it.compare-multiple-scores-on-radar-axes",
+        "it.read-a-word-cloud-against-token-counts",
+        "it.read-trend-on-a-time-axis",
+        "it.choose-a-part-to-whole-display"
+      ],
+      "rule": "先读范围、单位和分母，再看形状。柱长、扇形、曲线和词云字号使用不同规则，结论应能从原始数据复核。"
+    },
+    "从记录到预测": {
+      "ids": [
+        "it.infer-a-period-from-a-time-ordered-log",
+        "it.check-a-prediction-against-later-observations",
+        "it.explain-what-many-examples-add-to-a-prediction",
+        "it.validate-a-linear-regression-on-new-numeric-records"
+      ],
+      "rule": "找出历史记录中的规律，明确预测适用的条件。用后来的独立记录比较预测与实际的差异。"
+    },
+    "分支与循环": {
+      "ids": [
+        "it.trace-order-of-updates",
+        "it.advance-a-two-term-recurrence-without-losing-the-old-pair",
+        "it.compute-grid-updates-from-one-saved-generation",
+        "it.count-an-arrival-on-a-state-change",
+        "it.apply-a-transition-rule-to-the-current-state",
+        "it.replay-top-disc-moves-and-check-the-next-destination",
+        "it.read-an-irrigation-decision-table-by-its-primary-condition"
+      ]
+    },
+    "比较算法与验证结果": {
+      "ids": [
+        "it.count-work-as-collection-grows",
+        "it.benchmark-two-search-methods-fairly",
+        "it.design-algorithm-and-verify-by-running",
+        "it.retain-the-largest-value-seen-in-a-single-pass",
+        "it.enumerate-count-pairs-under-a-fixed-total"
+      ],
+      "rule": "先用预期答案检验算法能否得到正确结果，再固定输入和计数规则，比较要执行多少次基本操作。"
+    },
+    "模型的检验": {
+      "ids": [
+        "it.recommendation-output-reflects-input-limits",
+        "it.evaluate-ai-assistance-with-human-corrections",
+        "it.revise-a-digital-artifact-against-audience-tests",
+        "it.evaluate-an-ai-development-claim-with-testable-assumptions",
+        "it.test-a-small-decision-tree-with-labeled-examples",
+        "it.verify-negation-and-conditions-in-machine-translation",
+        "it.distinguish-a-visible-expression-from-a-persons-feeling",
+        "it.disclose-generated-content-and-verify-before-sharing",
+        "it.check-generated-reasoning-against-task-constraints",
+        "it.compare-service-simulations-under-matched-demand",
+        "it.locate-a-scene-announcement-error-before-or-after-speech"
+      ]
+    },
+    "控制系统的输入与输出": {
+      "ids": [
+        "it.identify-signal-in-rule-action-out",
+        "it.split-control-system-at-function-interfaces",
+        "it.separate-two-state-signal-from-measured-value",
+        "it.test-controller-with-recorded-input-sequence",
+        "it.locate-the-decision-in-manual-or-automatic-control",
+        "it.map-a-measured-range-to-output-levels",
+        "it.select-a-sensing-channel-for-a-classification-task",
+        "it.distinguish-a-measured-quantity-from-the-sensor-output"
+      ],
+      "rule": "找出系统接收的信号、做出的判断与执行的动作。用同一组输入逐步核对结果，定位哪个环节出现偏差。"
+    },
+    "反馈控制": {
+      "ids": [
+        "it.recognize-feedback-by-remeasuring-result",
+        "it.improve-control-rule-with-response-log"
+      ]
+    },
+    "逻辑条件与优先次序": {
+      "ids": [
+        "it.turn-measurement-into-switch-by-threshold",
+        "it.combine-switch-conditions-and-or-not",
+        "it.respond-to-missing-input-with-safe-control",
+        "it.prioritize-a-stop-condition-in-a-simulation"
+      ],
+      "rule": "先把每个条件判断为真或假，再按与、或、非组合。多个条件同时满足时，要按规定的优先次序执行。"
+    },
+    "网页结构与资源路径": {
+      "ids": [
+        "it.publish-page-with-portable-assets",
+        "it.use-html-elements-to-express-page-structure",
+        "it.apply-a-css-rule-only-to-the-intended-elements",
+        "it.resolve-relative-page-links-after-moving-a-site",
+        "it.follow-a-site-link-to-the-intended-exhibition-page",
+        "it.plan-a-site-from-theme-sources-and-navigation",
+        "it.use-markdown-to-preserve-heading-levels-in-preview"
+      ],
+      "rule": "页面结构说明内容的层次，样式决定呈现方式，链接指向其他资源。测试时既要核对显示，也要从实际入口逐层打开。"
+    },
+    "物联信息的采集与传递": {
+      "ids": [
+        "it.connected-object-versus-online-document",
+        "it.trace-cloud-decision-and-actuator-verification",
+        "it.choose-an-iot-link-for-distance-and-data-needs",
+        "it.trace-a-passive-rfid-tag-reading",
+        "it.distinguish-a-local-bluetooth-link-from-an-internet-uplink",
+        "it.route-mqtt-messages-by-subscribed-topic",
+        "it.distinguish-local-feedback-from-a-remote-notification",
+        "it.separate-a-monitoring-alert-from-a-confirmed-response"
+      ],
+      "rule": "顺着一次事件检查感知、传输、接收与执行。设备发出了信号、平台收到了记录和人已确认是三个不同环节。"
+    },
+    "智能系统的任务与方法": {
+      "ids": [
+        "it.tell-search-rules-and-learning-apart",
+        "it.interpret-the-limits-of-a-blind-dialogue-test",
+        "it.identify-symbolic-connectionist-and-interaction-based-ai",
+        "it.relate-ai-milestones-to-the-tasks-they-enabled",
+        "it.distinguish-generating-a-new-example-from-retrieving-a-stored-one",
+        "it.match-multimodal-input-evidence-and-output-to-a-task"
+      ],
+      "rule": "先看系统要找已有内容、判断类别还是生成新内容，再看输入、输出和所用依据。相似结果可以由不同方法产生。"
+    },
+    "生成内容与核查": {
+      "ids": [
+        "it.refine-a-generation-request-and-check-the-result",
+        "it.evaluate-style-transfer-with-content-and-style-references",
+        "it.distinguish-adversarial-image-training-from-diffusion-generation",
+        "it.use-aligned-text-and-image-representations",
+        "it.match-a-sound-generation-method-to-its-source",
+        "it.test-temporal-continuity-in-generated-video",
+        "it.distinguish-prompted-denoising-from-restoring-a-unique-original"
+      ],
+      "rule": "把生成结果与指定的文字、图像或前后画面对照，分别检查内容、风格和连续性。生成的细节仍需独立材料核实。"
+    },
+    "排序与稳定性": {
+      "ids": [
+        "it.place-the-smallest-remaining-item-in-selection-sort"
+      ]
+    },
+    "网络与路线选择": {
+      "ids": [
+        "it.test-a-one-stroke-route-by-connectedness-and-odd-ends",
+        "it.extend-a-shortest-route-through-reachable-predecessors",
+        "it.test-a-ranked-result-against-weighted-criteria",
+        "it.explain-network-interchange-and-alternative-paths",
+        "it.choose-next-hop-with-a-destination-table"
+      ],
+      "rule": "把对象画成点，把允许的连接画成线。看清任务要求和每条线的含义，再判断能否通行、怎样转发或如何累计。"
+    },
+    "分类与聚类": {
+      "ids": [
+        "it.distinguish-features-from-verified-training-labels",
+        "it.adjust-a-model-parameter-using-labeled-training-errors",
+        "it.compare-candidate-tree-splits-on-labeled-training-cases",
+        "it.build-labeled-class-references-and-check-ambiguous-assignments",
+        "it.interpret-unlabeled-clusters-through-features-and-group-count",
+        "it.distinguish-known-targets-from-unlabeled-learning-signals"
+      ],
+      "rule": "分类可以从已给标签学习判断规则，聚类按指定特征把相似记录放在一起。改变特征或样例可能改变结果。"
+    },
+    "分包与转发": {
+      "ids": [
+        "it.assign-protocol-tasks-to-layers",
+        "it.choose-reliable-delivery-for-complete-data",
+        "it.trace-layer-headers-around-a-payload-in-a-paper-model"
+      ]
+    },
+    "域名与网络资源": {
+      "ids": [
+        "it.distinguish-ip-address-purpose-and-version",
+        "it.separate-service-port-from-host-address",
+        "it.distinguish-local-connectivity-from-gateway-access",
+        "it.separate-the-web-from-other-internet-services",
+        "it.localize-a-web-failure-from-provided-observations"
+      ]
+    },
+    "个人信息保护": {
+      "ids": [
+        "it.explain-protected-transport-with-limited-trust",
+        "it.separate-detecting-a-face-from-matching-an-enrolled-identity",
+        "it.distinguish-face-detection-from-identity-matching",
+        "it.distinguish-a-device-identifier-from-a-users-record",
+        "it.distinguish-current-presence-from-an-identity-match"
+      ]
+    },
+    "物联网读数": {
+      "ids": [
+        "it.aggregate-iot-readings-with-comparable-units-and-groups",
+        "it.infer-a-height-from-a-fixed-range-reference",
+        "it.compare-sensor-sites-before-locating-a-change",
+        "it.separate-a-local-observation-from-a-dated-forecast"
+      ]
+    },
+    "词元与上下文": {
+      "ids": [
+        "it.predict-a-next-token-from-context-specific-counts",
+        "it.distinguish-token-identifiers-from-contextual-meaning",
+        "it.combine-context-using-position-specific-attention-weights",
+        "it.isolate-decoding-temperature-from-training-data-and-prompt",
+        "it.build-a-token-vocabulary-by-merging-frequent-neighbors",
+        "it.score-complete-tokenizations-of-the-same-text",
+        "it.compare-feature-vectors-under-one-similarity-measure"
+      ],
+      "rule": "文本先被划分为词元，再结合前文建立表示、估计后续可能性。编号只标识词元，具体含义还受语境影响。"
+    },
+    "神经网络的层与特征": {
+      "ids": [
+        "it.trace-a-sliding-filter-to-extract-local-image-features",
+        "it.propagate-features-through-a-small-network",
+        "it.relate-pixel-inputs-and-class-scores-in-a-digit-network",
+        "it.count-dense-connection-weights-by-adjacent-layer-shapes",
+        "it.trace-learned-representations-from-local-cues-to-patterns"
+      ],
+      "rule": "一个单元按连接权重组合输入，多层网络再逐层组合特征。核对某次输出，要同时看输入、连接和每层的运算。"
+    },
+    "关系与规则推理": {
+      "ids": [
+        "it.infer-only-licensed-relations-in-a-knowledge-graph",
+        "it.reconstruct-a-game-position-from-an-ordered-move-log"
+      ],
+      "rule": "先写清已有关系或当前状态，再按给定规则推到下一步。缺少前提时，不能把猜想写成必然结论。"
+    },
+    "策略与反馈奖励": {
+      "ids": [
+        "it.credit-a-played-action-in-its-recorded-state",
+        "it.balance-exploration-and-use-of-a-learned-game-policy",
+        "it.test-a-game-reward-rule-against-the-intended-goal"
+      ],
+      "rule": "在某种状态做出动作，会改变下一步的状态和得到的回报。比较策略要看多轮结果，并检查奖励是否鼓励了预期行为。"
+    }
+  },
+  "arts": {
+    "材料与造型": {
+      "ids": [
+        "arts.choose-brush-moisture-to-try-two-ink-marks",
+        "arts.reveal-a-light-underlayer-by-scratching-a-dark-art-surface",
+        "arts.shape-an-art-surface-by-stamping-and-inking-a-relief-plate",
+        "arts.leave-connected-bars-when-designing-a-paper-window",
+        "arts.align-paired-parts-on-a-folded-paper-model"
+      ]
+    },
+    "用形与功能检验设计": {
+      "ids": [
+        "arts.revise-a-daily-item-and-check-it-with-a-user",
+        "arts.balance-protection-use-and-material-in-package-design",
+        "arts.turn-observed-environment-evidence-into-a-visual-proposal",
+        "arts.use-an-artwork-revision-log-to-persist-through-material-or-media-problems",
+        "arts.write-a-site-observation-note-with-separate-use-and-nature-clues",
+        "arts.prototype-an-accessible-digital-art-exhibit-and-test-on-devices",
+        "arts.keep-a-turning-paper-toys-hub-centred-and-free",
+        "arts.balance-a-small-art-toy-by-adjusting-one-side",
+        "arts.keep-a-school-emblem-identifiable-across-applications"
+      ],
+      "rule": "先看使用者和环境的需要，再试做、观察和修改。装饰、标识和结构既要传达想法，也要经得起实际使用。"
+    },
+    "艺术作品的文化语境": {
+      "ids": [
+        "arts.compare-two-different-subjects-by-leonardo-and-van-gogh",
+        "arts.compare-cultural-context-without-assuming-one-artistic-rule",
+        "arts.read-form-and-use-in-buildings-from-different-communities",
+        "arts.record-a-family-object-with-a-picture-and-its-story",
+        "arts.compare-script-forms-with-a-shared-character"
+      ]
+    },
+    "色彩关系与表达": {
+      "ids": [
+        "arts.choose-neighbor-and-complement-relationships-on-a-color-wheel"
+      ]
+    },
+    "空间与形体表现": {
+      "ids": [
+        "arts.apply-front-or-side-view-for-art-objects"
+      ]
+    },
+    "视觉元素与表达意图": {
+      "ids": [
+        "arts.select-realistic-or-exaggerated-forms-by-intended-expression",
+        "arts.rub-or-print-an-animal-surface-with-marks-that-follow-its-texture"
+      ]
+    },
+    "戏剧情境与行动": {
+      "ids": [
+        "arts.mime-an-invisible-object-with-consistent-space-and-weight",
+        "arts.teach-in-role-and-compare-solutions-through-educational-drama"
+      ]
+    },
+    "镜头与叙事": {
+      "ids": [
+        "arts.construct-a-documentary-sequence-from-observation-and-interview"
+      ]
+    },
+    "合作演唱与演奏": {
+      "ids": [
+        "arts.select-a-compact-or-expanded-keyboard-fingering"
+      ]
+    },
+    "作品评述的依据": {
+      "ids": [
+        "arts.distinguish-observed-fragments-from-an-imagined-restoration",
+        "arts.plan-a-museum-route-from-an-art-viewing-question",
+        "arts.separate-object-observation-from-a-museum-label-inference"
+      ]
+    }
+  },
+  "pe": {
+    "运动技能的分段观察": {
+      "ids": [
+        "pe.adjust-posture-to-the-task",
+        "pe.hold-and-change-shapes-in-place",
+        "pe.verify-a-learned-motion-transfers-to-a-new-cue",
+        "pe.sprint-level-2-technique",
+        "pe.medicine-ball-level-2-technique",
+        "pe.sprint-level-4-technique",
+        "pe.low-horizontal-bar-level-2-technique",
+        "pe.low-horizontal-bar-level-2-officiating",
+        "pe.chinese-wrestling-level-3-technique",
+        "pe.roller-skating-level-2-technique",
+        "pe.observe-a-jogging-posture-before-giving-one-piece-of-feedback"
+      ]
+    },
+    "动作的节奏与衔接": {
+      "ids": [
+        "pe.respect-space-and-respond-to-a-shared-beat",
+        "pe.rope-skipping-level-3-technique",
+        "pe.relate-running-speed-to-both-step-frequency-and-step-length"
+      ]
+    },
+    "运动表现的比较": {
+      "ids": [
+        "pe.read-body-composition-as-relative-parts",
+        "pe.separate-controlled-direction-change-from-straight-running",
+        "pe.identify-quick-force-in-a-single-effort",
+        "pe.select-a-flexibility-check-for-the-target-area",
+        "pe.separate-cue-recognition-error-and-movement-timing",
+        "pe.prepare-and-check-a-private-growth-log",
+        "pe.chinese-wrestling-level-4-technique",
+        "pe.darts-level-4-compare-consistency-from-valid-soft-target-placements",
+        "pe.review-a-three-week-fitness-plan-against-dated-activity-records"
+      ]
+    },
+    "运动负荷与反馈": {
+      "ids": [
+        "pe.adjust-endurance-session-using-sustained-effort-and-context"
+      ]
+    },
+    "生活方式与健康信息": {
+      "ids": [
+        "pe.apply-hygiene-at-school-and-report-illness",
+        "pe.protect-eyes-and-report-changes-in-vision",
+        "pe.name-main-body-functions-and-where-a-baby-develops",
+        "pe.avoid-smoke-and-ask-an-adult-for-a-smoke-free-space",
+        "pe.recognize-growth-changes-and-respect-body-boundaries",
+        "pe.respond-to-alcohol-or-unknown-substance-pressure",
+        "pe.interpret-screening-and-growth-evidence-without-ranking-bodies",
+        "pe.explain-how-vision-affects-different-school-tasks",
+        "pe.distinguish-health-screening-action-from-self-diagnosis",
+        "pe.test-a-habit-claim-with-a-private-daily-record",
+        "pe.distinguish-oxygen-transport-effort-and-infection-precautions",
+        "pe.select-prevention-for-different-common-school-illnesses",
+        "pe.choose-and-review-a-small-change-in-an-everyday-habit"
+      ]
+    },
+    "运动情境中的风险识别": {
+      "ids": [
+        "pe.recognize-unwanted-contact-and-report-privately",
+        "pe.use-a-school-reporting-path-for-harassment",
+        "pe.carry-return-and-check-classroom-movement-equipment",
+        "pe.observe-a-place-and-adapt-a-school-outdoor-task",
+        "pe.emerging-level-2-safe-teamwork",
+        "pe.snorkelling-level-4-distinguish-surface-breathing-from-unsupported-diving",
+        "pe.sport-sword-routine-level-2-identify-a-safe-performance-context",
+        "pe.distinguish-a-reported-sports-injury-from-a-classroom-observation"
+      ]
+    },
+    "运动轨迹与位置": {
+      "ids": [
+        "pe.orienteering-level-2-technique",
+        "pe.orienteering-level-3-practice"
+      ]
+    },
+    "竞赛规则与判定": {
+      "ids": [
+        "pe.chinese-wrestling-level-2-officiating",
+        "pe.roller-skating-level-4-officiating",
+        "pe.orienteering-level-2-officiating",
+        "pe.rope-skipping-level-3-officiating",
+        "pe.read-qualification-and-repechage-results-in-a-class-sprint"
+      ]
+    },
+    "体育活动中的情绪调节": {
+      "ids": [
+        "pe.emerging-level-3-safe-teamwork"
+      ]
+    },
+    "体育活动与社会": {
+      "ids": [
+        "pe.preserve-a-traditional-game-while-adapting-participation",
+        "pe.compare-martial-arts-traditions-from-dated-sources",
+        "pe.explain-sports-diplomacy-through-a-verified-exchange-sequence",
+        "pe.distinguish-anti-doping-rules-from-drug-control-rules",
+        "pe.read-and-exchange-roles-at-a-school-sports-event"
+      ]
+    },
+    "团队协作与空间": {
+      "ids": [
+        "pe.dragon-boat-level-2-separate-drum-steering-and-paddler-roles",
+        "pe.ultimate-level-4-select-an-unoccupied-receiving-window"
+      ]
+    }
+  }
+}
