@@ -5,6 +5,7 @@ const {pathToFileURL} = require('node:url');
 const {chromium} = require('playwright');
 const layer = require('../content/standards/r847-humanities.json');
 const {review} = require('../content/standards/r847.json');
+const corrected=process.argv.includes('--r848') ? require('../content/standards/r848-humanities.json') : null;
 const arg = process.argv[2];
 if (!arg) throw Error('Pass an extracted index.html or the local server URL');
 const url = /^https?:/i.test(arg) ? new URL(arg) : pathToFileURL(arg);
@@ -15,7 +16,7 @@ async function check(browser) {
   page.on('pageerror',e=>errors.push(e.message));
   await page.goto(url.href,{timeout:90000});
   assert.deepEqual(errors,[]);
-  const counts = await page.evaluate(({layer,review})=>{
+  const counts = await page.evaluate(({layer,review,corrected})=>{
     const get = s=>document.querySelector(s);
     const expect = (ok,msg)=>{if (!ok) throw Error(msg);};
     function visit(course,example,step=0) {
@@ -87,16 +88,17 @@ async function check(browser) {
         expect(current()===t.pair[0].id && get('.detail-rule').textContent.includes(titles.get(topic)),topic);
         fits(topic);
       }
-      for(const [id,reason] of Object.entries(flags)) {
+      for(const [id,original] of Object.entries(flags)) {
+        const reason=corrected?corrected[course.name].review[id].reason:original;
         const t=tasks[id];
         visit(t.card || course.subject+'/资料/'+id,id);
-        expect(get('.evidence-warning')?.textContent.includes(reason) &&
+        expect(get(corrected?'.review-result':'.evidence-warning')?.textContent.includes(reason) &&
           get('.lesson-task .study-fold')?.textContent.includes(reason),id);
         totals.flags++;
       }
     }
     return totals;
-  },{layer,review});
+  },{layer,review,corrected});
   assert.deepEqual(errors,[]);
   const sum=field=>Object.values(layer).reduce((n,d)=>n+Object.keys(d[field]).length,0);
   assert.deepEqual(counts,{drills:51,links:sum('extensions'),flags:sum('flags')});

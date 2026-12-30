@@ -6,7 +6,7 @@ const {join} = require('node:path');
 const {pathToFileURL} = require('node:url');
 const {chromium} = require('playwright');
 
-const totals = {842:[98,33],843:[65,7],844:[58,2],845:[56,3],846:[53,2],847:[51,0]};
+const totals = {842:[98,33],843:[65,7],844:[58,2],845:[56,3],846:[53,2],847:[51,0],848:[51,0]};
 const arg = process.argv.slice(2).find(x=>!/^--r\d+$/.test(x));
 if (!arg) throw Error('Pass an extracted index.html or the local server URL');
 const url = /^https?:/i.test(arg) ? new URL(arg) : pathToFileURL(arg);

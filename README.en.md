@@ -8,7 +8,7 @@
 
 > **Grades 1–9 English and math corrections · R828** · [Workbook](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R828/Knowhow-R828-handoff.zip) · [Grade worksheets](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R828/Knowhow-R828-grades-1-9.zip) · [Five R744 corrections including Grade 6 English Q04732](handoff/R828/README.md#r744-题包勘误) · Audio requires internet access
 
-> **Grades 1–9 study edition · R847** · [Download the study space, exercises and offline audio](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R847/Knowhow-R847.zip) · [Scope and checks](handoff/R847/README.md) · [Preview](handoff/R833/interaction.md) · [Checksums](handoff/R847/SHA256SUMS.txt)
+> **Grades 1–9 study edition · R848** · [Download the study space, exercises and offline audio](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R848/Knowhow-R848.zip) · [Scope and checks](handoff/R848/README.md) · [Preview](handoff/R848/interaction.md) · [Checksums](handoff/R848/SHA256SUMS.txt)
 
 > **Concise edition · R818** · [Download the nine-subject guide](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R812/Knowhow-R812.zip) · [Scope and checks](handoff/R818/README.md)
 
@@ -25,7 +25,15 @@ cargo run --release --locked -- serve knowhow.sqlite 8799
 
 Open the [local learning interface](http://127.0.0.1:8799/). Sessions are stored locally in `knowhow.sqlite`. See the [API and setup guide in Chinese](docs/usage.md).
 
-## Current status · R847 (development)
+## Current status · R848 (development)
+
+**R848 Interactive teaching tools and citation review** · [Scope and checks](handoff/R848/README.md) · [Tools and examples](handoff/R848/interaction.md) · [Humanities lessons](handoff/R848/lessons.csv) · [Practice](handoff/R848/practice.csv) · [Corrections](handoff/R848/corrections.csv) · [Science review](handoff/R848/review.csv)
+
+**24 new offline tools cover 45 topics.** Choose a tool on the home page or open a linked topic. Change the date to explore lunar phases, compare daylight at different latitudes, excavate a soil layer or respond to a suspicious message. All humanities lessons now support recall practice.
+
+**179 new humanities lessons bring the total to 2,348.** Geography gained 58, history 70 and civics 51. Each has a basic and a transfer question, for 358 new questions and 0 reused. We rechecked both questions in [66 flagged pairs](handoff/R848/routes.csv). Direct citations now cover both questions in 27 pairs and one in 10 pairs. The other 29 pairs remain available for practice. We corrected 64 citations and removed unsupported links for 68 questions. Default examples for all [561 standards entries](handoff/R848/humanities.csv) are unchanged.
+
+**All 51 science questions were rechecked, with 0 new direct citations. Coverage remains 1,369 of 1,422.** The [experiment directory](handoff/R848/activities.csv) offers comparisons for 33 questions. All 51 still lack direct support for their assigned grade band. [Two seating questions](handoff/R848/pending.csv), missing originals and additional languages remain on hold. English and math are unchanged.
 
 **R847 Science practice and humanities lessons** · [Scope and checks](handoff/R847/README.md) · [51 decisions](handoff/R847/review.csv) · [Science practice](handoff/R847/drills.csv) · [Humanities lessons](handoff/R847/lessons.csv) · [New exercises](handoff/R847/practice.csv) · [Task index](handoff/R847/routes.csv)
 
@@ -946,6 +954,7 @@ R686 added **60 topics and 120 questions** for 20 senior biology textbooks, 15 g
 
 ## Development and handoff
 
+- [R848 Interactive teaching tools and citation review](handoff/R848/README.md) · [Tool index](handoff/R848/tools.csv) · [Corrections](handoff/R848/corrections.csv) · [Sources](handoff/R848/sources.csv) · [Checksums](handoff/R848/SHA256SUMS.txt)
 - [R847 Science practice and humanities lessons](handoff/R847/README.md) · [51 decisions](handoff/R847/review.csv) · [Science practice](handoff/R847/drills.csv) · [Humanities lessons](handoff/R847/lessons.csv) · [New exercises](handoff/R847/practice.csv) · [Task index](handoff/R847/routes.csv)
 - [R846 Science review and humanities practice](handoff/R846/README.md) · [53 decisions](handoff/R846/review.csv) · [Textbook pages](handoff/R846/books.csv) · [Humanities lessons](handoff/R846/lessons.csv) · [New exercises](handoff/R846/practice.csv)
 - [R845 Science review and humanities practice](handoff/R845/README.md) · [56 decisions](handoff/R845/review.csv) · [Textbook pages](handoff/R845/books.csv) · [Humanities lessons](handoff/R845/lessons.csv) · [New exercises](handoff/R845/practice.csv)

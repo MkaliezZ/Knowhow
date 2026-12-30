@@ -6,6 +6,10 @@ Knowhow 的原创 Rust 服务、界面及随程序发布的原创资源采用 AG
 
 各学科保留课程标准、教材、出版机构和页码等定位，供教师核对。第三方作品、教材、外部页面及依赖沿用各自权利与许可。依赖版本可在 `Cargo.lock` 核对，原创合成录音的脚本和制作来源见录音说明。[录音来源](content/audio/AUDIO-SOURCES.md)
 
+## 互动教具
+
+R848 的月相、昼长和影长计算使用 [SunCalc 1.9.0](https://github.com/mourner/suncalc/tree/v1.9.0)，作者为 Vladimir Agafonkin。项目保留其 [BSD 两条款许可和免责声明](handoff/R848/vendor/suncalc/LICENSE)，同时将全文嵌入服务端与离线包的脚本。[来源与使用范围](handoff/R848/interaction.md)
+
 ## 历史版本与使用示例
 
 [许可变更提交](https://github.com/MkaliezZ/Knowhow/commit/4cbe9d7dbd99a4c7ff6491b271012f90f1b53b84)记录了从 MIT 到 AGPL 的变更。此前按 MIT 发布的版本保留[原许可](docs/licenses/MIT-historical.txt)。当前版本不提供 MIT 选项。

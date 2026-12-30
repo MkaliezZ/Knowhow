@@ -4,7 +4,7 @@ const assert = require('node:assert/strict');
 const {pathToFileURL} = require('node:url');
 const {chromium} = require('playwright');
 const details = require('../content/standards/r841-humanities.json');
-const versions = ['r844','r845','r846','r847'];
+const versions = ['r844','r845','r846','r847','r848'];
 const revision = versions.findLastIndex(v=>process.argv.includes('--'+v));
 const layers = versions.slice(0,revision+1).map(version=>({
   version,data:require('../content/standards/'+version+'-humanities.json')
@@ -171,7 +171,10 @@ async function check(browser) {
         total.searched++;
       }
       for (const [id,t] of Object.entries(tasks)) {
-        expect(t.grade>=1 && t.grade<=9 && t.pair.length===2 && t.refs.length>0,id);
+        const decision=layers.at(-1)?.data[name].review?.[id];
+        const unmatched=decision && !decision.basic && !decision.transfer;
+        expect(t.grade>=1 && t.grade<=9 && t.pair.length===2 &&
+          (unmatched ? t.refs.length===0 && !t.ref : t.refs.length>0),id);
         for (const [k] of t.refs) expect(standards[k][3].includes(id),id+' '+k);
       }
       for (const id of examples.keys()) ids.add(id);

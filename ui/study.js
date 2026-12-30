@@ -132,6 +132,7 @@ function mountConcepts(core, hosted, supplement, grades) {
     try { localStorage.setItem(storageKey,JSON.stringify(saved)); }
     catch { stored=false; }
   };
+  let recallMode=false;
   const state = {tab:'home', q:'', subject:'', band:'', grade:'', page:0, course:'', example:'', step:0};
   const sections = {home:'学习首页',catalog:'知识库',reference:'课标与原题',saved:'我的收藏',review:'复习清单',recent:'最近学习'};
   const gradeText = n => n ? n+' 年级' : '学前';
@@ -373,11 +374,13 @@ function mountConcepts(core, hosted, supplement, grades) {
   }
   function selection(c) {
     const k=key(c);
-    const detail=state.q&&c.details?.find(x=>norm(x.title).includes(norm(state.q))&&matchesGrade(examples.get(x.topic)));
-    const match=detail?examples.get(detail.topic):c.examples.find(e=>matchesGrade(e)&&state.q&&exampleText.get(e[0]).includes(norm(state.q)));
+    const interactive=state.band==='互动' && !studyLabs.has(k);
+    const available=e=>matchesGrade(e)&&(!interactive||topicLabs.has(e[0]));
+    const detail=state.q&&c.details?.find(x=>norm(x.title).includes(norm(state.q))&&available(examples.get(x.topic)));
+    const match=detail?examples.get(detail.topic):c.examples.find(e=>available(e)&&state.q&&exampleText.get(e[0]).includes(norm(state.q)));
     const last=state.tab==='review'?reviewItems(k)[0]:saved.last[k];
     const current=(state.tab==='review' && examples.get(last?.example))||match||
-      c.examples.find(e=>matchesGrade(e)&&e[0]===last?.example)||c.examples.find(matchesGrade)||c.examples[0];
+      c.examples.find(e=>available(e)&&e[0]===last?.example)||c.examples.find(available)||c.examples[0];
     const step=current[0]===last?.example?last.step:0;
     return {detail,match,last,current,step};
   }
@@ -393,7 +396,7 @@ function mountConcepts(core, hosted, supplement, grades) {
       const tag=node('span','study-tag',c.subject);
       tag.dataset.subject=c.subject;
       bar.append(tag,node('span','',gradeText(current[1])));
-      if(studyLabs.has(k)||c.material) bar.append(node('span','demo-mark',c.material?'资料':'互动'));
+      if(studyLabs.has(k)||topicLabs.has(current[0])||c.material) bar.append(node('span','demo-mark',c.material?'资料':'互动'));
       const hit=match && grades.lessons[match[0]];
       const rule=node('span','study-summary',detail?detail.title+' · '+detail.rule:
         hit?.focus?hit.focus+' · '+(hit.subrule||c.rule):c.rule);
@@ -459,6 +462,12 @@ function mountConcepts(core, hosted, supplement, grades) {
       demos.append(demo);
     }
     body.append(sectionHead('互动课堂',()=>navigate('catalog',{band:'互动'}),'全部演示'),demos);
+    const jump=node('label','lab-jump');
+    jump.append(node('strong','','知识点教具'),field('打开互动教具',
+      [['选一项，动手试一试',''],...topicLabs.menu()], '', id=>{
+        if(id) openCard(byKey.get(owners.get(id)),id);
+      }));
+    body.append(jump);
     const recent=saved.recent.map(k=>byKey.get(k)).filter(Boolean);
     const choices=(grades.updates||[]).map(k=>byKey.get(k)).filter(Boolean);
     const recentCards=recent.length?recent:choices.length?choices:picks.slice(1).map(k=>byKey.get(k));
@@ -475,9 +484,9 @@ function mountConcepts(core, hosted, supplement, grades) {
       if(!c||state.subject&&state.subject!==c.subject) return false;
       if(state.tab==='review') return reviewItems(key(c)).length>0;
       if(state.band==='新增'&&!grades.updates.includes(key(c))) return false;
-      if(state.band==='互动'&&!studyLabs.has(key(c))) return false;
+      const interactive=state.band==='互动'&&!studyLabs.has(key(c));
       const general=searchData.get(key(c)).includes(q);
-      if(!c.examples.some(e=>matchesGrade(e)&&(general||exampleText.get(e[0]).includes(q)))) return false;
+      if(!c.examples.some(e=>matchesGrade(e)&&(!interactive||topicLabs.has(e[0]))&&(general||exampleText.get(e[0]).includes(q)))) return false;
       if(!state.subject&&state.tab==='catalog'&&seen.has(c.rule)) return false;
       seen.add(c.rule);
       return true;
@@ -639,6 +648,11 @@ function mountConcepts(core, hosted, supplement, grades) {
       proof.append(ref(lesson.book[1]||'查看教材来源',lesson.book[2]));
       paragraph(lesson.scope+' · '+lesson.status);
       paragraph(lesson.note);
+      for(const [title,url] of Object.values(lesson.activities||{})) proof.append(ref(title,url));
+      for(const [title,url] of lesson.readings||[]) {
+        if(!lesson.refs.some(([key])=>standards.get(key)[1]===url) && url!==lesson.book[2])
+          proof.append(ref('讲解资料 · '+title,url));
+      }
       paragraph(lesson.goal);
       if(supplement.pending[id]) paragraph('暂缓原因 · '+supplement.pending[id].reason);
       for(const [code,scope] of lesson.refs) {
@@ -757,14 +771,39 @@ function mountConcepts(core, hosted, supplement, grades) {
         summary.append(chooser);
       } else summary.append(group);
       for(const item of c.details) if(item.topic===e[0]) {
-        const text=node('p','detail-rule',item.rule);
-        text.prepend(node('strong','',item.title+'　'));
+        const text=node('p','detail-rule');
+        const body=node('span','',item.rule);
+        text.append(node('strong','',item.title+'　'),body);
         summary.append(text);
+        if(window.humanities?.some(d=>d.subject===c.subject)) {
+          const reveal=btn('',()=>{
+            body.hidden=!body.hidden;
+            reveal.textContent=body.hidden?'核对讲解':'遮住讲解';
+            reveal.setAttribute('aria-expanded',String(!body.hidden));
+          });
+          const mode=btn('',()=>{
+            recallMode=!recallMode;
+            update();
+          });
+          const update=()=>{
+            body.hidden=recallMode;
+            mode.textContent=recallMode?'退出回忆练习':'回忆练习';
+            mode.setAttribute('aria-pressed',String(recallMode));
+            reveal.hidden=!recallMode;
+            reveal.textContent='核对讲解';
+            reveal.setAttribute('aria-expanded',String(!body.hidden));
+          };
+          const controls=node('div','recall-tools');
+          controls.append(mode,reveal);
+          summary.append(controls);
+          update();
+        }
       }
     }
     // A related practice task keeps its own card, grade, evidence and saved progress.
     const lesson=grades.lessons[e[0]];
     const visit=id=>openCard(byKey.get(owners.get(id)),id);
+    if(lesson?.reviewed) summary.append(node('p','review-result',lesson.reviewed+' · '+lesson.note));
     if(lesson?.caution) summary.append(node('p','evidence-warning','原登记待核 · '+lesson.caution));
     if(lesson?.explanation) {
       const {topic,title}=lesson.explanation;
@@ -780,6 +819,7 @@ function mountConcepts(core, hosted, supplement, grades) {
       summary.append(label);
     }
     if(studyLabs.has(k)) summary.append(studyLabs.create(k));
+    if(topicLabs.has(e[0])) summary.append(topicLabs.create(e[0]));
     const versions=c.material?[]:cards.filter(x=>x.rule===c.rule);
     if(versions.length>1) {
       const pick=node('label','switch-subject','同一规律的学科示例');

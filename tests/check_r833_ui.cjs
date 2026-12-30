@@ -4,7 +4,7 @@ const assert = require('node:assert/strict');
 const {pathToFileURL} = require('node:url');
 const {chromium} = require('playwright');
 
-const arg = process.argv.slice(2).find(x=>!['--r844','--r845','--r846','--r847'].includes(x));
+const arg = process.argv.slice(2).find(x=>!['--r844','--r845','--r846','--r847','--r848'].includes(x));
 if (!arg) throw Error('Pass an extracted index.html or a local server URL');
 const url = arg.startsWith('http') ? new URL(arg) : pathToFileURL(arg);
 const hosted = url.protocol !== 'file:';
@@ -23,16 +23,17 @@ async function check(browser, width) {
       if (/^https?:/.test(req.url()) && (!hosted || new URL(req.url()).origin!==url.origin)) errors.push(req.url());
     });
     await page.goto(url.href, {timeout:40000});
-    const {reviewed,isR838,isR839,isR841,isR842,isR843,isR844,isR845,isR846,isR847,partial} = await page.evaluate(()=>({
+    const {reviewed,isR838,isR839,isR841,isR842,isR843,isR844,isR845,isR846,isR847,isR848,partial} = await page.evaluate(()=>({
       reviewed:typeof registerR836==='function',isR838:typeof registerR838==='function',
       isR839:typeof registerR839==='function',isR841:typeof registerR841==='function',
       isR842:typeof registerR842==='function',isR843:typeof registerR843==='function',
-      isR844:typeof registerR844==='function',isR845:typeof registerR845==='function',isR846:typeof registerR846==='function',isR847:typeof registerR847==='function',
+      isR844:typeof registerR844==='function',isR845:typeof registerR845==='function',isR846:typeof registerR846==='function',isR847:typeof registerR847==='function',isR848:typeof registerR848==='function',
       partial:studyData.flatMap(d=>Object.values(d.standards)).filter(row=>!row[4]).length
     }));
     const additional = await page.evaluate(()=>window.humanities?.length===3);
     if (process.argv.includes('--r844')) assert.ok(isR844,'Expected R844 reader');
     if (process.argv.includes('--r846')) assert.ok(isR846 && isR845,'Expected R846 and earlier registrations');
+    if (process.argv.includes('--r848')) assert.ok(isR848 && isR847,'Expected R848 and earlier registrations');
     if (process.argv.includes('--r847')) assert.ok(isR847 && isR846,'Expected R847 and earlier registrations');
     if (process.argv.includes('--r845')) assert.ok(isR845,'Expected R845 reader');
     if (isR845) assert.ok(isR844,'R845 reader lacks R844 registration');
@@ -45,9 +46,10 @@ async function check(browser, width) {
       (isR844 ? Object.keys(require('../content/standards/r844.json').clauses).length : 0) +
       (isR845 ? Object.keys(require('../content/standards/r845.json').clauses).length : 0) +
       (isR846 ? Object.keys(require('../content/standards/r846.json').clauses).length : 0) +
-      (isR847 ? Object.keys(require('../content/standards/r847.json').clauses).length : 0);
+      (isR847 ? Object.keys(require('../content/standards/r847.json').clauses).length : 0) +
+      (isR848 ? Object.keys(require('../content/standards/r848.json').clauses).length : 0);
     const newPairs = isR843 ? Object.values(require('../content/standards/r843-practice.json')).flat().length : 0;
-    const humanitiesPairs = (isR847 ? [844,845,846,847] : isR846 ? [844,845,846] : isR845 ? [844,845] : isR844 ? [844] : [])
+    const humanitiesPairs = (isR848 ? [844,845,846,847,848] : isR847 ? [844,845,846,847] : isR846 ? [844,845,846] : isR845 ? [844,845] : isR844 ? [844] : [])
       .flatMap(rev=>Object.values(require('../content/standards/r'+rev+'-humanities.json')))
       .reduce((n,subject)=>n+subject.practice.length,0);
     if (!isR841) assert.equal(partial,isR838?37:reviewed?36:31);

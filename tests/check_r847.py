@@ -154,7 +154,7 @@ def check():
             previous='R846',
             extra={'routes': '文科原任务与要点', 'drills': '科学同学段加练'},
             ui=[
-                (old_ui, (ROOT / 'ui/study.js').read_bytes()),
+                (old_ui, (HERE / 'study.js').read_bytes()),
                 (css, css + b'\n' + (HERE / 'practice.css').read_bytes()),
             ],
         )

@@ -141,7 +141,7 @@ def build(write, originals):
         page = page.replace(start, b'\n' + js + start).replace(call, b', false, registerR847(registerR846(')
         page = page.replace(end, end + b', ' + b', '.join(inputs) + b')')
         old_ui = (HERE.parent / 'R843/study.js').read_bytes()
-        ui = (HERE.parents[1] / 'ui/study.js').read_bytes()
+        ui = (HERE / 'study.js').read_bytes()
         check(page.count(old_ui) == 1 and b'</script' not in ui.lower(), 'Study UI')
         base_css = (HERE.parents[1] / 'ui/study.css').read_bytes()
         css = (HERE / 'practice.css').read_bytes()

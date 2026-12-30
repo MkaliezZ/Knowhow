@@ -1,0 +1,26 @@
+.lab-jump,.topic-lab,.lesson-rule p.review-result{margin-top:16px;padding:16px;border-radius:16px;background:#fff;border:1px solid #d5e5dc;color:#183e3b}
+.lab-jump,.topic-head{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.lab-jump{background:#e5f1ec}
+.lab-jump .study-select{flex:1 1 230px;max-width:470px;margin:0}
+.topic-lab{min-width:0}
+.topic-lab .topic-head{font-size:17px;line-height:1.5;margin-bottom:8px}
+.topic-lab .topic-head button{font-size:13px;padding:6px 12px}
+.topic-lab p,.lesson-rule p.review-result,.topic-case{font-size:15px;line-height:1.75}
+.topic-case{display:block;padding:14px 2px}
+.topic-figure{margin:12px auto;max-width:430px;border-radius:12px;overflow:hidden;background:#f4f8f9}
+.topic-figure svg{display:block;width:100%;height:auto;font:14px system-ui,sans-serif;font-weight:550}
+.topic-input{display:flex;gap:7px;align-items:center;flex-wrap:wrap;margin:10px 0}
+.topic-input[hidden],.topic-bin[hidden]{display:none}
+.topic-input span{font-size:14px;font-weight:600;font-variant-numeric:tabular-nums}
+.topic-input input{flex:1 1 136px;min-width:0;width:100%;height:36px;margin:0;padding:0;accent-color:#0b7366;cursor:pointer}
+.topic-lab button{background:#eff6f3;border:1px solid #abcac1;color:#185e56;min-height:40px;font:inherit;line-height:1.45;font-size:14px;white-space:normal;padding:8px 12px;overflow-wrap:anywhere}
+.topic-lab button[aria-pressed=true],.topic-lab button:hover{background:#076b5e;color:#fff}
+.topic-lab p.topic-result{margin-top:12px;background:#fdf3dd;border-radius:10px;padding:12px;color:#664815}
+.topic-bin,.topic-lab small{display:block;font-size:13px;line-height:1.7;color:#405f59;margin-top:5px}
+.topic-bin{background:#eef5f5;border-radius:8px;padding:7px 10px}
+@media(max-width:520px){.topic-lab{padding:12px;margin-inline:-8px}.lab-jump .study-select{width:100%;min-width:0}.topic-input button{flex:auto}.topic-figure svg{font-size:15px}}
+
+.recall-tools{display:flex;gap:8px;margin-top:10px;flex-wrap:wrap}
+.study .recall-tools button{min-height:40px;color:#135e54;background:#fff;border:1px solid #9cc6b5;font-size:14px}
+.study .recall-tools button[aria-pressed=true]{background:#146655;color:#fff}
+.study .recall-tools button[hidden],.study .detail-rule span[hidden]{display:none}
