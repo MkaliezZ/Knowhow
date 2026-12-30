@@ -2,6 +2,12 @@
 
 [返回首页](../README.md)
 
+## R834 按年级查找理科要点
+
+解压[一至九年级理科学习版](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R834/Knowhow-R834.zip)，双击 `index.html`。在“知识库”搜索“弹簧的伸长量”“膈肌与呼吸运动”“称重法测浮力”或“酚酞变色与中和终点”。进入知识卡后可在要点间切换，先做基础题，再做迁移题。页面沿用 R833 阅读器。
+
+备课时可先看[分年级统计](../handoff/R834/grades.csv)，再按学科和主年级筛选[讲解及配题](../handoff/R834/details.csv)。例如在“课标与原题”搜索 `chemistry/moe-chemistry-2025/62`，能找到酸碱指示剂相关题组。教材、科普读物与仅有课标的资料分开标注。查同科和跨科的下一步学习内容，可看[一至九年级关联表](../handoff/R834/links.csv)。
+
 ## R833 从知识卡进入互动课堂
 
 解压[六科互动学习版](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R833/Knowhow-R833.zip)，保留 `study/`、`audio/` 和 `index.html` 的相对位置，用浏览器打开首页。使用本地服务时可直接打开[学习首页](http://127.0.0.1:8799/)。

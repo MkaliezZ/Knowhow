@@ -1,0 +1,902 @@
+[
+  {
+    "title": "水的反常膨胀",
+    "rule": "常压下，纯水在约 4 ℃ 时密度最大。同一份液态水从 4 ℃ 冷却到 0 ℃ 时，质量不变，体积反而增大，密度减小。",
+    "topic": "physics.identify-the-density-maximum-in-water-cooling-data"
+  },
+  {
+    "title": "差量法测液体密度",
+    "rule": "把一部分液体从杯中倒入量筒，液体密度＝（倒出前杯和液体的总质量－倒出后杯和剩液的总质量）÷量筒中的液体体积。若中途洒出，质量差多算了洒出的部分，结果偏大。",
+    "topic": "physics.measure-liquid-density-by-matching-transferred-volume-with-a-before-after-mass-difference"
+  },
+  {
+    "title": "质量与体积图像",
+    "rule": "横轴为液体体积、纵轴为杯和液体的总质量时，直线斜率 Δm/ΔV 是液体的密度，纵截距是空杯质量。图线不过原点时，不能直接用总质量除以液体体积。",
+    "topic": "physics.read-density-from-mass-versus-volume-slope-and-distinguish-an-empty-container-offset"
+  },
+  {
+    "title": "称重法测浮力",
+    "rule": "物体用测力计竖直悬挂，静止浸入液体且不触底、不碰壁时，浮力＝空气中示数－液体中示数，忽略空气浮力。指针摆动时要等示数稳定。",
+    "topic": "physics.infer-buoyant-force-from-two-spring-scale-readings"
+  },
+  {
+    "title": "浮力产生的原因",
+    "rule": "浸没在静止液体中的直立柱体，上下表面水平且等大，下表面较深，受到的向上压力较大。侧面水平压力相互抵消，浮力等于向上与向下的压力之差。",
+    "topic": "physics.explain-buoyancy-by-pressure-on-upper-and-lower-faces"
+  },
+  {
+    "title": "密度计的漂浮原理",
+    "rule": "同一密度计漂浮时，排开液体的质量等于自身质量。液体密度越大，浸入体积越小。对直立漂浮的等截面杆，液体密度和浸入长度的乘积不变。",
+    "topic": "physics.suke8-lower-calibrate"
+  },
+  {
+    "title": "用平均密度判断浮沉",
+    "rule": "用物体总质量除以外形体积求平均密度。物体浸没后从静止释放，只受重力和浮力时，平均密度小于液体密度就上浮，大于就下沉，相等则悬浮。",
+    "topic": "physics.suke8-lower-egg"
+  },
+  {
+    "title": "折射形成的虚像",
+    "rule": "从空气中看平静水面下的物体，入眼的光从水中斜射到空气时偏离法线。沿入眼光线反向延长，看到的虚像通常比实物浅，实际物点没有移动。",
+    "topic": "physics.check-apparent-depth-by-tracing-refracted-rays-back-to-a-shallower-virtual-position"
+  },
+  {
+    "title": "折射光路的可逆性",
+    "rule": "在空气和玻璃等普通介质中，让光沿原折射光线反向射回同一入射点，光会沿原入射光线返回。两侧的传播箭头都要反转，入射角与折射角互换。",
+    "topic": "physics.reverse-a-refracted-ray-and-test-direction-with-the-new-incidence-medium"
+  },
+  {
+    "title": "省力杠杆与费力杠杆",
+    "rule": "忽略杠杆自重和摩擦，平衡时动力与阻力之比等于阻力臂与动力臂之比。动力臂较长就省力，较短就费力，两臂相等时两力相等。",
+    "topic": "physics.suke9-upper-classify-levers"
+  },
+  {
+    "title": "焦度与眼镜度数",
+    "rule": "用米表示薄透镜焦距 f，焦度为 1/f，眼镜度数等于焦度数值乘 100。凸透镜取正，凹透镜取负。例如 −250 度对应焦距 −0.40 m。",
+    "topic": "physics.convert-signed-optical-power-and-focal-length-in-metres"
+  },
+  {
+    "title": "凸透镜成实像的大小",
+    "rule": "设焦距为 f，物距为 u。u＞2f 时成缩小实像，像距在 f 和 2f 之间。u＝2f 时成等大实像。f＜u＜2f 时成放大实像，像距大于 2f。三种实像都倒立。",
+    "topic": "physics.bound-focal-length-from-image-scale-and-bench-distances"
+  },
+  {
+    "title": "凸透镜成像的调焦",
+    "rule": "保持凸透镜位置和焦距不变，物体从焦点外靠近焦点时，像距增大，实像变大，光屏要远离透镜。物点恰在焦点时，出射光平行，光屏移到有限距离都接不到清晰像。",
+    "topic": "physics.predict-how-sharp-real-image-position-and-size-change-as-an-object-moves-toward-the-focus-from-outside"
+  },
+  {
+    "title": "实像与虚像",
+    "rule": "实际光线会聚形成实像，在会聚处放光屏可以接到清晰的像。只有光线的反向延长线相交时形成虚像，光屏不能在虚像位置直接接到这个像。",
+    "topic": "physics.virtual-ray-extension"
+  },
+  {
+    "title": "影响蒸发快慢的因素",
+    "rule": "同种液体在其他条件相同时，温度越高、表面积越大或液面上方空气流动越快，通常蒸发越快。比较不同时间段的平均蒸发速率，要用蒸发掉的质量除以所用时间。",
+    "topic": "physics.design-a-single-variable-evaporation-comparison-and-normalize-loss-by-time"
+  },
+  {
+    "title": "水蒸气与白雾",
+    "rule": "水蒸气是看不见的气体。壶嘴附近透明的气流里也可能有水蒸气，它遇冷液化成悬浮的小水滴，才出现可见的白雾。",
+    "topic": "physics.sk8u-mist-gap"
+  },
+  {
+    "title": "熔点与凝固点",
+    "rule": "在相同压强下，同一种纯晶体的熔点和凝固点相同。缓慢凝固时，固液共存阶段温度保持不变，物质仍在放热。",
+    "topic": "physics.recognize-solidification-from-cooling-data-and-explain-heat-release-during-a-plateau"
+  },
+  {
+    "title": "电动机与发电机",
+    "rule": "电动机消耗电能，带动转轴输出机械能。发电机由外力带动转轴，把机械能转化为电能。区分这两种工作方式要看能量输入和输出的方向。",
+    "topic": "physics.distinguish-generator-and-motor-records-by-causal-order"
+  },
+  {
+    "title": "热机效率",
+    "rule": "热机效率＝有效机械功÷同一过程中燃料完全燃烧可放出的热量。若回收废气余热来加热水而燃料用量和轴功不变，热机的轴功效率不变，整体能量利用率可以提高。",
+    "topic": "physics.compute-heat-engine-efficiency-for-the-same-system-and-load"
+  },
+  {
+    "title": "次声波与超声波",
+    "rule": "人耳通常能听到的频率范围约为 20 Hz 到 20 000 Hz。低于这个范围的是次声波，高于这个范围的是超声波。声音很弱也可能听不见，不能据此判断频率。",
+    "topic": "physics.distinguish-below-audible-and-above-audible-sound-from-sound-that-is-simply-weak"
+  },
+  {
+    "title": "速度单位换算",
+    "rule": "1 m/s＝3.6 km/h。把千米每小时换成米每秒，数值除以 3.6。若路程用米、用时用分钟，直接相除得到的是米每分钟，换成米每秒还要除以 60。",
+    "topic": "physics.convert-motion-units-by-carrying-both-the-distance-and-time-conversions"
+  },
+  {
+    "title": "测量滑动摩擦力",
+    "rule": "在水平面上水平拉物块做匀速直线运动，若水平方向只受拉力和摩擦力，测力计的稳定示数就等于滑动摩擦力大小。起动前的最大示数不能代替它。斜拉还会改变压力。",
+    "topic": "physics.measure-sliding-friction-at-constant-speed"
+  },
+  {
+    "title": "镜面反射与漫反射",
+    "rule": "平行光照在平整光滑的表面上，反射光仍平行。粗糙表面各小片的法线方向不同，反射光射向不同方向，所以从多处都能看见白墙。两种反射都遵守反射定律。",
+    "topic": "physics.plane-mirror-diffuse-reflection"
+  },
+  {
+    "title": "托里拆利实验",
+    "rule": "管顶近似真空时，大气压强 p＝ρgh。h 取管内外两液面的竖直高度差，与倾斜管内的液柱长度不同。若管顶混入空气，它也施加压强，液面高度差会变小。",
+    "topic": "physics.interpret-atmospheric-pressure-from-a-liquid-column-difference"
+  },
+  {
+    "title": "平面镜成像实验",
+    "rule": "薄玻璃板既反射光又透光，便于同时看到物体的像和板后的等大替代物。让替代物与像重合来确定像的位置。移走替代物，在该处放光屏接不到清晰像，说明成的是虚像。",
+    "topic": "physics.locate-a-plane-mirror-image-experimentally-with-a-matching-object-behind-clear-glass"
+  },
+  {
+    "title": "平面镜的观察范围",
+    "rule": "先作物点关于镜面的对称点，再把眼睛和这个像点连起来。没有其他遮挡时，连线穿过实际可反光的镜面才能看见该像点。只穿过镜面的延长线就看不见。",
+    "topic": "physics.test-which-parts-of-an-image-are-visible-through-a-finite-plane-mirror-with-a-line-of-sight"
+  },
+  {
+    "title": "斜面的机械效率",
+    "rule": "沿斜面匀速拉物体时，若拉力 F 平行于斜面，输入功为 Fs，提升重物的有用功为 Gh，效率 η＝Gh/(Fs)。s 是沿斜面移动的距离，h 是升高的竖直高度。",
+    "topic": "physics.suke9-upper-slope-efficiency"
+  },
+  {
+    "title": "验电器的原理",
+    "rule": "验电器的两片金属箔带上同种电荷后相互排斥而张开。两片同带正电或同带负电都能张开，仅凭张开这一现象无法判定电荷的正负。",
+    "topic": "physics.suke8-lower-leaves"
+  },
+  {
+    "title": "小孔成像",
+    "rule": "在同种均匀介质中，光沿直线穿过小孔。在物和屏上取相同方向，上端的光到屏下方，左边的光到屏右方，形成倒立实像。物面和屏平行且离孔等距时，像与物等大。",
+    "topic": "physics.jiaoke8-upper-pinhole"
+  },
+  {
+    "title": "日食与月食",
+    "rule": "日食时月球在太阳和地球之间，挡住了照向地球部分地区的阳光。月食时地球在太阳和月球之间，月球进入地球的影区。两种现象都可以用光的直线传播解释。",
+    "topic": "physics.sk8u-eclipse-order"
+  },
+  {
+    "title": "滑轮组的承重绳段",
+    "rule": "理想滑轮组有 n 段竖直绳共同承重。忽略绳重、动滑轮重和摩擦，匀速提升时拉力 F＝G/n，重物上升 h，绳的自由端要移动 nh。数绳段时只算托起运动部分的绳段。",
+    "topic": "physics.suke9-upper-support-segments"
+  },
+  {
+    "title": "串联电路的断路判断",
+    "rule": "电源正常、串联电路只有一处断路时，电流为零，完好电阻两端的电压也为零。在这条支路上用理想电压表分段检测，跨过断点的一段电压等于电源电压。",
+    "topic": "physics.locate-one-open-series-lamp-by-comparing-voltage-drops-in-a-low-voltage-model"
+  },
+  {
+    "title": "并联分流",
+    "rule": "两个定值电阻并联在同一非零电压下，各支路电流与电阻成反比，I₁/I₂＝R₂/R₁。电阻较小的支路通过的电流较大，干路电流为两支路电流之和。",
+    "topic": "physics.suke9-upper-parallel-current-ratio"
+  },
+  {
+    "title": "额定功率与实际功率",
+    "rule": "额定功率对应规定的额定工作状态。直流用电器的实际功率用同一时刻的端电压和电流求出，P＝UI。对于定值电阻，P＝U²/R，电压加倍时功率变为四倍。",
+    "topic": "physics.compare-rated-and-actual-power-using-the-device-terminal-values"
+  },
+  {
+    "title": "千瓦时与焦耳",
+    "rule": "1 度电＝1 kW·h＝1000 W×3600 s＝3.6×10⁶ J。千瓦时是电能单位，千瓦是功率单位。用焦耳数除以 3.6×10⁶ 得到千瓦时数。",
+    "topic": "physics.convert-kilowatt-hours-to-joules-by-both-factors"
+  },
+  {
+    "title": "电能表常数",
+    "rule": "电能表标有每千瓦时 N 转，表示每消耗 1 kW·h 电能转盘转 N 圈。记录到 n 圈，用电量就是 n/N 千瓦时。用脉冲计数时同理，先核对对应电表的常数。",
+    "topic": "physics.convert-electricity-meter-revolutions-with-its-revolutions-per-kilowatt-hour-constant"
+  },
+  {
+    "title": "动圈式话筒",
+    "rule": "声波使膜片振动，带动线圈在永久磁体的磁场中运动，穿过线圈的磁通量随之改变，产生变化的电信号。若膜片与线圈脱开，单靠膜片振动就不能完成这种转换。",
+    "topic": "physics.trace-diaphragm-and-coil-motion-to-the-electrical-signal-in-a-dynamic-microphone"
+  },
+  {
+    "title": "热传导、对流和热辐射",
+    "rule": "热传导可以沿金属棒传递能量，不需要物质整体移动。对流靠液体或气体的整体流动传热。热辐射通过电磁波传递能量，在真空中也能进行。",
+    "topic": "physics.distinguish-three-heat-transfer-mechanisms-by-the-presence-of-matter-and-bulk-motion"
+  },
+  {
+    "title": "温度、内能和热量",
+    "rule": "内能是物体内部分子热运动的动能和分子势能的总和。除温度外，还与物质的种类、质量和物态等有关。热量表示热传递过程中转移的能量，不能说物体含有多少热量。",
+    "topic": "physics.separate-average-particle-motion-from-total-internal-energy"
+  },
+  {
+    "title": "奥斯特实验",
+    "rule": "保持导线和小磁针位置不变，通电后小磁针发生偏转，说明电流周围有磁场。将电流反向，电流产生的磁场也反向。实验前要移开附近的磁性物体，记录断电时的指向。",
+    "topic": "physics.isolate-current-caused-compass-deflection-with-off-and-reversed-controls"
+  },
+  {
+    "title": "断路与短路",
+    "rule": "若电流路径在某处中断，电流不能通过，称为断路。若用电器两端被电阻可忽略的导线直接相连，用电器被短路，它两端的电压接近零。这两种情况都可能使灯泡不亮。",
+    "topic": "physics.trace-an-open-path-and-an-unwanted-bypass-in-a-low-voltage-circuit"
+  },
+  {
+    "title": "液体温度计的原理",
+    "rule": "常用液体温度计利用感温液体热胀冷缩的性质。温度升高，液体膨胀，细管中的液柱上升。要读出温度，还需要用已知温度标定液柱高度和温度的对应关系。",
+    "topic": "physics.explain-a-liquid-in-glass-thermometer-reading-by-thermal-expansion-and-calibration"
+  },
+  {
+    "title": "天平游码的读数",
+    "rule": "天平调零后称量，达到平衡时，左盘物品质量等于右盘物品质量加上游码示数。按左物右码称量，物体质量等于砝码总质量加游码示数。若误把物体放在右盘，则要从砝码总质量中减去游码示数。",
+    "topic": "physics.infer-a-mass-bias-when-an-item-and-riders-swap-pans"
+  },
+  {
+    "title": "直流电动机的换向器",
+    "rule": "在单线圈直流电动机模型中，线圈靠惯性越过平衡位置，换向器每半周改变一次线圈中的电流方向，使线圈继续向同一方向转动。转一周，电流换向两次。",
+    "topic": "physics.suke9-lower-commutator"
+  },
+  {
+    "title": "动圈式扬声器",
+    "rule": "变化的电流通过磁场中的线圈，线圈受力随之变化，带动纸盆振动，推动周围空气发声。扬声器把电信号转成声音，动圈式话筒的转换方向相反。",
+    "topic": "physics.suke9-lower-speaker"
+  },
+  {
+    "title": "四冲程内燃机的做功次数",
+    "rule": "单缸四冲程内燃机完成一个工作循环，活塞往复两次，共经历四个冲程，曲轴转两周，其中只有一个做功冲程。因此每分钟做功次数为曲轴每分钟转数的一半。",
+    "topic": "physics.count-work-strokes-from-complete-four-stroke-cycles"
+  },
+  {
+    "title": "交变电流的频率与换向次数",
+    "rule": "一个周期包含一个正半周和一个负半周的交变电流，每周期换向两次。50 Hz 表示每秒完成 50 个周期，这种电流每秒换向 100 次。",
+    "topic": "physics.count-current-direction-changes-from-complete-ac-cycles"
+  },
+  {
+    "title": "磁感线",
+    "rule": "磁感线是描述磁场的假想曲线，线上某点的切线方向就是该点磁场方向。同一幅图中线越密的地方磁场越强。不同图未规定相同画法时，不能直接比较线的条数。",
+    "topic": "physics.suke9-lower-model"
+  },
+  {
+    "title": "液体与气体的可压缩性",
+    "rule": "气体微粒间的空隙较大，气体受压时，微粒间的平均距离容易变小。液体微粒排列较紧密，倒入不同容器时能重新排列、改变形状，体积却不容易被压小。",
+    "topic": "physics.use-particle-spacing-and-interactions-to-explain-compression-and-shape"
+  },
+  {
+    "title": "原子核、质子与中子",
+    "rule": "原子由原子核和核外电子组成。核内带正电的粒子叫质子，不带电的叫中子。质子和中子统称核子。计算核子总数时要把质子数和中子数相加，不能计入电子。",
+    "topic": "physics.suke8-lower-nucleon"
+  },
+  {
+    "title": "耐热性与隔热性",
+    "rule": "耐热性看材料在高温下能否保持所需性能。隔热性看它能否减慢热量传递。比较样板时，厚度、初温和受热条件相同，同一时间内背面温升越小，隔热效果通常越好。",
+    "topic": "physics.suke8-lower-thermal"
+  },
+  {
+    "title": "扩散与分子热运动的区别",
+    "rule": "两种物质接触后，彼此进入对方的现象叫扩散。即使混合已很均匀、各处颜色不再明显改变，分子仍不停地做无规则运动。整体看不出变化，不能说明分子静止。",
+    "topic": "physics.separate-uniform-diffusion-pattern-from-stopped-particle-motion"
+  },
+  {
+    "title": "质量是物体的属性",
+    "rule": "质量表示物体所含物质的多少。物质没有增减时，改变物体的形状或物态，质量不变。杯中水蒸发后，部分水进入空气，若只称杯和剩余水，读数会减小。",
+    "topic": "physics.track-the-mass-of-the-same-material-through-reshaping-or-phase-change-by-fixing-the-system-boundary"
+  },
+  {
+    "title": "密度的单位换算",
+    "rule": "1 g＝0.001 kg，1 cm³＝10⁻⁶ m³，所以 1 g/cm³＝1000 kg/m³。把克每立方厘米换成千克每立方米，数值乘 1000。体积换算要把长度的换算倍数立方。",
+    "topic": "physics.convert-density-units-by-scaling-both-mass-and-cubed-length"
+  },
+  {
+    "title": "排水法测不规则固体的密度",
+    "rule": "先称质量 m，再将不吸水、不溶于水的固体完全浸没在量筒的水中，排除气泡。量筒读数从 V₁ 变为 V₂，密度 ρ＝m/(V₂－V₁)。若有部分露出水面，体积测小，密度偏大。",
+    "topic": "physics.avoid-bubble-water-uptake-and-incomplete-immersion-bias-in-an-irregular-solid-density-measurement"
+  },
+  {
+    "title": "用密度鉴别物质",
+    "rule": "单一材料均匀实心样品的密度可与同条件下的密度表比较。密度相近还要核对其他性质。空心或混合材料制品的总质量除以外形体积，得到的是整体平均密度。",
+    "topic": "physics.use-density-as-conditional-evidence-for-material-identity-and-test-voids-or-mixtures"
+  },
+  {
+    "title": "漂浮物浸入的体积比例",
+    "rule": "物体只受重力和浮力并静止漂浮时，排开液体的质量等于物体质量。因此浸入体积占总体积的比例＝物体平均密度÷液体密度。同一浮标在密度较大的液体中露出更多。",
+    "topic": "physics.infer-liquid-density-from-the-submerged-fraction-of-the-same-floating-object"
+  },
+  {
+    "title": "浮力与浸没深度",
+    "rule": "体积不变的物体在均匀液体中逐渐浸入时，排开液体的体积增大，浮力增大。完全浸没后再下移，只要液体密度不变、物体不触底，浮力就不再增大。",
+    "topic": "physics.separate-depth-and-liquid-for-weight-reading"
+  },
+  {
+    "title": "测直径和周长的辅助方法",
+    "rule": "用两块平行直板从两侧夹住圆片，量两板内侧的垂直距离得到直径。让圆片沿直线无滑动滚过若干整圈，用前进距离除以圈数得到周长。若发生打滑，滚动法失效。",
+    "topic": "physics.measure-coin-diameter-and-circumference-with-contact-or-rolling"
+  },
+  {
+    "title": "多次摆动测周期",
+    "rule": "一次完整摆动要回到原位置并恢复原来的运动方向。从第一次向右经过中线到第十一次向右经过中线，共经历十个周期。用总时间除以 10，可减小一次起停计时误差的影响。",
+    "topic": "physics.time-a-pendulum-by-counting-complete-returns-to-the-same-state"
+  },
+  {
+    "title": "刻度尺的估读与记录",
+    "rule": "测量长度时用末端读数减去起点读数。若要求估读到分度值的下一位，末位即使是零也要保留。例如毫米尺从零量到 42 mm 刻线，按这一要求用厘米记作 4.20 cm。",
+    "topic": "physics.sk8u-ruler-edge"
+  },
+  {
+    "title": "机械秒表读数",
+    "rule": "先看每圈代表多少秒。若长针每 30 秒转一圈，先看小盘的整分钟和是否已过半分钟，再选长针对应的秒数。同一条标有 12 和 42 的刻线，后半分钟应读 42 秒。",
+    "topic": "physics.resolve-a-mechanical-stopwatch-reading-from-both-dials"
+  },
+  {
+    "title": "量筒的读数",
+    "rule": "把量筒竖直放在水平桌面上，先看量程和分度值。读水的体积时，视线与凹液面的最低点相平。倾斜量筒或俯视、仰视都会影响读数。1 mL＝1 cm³。",
+    "topic": "physics.read-a-concave-meniscus-at-eye-level-and-correctly-subtract-cylinder-positions"
+  },
+  {
+    "title": "弹簧测力计的使用",
+    "rule": "先看量程、分度值，按实际测量方向调零。拉力要沿弹簧轴线，避免指针或弹簧摩擦外壳。示数稳定后平视读数，单位用牛顿。不能让被测力超过量程。",
+    "topic": "physics.read-a-spring-dynamometer-in-the-measuring-direction"
+  },
+  {
+    "title": "测量误差与操作错误",
+    "rule": "读数有一定限度，正确测量也会有误差。多次测量取平均可以减小随机误差，不能消除每次都从破损尺边起量造成的固定偏差。单位抄错属于错误，要核对原始记录或重测。",
+    "topic": "physics.separate-instrument-resolution-and-repeat-variation-from-a-correctable-procedure-error"
+  },
+  {
+    "title": "测量小车的平均速度",
+    "rule": "选小车前端为标记，记录它先后经过两个测点的时间差，用两点距离除以这段时间。起止都要看同一标记。人工计时时，适当延长通过时间能减小反应误差所占的比例。",
+    "topic": "physics.align-timing-events-with-distance-markers-when-measuring-average-cart-speed"
+  },
+  {
+    "title": "路程与时间图像",
+    "rule": "横轴为时间、纵轴为累计路程时，一段图线的路程增量除以时间增量就是该段平均速度。水平段表示停留。比较两张图的快慢时，先核对坐标刻度，不能只比线有多陡。",
+    "topic": "physics.compare-motion-graph-steepness-only-on-the-same-distance-and-time-scales"
+  },
+  {
+    "title": "分段运动的全程平均速度",
+    "rule": "先把各段路程相加，再除以总时间。全程平均速度＝(s₁＋s₂)/(t₁＋t₂)。两段用时相等时可以直接平均两段速度。两段路程相等但用时不等时，不能这样算。",
+    "topic": "physics.pool-distance-and-time-when-the-same-motion-trial-is-divided-into-segments"
+  },
+  {
+    "title": "相对静止的条件",
+    "rule": "判断甲相对乙是否静止，要看甲相对乙的距离和方位在这段时间内是否都不变。沿圆周走动的人到圆心的距离虽然不变，但方位在变化，因此相对圆心仍在运动。",
+    "topic": "physics.jiaoke8-upper-together"
+  },
+  {
+    "title": "地球静止卫星与参照物",
+    "rule": "理想的地球静止卫星在赤道上空，绕地球转动的方向、周期都与地球自转相同。以地面为参照物，卫星位置不变。换到不随地球自转的视角，能看到卫星绕地球运动。",
+    "topic": "physics.distinguish-geostationary-observation-from-a-circular-path-around-earth"
+  },
+  {
+    "title": "运动状态的改变",
+    "rule": "物体运动的快慢或方向只要有一项改变，运动状态就改变。列车沿直线减速，快慢改变了。小球以相同的速率转弯，方向改变了。两者都需要力的作用。",
+    "topic": "physics.suke8-lower-change"
+  },
+  {
+    "title": "同一直线上二力的合成",
+    "rule": "两个力作用在同一物体上且在同一直线上，同向时合力大小等于两力之和，反向时等于两力大小之差，方向与较大的力相同。两力等大反向时合力为零。",
+    "topic": "physics.bound-resultants-two-collinear"
+  },
+  {
+    "title": "力的三要素与示意图",
+    "rule": "力的大小、方向和作用点都会影响作用效果。从作用点画一条带箭头的线段，箭头表示力的方向。若图中规定了标度，用线段长度按标度换算力的大小。",
+    "topic": "physics.interpret-force-diagram-point-direction-magnitude"
+  },
+  {
+    "title": "平衡力与相互作用力",
+    "rule": "书静放在水平桌上，书受到的重力和桌面对书的支持力是一对平衡力。桌面对书的支持力和书对桌面的压力是一对相互作用力，分别作用在书和桌面上。",
+    "topic": "physics.distinguish-balance-forces-from-action-reaction-by-object"
+  },
+  {
+    "title": "惯性与力",
+    "rule": "所有物体都有惯性，静止的物体也不例外。小车离开手后仍向前运动，是因为它有保持原运动状态的性质。受力图中不能再画一个向前的“惯性力”。",
+    "topic": "physics.distinguish-inertia-from-a-force-in-motion-explanations"
+  },
+  {
+    "title": "阻力对物体运动的影响",
+    "rule": "让同一小车从同一斜面的同一高度由静止滑下，保证它进入不同水平面时速度相同。阻力越小，小车滑得越远。由此推想，若没有阻力，它将保持匀速直线运动。",
+    "topic": "physics.extrapolate-cart-resistance-with-matched-entry-speed"
+  },
+  {
+    "title": "重力的方向与铅垂线",
+    "rule": "重力的方向竖直向下，在斜坡上也一样。重锤只受重力和悬线拉力且静止时，悬线给出竖直方向。若有侧风，重锤即使不动，悬线也可能偏离竖直方向。",
+    "topic": "physics.locate-vertical-with-a-plumb-line-on-an-incline"
+  },
+  {
+    "title": "重心与稳度",
+    "rule": "物体缓慢倾斜且不滑动时，重心的竖直投影越过支撑边缘，就容易翻倒。底面相同、重心都在底面中心正上方时，重心较低的物体通常能承受更大的倾角。",
+    "topic": "physics.compare-tilting-stability-at-fixed-support-width"
+  },
+  {
+    "title": "静摩擦力的方向",
+    "rule": "两个接触面没有相对滑动时，可设想去掉摩擦，判断物体相对接触面将向哪边滑。静摩擦力与这个趋势相反。物块静止在斜面上而有下滑趋势，静摩擦力沿斜面向上。",
+    "topic": "physics.infer-static-friction-from-the-tendency-to-slip"
+  },
+  {
+    "title": "影响滑动摩擦力大小的因素",
+    "rule": "接触面相同时，压力越大，滑动摩擦力通常越大。压力相同时，接触面越粗糙，滑动摩擦力通常越大。做对照实验时，只改变其中一个条件，另一个要保持不变。",
+    "topic": "physics.isolate-contact-material-and-normal-load-in-friction-trials"
+  },
+  {
+    "title": "减小摩擦的方法",
+    "rule": "用滚轮把滑动改为滚动，通常可以减小阻力。润滑油膜和气垫则通过隔开两个固体表面，减少直接接触。判断方法时要看接触处发生了什么变化。",
+    "topic": "physics.distinguish-rolling-supports-from-separating-the-contact-surfaces"
+  },
+  {
+    "title": "弹性形变与塑性形变",
+    "rule": "撤去外力后能恢复原状的形变叫弹性形变。撤力并等到形状稳定后，仍然保留的形变是塑性形变。软垫可能缓慢回弹，不能只凭刚撤力时的外形作判断。",
+    "topic": "physics.test-elastic-limit-by-unloading"
+  },
+  {
+    "title": "压力与重力的方向",
+    "rule": "压力垂直于接触面并指向受压物体，重力总是竖直向下。画小盒对斜面的压力时，箭头要垂直指向斜面内部，不能直接照搬小盒所受重力的箭头。",
+    "topic": "physics.suke8-lower-surface"
+  },
+  {
+    "title": "液体内部各方向的压强",
+    "rule": "均匀静止的液体中，同一深度向各个方向的压强相等。用压强计验证时，保持探头橡皮膜中心的深度不变，只改变朝向，比较 U 形管两侧的液面高度差。",
+    "topic": "physics.compare-liquid-pressure-at-equal-depth-in-different-directions"
+  },
+  {
+    "title": "U形管压强计",
+    "rule": "同一压强计的两管液面高度差越大，表示两侧压强差越大。比较探头所受压强时，另一侧保持与大气相通。探头到液面的深度与两管液面高度差是两个不同的量。",
+    "topic": "physics.suke8-lower-utube"
+  },
+  {
+    "title": "容器底部压强与桌面压强",
+    "rule": "水深产生的底部压强按竖直深度计算，p＝ρgh。容器静放在水平桌面且不受其他竖直外力时，对桌面平均压强＝杯和水的总重÷实际接触面积。密闭容器翻转后两者可能一增一减。",
+    "topic": "physics.distinguish-fluid-bottom-pressure-from-the-container-load-on-its-support"
+  },
+  {
+    "title": "马德堡半球实验",
+    "rule": "两个半球密合后抽出内部部分空气，外部大气压大于内部气压，两个半球被压在一起，难以分开。让空气重新进入，内外气压接近相等，半球就容易分开。",
+    "topic": "physics.suke8-lower-hemisphere"
+  },
+  {
+    "title": "船闸的工作原理",
+    "rule": "船闸利用连通器原理改变闸室水位。闸室只与上游或下游一侧连通，水面上方气压相同时，静止后闸室与该侧水面等高，闸门两侧同一高度处的水压相等。",
+    "topic": "physics.suke8-lower-lock"
+  },
+  {
+    "title": "探究杠杆平衡条件",
+    "rule": "先让空杠杆在水平位置平衡，消除杠杆自重对转动的影响。挂上钩码后，调节钩码的个数或位置，使杠杆再次平衡。竖直力作用在水平杠杆上时，可沿杆直接量出力臂。",
+    "topic": "physics.set-a-lever-test-to-balance-its-empty-weight-before-changing-torques"
+  },
+  {
+    "title": "探究动能的影响因素",
+    "rule": "运动的物体具有动能。用小车撞击相同木块，在相同水平面上比较木块被推开的距离。探究速度的影响要用同一小车。探究质量的影响，要让不同质量的小车以相同速度撞击木块。",
+    "topic": "physics.design-a-fair-kinetic-energy-test-with-a-common-impact-indicator"
+  },
+  {
+    "title": "重力势能与高度基准",
+    "rule": "物体被举高后具有重力势能。比较高低要选同一参考面。质量相同时，物体越高，重力势能越大。同一物体从低处升到高处，改变参考面不影响上升的高度差。",
+    "topic": "physics.select-a-common-reference-for-gravitational-potential-and-compare-mass-height"
+  },
+  {
+    "title": "弹性势能",
+    "rule": "物体发生弹性形变时能储存能量，恢复原状时可以对外做功。同一根弹簧在弹性限度内，伸长或压缩得越多，储存的弹性势能越大。永久变形不能这样判断。",
+    "topic": "physics.reason-about-elastic-potential-energy-only-from-recoverable-deformation"
+  },
+  {
+    "title": "机械能与内能",
+    "rule": "动能和势能合称机械能。内能与物体内部分子的热运动和相互作用有关。车在水平路面上减速时，机械能可以减少，同时车轮因摩擦升温，内能可以增加。",
+    "topic": "physics.track-mechanical-and-internal-energy-as-independent-records"
+  },
+  {
+    "title": "定滑轮与动滑轮",
+    "rule": "滑轮能转动，分类要看轮轴是否随重物移动。理想定滑轮的轴固定，能改变用力方向，不能省力。单个理想动滑轮由两段竖直绳承重时，匀速提升只需物重一半的拉力。",
+    "topic": "physics.distinguish-fixed-and-moving-pulleys-by-which-center-travels"
+  },
+  {
+    "title": "有用功、额外功与总功",
+    "rule": "为完成指定任务必须做的功叫有用功。克服摩擦、提升动滑轮等还要做额外功。总功＝有用功＋额外功，机械效率＝有用功÷总功。做的有用功更多，效率未必更高。",
+    "topic": "physics.classify-useful-total-and-extra-work-from-the-stated-task"
+  },
+  {
+    "title": "做功的两个必要因素",
+    "rule": "力对物体做功，需要有力作用在物体上，物体还要在力的方向上移动一段距离。推墙而墙没动，推力不做功。水平端书前进，书没有沿竖直托力方向移动，托力也不做功。",
+    "topic": "physics.suke9-upper-work-conditions"
+  },
+  {
+    "title": "机械功的计算",
+    "rule": "力的大小不变且移动方向与力相同时，功 W＝Fs。F 用牛，s 用米，功的单位为焦耳，1 J＝1 N·m。匀速竖直提升重物时，若只受托力和重力，托力做功 W＝Gh。",
+    "topic": "physics.suke9-upper-work-unit"
+  },
+  {
+    "title": "功率的计算",
+    "rule": "功率表示做功的快慢。同一过程中，用所做的功除以所用时间，得到平均功率 P＝W/t。1 W＝1 J/s。做功多的机器如果用时也长，功率不一定大。",
+    "topic": "physics.suke9-upper-work-rate"
+  },
+  {
+    "title": "牵引功率与速度",
+    "rule": "物体匀速直线运动，牵引力沿运动方向且大小不变，由 W＝Fs 和 v＝s/t 得牵引功率 P＝Fv。若给的是电机输入功率，还要先乘效率，得到牵引的机械功率。",
+    "topic": "physics.infer-a-steady-traction-force-from-mechanical-output-power-and-speed"
+  },
+  {
+    "title": "转换法观察振动",
+    "rule": "音叉的振动幅度很小，让它接触轻球，轻球被弹开就能把微小的振动显示出来。再用同一轻球接触静止的音叉作对照，可排除仅因接触而使轻球运动的解释。",
+    "topic": "physics.jiaoke8-upper-fork"
+  },
+  {
+    "title": "真空不能传声",
+    "rule": "抽出钟罩中的空气，铃仍在振动，传到外面的声音逐渐变弱。由此推想，真空不能传声。实验中若仍有微弱声音，要考虑残余空气或固体支架等传声途径。",
+    "topic": "physics.sk8u-medium-model"
+  },
+  {
+    "title": "乐器的发声体",
+    "rule": "鼓的主要发声体是鼓面，二胡的是琴弦，排箫的是管内空气柱。同类管乐器在其他条件相同时，有效空气柱越短，振动通常越快，发出的基音音调越高。",
+    "topic": "physics.eight-upper-sound-deduce-the-vibrating-part-of-a-musical-instrument-from-an-observation-card"
+  },
+  {
+    "title": "声速与温度",
+    "rule": "声音在空气中的传播速度通常随气温升高而增大，15 ℃ 左右约为 340 m/s。路程相同时，声速越大，传播时间越短。研究温度的影响，要保持传播介质相同。",
+    "topic": "physics.eight-upper-sound-use-the-medium-and-temperature-columns-before-comparing-travel-time"
+  },
+  {
+    "title": "振动频率",
+    "rule": "频率表示每秒振动的次数。若 t 秒内完成 n 次振动，频率 f＝n/t，单位是赫兹，1 Hz 表示每秒振动一次。振动越快，发出的声音音调越高。",
+    "topic": "physics.jiaoke8-upper-freq"
+  },
+  {
+    "title": "从波形区分音调和响度",
+    "rule": "看相同时间内完整波形重复的次数，次数越多，频率越高，音调越高。再按同一纵轴刻度看波峰离中线的距离，振幅越大，相同听音条件下声音通常越响。",
+    "topic": "physics.separate-amplitude-and-period-when-reading-two-calibrated-sound-waveforms"
+  },
+  {
+    "title": "音色与波形",
+    "rule": "不同乐器发出音调和响度相近的声音，仍可因振动成分不同而呈现不同的波形和音色。比较音色时，尽量保持音调、响度和听音位置相同。",
+    "topic": "physics.identify-timbre-by-waveform-shape-after-matching-pitch-and-loudness"
+  },
+  {
+    "title": "分贝与声音强弱",
+    "rule": "常用分贝（dB）表示声音的强弱等级。两处读数为 65 dB 和 48 dB，相差 17 dB。分贝数加倍不能说明人听到的响度也加倍。",
+    "topic": "physics.jiaoke8-upper-levels"
+  },
+  {
+    "title": "乐音与噪声",
+    "rule": "从振动特点看，乐音的波形通常有规律，噪声的波形通常杂乱。从环境影响看，凡是妨碍正常学习、工作或休息的声音都可能成为噪声，包括有规律的音乐。",
+    "topic": "physics.eight-upper-sound-keep-waveform-regularity-apart-from-disturbance-in-an-environment"
+  },
+  {
+    "title": "回声与原声的区分",
+    "rule": "声音反射回来，与原声相隔约 0.1 秒或更长时，人耳通常能听成两个声音。若发声和听声在同一地点，声速为 340 m/s，对应的反射面距离约为 17 m。距离更近时仍有反射。",
+    "topic": "physics.test-echo-separation-using-round-trip-travel-time"
+  },
+  {
+    "title": "光速与声速",
+    "rule": "真空中的光速约为 3×10⁸ m/s，光在空气中的速度接近这个值，远大于空气中的声速。因此，同一地点同时发生的闪电和雷声传到远处时，先看到闪电，再听到雷声。",
+    "topic": "physics.compare-light-and-sound-transit-only-after-matching-emission-time-and-path"
+  },
+  {
+    "title": "光从空气斜射入水",
+    "rule": "光从空气斜射入水或玻璃，折射光线偏向法线，折射角小于入射角。沿原路反向传播时，光从水或玻璃射向空气，折射角大于入射角。垂直入射时传播方向不变。",
+    "topic": "physics.refraction-air-water"
+  },
+  {
+    "title": "探究反射光线与入射光线共面",
+    "rule": "让光沿与镜面垂直的纸板入射，保持入射光和镜面不动。把显示反射光迹的半块纸板沿法线折转，光迹消失，展平后重现。反射光仍在原平面内传播。",
+    "topic": "physics.test-coplanarity-in-a-reflection-experiment-by-folding-one-half-of-the-observation-screen"
+  },
+  {
+    "title": "凸透镜的三条特殊光线",
+    "rule": "在薄凸透镜的近轴光路图中，平行于主光轴的入射光折射后通过另一侧焦点。通过入射侧焦点的光折射后平行于主光轴。通过光心的光传播方向不变。",
+    "topic": "physics.recover-incident-rays-from-lens-output-and-focal-markers"
+  },
+  {
+    "title": "眼睛的调节",
+    "rule": "人眼的视网膜位置基本固定。看近物时，晶状体变厚，会聚能力增强，焦距减小。看远物时，晶状体变薄，焦距增大。定焦相机则可通过改变镜头到感光面的距离调焦。",
+    "topic": "physics.hold-the-screen-fixed-and-vary-lens-convergence-to-refocus-near-objects"
+  },
+  {
+    "title": "显微镜的放大倍数",
+    "rule": "复合显微镜先用物镜成放大的实像，再用目镜放大观察。总放大倍数＝物镜放大倍数×目镜放大倍数。例如 20 倍物镜配 10 倍目镜，总放大倍数为 200 倍。",
+    "topic": "physics.compose-objective-and-eyepiece-magnification-in-a-microscope"
+  },
+  {
+    "title": "色光三原色与彩色显示屏",
+    "rule": "彩色显示屏用红、绿、蓝三种色光按不同比例混合来呈现各种颜色。远看呈黄色的区域，放大后可能看到分开的红、绿发光单元。要判断实际发光单元，需看能分辨细节的图。",
+    "topic": "physics.compare-close-up-display-subpixels-with-the-colour-of-an-unresolved-patch"
+  },
+  {
+    "title": "白光的分解与合成",
+    "rule": "棱镜使白光中的不同色光分开。若将这些色光按原来的比例重新叠加，可以得到白光。若只让分出的红光照到白屏，屏上就只有红色光斑。",
+    "topic": "physics.jiaoke8-upper-recombine"
+  },
+  {
+    "title": "体温计与实验室温度计",
+    "rule": "带缩口的玻璃体温计可在离开被测物后暂时保留示数。普通实验室液体温度计没有这种保留示数的结构，测水温时应等示数稳定，并让玻璃泡留在水中读数。",
+    "topic": "physics.sk8u-instrument-choice"
+  },
+  {
+    "title": "气压与沸点",
+    "rule": "同种液体表面气压越低，沸点通常越低。高山上气压较低，水不到 100 ℃ 就可能沸腾。压力锅中气压较高，水能在更高温度下沸腾。水沸腾时的温度并不总是 100 ℃。",
+    "topic": "physics.boiling-pressure"
+  },
+  {
+    "title": "水沸腾的实验现象",
+    "rule": "沸腾前，偶尔出现的小气泡可能来自水中溶解的气体。沸腾时，大量气泡在水中上升、变大并破裂。气压不变时，加大加热功率可使水较早沸腾，却不会提高沸点。",
+    "topic": "physics.use-bubble-behavior-and-a-temperature-plateau-to-identify-boiling-under-continued-heating"
+  },
+  {
+    "title": "汽化吸热与制冷",
+    "rule": "冰箱制冷剂在箱内由液态变成气态，吸收箱内热量。到箱外又由气态变成液态，向周围放热。压缩机消耗电能维持这一循环，使热量从较冷的箱内转移到较暖的环境。",
+    "topic": "physics.heat-transport-cycle"
+  },
+  {
+    "title": "晶体与非晶体的熔化曲线",
+    "rule": "一定压强下给纯晶体持续加热，熔化时温度保持在熔点，温度随时间变化的曲线上出现水平段。非晶体没有固定熔点，通常随温度升高逐渐软化。",
+    "topic": "physics.sk8u-wax-plateau"
+  },
+  {
+    "title": "露、霜与物态变化",
+    "rule": "空气中的水蒸气遇冷直接变成小水滴，属于液化，叶面上的露就是这样形成的。水蒸气直接变成小冰晶，属于凝华，可形成霜。若先有水滴再结冰，结冰这一步是凝固。",
+    "topic": "physics.sk8u-berry-crystals"
+  },
+  {
+    "title": "比热容的物理意义",
+    "rule": "单位质量的某种物质在物态不变时，温度升高 1 ℃ 所吸收的热量，数值上等于它的比热容。水的比热容约为 4.2×10³ J/(kg·℃)，即 1 kg 水升温 1 ℃ 约吸热 4200 J。",
+    "topic": "physics.suke9-upper-specific-heat-unit"
+  },
+  {
+    "title": "比较不同物质的吸热能力",
+    "rule": "取等质量的两种物质，在物态不变、实际吸热功率相同的条件下加热相同时间，温升较小的比热容较大。用相同加热器作比较时，还要尽量保持容器和散热条件相同。",
+    "topic": "physics.infer-heat-capacity-from-matched-heating-and-temperature-time-curves"
+  },
+  {
+    "title": "做功和热传递改变内能",
+    "rule": "手捧暖手袋变暖，是因温差发生热传递。双手摩擦变暖，主要是克服摩擦做功，机械能转化为内能。只知道物体温度升高，不能断定是哪一种方式。",
+    "topic": "physics.suke9-upper-two-heating-paths"
+  },
+  {
+    "title": "燃料完全燃烧的放热公式",
+    "rule": "热值按单位质量给出时，完全燃烧放热 Q＝mq。按单位体积给出时，Q＝Vq。计算前先看热值单位是 J/kg 还是 J/m³。燃料放出的热量只有一部分能被加热对象吸收。",
+    "topic": "physics.calculate-released-fuel-energy-from-quantity-and-calorific-value"
+  },
+  {
+    "title": "用气门和活塞判断冲程",
+    "rule": "四冲程内燃机中，活塞下行时，进气门开是吸气冲程，两气门关是做功冲程。活塞上行时，两气门关是压缩冲程，排气门开是排气冲程。只看活塞方向不能确定冲程。",
+    "topic": "physics.recognize-four-stroke-engine-phases-from-valves-and-piston-motion"
+  },
+  {
+    "title": "摩擦起电的实质",
+    "rule": "两个原本中性的物体相互摩擦时，电子可能从一个物体转移到另一个物体。失去电子的一方带正电，得到电子的一方带负电。若与外界没有电荷交换，两物体的电荷总量不变。",
+    "topic": "physics.suke8-lower-electrons"
+  },
+  {
+    "title": "带电体吸引轻小物体",
+    "rule": "带电体可以吸引带异种电荷的物体，也可以吸引不带电的轻小物体。用已知带电的小球检验另一个轻球时，排除其他作用后，相互排斥能说明两球带同种电荷。",
+    "topic": "physics.infer-static-charge-from-repulsion-with-a-known-test-object"
+  },
+  {
+    "title": "发光二极管的单向导电性",
+    "rule": "在理想模型中，发光二极管正常发光时，电流由它的正极流向负极。反向时它不导通。但单看灯不亮，还不能确定接反，电源没有供电、通路断开也会让灯不亮。",
+    "topic": "physics.bound-current-direction-evidence-from-a-single-led-indicator"
+  },
+  {
+    "title": "串联电路的电压",
+    "rule": "串联电路两端的总电压等于各段电压之和，U＝U₁＋U₂。若两个定值电阻串联，电流相同，阻值较大的分得电压较大。只有两电阻相等时，才平分非零总电压。",
+    "topic": "physics.suke9-upper-series-voltage"
+  },
+  {
+    "title": "并联电路的电压",
+    "rule": "并联的各支路都接在相同的两个端点之间，忽略导线电阻时，各支路电压相等，都等于并联部分两端的电压。支路电压相等，不代表支路电流相等。",
+    "topic": "physics.circuit-parallel-voltage"
+  },
+  {
+    "title": "串并联电路的判断",
+    "rule": "两灯同时亮灭，可能是串联，也可能是并联后由一个总开关控制。电源正常、开关闭合时，若一只灯内部断路而另一只仍亮，可排除两灯串联的接法。",
+    "topic": "physics.distinguish-simultaneous-switching-from-connection-topology"
+  },
+  {
+    "title": "串并联电阻的等效替换",
+    "rule": "两个正电阻串联时总电阻 R＝R₁＋R₂，并联时 R＝R₁R₂/(R₁＋R₂)。若一组并联电阻与干路电阻串联，先求并联部分的等效电阻，再与干路电阻相加。",
+    "topic": "physics.reduce-an-identifiable-parallel-block-and-series-element-in-mixed-circuits"
+  },
+  {
+    "title": "电流的单位换算",
+    "rule": "1 A＝1000 mA，1 mA＝1000 μA。把安换成毫安，数值乘 1000。比较不同单位的读数时先统一单位。例如 0.00050 A＝500 μA，恰好等于 500 μA。",
+    "topic": "physics.compare-current-magnitude-ranges-after-aligning-unit-prefixes"
+  },
+  {
+    "title": "电阻的单位换算",
+    "rule": "电阻单位是欧姆，符号为 Ω。1 kΩ＝1000 Ω，1 MΩ＝1000 kΩ。比较大小前先统一单位，例如 0.003 MΩ＝3 kΩ＝3000 Ω。",
+    "topic": "physics.convert-resistance-prefixes-before-comparing-samples"
+  },
+  {
+    "title": "电压与电流的区别",
+    "rule": "电压是两点之间的量，记录电压应说明是哪两点。有电压也可能没有电流，例如电池外部电路断开时，两极之间仍有电压，但外电路中没有持续电流。",
+    "topic": "physics.identify-voltage-between-a-pair-of-nodes-without-assuming-current"
+  },
+  {
+    "title": "电流与电压图像",
+    "rule": "横轴为电压、纵轴为电流时，定值电阻的图线是过原点的直线。同一坐标刻度下，图线越陡，相同电压下的电流越大，电阻越小。曲线上的各点不能一概按同一阻值计算。",
+    "topic": "physics.use-an-origin-line-and-axis-units-to-interpret-an-iu-plot"
+  },
+  {
+    "title": "探究电流与电阻的关系",
+    "rule": "让不同阻值的电阻两端电压保持相同，电流与电阻成反比。更换电阻后要重新调节滑动变阻器，使被测电阻两端的电压恢复原值。也可用 IR 的乘积检查各组电压是否相同。",
+    "topic": "physics.suke9-upper-control-review"
+  },
+  {
+    "title": "灯丝电阻与温度",
+    "rule": "金属灯丝的电阻通常随温度升高而增大。用 U/I 计算时，应使用同一发光状态下的电压和电流。不能把不同温度下的灯丝电阻取平均来代替正常发光时的电阻。",
+    "topic": "physics.suke9-upper-lamp-resistance"
+  },
+  {
+    "title": "伏安法多次测量的处理",
+    "rule": "测定值电阻时，每组用同一状态的电压和电流算出 R＝U/I，再求各次有效阻值的平均值。缺少电流或电压的数据不能参与计算。若阻值随温度明显变化，要分状态记录。",
+    "topic": "physics.suke9-upper-mean-resistance"
+  },
+  {
+    "title": "电流表的读数",
+    "rule": "电流表串联在被测电路中。使用指针式直流电流表，先看接线柱确定量程，再用量程除以总格数求分度值。指针向零刻度反方向偏转时，应在断开电路后核对正负接线柱。",
+    "topic": "physics.read-an-ammeter-using-its-selected-range-and-stable-deflection"
+  },
+  {
+    "title": "双量程电压表的读数",
+    "rule": "把电压表并联在被测元件两端，先确认接入的量程。若 0～3 V 和 0～15 V 两挡都分成 30 格，每格分别是 0.1 V 和 0.5 V。相同指针位置，15 V 挡读数是 3 V 挡的五倍。",
+    "topic": "physics.read-a-voltmeter-and-check-the-same-node-pair-under-load"
+  },
+  {
+    "title": "电阻箱读数",
+    "rule": "每个旋钮指示的数字乘以对应倍率，得到这一挡接入的电阻。把各挡阻值相加得到总电阻。例如 ×1000、×100、×10、×1 依次指向 1、0、4、7 时，总阻值为 1047 Ω。",
+    "topic": "physics.read-and-set-a-decade-resistance-box-from-its-labeled-multipliers"
+  },
+  {
+    "title": "滑动变阻器的铭牌",
+    "rule": "铭牌上的欧姆数表示能接入的最大电阻，安培数表示允许通过的最大电流。均匀电阻丝温度不变时，接入四分之一的长度，接入电阻就是最大阻值的四分之一。",
+    "topic": "physics.distinguish-an-adjustment-range-from-rated-current"
+  },
+  {
+    "title": "滑动变阻器的接法",
+    "rule": "在常见四接线柱变阻器上，选择一个固定端和一个滑片端，通常称为“一上一下”。滑片离所选固定端越远，接入电阻越大。若只接电阻丝的两个固定端，移动滑片不能调阻。",
+    "topic": "physics.infer-rheostat-change-from-the-connected-fixed-end-and-slider"
+  },
+  {
+    "title": "电功与耗电量",
+    "rule": "电功表示电流做功时转化的电能。功率恒定时，电功 W＝Pt。功率用千瓦、时间用小时，得到的电能单位是千瓦时。同样的电能，用时越短，平均电功率越大。",
+    "topic": "physics.electric-energy-power-time"
+  },
+  {
+    "title": "电能表的累计读数",
+    "rule": "电能表记录累计消耗的电能。某一段时间的用电量等于结束读数减去开始读数。两天的结束读数即使不同，也不能据此比较各自当天的用电量，还要知道各自的开始读数。",
+    "topic": "physics.read-electricity-meter-differences-over-the-same-load-window"
+  },
+  {
+    "title": "探究电流的热效应",
+    "rule": "可用液体的温升比较电阻丝产生的热量，要保持液体种类、质量和散热条件相同。若研究电阻大小的影响，还应让通过电阻丝的电流和通电时间相同。",
+    "topic": "physics.suke9-lower-controls"
+  },
+  {
+    "title": "电功与电热的区别",
+    "rule": "理想纯电阻用电器把消耗的电能全部转化为内能，此时 Q＝W。电动机工作时还输出机械能。若电压 U、电流 I 和线圈电阻 R 均保持不变，线圈产生的电热 Q＝I²Rt，不能把输入电功 UIt 全算成热量。",
+    "topic": "physics.distinguish-electric-work-from-resistive-heating-in-a-motor"
+  },
+  {
+    "title": "过载、短路与漏电",
+    "rule": "过载指线路承担的负荷超过允许范围。短路时，电流可绕过用电器沿低电阻路径通过。漏电时，部分电流经正常回路之外的路径流走。干路电流过大并不能单独证明发生了短路。",
+    "topic": "physics.distinguish-overload-short-circuit-and-leakage-protection-in-a-diagram"
+  },
+  {
+    "title": "地磁场与磁偏角",
+    "rule": "不受附近磁体干扰时，水平小磁针静止后的北极大致指向地理北方。磁针指向与地理南北方向之间的偏角叫磁偏角。比较两个方向时，要区分偏东和偏西。",
+    "topic": "physics.suke9-lower-declination"
+  },
+  {
+    "title": "磁化与磁极的判断",
+    "rule": "铁块靠近磁体可被磁化而受到吸引，因此被磁体吸引不能证明它原来就是磁体。已知磁体的一端若与待测磁体的一端相互排斥，说明两端是同名磁极。",
+    "topic": "physics.distinguish-magnetic-attraction-from-a-pole-identification"
+  },
+  {
+    "title": "铁屑与小磁针显示磁场",
+    "rule": "铁屑排列的形状可以显示磁场的大致分布，不能单凭铁屑条纹确定方向。要给磁感线标箭头，可看对应位置上静止小磁针的北极指向。",
+    "topic": "physics.filings-pattern-limit"
+  },
+  {
+    "title": "影响电磁铁磁性强弱的因素",
+    "rule": "同一电磁铁中，电流越大，磁性通常越强。铁芯和绕制条件相近、电流相同时，线圈匝数越多，磁性通常越强。探究匝数的影响时要控制电流相同，不能只保持电源相同。",
+    "topic": "physics.electromagnet-current-effect"
+  },
+  {
+    "title": "产生感应电流的条件",
+    "rule": "在常见的直导线实验中，闭合电路的一部分导体在磁场中做切割磁感线的运动，可以产生感应电流。导体只沿磁感线方向运动时没有切割磁感线，不能只凭导体在运动就判定有电流。",
+    "topic": "physics.suke9-lower-cut-lines"
+  },
+  {
+    "title": "感应电流的方向",
+    "rule": "闭合电路中的一段直导线切割磁感线时，其他条件不变，只将导线的运动方向反转，或只将磁场方向反转，感应电流方向随之反转。同时反转运动方向和磁场方向，感应电流方向保持不变。",
+    "topic": "physics.compare-induced-current-polarity-using-motion-and-field-reversal-in-a-generator-demo"
+  },
+  {
+    "title": "交流发电机的铜环与电刷",
+    "rule": "在简单交流发电机中，转动线圈的两端分别接在两个铜环上。电刷与铜环保持接触，把线圈接入外电路。若电刷离开铜环，即使线圈仍在转动，外电路也会断开。",
+    "topic": "physics.trace-a-generator-current-through-rings-and-brushes"
+  },
+  {
+    "title": "可见光与不可见的电磁波",
+    "rule": "可见光和红外线都是电磁波，所处的频段不同。人眼只能感知可见光，红外探测器却能接收红外辐射。肉眼看不见某一波段，不能说明那里没有电磁波。",
+    "topic": "physics.classify-electromagnetic-spectrum-uses-by-signal-band-and-material-response"
+  },
+  {
+    "title": "电磁波的波长与频率",
+    "rule": "电磁波可以在真空中传播，真空光速 c 约为 3×10⁸ m/s。波长 λ＝c/f，频率 f 用赫兹，波长用米。在真空中，频率加倍，波长减半。",
+    "topic": "physics.use-vacuum-wave-speed-to-relate-frequency-and-wavelength"
+  },
+  {
+    "title": "光纤通信",
+    "rule": "光纤中传递的是携带信息的光信号。发送端把电信号转换成光信号，光在纤芯中沿光纤传播。接收端再把光信号转换成电信号，供后续电路处理。",
+    "topic": "physics.suke9-lower-convert"
+  },
+  {
+    "title": "载波频率与声音频率",
+    "rule": "收音机选台时选择的是电磁波的载波频率。主持人音调升高，改变的是发声振动的频率。调大音量主要改变响度，收听的电台频率可以不变。",
+    "topic": "physics.suke9-lower-carrier"
+  },
+  {
+    "title": "蓄电池的充电与放电",
+    "rule": "充电时，蓄电池主要把电能转化为化学能。放电时，主要把化学能转化为电能。两种过程都可能发热，因此输入的电能不一定全部转化为储存的化学能。",
+    "topic": "physics.suke9-upper-storage-charge"
+  },
+  {
+    "title": "能量转化与转移的方向性",
+    "rule": "能量守恒不等于所有过程都能自发逆转。刹车时机械能转化为分散的内能，这些内能不会自发集中起来让车重新加速。冰箱把热量从低温处转移到高温处，需要外界供能。",
+    "topic": "physics.suke9-lower-recover"
+  },
+  {
+    "title": "永动机与能量守恒",
+    "rule": "没有外界能量输入的装置，若持续向外提供能量，自身储能必然减少。即使装置长时间运转，也要核对初始储能和可能的外部输入，不能据此认为它可以无限供能。",
+    "topic": "physics.suke9-lower-never"
+  },
+  {
+    "title": "水能与太阳能的联系",
+    "rule": "太阳辐射使水蒸发，水蒸气随空气运动并在高处形成降水。高处的水具有重力势能，向低处流动时可带动水轮机发电。常规水力发电由此间接利用了太阳能。",
+    "topic": "physics.suke9-lower-watercycle"
+  },
+  {
+    "title": "光伏发电与光热发电",
+    "rule": "光伏发电用太阳能电池把太阳能直接转化为电能。光热发电先收集太阳辐射加热工质，再驱动机械发电。装机功率只表示设备的额定能力，实际发电量还取决于各时段的实际功率。",
+    "topic": "physics.suke9-lower-panels"
+  },
+  {
+    "title": "可再生能源与供电稳定性",
+    "rule": "能源能否再生要看它能否在人类利用的时间尺度内得到自然补充，不能只看最后是否产生了电能。风能可以自然补充，但无风时风电输出会减小。可再生不意味着每时每刻都能稳定供电。",
+    "topic": "physics.classify-primary-energy-and-carriers-by-origin-and-replenishment"
+  },
+  {
+    "title": "核能与化学能的区别",
+    "rule": "核裂变和核聚变改变的是原子核。煤等燃料燃烧主要改变原子之间的化学结合，原子核通常不变。即使两种过程都能放出热量，能量来源也不同。",
+    "topic": "physics.compare-fission-and-fusion-as-nuclear-transformations-and-track-civil-power-output"
+  },
+  {
+    "title": "能源方案的环境影响",
+    "rule": "比较两种发电方案，先统一供电量和统计时间。评价全过程的环境影响，还要同时考察设备制造、运行和退役。只比较发电时的直接排放，不能代表全部影响。",
+    "topic": "physics.suke9-lower-criteria"
+  },
+  {
+    "title": "蒸馏法淡化海水",
+    "rule": "加热海水使其中的水汽化，盐等不易挥发的物质留在原处。再把水蒸气冷却、液化，收集到含盐量较低的水。淡化过程中经过了汽化和液化两个阶段。",
+    "topic": "physics.identify-the-water-vapour-route-in-a-diagram-with-distinct-source-and-collected-water"
+  },
+  {
+    "title": "光学望远镜与射电望远镜",
+    "rule": "光学望远镜配合光谱仪可记录天体的可见光谱，射电望远镜接收天体发出的无线电波。郭守敬望远镜记录的恒星光谱和中国天眼接收的射电脉冲，反映的是不同波段的信息。",
+    "topic": "physics.match-chinese-telescope-survey-records-to-optical-or-radio-signals"
+  },
+  {
+    "title": "原子与原子核的尺度",
+    "rule": "原子直径约为 10⁻¹⁰ m，原子核直径约为 10⁻¹⁵ 到 10⁻¹⁴ m，二者相差约四至五个数量级。若题中直径比为十万比一，按同一比例画图时，这一比值也应保持。",
+    "topic": "physics.suke9-lower-scale"
+  },
+  {
+    "title": "能量与做功",
+    "rule": "物体能对外做功，就说明它具有能量。滚动的球推动木块，球对木块做功，把能量传给木块。做功是传递能量的一种方式，不能只凭一张静止的照片判断做了多少功。",
+    "topic": "physics.infer-energy-by-ability-to-transfer-work"
+  },
+  {
+    "title": "摄氏温度的正负读数",
+    "rule": "读温度计时，先看液柱顶端在 0 ℃ 刻线的哪一侧，再按分度值数格。在示数向上增大的温度计上，若每格表示 2 ℃，液柱顶端在零线下第三格，应记为 −6 ℃。",
+    "topic": "physics.read-below-zero-thermometer-marks-by-checking-scale-direction-and-division-value"
+  },
+  {
+    "title": "控制变量法研究隔声",
+    "rule": "要检验一种材料的隔声效果，保持声源、测量位置和缝隙等条件相同，只更换材料。若同时封住原有缝隙，测到的声音减弱就可能来自两种改变，无法单独判断材料的作用。",
+    "topic": "physics.isolate-an-air-gap-in-a-model-by-sealing-it-without-changing-the-wall-material"
+  },
+  {
+    "title": "节能与错峰用电",
+    "rule": "比较节能效果时，使用时长、环境条件和服务要求要相近，再比较总耗电量。把同一加热任务从下午移到晚上，如果总耗电量没变，只改变了用电时间，没有节省电能。",
+    "topic": "physics.design-an-energy-saving-trial-against-an-equivalent-service-baseline"
+  },
+  {
+    "title": "等臂杠杆与天平",
+    "rule": "天平是等臂杠杆。空盘调平、游码保持在零刻度时，若放上物品后仍平衡，左右两盘物品的总重相等，在同一地点质量也相等。若两臂不等长，平衡时力臂长的一端只需较小的力。",
+    "topic": "physics.suke9-upper-balance-relic"
+  },
+  {
+    "title": "热敏电阻与温度检测",
+    "rule": "热敏电阻的阻值会随温度改变。它与定值电阻串联，电源电压不变时，若升温使它的电阻变小，电流就增大。有的热敏电阻升温时阻值增大，电流的变化方向也随之相反。",
+    "topic": "physics.select-a-temperature-sensitive-resistor-from-the-direction-of-a-fixed-voltage-current-reading"
+  }
+]

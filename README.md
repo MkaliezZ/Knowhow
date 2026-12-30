@@ -8,7 +8,7 @@
 
 > **一至九年级英数订正包 · R828**　[网页选练](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R828/Knowhow-R828-handoff.zip) · [分年级题包](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R828/Knowhow-R828-grades-1-9.zip) · [R744 五道题勘误，含六年级英语 Q04732](handoff/R828/README.md#r744-题包勘误)　｜　录音需联网
 
-> **六科互动学习版 · R833**　[下载 23 科学习空间、例题与离线录音](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R833/Knowhow-R833.zip) · [使用与核验](handoff/R833/README.md) · [界面预览](handoff/R833/interaction.md) · [校验值](handoff/R833/SHA256SUMS.txt)
+> **一至九年级理科学习版 · R834**　[下载 23 科学习空间、例题与离线录音](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R834/Knowhow-R834.zip) · [使用与核验](handoff/R834/README.md) · [界面预览](handoff/R833/interaction.md) · [校验值](handoff/R834/SHA256SUMS.txt)
 
 > **九科精简版 · R818**　[下载九科知识提要](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R812/Knowhow-R812.zip) · [使用与核验](handoff/R818/README.md)
 
@@ -25,7 +25,13 @@ cargo run --release --locked -- serve knowhow.sqlite 8799
 
 打开 [本地学习页](http://127.0.0.1:8799/)。诊断记录保存在本机的 `knowhow.sqlite`。详见[运行与接口参考](docs/usage.md)。
 
-## 当前进度 · R833（开发版）
+## 当前进度 · R834（开发版）
+
+**R834 一至九年级理科知识点**　[按年级查看](handoff/R834/grades.csv) · [知识卡总表](handoff/R834/catalogue.csv) · [新增要点与题号](handoff/R834/details.csv) · [课标逐条对照](handoff/R834/standards.csv) · [使用与核验](handoff/R834/README.md)
+
+在原有知识卡里补充 **589 个可搜索要点**，其中物理 180、化学 123、生物 118、科学 168。四科一至九年级共 620 张卡，卡内要点从 72 个增至 661 个。解压后打开 `index.html`，在“知识库”搜索“称重法测浮力”“酚酞变色与中和终点”“膈肌与呼吸运动”或“弹簧的伸长量”，可直接读讲解并切换基础题和迁移题。
+
+新增要点使用原库 **1,178 道不同的题**。每组两题均由同一课标条目直接登记。571 组另有同年级教材登记，1 组采用儿童科普读物，17 组科学题仅有同年级课标资料。四科这个学段的 949 条在库课标登记均能关联知识卡，其中 918 条有同条双题，另 31 条科学旧登记只关联单题或任务。[查看登记差异](handoff/R834/exceptions.csv)。沿用 R833 界面，英语、数学和高中内容保持原样。
 
 **R833 六科知识卡与互动课堂**　[界面调研与学习路径](handoff/R833/interaction.md) · [知识点与题组](handoff/R833/cards.csv) · [分科统计](handoff/R833/subjects.csv) · [课标覆盖](handoff/R833/standards.csv) · [补充题组](handoff/R833/pairs.csv)
 
@@ -856,6 +862,7 @@ R686 为高中生物学 20 条、地理 15 条和地理图册 25 条记录新增
 
 ## 开发与交接
 
+- [R834 一至九年级理科知识点](handoff/R834/README.md) · [分科统计](handoff/R834/subjects.csv) · [年级分布](handoff/R834/grades.csv) · [知识卡总表](handoff/R834/catalogue.csv) · [学段内关联](handoff/R834/links.csv) · [要点与配题](handoff/R834/details.csv) · [课标对照](handoff/R834/standards.csv)
 - [R833 六科知识卡与互动课堂](handoff/R833/README.md) · [界面调研](handoff/R833/interaction.md) · [知识点与题组](handoff/R833/cards.csv) · [归类明细](handoff/R833/review.csv)
 - [R832 学习空间与理化生知识点](handoff/R832/README.md) · [界面调研](handoff/R832/ux.md) · [知识点与题组](handoff/R832/cards.csv) · [归类明细](handoff/R832/review.csv)
 - [R831 理化生知识点与课标索引](handoff/R831/README.md) · [教材原页](handoff/R831/books.csv) · [课标原件](handoff/R831/originals.csv) · [五项复核](handoff/R831/recheck.csv)

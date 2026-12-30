@@ -8,7 +8,7 @@
 
 > **Grades 1–9 English and math corrections · R828** · [Workbook](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R828/Knowhow-R828-handoff.zip) · [Grade worksheets](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R828/Knowhow-R828-grades-1-9.zip) · [Five R744 corrections including Grade 6 English Q04732](handoff/R828/README.md#r744-题包勘误) · Audio requires internet access
 
-> **Six core subjects and interactive lessons · R833** · [Download the study space, exercises and offline audio](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R833/Knowhow-R833.zip) · [Scope and checks](handoff/R833/README.md) · [Preview](handoff/R833/interaction.md) · [Checksums](handoff/R833/SHA256SUMS.txt)
+> **Grades 1–9 science study edition · R834** · [Download the study space, exercises and offline audio](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R834/Knowhow-R834.zip) · [Scope and checks](handoff/R834/README.md) · [Preview](handoff/R833/interaction.md) · [Checksums](handoff/R834/SHA256SUMS.txt)
 
 > **Concise edition · R818** · [Download the nine-subject guide](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R812/Knowhow-R812.zip) · [Scope and checks](handoff/R818/README.md)
 
@@ -25,7 +25,13 @@ cargo run --release --locked -- serve knowhow.sqlite 8799
 
 Open the [local learning interface](http://127.0.0.1:8799/). Sessions are stored locally in `knowhow.sqlite`. See the [API and setup guide in Chinese](docs/usage.md).
 
-## Current status · R833 (development)
+## Current status · R834 (development)
+
+**R834 Science concepts for grades 1–9** · [By grade](handoff/R834/grades.csv) · [Card catalogue](handoff/R834/catalogue.csv) · [New explanations and question IDs](handoff/R834/details.csv) · [Standards](handoff/R834/standards.csv) · [Scope and checks](handoff/R834/README.md)
+
+The existing cards now include **589 more searchable explanations** across physics (180), chemistry (123), biology (118) and integrated science (168). The 620 cards with exercises for grades 1–9 in these four subjects now have 661 focused explanations, up from 72. Extract the archive and open `index.html`. In 知识库, try 称重法测浮力 (buoyancy by weighing), 酚酞变色与中和终点 (phenolphthalein and neutralization), 膈肌与呼吸运动 (breathing) or 弹簧的伸长量 (spring extension). Each opens a short explanation and two practice steps.
+
+The additions use **1,178 distinct questions** from the existing bank. Each pair is listed under a single curriculum entry. Same-grade textbook records support 571 pairs. One uses a children’s science book and 17 integrated science pairs rely on curriculum material alone. All 949 registered entries in this scope link to cards. Of these, 918 list a full pair and 31 older integrated science entries list a single question or a task. [See evidence gaps](handoff/R834/exceptions.csv). The R833 interface, English, math and upper secondary content are unchanged.
 
 **R833 Six core subjects and interactive lessons** · [Interface research and learning paths](handoff/R833/interaction.md) · [Concepts and exercises](handoff/R833/cards.csv) · [Subject totals](handoff/R833/subjects.csv) · [Standards coverage](handoff/R833/standards.csv) · [Additional exercise pairs](handoff/R833/pairs.csv)
 
@@ -856,6 +862,7 @@ R686 added **60 topics and 120 questions** for 20 senior biology textbooks, 15 g
 
 ## Development and handoff
 
+- [R834 Grades 1–9 science concepts](handoff/R834/README.md) · [Subject counts](handoff/R834/subjects.csv) · [Grade coverage](handoff/R834/grades.csv) · [Card catalogue](handoff/R834/catalogue.csv) · [Related cards](handoff/R834/links.csv) · [Explanations and questions](handoff/R834/details.csv) · [Standards](handoff/R834/standards.csv)
 - [R833 Six core subjects and interactive lessons](handoff/R833/README.md) · [Interface research](handoff/R833/interaction.md) · [Concepts and exercises](handoff/R833/cards.csv) · [Task decisions](handoff/R833/review.csv)
 - [R832 Study space and science concepts](handoff/R832/README.md) · [Interface research](handoff/R832/ux.md) · [Concepts and exercises](handoff/R832/cards.csv) · [Task decisions](handoff/R832/review.csv)
 - [R831 Three science subjects and curriculum index](handoff/R831/README.md) · [Textbook pages](handoff/R831/books.csv) · [Curriculum sources](handoff/R831/originals.csv) · [Five entries reviewed](handoff/R831/recheck.csv)
