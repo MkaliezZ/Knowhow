@@ -4,7 +4,7 @@
 
 Knowhow is an offline study app in Chinese for grades 1–9. Find a topic by grade and subject, explore it with an interactive model, then try a question and apply the idea to a new situation.
 
-**[Download R855 for offline study (development build, 23 subjects, 75 MB)](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R855/Knowhow-R855.zip)** · [Study guide](handoff/R855/README.md) · [SHA-256](handoff/R855/SHA256SUMS.txt) · [Latest release R744 (math and English)](https://github.com/MkaliezZ/Knowhow/releases/latest)
+**[Download R856 for offline study (development build, 23 subjects, 76 MB)](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R856/Knowhow-R856.zip)** · [Study guide](handoff/R856/README.md) · [SHA-256](handoff/R856/SHA256SUMS.txt) · [Latest release R744 (math and English)](https://github.com/MkaliezZ/Knowhow/releases/latest)
 
 Extract the entire ZIP and open `index.html` in a browser. Lessons, exercises, interactive tools and audio work offline. External textbook and curriculum links require internet access.
 
@@ -25,17 +25,23 @@ Extract the entire ZIP and open `index.html` in a browser. Lessons, exercises, i
 
 ![Home screen with subject cards, search and interactive lessons](docs/screenshots/home.png)
 
-Move the shooter along a line, then reveal the circle that explains the widest angle. Switch between *every day* and *now* to see both the picture and the English question change.
+Drag an object through the focal point of a lens. Follow the rays to see when a screen can capture the image. Then turn a waterwheel to follow a scoop from the stream to the rice field.
 
 <p align="center">
-  <a href="docs/screenshots/tangent-shot.png"><img src="docs/screenshots/tangent-shot.png" alt="The largest angle at a point of tangency" width="380"></a>
-  <a href="docs/screenshots/english-film.png"><img src="docs/screenshots/english-film.png" alt="Ask a question about the current action" width="380"></a>
+  <a href="docs/screenshots/thin-lens.png"><img src="docs/screenshots/thin-lens.png" alt="Trace the rays of a converging lens" width="380"></a>
+  <a href="docs/screenshots/waterwheel.png"><img src="docs/screenshots/waterwheel.png" alt="Follow a scoop through a waterwheel rotation" width="380"></a>
 </p>
 
-[Bee dance](docs/screenshots/bee-dance.png) · [Stack blocks](docs/screenshots/stack-table.png) · [Inspect a nucleus](docs/screenshots/cell-cutaway.png) · [Open a circuit](docs/screenshots/brushes.png)
+[Magnesium ion](docs/screenshots/magnesium.png) · [Jingjiang meanders](docs/screenshots/jingjiang.png) · [Angle of a shot](docs/screenshots/tangent-shot.png) · [English in context](docs/screenshots/english-film.png) · [Cell nucleus](docs/screenshots/cell-cutaway.png)
 
 <details>
 <summary>More activity screenshots</summary>
+
+[Virtual image](docs/screenshots/virtual.png) · [Cover half a lens](docs/screenshots/aperture.png) · [Pinhole camera](docs/screenshots/pinhole.png) · [Refraction](docs/screenshots/refraction.png) · [Mirror distances](docs/screenshots/mirror-distance.png)
+
+[Balance atoms](docs/screenshots/atom-balance.png) · [Cylinder seal](docs/screenshots/seal.png) · [Seasonal move](docs/screenshots/pasture.png) · [Plateau temperatures](docs/screenshots/plateau.png) · [Stone house](docs/screenshots/stone-house.png)
+
+[Bee dance](docs/screenshots/bee-dance.png) · [Stack blocks](docs/screenshots/stack-table.png) · [Inspect a nucleus](docs/screenshots/cell-cutaway.png) · [Open a circuit](docs/screenshots/brushes.png)
 
 [Share a ribbon](docs/screenshots/ribbon.png) · [Equal areas](docs/screenshots/equal-areas.png) · [Hidden cube](docs/screenshots/hidden-block.png)
 
@@ -55,7 +61,7 @@ Move the shooter along a line, then reveal the circle that explains the widest a
 
 </details>
 
-**Custom activities.** On supported topics, open 定制互动 → 离线编排对照. Record two to four settings, changing one control at a time. Save and import the JSON offline. For optional AI generation, run `python3 coach.py` and configure your own API. [Instructions](handoff/R854/README.md#定制互动) · [Coverage by card](handoff/R855/interaction-coverage.csv)
+**Custom activities.** On supported topics, open 定制互动 → 离线编排对照. Record two to four settings, changing one control at a time. Save and import the JSON offline. Where both models are available, switch between them in 编排教具. For optional AI generation, run `python3 coach.py` and configure your own API. [Instructions](handoff/R854/README.md#定制互动) · [Coverage by card](handoff/R856/interaction-coverage.csv)
 
 ## Data and development
 

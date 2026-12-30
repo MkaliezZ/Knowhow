@@ -26,7 +26,12 @@ async function run(browser,width){
     assert(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),name+' overflows');
     if(capture)await find(selector).first().screenshot({path:path.join(capture,name+'.png')});
   }
+  const openShared=async()=>{
+    const entry=find('.lesson-rule summary').filter({hasText:'再看本课的共用教具'});
+    if(await entry.count())await entry.click();
+  };
   await open('物理/平面镜成像');
+  await openShared();
   const mirror=find('.forces-scene');
   const short=mirror.getByRole('button',{name:'短镜'});
   if(narrow)await short.tap();else await short.click();
@@ -35,6 +40,7 @@ async function run(browser,width){
   assert.match(await mirror.locator('output').first().innerText(),/进入眼睛/);
   await shot('.forces-scene','mirror');
   await open('化学/元素周期律');
+  await openShared();
   const periodic=find('.matter-scene');
   const bar=periodic.locator('input').first();
   await bar.press('Home');await bar.press('ArrowRight');await bar.press('ArrowRight');
@@ -44,8 +50,7 @@ async function run(browser,width){
   await open('生物/显微镜下的倒像');
   const lens=find('.topic-lab[data-model="slide-focus"]'),fields=lens.locator('input');
   // A task-specific model can precede this shared microscope.
-  const shared=lens.locator('xpath=ancestor::details[1]').locator(':scope > summary').filter({hasText:'再看本课的共用教具'});
-  if(await shared.count())await shared.click();
+  await openShared();
   await fields.nth(0).press('ArrowLeft');await fields.nth(0).press('ArrowLeft');
   await fields.nth(1).press('ArrowRight');await fields.nth(1).press('ArrowRight');
   const high=lens.getByRole('button',{name:'20×'});
@@ -60,6 +65,7 @@ async function run(browser,width){
   assert.match(await find('.studio-lab + .topic-result').innerText(),/书的左边/);
   await shot('.topic-lab[data-model="desk-position"]','reference');
   await open('历史/历史时间与证据范围');
+  await openShared();
   await shot('.source-scene','archive');
   await open('科学/部件配合与运动空间','science.r852.014');
   const slide=find('.studio-lab [data-control="3"]');

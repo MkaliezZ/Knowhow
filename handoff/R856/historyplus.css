@@ -1,0 +1,14 @@
+.project-lab.history-plus .project-stage {
+  background:#fbf6ea; border:1px solid #d7ceba;
+  box-shadow:0 5px 18px #5041290e;
+}
+.history-plus .project-stage svg {font-family:inherit;font-variant-numeric:tabular-nums}
+.history-plus .project-legends {padding:2px 9px;border-inline-start:3px solid #ba7440;color:#513e2c}
+.history-plus .project-stage [data-tap]:hover {filter:brightness(.96)}
+.history-plus .project-row strong {color:#463e36}
+.history-plus .project-choices button[aria-pressed=true] {background:#78502f;border-color:#78502f}
+.history-plus .project-row input {accent-color:#975727}
+.history-plus .project-check {background:#185e52}
+@media(forced-colors:active) {
+  .history-plus .project-choices button[aria-pressed=true] {outline:2px solid Highlight}
+}

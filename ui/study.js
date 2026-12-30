@@ -5,6 +5,7 @@ function startStudy(newCards, previous, core, hosted, supplement, grades, audit)
   registerR853();
   registerAtlas854(grades);
   registerDeep855(grades);
+  registerEarth856(grades);
   registerR849(core, supplement, grades);
   const extended = {
     ...grades,
@@ -847,7 +848,7 @@ function mountConcepts(core, hosted, supplement, grades) {
     if(specific)summary.append(workshops.create(e[0]));
     if(workshops.hasCard(k)&&!(hasDirect&&workshops.prefersFocused(k)&&!specific)){
       if(specific){
-        const more=fold('再看本课的共用教具');
+        const more=fold('再看本课的共用教具');more.classList.add('shared-workshop');
         more.append(workshops.card(k,e[0]));summary.append(more);
       }else summary.append(workshops.card(k,e[0]));
     }
@@ -1110,7 +1111,7 @@ function mountConcepts(core, hosted, supplement, grades) {
       box.append(...choices,result,ref(section,url),node('p','',drill.id+' · '+drill.ref));
       work.append(box);
     }
-    if(hosted&&(!/\.r(849|851|852|853|854|855)\./.test(e[0])||lesson?.origin)) work.append(btn('查看原任务与诊断练习',()=>run(async()=>{
+    if(hosted&&(!/\.r(849|851|852|853|854|855|856)\./.test(e[0])||lesson?.origin)) work.append(btn('查看原任务与诊断练习',()=>run(async()=>{
       const tid=grades.lessons[e[0]]?.origin||e[0];
       history.pushState(null,'','#topic='+encodeURIComponent(tid));
       await select(tid,false);

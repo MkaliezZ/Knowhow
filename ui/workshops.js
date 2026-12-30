@@ -26,7 +26,7 @@ const workshops = (() => {
     'science.lunar-calendar-and-phase-cycle','geography.r848.004'],'moon','月相观察窗',moonLab);
   add(['history.r847.001'],'layers','地层里的后来者',layersLab);
 
-  for(const bank of [projectLabs,itLabs,atlasLabs,artLabs,historyLabs,particleLabs,earthLabs,forcesLabs,matterLabs,sourceLabs,atlasPlusLabs,organismLabs,forumLabs,fieldLabs,physicsPlusLabs,cellPlusLabs,geoNewLabs,mathPlusLabs,geometryLabs,englishPlusLabs,deepLabs]){
+  for(const bank of [projectLabs,itLabs,atlasLabs,artLabs,historyLabs,particleLabs,earthLabs,forcesLabs,matterLabs,sourceLabs,atlasPlusLabs,organismLabs,forumLabs,fieldLabs,physicsPlusLabs,cellPlusLabs,geoNewLabs,mathPlusLabs,geometryLabs,englishPlusLabs,deepLabs,opticLabs,chemPlusLabs,historyPlusLabs,earthMoreLabs]){
     for(const [id,{model,title,run}] of Object.entries(bank))add([id],model,title,run);
   }
   const orderCases = [
@@ -256,7 +256,7 @@ const workshops = (() => {
       lesson.pair.some(questionMedia);
   }
   const prefersFocused=k=>Object.hasOwn(organismScenes,k)||Object.hasOwn(forumScenes,k)||Object.hasOwn(forcesScenes,k)||Object.hasOwn(sourceScenes,k)||Object.hasOwn(studioCards,k)||Object.hasOwn(matterScenes,k);
-  const focusedBanks=[physicsPlusLabs,cellPlusLabs,geoNewLabs,mathPlusLabs,geometryLabs,englishPlusLabs,deepLabs];
-  return {version:'R855',focused:id=>focusedBanks.some(bank=>Object.hasOwn(bank,id)),prefersFocused,paired:id=>languagePairs.has(id),media,questionMedia,has:id=>topicLabs.has(id)||routes.has(id),create,hasCard,card,dispose,
+  const focusedBanks=[physicsPlusLabs,cellPlusLabs,geoNewLabs,mathPlusLabs,geometryLabs,englishPlusLabs,deepLabs,opticLabs,chemPlusLabs,historyPlusLabs,earthMoreLabs];
+  return {version:'R856',focused:id=>focusedBanks.some(bank=>Object.hasOwn(bank,id)),prefersFocused,paired:id=>languagePairs.has(id),media,questionMedia,has:id=>topicLabs.has(id)||routes.has(id),create,hasCard,card,dispose,
     ids:()=>[...routes.keys()],keys:()=>[...new Set([...studyLabs.keys(),...special.keys(),...Object.keys(replacements),...Object.keys(languageScenes),...Object.keys(guided),...Object.keys(independent)])]};
 })();

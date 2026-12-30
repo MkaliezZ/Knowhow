@@ -1,0 +1,14 @@
+.chemplus-lab .project-question{font-size:15px;line-height:1.7;margin:5px 0 10px}
+.chemplus-lab .project-stage{background-color:#f5f9f7;background-image:radial-gradient(#7cabac33 .85px,transparent 1px);background-size:16px 16px;border:1px solid #d2e5df;max-width:620px}
+.chemplus-lab .project-tools{gap:7px;min-width:0}
+.chemplus-lab .project-row,.chemplus-lab .project-choices{min-width:0}
+.chemplus-lab .project-row input{max-width:100%;min-width:0}
+.chemplus-lab .project-choices button{min-height:42px;white-space:normal}
+.chemplus-lab .project-check{min-height:44px;white-space:normal;padding-block:9px}
+.topic-lab[data-model^="cp-"] .topic-head strong{flex:1 1 186px;min-width:0}
+@media(max-width:500px){.chemplus-lab .project-stage{margin-inline:-8px}.chemplus-lab .project-choices button{min-height:44px}}
+.chemplus-lab svg text{font-weight:600;font-family:inherit;font-variant-numeric:tabular-nums}
+.chemplus-lab svg [data-tap]{cursor:pointer}
+.chemplus-lab svg [data-tap]:hover{filter:brightness(.95)}
+.chemplus-lab .project-stage:has([data-control]){touch-action:none}
+.chemplus-lab .project-legends{line-height:1.6}

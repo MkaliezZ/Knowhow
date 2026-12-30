@@ -13,6 +13,7 @@ assert.equal(code.split(hook).length,2);
 const context=vm.createContext({window:{},URL,URLSearchParams,console});
 try{
   vm.runInContext(code.replace(hook,hook+`window.capture={model,grades,workshops,studyR849,remapR849,
+    r856:typeof earthMoreTopics==='undefined'?null:{opticLabs,chemPlusLabs,historyPlusLabs,earthMoreTopics,earthMoreLabs},
     r855:typeof deepTopics==='undefined'?null:{mathPlusLabs,geometryLabs,englishPlusLabs,deepLabs,deepTopics},
     r854:typeof geoNewTopics==='undefined'?null:{cellPlusLabs,physicsPlusLabs,geoNewTopics,geoNewLabs},
     recent:typeof inquiries==='undefined'?null:{inquiries,inquiryEdges,atlasPlusLabs,forumLabs,organismScenes,organismLabs,fieldLabs},
@@ -320,6 +321,50 @@ if(context.window.capture.r855){
   }
   console.log('R855',Object.keys(mathPlusLabs).length,'primary math,',Object.keys(geometryLabs).length,'secondary math,',
     Object.keys(englishPlusLabs).length,'English tasks,',deepTopics.length,'new science topics');
+}
+if(context.window.capture.r856){
+  const {opticLabs,chemPlusLabs,historyPlusLabs,earthMoreTopics,earthMoreLabs}=context.window.capture.r856;
+  const seen=new Set();
+  for(const [bank,subject] of [[opticLabs,'物理'],[chemPlusLabs,'化学'],[historyPlusLabs,'历史'],[earthMoreLabs,'地理']]){
+    for(const [id,lab] of Object.entries(bank)){
+      assert(!seen.has(id)&&lab.title&&lab.model&&typeof lab.run==='function',id);
+      assert(w.focused(id)&&w.has(id)&&m.byKey.get(m.owners.get(id))?.subject===subject,id);
+      seen.add(id);
+    }
+  }
+  assert.equal(earthMoreTopics.length,Object.keys(earthMoreLabs).length);
+  const questions=new Set(),titles=new Set();
+  for(const [id,t] of Object.entries({...geographic.tasks,...geographic.more})){
+    if(!id.includes('.r856.')){
+      titles.add(t.title);
+      for(const q of t.pair)questions.add(q.prompt);
+    }
+  }
+  for(const [n,volume,page,point,key,title,rule,peer] of earthMoreTopics){
+    const id='geography.r856.'+String(n).padStart(3,'0'),to='geography.'+peer;
+    const t=geographic.more[id],record=geographic.standards[t.ref];
+    assert.equal(t.grade,8);assert.equal(t.title,title);
+    assert(t.book[0].includes('八年级'+volume+'册'),id);
+    assert(!titles.has(title)&&t.card==='地理/'+key&&earthMoreLabs[id],title);
+    titles.add(title);
+    assert.equal(t.ref,'geography/moe-junior-geography-2025/'+point);
+    assert.equal(record[3].filter(x=>x===id).length,1);
+    assert(t.book[2].endsWith('/'+(page+5)+'.jpg')&&t.book[1].includes('印刷第'+page+'页'),id);
+    assert.equal(m.owners.get(id),t.card);
+    assert(m.byKey.get(t.card).details.some(d=>d.topic===id&&d.rule===rule&&d.page===(point<47?16:17)),id);
+    for(const [a,b] of [[id,to],[to,id]])
+      assert(m.relations.get(m.owners.get(a)).some(x=>x.start===a&&x.example===b&&x.why&&x.to===m.owners.get(b)),a);
+    const qs=m.exercises(m.examples.get(id));
+    assert.equal(qs.length,2);
+    for(const [i,q] of qs.entries()){
+      assert(q.id===id+(i?'.transfer':'.basic')&&q.prompt&&!questions.has(q.prompt)&&q.feedback&&q.hint,q.id);
+      assert.equal(new Set(q.options).size,3);
+      assert.equal(q.answer.slice(4),q.options['ABC'.indexOf(q.answer[0])]);
+      questions.add(q.prompt);
+    }
+  }
+  console.log('R856',Object.keys(opticLabs).length,'optics,',Object.keys(chemPlusLabs).length,'chemistry,',
+    Object.keys(historyPlusLabs).length,'history,',earthMoreTopics.length,'new geography topics');
 }
 const bySubject={};
 const version=w.version||(w.media?'R850':'R849');

@@ -4,7 +4,7 @@
 
 Knowhow 是面向一至九年级的离线学习工具。按年级和学科查找知识点，用互动教具试一试，再做基础题和迁移题，看看换个情境还能不能用上。
 
-**[下载 R855 离线学习包（开发版，23 科，约 75 MB）](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R855/Knowhow-R855.zip)** · [使用说明](handoff/R855/README.md) · [SHA-256](handoff/R855/SHA256SUMS.txt) · [最新正式版 R744（数学与英语）](https://github.com/MkaliezZ/Knowhow/releases/latest)
+**[下载 R856 离线学习包（开发版，23 科，约 76 MB）](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R856/Knowhow-R856.zip)** · [使用说明](handoff/R856/README.md) · [SHA-256](handoff/R856/SHA256SUMS.txt) · [最新正式版 R744（数学与英语）](https://github.com/MkaliezZ/Knowhow/releases/latest)
 
 完整解压 ZIP，用浏览器打开 `index.html`。讲解、习题、教具和录音都能离线使用，查看外部教材和课标原页需要联网。
 
@@ -25,17 +25,23 @@ Knowhow 是面向一至九年级的离线学习工具。按年级和学科查找
 
 ![学习首页，可按学科选课、搜索知识点或打开互动课堂](docs/screenshots/home.png)
 
-拖动射门点，展开辅助圆，看看射门角在哪里最大。切换 *every day* 和 *now*，观察画面和英语问句怎样一起变化。
+横拖绿色物体箭头，沿两条光线寻找像的位置。把物体移到焦点上，光屏还能接到清晰的像吗？再转动筒车，追踪金色竹筒怎样把水送到高处的稻田。
 
 <p align="center">
-  <a href="docs/screenshots/tangent-shot.png"><img src="docs/screenshots/tangent-shot.png" alt="球门、切点和最大射门角" width="380"></a>
-  <a href="docs/screenshots/english-film.png"><img src="docs/screenshots/english-film.png" alt="逐帧观察动作，切换人物和时间再提问" width="380"></a>
+  <a href="docs/screenshots/thin-lens.png"><img src="docs/screenshots/thin-lens.png" alt="凸透镜的物距、像距与交点" width="380"></a>
+  <a href="docs/screenshots/waterwheel.png"><img src="docs/screenshots/waterwheel.png" alt="追踪筒车取水、升水和倾水" width="380"></a>
 </p>
 
-[追踪蜂舞](docs/screenshots/bee-dance.png) · [看层高表搭积木](docs/screenshots/stack-table.png) · [打开细胞核](docs/screenshots/cell-cutaway.png) · [移开发电机电刷](docs/screenshots/brushes.png)
+[镁原子与离子](docs/screenshots/magnesium.png) · [荆江弯道](docs/screenshots/jingjiang.png) · [最大射门角](docs/screenshots/tangent-shot.png) · [英语动作分镜](docs/screenshots/english-film.png) · [细胞核剖面](docs/screenshots/cell-cutaway.png)
 
 <details>
 <summary>更多互动截图</summary>
+
+[放大虚像](docs/screenshots/virtual.png) · [半片遮挡](docs/screenshots/aperture.png) · [小孔成像](docs/screenshots/pinhole.png) · [折射与反射](docs/screenshots/refraction.png) · [平面镜像距](docs/screenshots/mirror-distance.png)
+
+[守恒与产物](docs/screenshots/atom-balance.png) · [滚印](docs/screenshots/seal.png) · [草场转移](docs/screenshots/pasture.png) · [高原温差](docs/screenshots/plateau.png) · [民居剖面](docs/screenshots/stone-house.png)
+
+[追踪蜂舞](docs/screenshots/bee-dance.png) · [看层高表搭积木](docs/screenshots/stack-table.png) · [打开细胞核](docs/screenshots/cell-cutaway.png) · [移开发电机电刷](docs/screenshots/brushes.png)
 
 [平分彩带](docs/screenshots/ribbon.png) · [移动分割线](docs/screenshots/equal-areas.png) · [隐藏的积木](docs/screenshots/hidden-block.png)
 
@@ -55,7 +61,7 @@ Knowhow 是面向一至九年级的离线学习工具。按年级和学科查找
 
 </details>
 
-**定制互动**　在支持的知识点打开「定制互动 → 离线编排对照」，每次只改一个条件，记下两至四组，保存后可断网导入。想让模型帮忙编排，可在解压目录运行 `python3 coach.py` 接入自己的 API。[使用说明](handoff/R854/README.md#定制互动) · [逐卡覆盖](handoff/R855/interaction-coverage.csv)
+**定制互动**　在支持的知识点打开「定制互动 → 离线编排对照」，每次只改一个条件，记下两至四组，保存后可断网导入。有两套教具时，可用「编排教具」切换。想让模型帮忙编排，可在解压目录运行 `python3 coach.py` 接入自己的 API。[使用说明](handoff/R854/README.md#定制互动) · [逐卡覆盖](handoff/R856/interaction-coverage.csv)
 
 ## 数据与开发
 

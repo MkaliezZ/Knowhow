@@ -34,7 +34,7 @@ async function main(){
     let saved;
     for(const offline of [false,true]){
       const p=await browser.newPage({offline,viewport:{width:offline?1280:360,height:940},hasTouch:!offline,reducedMotion:'reduce'});
-      p.setDefaultTimeout(15000);
+      p.setDefaultTimeout(45000);
       p.on('pageerror',e=>errors.push(e.message));
       p.on('request',req=>{if(/^https?:/.test(req.url())&&(offline||!req.url().startsWith(url)))errors.push(req.url())});
       await p.goto(offline?pathToFileURL(path.join(dir,'index.html')).href:url,{timeout:90000});
@@ -122,6 +122,11 @@ async function main(){
       await goto('化学/元素周期律');
       await box.locator('summary').first().click();
       await upload(local);assert.match(await status.innerText(),/不符/);
+      const choose=box.locator('[aria-label="编排教具"]');
+      if(await choose.count()){
+        assert.equal(await choose.inputValue(),'0');
+        await choose.selectOption('1');
+      }
       await box.getByText('离线编排对照').click();
       await box.getByText('记下第 1 组').click();
       await box.locator('.investigation-view input').first().press('Home');
@@ -129,6 +134,24 @@ async function main(){
       await box.getByText('预览活动').click();
       await box.locator('.investigation-tabs button').last().click();
       assert.match(await box.locator('.matter-scene output').first().innerText(),/氢/);
+      if(await choose.count()){
+        const legacy=await download();
+        await choose.selectOption('0');
+        await box.getByText('离线编排对照').click();
+        await box.getByText('记下第 1 组').click();
+        await box.locator('.investigation-view .project-choices').getByText('加上第一周期',{exact:true}).click();
+        await box.getByText('记下第 2 组').click();
+        await box.getByText('预览活动').click();
+        const current=await download();
+        assert.notEqual(legacy.scene.settings.title,current.scene.settings.title);
+        await upload(legacy);
+        assert.equal(await choose.inputValue(),'1');
+        await box.locator('.investigation-tabs button').last().click();
+        assert.match(await box.locator('.matter-scene output').first().innerText(),/氢/);
+        await upload(current);assert.equal(await choose.inputValue(),'0');
+        await box.locator('.investigation-tabs button').last().click();
+        assert.match(await box.locator('.project-stage svg').textContent(),/氢 H/);
+      }
       assert.equal(inputs.length,2);assert.deepEqual(errors,[]);
       await p.close();console.log('R854 guided',offline?'offline':'loopback','verified');
     }

@@ -6,6 +6,10 @@ Counts, downloads and outstanding checks refer to the versions listed below.
 
 ## Version history
 
+**R856 Optics, chemistry, history and regional geography** · [Study guide](handoff/R856/README.md) · [Coverage](handoff/R856/interaction-coverage.csv)
+
+Trace a pair of rays, remove an electron, turn a waterwheel or adjust the length of a river channel. The reader adds 22 grade 8 geography topics with 44 original questions and 22 links. It connects activities to 130 physics, 164 chemistry and 233 history tasks, including 48 supplementary records. Of 18,192 primary source tasks, 2,910 now have task or question activities and 15,282 share a model.
+
 **R855 Geometry, fractions, English and science** · [Study guide](handoff/R855/README.md) · [Coverage](handoff/R855/interaction-coverage.csv)
 
 Move a shot along a line, share a ribbon or change the speaker and the time in an illustrated English scene. This update connects 137 primary and 90 secondary math tasks, plus 209 English tasks. It also adds 20 science topics, 40 original questions and 20 links for grades 7 and 9. Among 18,192 primary source tasks, 2,431 now have task or question activities and 15,761 share a model.
