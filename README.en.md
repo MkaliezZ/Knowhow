@@ -8,7 +8,7 @@
 
 > **Grades 1–9 English and math corrections · R828** · [Workbook](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R828/Knowhow-R828-handoff.zip) · [Grade worksheets](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R828/Knowhow-R828-grades-1-9.zip) · [Five R744 corrections including Grade 6 English Q04732](handoff/R828/README.md#r744-题包勘误) · Audio requires internet access
 
-> **Grades 1–9 science study edition · R839** · [Download the study space, exercises and offline audio](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R839/Knowhow-R839.zip) · [Scope and checks](handoff/R839/README.md) · [Preview](handoff/R833/interaction.md) · [Checksums](handoff/R839/SHA256SUMS.txt)
+> **Grades 1–9 science study edition · R839** · [Download the study space, exercises and offline audio](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R839/Knowhow-R839.zip) · [Scope and checks](handoff/R839/README.md) · [Preview](handoff/R833/interaction.md) · [Checksums](handoff/R839/SHA256SUMS.txt) · [R840 science review](handoff/R840/README.md)
 
 > **Concise edition · R818** · [Download the nine-subject guide](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R812/Knowhow-R812.zip) · [Scope and checks](handoff/R818/README.md)
 
@@ -25,7 +25,13 @@ cargo run --release --locked -- serve knowhow.sqlite 8799
 
 Open the [local learning interface](http://127.0.0.1:8799/). Sessions are stored locally in `knowhow.sqlite`. See the [API and setup guide in Chinese](docs/usage.md).
 
-## Current status · R839 (development)
+## Current status · R840 (development)
+
+**R840 Grade 1 science seat-number review** · [Findings](handoff/R840/README.md) · [Two original questions](handoff/R840/questions.csv) · [Textbook and standards pages](handoff/R840/sources.csv)
+
+**The Grade 1 ticket activity remains a textbook extension. The task and both questions still have no direct standards link.** Turning around changes what is on your left or right, but your ticket still identifies the same row and seat. Two questions from the same lesson that require a reference point and a direction have their own standards links.
+
+**710 of 711 science tasks** have at least one objective on record. Of the tasks originally flagged for review, **167 of 168** now have a link. Direct links cover **261 of 336 questions**. This review documents 20 pages from seven sources. The R839 offline package, English, mathematics and items awaiting original sources are unchanged.
 
 **R839 Review of two science tasks** · [Task decisions](handoff/R839/review.csv) · [Four original questions](handoff/R839/questions.csv) · [Evidence](handoff/R839/evidence.md) · [Source pages](handoff/R839/sources.csv) · [Deferred task](handoff/R839/pending.csv) · [Usage and checks](handoff/R839/README.md)
 
@@ -894,6 +900,7 @@ R686 added **60 topics and 120 questions** for 20 senior biology textbooks, 15 g
 
 ## Development and handoff
 
+- [R840 Grade 1 science seat-number review](handoff/R840/README.md) · [Two original questions](handoff/R840/questions.csv) · [Textbook and standards pages](handoff/R840/sources.csv)
 - [R839 Review of two science tasks](handoff/R839/README.md) · [Task decisions](handoff/R839/review.csv) · [Four original questions](handoff/R839/questions.csv) · [Evidence](handoff/R839/evidence.md) · [Source pages](handoff/R839/sources.csv) · [Deferred task](handoff/R839/pending.csv)
 - [R838 Review of three science tasks](handoff/R838/README.md) · [Task decisions](handoff/R838/review.csv) · [Six original questions](handoff/R838/questions.csv) · [Evidence](handoff/R838/evidence.md) · [Source pages](handoff/R838/sources.csv) · [Deferred tasks](handoff/R838/pending.csv)
 - [R837 Five science tasks revisited](handoff/R837/README.md) · [Task decisions](handoff/R837/review.csv) · [Questions](handoff/R837/questions.csv) · [Evidence](handoff/R837/evidence.md) · [Deferred](handoff/R837/pending.csv)

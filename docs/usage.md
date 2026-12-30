@@ -6,7 +6,9 @@
 
 解压[最新版离线学习包](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R839/Knowhow-R839.zip)，打开 `index.html`。进入“课标与原题”并选“科学”。输入 `r836/stm-science/14`，在“选取登记任务”之间切换脉搏和肺活量两组练习。打开练习，展开“教材与课标依据”，可以看到原例的年级、登记范围、判定理由和原件链接。
 
-反查题目时，直接粘贴[逐题登记表](../handoff/R836/questions.csv)中的原题号，例如 `science.leaf-bud-seed-spread-plant-part.q2`。“仅任务”只说明任务目标与课标有对应，原题号不计入该条。“非双题登记”按条款统计科学课标中缺少同条两道原题的 37 条记录。[一年级排号座号](../handoff/R839/pending.csv)仍暂缓登记。将资料类型切回“课标条目”，输入 `science.locate-and-check-a-seat-by-row-and-number` 可查看两道原题。旧版表格保留各自发布时的统计。
+反查题目时，直接粘贴[逐题登记表](../handoff/R836/questions.csv)中的原题号，例如 `science.leaf-bud-seed-spread-plant-part.q2`。“仅任务”只说明任务目标与课标有对应，原题号不计入该条。“非双题登记”按条款统计科学课标中缺少同条两道原题的 37 条记录。旧版表格保留各自发布时的统计。
+
+[R840 座位编号复核](../handoff/R840/README.md)沿用 R839 学习包。将资料类型切回“课标条目”，搜索 `science.locate-and-check-a-seat-by-row-and-number` 查看核对排号与座号的两道题。再搜 `science.point-relative-to-reference`，可对照同课已有直接登记的方位题。两组练习均可作答。
 
 [R839 两项复核](../handoff/R839/review.csv)沿用 `r838/stm-science/1`。搜索该编号，在“选取登记任务”里选择“用啮合的齿数比较两个齿轮转动的圈数”。先读卡上的不跳齿条件，再打开“教材与课标依据”，可查看推算目标、冀人版五下第 64–65 页的观察活动和[逐题判定](../handoff/R839/evidence.md)。两个齿轮任务都只登记推理目标。
 
