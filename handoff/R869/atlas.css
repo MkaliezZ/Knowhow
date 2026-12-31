@@ -1,0 +1,18 @@
+.project-lab.atlas-869 {
+  --bench-ink:#15445b;
+  --bench-active:#135745;
+}
+.project-lab.atlas-869 .project-stage {
+  border:1px solid #b9bfdc;
+  background:#f8f7fb;
+  box-shadow:0 4px 12px #16557012;
+  isolation:isolate;
+}
+.atlas-869 .project-stage svg {font-family:inherit;font-variant-numeric:tabular-nums}
+.atlas-869 .project-legends {padding:6px 10px;border-inline-start:3px solid #2a808a;color:var(--bench-ink)}
+.atlas-869 .project-stage [data-tap]:hover {filter:brightness(.94)}
+.atlas-869 .project-row strong {color:var(--bench-ink)}
+.atlas-869 .project-choices button[aria-pressed=true] {background:var(--bench-active);color:#fff}
+.atlas-869 .project-row input {accent-color:var(--bench-active)}
+.atlas-869 .project-check {background:#135745}
+@media(forced-colors:active) {.atlas-869 .project-choices button[aria-pressed=true] {outline:2px solid Highlight}}

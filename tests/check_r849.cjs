@@ -13,6 +13,7 @@ assert.equal(code.split(hook).length,2);
 const context=vm.createContext({window:{},URL,URLSearchParams,console});
 try{
   vm.runInContext(code.replace(hook,hook+`window.capture={model,grades,workshops,studyR849,remapR849,
+    r869:typeof topics869==='undefined'?null:{topics869,labs869,topic869Key,atlas869Labs,maths869Labs,reading869Labs},
     r868:typeof topics868==='undefined'?null:{topics868,labs868,topic868Key,other868Labs,maths868Labs,reading868Labs},
     r867:typeof topics867==='undefined'?null:{topics867,labs867,topic867Key,human867Labs,maths867Labs,reading867Labs},
     r866:typeof topics866==='undefined'?null:{topics866,labs866,topic866Key,civics866Labs,maths866Labs,reading866Labs},
@@ -66,7 +67,7 @@ for(const d of data.courses) {
     themes+=Object.values(t.activities||{}).filter(a=>a.length===5).length;
     for(const [i,q] of t.pair.entries()) {
       assert(q.prompt&&q.answer&&q.feedback&&actual[i].id===q.id,q.id);
-      if(id.includes('.r849.')||id.includes('.r857.')||id.includes('.r858.')||id.includes('.r859.')||id.includes('.r860.')||/\.r861b?\./.test(id)||id.includes('.r865.')||id.includes('.r866.')||id.includes('.r867.')||id.includes('.r868.'))extra++;
+      if(id.includes('.r849.')||id.includes('.r857.')||id.includes('.r858.')||id.includes('.r859.')||id.includes('.r860.')||/\.r861b?\./.test(id)||id.includes('.r865.')||id.includes('.r866.')||id.includes('.r867.')||id.includes('.r868.')||id.includes('.r869.'))extra++;
       else {assert(expected.delete(q.id),q.id);originals++}
       if(q.audio){assert(fs.existsSync(path.join(dir,'audio',q.audio)),q.audio);audio++}
       if(q.image)images++;
@@ -75,7 +76,7 @@ for(const d of data.courses) {
   }
 }
 assert.equal(expected.size,0);
-assert.equal(extra,54+(context.window.capture.r857?48:0)+(context.window.capture.r858?54:0)+(context.window.capture.r859?72:0)+(context.window.capture.r860?124:0)+(context.window.capture.r861?228:0)+(context.window.capture.r865?.topics865.length||0)*2+(context.window.capture.r866?.topics866.length||0)*2+(context.window.capture.r867?.topics867.length||0)*2+(context.window.capture.r868?.topics868.length||0)*2);
+assert.equal(extra,54+(context.window.capture.r857?48:0)+(context.window.capture.r858?54:0)+(context.window.capture.r859?72:0)+(context.window.capture.r860?124:0)+(context.window.capture.r861?228:0)+(context.window.capture.r865?.topics865.length||0)*2+(context.window.capture.r866?.topics866.length||0)*2+(context.window.capture.r867?.topics867.length||0)*2+(context.window.capture.r868?.topics868.length||0)*2+(context.window.capture.r869?.topics869.length||0)*2);
 assert.equal(themes,125+(context.window.capture.r859?36:0)+(context.window.capture.r860?62:0)+(context.window.capture.r868?.topics868.length||0));
 const geographic=context.window.humanities.find(d=>d.name==='geography');
 for(let i=1;i<=26;i++){
@@ -971,6 +972,54 @@ if(context.window.capture.r868){
     }
   }
   console.log('R868',seen.size,'individual models,',topics868.length,'new topics,',pages.size,'source documents,',clauses.size,'recommended themes');
+}
+if(context.window.capture.r869){
+  const {topics869,labs869,topic869Key,atlas869Labs,maths869Labs,reading869Labs}=context.window.capture.r869;
+  const seen=new Set(),models=new Set(),prompts=new Set(),titles=new Set(),pages=new Set(),clauses=new Set();
+  for(const [bank,subject,total] of [[atlas869Labs,null,309],[maths869Labs,'数学',239],[reading869Labs,'英语',374],[labs869,'信息科技',77]]){
+    assert.equal(Object.keys(bank).length,total);
+    for(const [id,entry] of Object.entries(bank)){
+      assert(!seen.has(id)&&entry.title&&entry.model&&typeof entry.run==='function',id);
+      assert(!models.has(entry.model),entry.model);models.add(entry.model);
+      assert(w.has(id)&&w.focused(id),id);
+      const expected=subject||'地理';
+      assert.equal(m.byKey.get(m.owners.get(id))?.subject,expected,id);
+      if(!subject)assert.equal(context.window.capture.recent.atlasPlusLabs[id]?.model,'atlas-plus',id);
+      seen.add(id);
+    }
+  }
+  const d=data.courses.find(x=>x.name==='it');
+  for(const [id,t] of Object.entries({...d.tasks,...d.more}))if(!/\.r869\./.test(id)){
+    titles.add(t.title);
+    for(const q of t.pair)prompts.add(q.prompt);
+  }
+  for(const [rows,bank,key] of [[topics869,labs869,topic869Key]]){
+    assert.equal(rows.length,Object.keys(bank).length);
+    for(const [n,grade,page,clause,card,title,rule,goal,peer,why] of rows){
+      const id=key(n),to='it.'+peer,t=d.more[id];
+      assert(m.examples.has(id)&&t.grade===grade&&t.title===title&&!titles.has(title),id);
+      assert.equal(m.owners.get(id),'信息科技/'+card);
+      titles.add(title);
+      assert.equal(t.ref,'information-technology/moe-information-technology-2025/'+clause);
+      assert.equal(t.refs[0][1],'学段对照');
+      const fig=page+(grade===2?2:1);
+      assert(t.book[1]==='印刷第'+page+'页（国家平台第'+fig+'图）',id);
+      assert(t.book[2].startsWith('https://r2-ndr.ykt.cbern.com.cn/')&&t.book[2].endsWith('/transcode/image/'+fig+'.jpg'),id);
+      pages.add(t.book[2]);clauses.add(t.ref);
+      assert(d.standards[t.ref][3].filter(x=>x===id).length===1,id);
+      assert(m.byKey.get(t.card).details.some(x=>x.topic===id&&x.rule===rule&&x.page>0),id);
+      for(const [a,b] of [[id,to],[to,id]])assert(m.relations.get(m.owners.get(a)).some(x=>x.start===a&&x.example===b&&x.why&&x.to===m.owners.get(b)),a);
+      const qs=m.exercises(m.examples.get(id));
+      assert.equal(qs.length,2);
+      for(const [i,q] of qs.entries()){
+        assert(q.id===id+(i?'.transfer':'.basic')&&q.prompt&&!prompts.has(q.prompt)&&q.feedback&&q.hint,q.id);
+        assert.equal(new Set(q.options).size,3);
+        assert.equal(q.answer.slice(4),q.options['ABC'.indexOf(q.answer[0])]);
+        prompts.add(q.prompt);
+      }
+    }
+  }
+  console.log('R869',seen.size,'individual models,',topics869.length,'new topics,',pages.size,'guide pages,',clauses.size,'stage references');
 }
 const bySubject={};
 const version=w.version||(w.media?'R850':'R849');

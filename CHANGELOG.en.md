@@ -6,6 +6,10 @@ Counts, downloads and outstanding checks refer to the versions listed below.
 
 ## Version history
 
+**R869 Coastlines, similar triangles and information technology** · [Study guide](handoff/R869/README.md) · [By grade and subject](handoff/R869/grade-coverage.csv)
+
+Adds 239 math and 374 English activities, and reworks 309 geography activities. The 77 new information technology lessons for grades 1–5 include 154 exercises and 77 links. Grade assignments are suggestions within each curriculum stage. Of 18,192 original tasks, 16,869 have task or question support and 1,323 use a shared activity. Separately, 1,011 matching practice sets can open their parent activity.
+
 **R868 Buoyancy, folding nets and practical projects** · [Study guide](handoff/R868/README.md) · [By grade and subject](handoff/R868/grade-coverage.csv)
 
 Adds 214 math and 412 English activities, plus 305 activities for existing science, math and English supplements. The 100 new integrated practice lessons include 200 exercises and 100 links. Grade assignments are suggestions within each curriculum stage. Of 18,192 original tasks, 16,256 have task or question support and 1,936 use a shared activity. Separately, 992 matching practice sets can open their parent activity.
