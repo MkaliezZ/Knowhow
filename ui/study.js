@@ -22,6 +22,7 @@ function startStudy(newCards, previous, core, hosted, supplement, grades, audit)
   registerTopics868(grades);
   registerTopics869(grades);
   registerTopics870(grades);
+  registerTopics871(grades);
   const extended = {
     ...grades,
     cards:grades.cards.concat(previous.cards, newCards.cards),
@@ -1132,7 +1133,7 @@ function mountConcepts(core, hosted, supplement, grades) {
       box.append(...choices,result,ref(section,url),node('p','',drill.id+' · '+drill.ref));
       work.append(box);
     }
-    if(hosted&&(!/\.r(849|851|852|853|854|855|856|857|858|859|860|861b?|862|863|864|865|866|867|868|869|870)\./.test(e[0])||lesson?.origin)) work.append(btn('查看原任务与诊断练习',()=>run(async()=>{
+    if(hosted&&(!/\.r(849|851|852|853|854|855|856|857|858|859|860|861b?|862|863|864|865|866|867|868|869|870|871)\./.test(e[0])||lesson?.origin)) work.append(btn('查看原任务与诊断练习',()=>run(async()=>{
       const tid=grades.lessons[e[0]]?.origin||e[0];
       history.pushState(null,'','#topic='+encodeURIComponent(tid));
       await select(tid,false);

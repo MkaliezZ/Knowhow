@@ -1,0 +1,15 @@
+.project-lab.lab-871 {--lab-ink:#184568; --lab-pressed:#176067}
+.lab-871 .project-stage {background:#eff8fa;box-shadow:0 0 0 1px #39657022}
+.lab-871 .project-stage svg {font-family:inherit;font-variant-numeric:tabular-nums}
+.lab-871 .project-stage [data-tap]:hover {filter:brightness(.92)}
+.lab-871 .project-row strong {color:var(--lab-ink)}
+.lab-871 .project-choices button[aria-pressed=true],.lab-871 .project-check {background:var(--lab-pressed);color:white}
+.lab-871 .project-row input {accent-color:var(--lab-pressed)}
+.lab-871 .project-legends {border-inline-start:3px solid #49859c;padding:5px 11px;background:#f4fafc}
+.lab-871 .lab871-saved {margin-top:8px;border:1px solid #cde0e6;border-radius:12px;padding:8px 10px;color:var(--lab-ink);font-size:14px}
+.lab-871 .lab871-saved summary {cursor:pointer;padding-block:5px;font-weight:600}
+.lab-871 .lab871-saved button {margin:5px 6px 0 0;min-height:40px}
+.lab-871 .lab871-saved [hidden],.lab-871 .lab871-saved p:empty {display:none}
+.lab-871 .lab871-saved p {font-size:14px;margin:7px 0;line-height:1.55}
+.lab-871 .lab871-still svg {display:block;width:100%;max-width:500px;margin:auto;border-radius:8px}
+@media(forced-colors:active) {.lab-871 .project-choices button[aria-pressed=true] {outline:2px solid Highlight}}

@@ -6,6 +6,10 @@ Counts, downloads and outstanding checks refer to the versions listed below.
 
 ## Version history
 
+**R871 Cells, lenses and visual art** · [Study guide](handoff/R871/README.md) · [By grade and subject](handoff/R871/grade-coverage.csv)
+
+Adds 385 math and 318 English activities, and reworks 89 science activities. The 112 new art lessons include 224 exercises and 112 links. Grade assignments are suggestions within each curriculum stage. Of 18,192 original tasks, 18,192 have task or question support and 0 use a shared activity. Separately, 1,045 matching practice sets can open their parent activity.
+
 **R870 Historical sources, solid geometry and information technology** · [Study guide](handoff/R870/README.md) · [By grade and subject](handoff/R870/grade-coverage.csv)
 
 Adds 296 math and 324 English activities, and reworks 347 history activities. The 104 new information technology lessons for grades 6–9 include 208 exercises and 104 links. Grade assignments are suggestions within each curriculum stage. Of 18,192 original tasks, 17,489 have task or question support and 703 use a shared activity. Separately, 1,022 matching practice sets can open their parent activity.
