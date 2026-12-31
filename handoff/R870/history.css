@@ -1,0 +1,18 @@
+.project-lab.history-870 {
+  --bench-ink:#433154;
+  --bench-active:#5c3f58;
+}
+.project-lab.history-870 .project-stage {
+  border:1px solid #c8b9ad;
+  background:#faf8f2;
+  box-shadow:0 4px 12px #16557012;
+  isolation:isolate;
+}
+.history-870 .project-stage svg {font-family:inherit;font-variant-numeric:tabular-nums}
+.history-870 .project-legends {padding:6px 10px;border-inline-start:3px solid #2a808a;color:var(--bench-ink)}
+.history-870 .project-stage [data-tap]:hover {filter:brightness(.94)}
+.history-870 .project-row strong {color:var(--bench-ink)}
+.history-870 .project-choices button[aria-pressed=true] {background:var(--bench-active);color:#fff}
+.history-870 .project-row input {accent-color:var(--bench-active)}
+.history-870 .project-check {background:#5c3f58}
+@media(forced-colors:active) {.history-870 .project-choices button[aria-pressed=true] {outline:2px solid Highlight}}

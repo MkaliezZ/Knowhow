@@ -4,7 +4,7 @@
 
 Knowhow is an offline study app in Chinese for grades 1–9. Find a topic by grade and subject, explore it with an interactive model, then try a question and apply the idea to a new situation.
 
-**[Download R869 for offline study (development build, 23 subjects, 84 MB)](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R869/Knowhow-R869.zip)** · [Study guide](handoff/R869/README.md) · [SHA-256](handoff/R869/SHA256SUMS.txt) · [Latest release R744 (math and English)](https://github.com/MkaliezZ/Knowhow/releases/latest)
+**[Download R870 for offline study (development build, 23 subjects, 84 MB)](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R870/Knowhow-R870.zip)** · [Study guide](handoff/R870/README.md) · [SHA-256](handoff/R870/SHA256SUMS.txt) · [Latest release R744 (math and English)](https://github.com/MkaliezZ/Knowhow/releases/latest)
 
 Extract the entire ZIP and open `index.html` in a browser. Lessons, exercises, interactive tools and audio work offline. External textbook and curriculum links require internet access.
 
@@ -25,19 +25,19 @@ Extract the entire ZIP and open `index.html` in a browser. Lessons, exercises, i
 
 ![Home screen with subject cards, search and interactive lessons](docs/screenshots/home.png)
 
-Follow the coastline in either direction. Then change the angle of the light falling on two poles and compare the shadows.
+Compare the subjects of a painting and an inscription. Then move a cross section through a solid and see how its shape changes.
 
 <p align="center">
-  <a href="docs/screenshots/coast-sequence.png"><img src="docs/screenshots/coast-sequence.png" alt="Along the coast" width="380"></a>
-  <a href="docs/screenshots/parallel-rods.png"><img src="docs/screenshots/parallel-rods.png" alt="Comparing shadows" width="380"></a>
+  <a href="docs/screenshots/envoys-record.png"><img src="docs/screenshots/envoys-record.png" alt="Comparing sources" width="380"></a>
+  <a href="docs/screenshots/cut-height.png"><img src="docs/screenshots/cut-height.png" alt="Cross section" width="380"></a>
 </p>
 
-[Crossing the Tianshan](docs/screenshots/dukuhigh.png) · [Crossing rods](docs/screenshots/rods-cross.png) · [Speech sounds](docs/screenshots/th-sounds.png) · [Family tree](docs/screenshots/family-branch.png) · [Road junction](docs/screenshots/junction-grade.png)
+[Changing dynasties](docs/screenshots/era-change.png) · [Parallel edges](docs/screenshots/block-edges.png) · [Dictionary lookup](docs/screenshots/phrase-lookup.png) · [Testing a cause](docs/screenshots/may-result.png) · [Sample intervals](docs/screenshots/sample-gap.png)
 
 <details>
 <summary>More activity screenshots</summary>
 
-[Traffic](docs/screenshots/traffic-queue.png) · [Triangles](docs/screenshots/parallel-slice.png) · [Allocation](docs/screenshots/budget-pens.png) · [Across the street](docs/screenshots/street-opposite.png) · [Image context](docs/screenshots/smile-context.png)
+[History](docs/screenshots/college-path.png) · [Views](docs/screenshots/block-end.png) · [Card questions](docs/screenshots/class-leaflet.png) · [Car travel](docs/screenshots/car-ticks.png) · [Coverage](docs/screenshots/tile-stack.png)
 
 [Triangle rotation](docs/screenshots/triangle-turn.png) · [Two reflections](docs/screenshots/double-mirror.png) · [English clues](docs/screenshots/clue-caps.png) · [Compare columns](docs/screenshots/reading-gap.png) · [Snail path](docs/screenshots/snail-trace.png)
 
@@ -47,11 +47,11 @@ Follow the coastline in either direction. Then change the angle of the light fal
 
 [Ridge visibility](docs/screenshots/line-of-sight.png) · [Earth’s axis](docs/screenshots/tilt-orbit.png) · [English captions](docs/screenshots/moon-caption.png) · [Source comparison](docs/screenshots/archive.png) · [Ballot rules](docs/screenshots/vote.png)
 
-[All 186 new screenshots and activities](handoff/R869/README.md) · [Previous activities](CHANGELOG.en.md)
+[All 178 new screenshots and activities](handoff/R870/README.md) · [Previous activities](CHANGELOG.en.md)
 
 </details>
 
-**Custom activities.** On supported topics, open 定制互动 → 离线编排对照. Record two to four settings, changing one control at a time. Save and import the JSON offline. Where both models are available, switch between them in 编排教具. For optional AI generation, run `python3 coach.py` and configure your own API. [Instructions](handoff/R854/README.md#定制互动) · [Coverage by card](handoff/R869/interaction-coverage.csv) · [By grade and subject](handoff/R869/grade-coverage.csv)
+**Custom activities.** On supported topics, open 定制互动 → 离线编排对照. Record two to four settings, changing one control at a time. Save and import the JSON offline. Where both models are available, switch between them in 编排教具. For optional AI generation, run `python3 coach.py` and configure your own API. [Instructions](handoff/R854/README.md#定制互动) · [Coverage by card](handoff/R870/interaction-coverage.csv) · [By grade and subject](handoff/R870/grade-coverage.csv)
 
 ## Data and development
 

@@ -6,6 +6,10 @@ Counts, downloads and outstanding checks refer to the versions listed below.
 
 ## Version history
 
+**R870 Historical sources, solid geometry and information technology** · [Study guide](handoff/R870/README.md) · [By grade and subject](handoff/R870/grade-coverage.csv)
+
+Adds 296 math and 324 English activities, and reworks 347 history activities. The 104 new information technology lessons for grades 6–9 include 208 exercises and 104 links. Grade assignments are suggestions within each curriculum stage. Of 18,192 original tasks, 17,489 have task or question support and 703 use a shared activity. Separately, 1,022 matching practice sets can open their parent activity.
+
 **R869 Coastlines, similar triangles and information technology** · [Study guide](handoff/R869/README.md) · [By grade and subject](handoff/R869/grade-coverage.csv)
 
 Adds 239 math and 374 English activities, and reworks 309 geography activities. The 77 new information technology lessons for grades 1–5 include 154 exercises and 77 links. Grade assignments are suggestions within each curriculum stage. Of 18,192 original tasks, 16,869 have task or question support and 1,323 use a shared activity. Separately, 1,011 matching practice sets can open their parent activity.
