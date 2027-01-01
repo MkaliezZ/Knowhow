@@ -4,7 +4,7 @@
 
 Knowhow is an offline study app in Chinese for grades 1–9. Find a topic by grade and subject, explore it with an interactive model, then try a question and apply the idea to a new situation.
 
-**[Download R894 for offline study (development build, 23 subjects, 90 MB)](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R894/Knowhow-R894.zip)** · [Study guide](handoff/R894/README.md) · [SHA-256](handoff/R894/SHA256SUMS.txt) · [Latest release R744 (math and English)](https://github.com/MkaliezZ/Knowhow/releases/latest)
+**[Download R895 for offline study (development build, 23 subjects, 90 MB)](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R895/Knowhow-R895.zip)** · [Study guide](handoff/R895/README.md) · [SHA-256](handoff/R895/SHA256SUMS.txt) · [Latest release R744 (math and English)](https://github.com/MkaliezZ/Knowhow/releases/latest)
 
 Extract the entire ZIP and open `index.html` in a browser. Lessons, exercises, interactive tools and audio work offline. External textbook and curriculum links require internet access.
 
@@ -25,14 +25,14 @@ Extract the entire ZIP and open `index.html` in a browser. Lessons, exercises, i
 
 ![Home screen with subject cards, search and interactive lessons](docs/screenshots/home.png)
 
-Trace a point on the rim of a rolling wheel. Then open a leaf cell and magnify a chloroplast.
+Pause the ball where its speed falls to zero. What happens to gravity? Then add an electron and see which numbers change.
 
 <p align="center">
-  <a href="docs/screenshots/rim-trace.png"><img src="docs/screenshots/rim-trace.png" alt="Tracing a point on a rolling wheel" width="380"></a>
-  <a href="docs/screenshots/chloroplast-window.png"><img src="docs/screenshots/chloroplast-window.png" alt="A closer look at a chloroplast" width="380"></a>
+  <a href="docs/screenshots/upward-apex.png"><img src="docs/screenshots/upward-apex.png" alt="Gravity at the highest point" width="380"></a>
+  <a href="docs/screenshots/electron-shell-angle.png"><img src="docs/screenshots/electron-shell-angle.png" alt="Adding an electron" width="380"></a>
 </p>
 
-[Mirror](docs/screenshots/plane-mirror-pair.png) · [Lens](docs/screenshots/ray-meeting.png) · [Push a door](docs/screenshots/hinge-moment.png) · [Retina](docs/screenshots/retina-window.png) · [Cartilage](docs/screenshots/articular-surface.png) · [Ship compartments](docs/screenshots/ship-bulkhead.png) · [Waterwheel](docs/screenshots/water-bellows.png) · [Revised time](docs/screenshots/revised-clock.png)
+[Balance](docs/screenshots/beam-counterweight.png) · [Suspension](docs/screenshots/suspension-crossing.png) · [Braking](docs/screenshots/braking-ledger.png) · [Sodium](docs/screenshots/sodium-serving.png) · [Book cover](docs/screenshots/cover-my-book.png) · [Timetable](docs/screenshots/schedule-bands.png) · [Cycling](docs/screenshots/cycling-scene.png) · [Rain clues](docs/screenshots/rain-clues.png)
 
 <details>
 <summary>More activity screenshots</summary>
@@ -47,11 +47,11 @@ Trace a point on the rim of a rolling wheel. Then open a leaf cell and magnify a
 
 [Ridge visibility](docs/screenshots/line-of-sight.png) · [Earth’s axis](docs/screenshots/tilt-orbit.png) · [English captions](docs/screenshots/moon-caption.png) · [Source comparison](docs/screenshots/archive.png) · [Ballot rules](docs/screenshots/vote.png)
 
-[All 76 new screenshots and activities](handoff/R894/README.md) · [Previous activities](CHANGELOG.en.md)
+[All 80 new screenshots and activities](handoff/R895/README.md) · [Previous activities](CHANGELOG.en.md)
 
 </details>
 
-**Custom activities.** On supported topics, open 定制互动 → 离线编排对照. Record two to four settings, changing one control at a time. Save and import the JSON offline. Use 编排教具 to choose an available lesson, shared or previous model. Imports check the model and its controls. For optional AI generation, run `python3 coach.py` and configure your own API. [Instructions](handoff/R854/README.md#定制互动) · [Coverage by card](handoff/R894/interaction-coverage.csv) · [By grade and subject](handoff/R894/grade-coverage.csv)
+**Custom activities.** On supported topics, open 定制互动 → 离线编排对照. Record two to four settings, changing one control at a time. Save and import the JSON offline. Use 编排教具 to choose an available lesson, shared or previous model. Imports check the model and its controls. For optional AI generation, run `python3 coach.py` and configure your own API. [Instructions](handoff/R854/README.md#定制互动) · [Coverage by card](handoff/R895/interaction-coverage.csv) · [By grade and subject](handoff/R895/grade-coverage.csv)
 
 ## Data and development
 

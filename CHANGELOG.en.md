@@ -6,6 +6,10 @@ Counts, downloads and outstanding checks refer to the versions listed below.
 
 ## Version history
 
+**R895 Gravity at the top, electron shells and story clues** · [Guide](handoff/R895/README.md) · [Register check](handoff/R895/register-coverage.csv) · [Offline ZIP](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R895/Knowhow-R895.zip) · [SHA-256](handoff/R895/SHA256SUMS.txt)
+
+Pause a ball at its highest point or rotate an electron shell. We updated 230 science activities and 224 English stories. The 52 civics lessons add 104 original questions and 52 links across 52 textbook pages and 36 stage references. We repaired 21 chemistry lookups across 17 references, restored access to 42 original questions and added two ungraded self-checks. The rubber comparison is also linked to an upper secondary textbook. Geography gained 170 two-way comparisons, including 60 across subjects.
+
 **R894 Wheel traces, joint anatomy and watertight compartments** · [Guide](handoff/R894/README.md) · [Register check](handoff/R894/register-coverage.csv) · [Offline ZIP](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R894/Knowhow-R894.zip) · [SHA-256](handoff/R894/SHA256SUMS.txt)
 
 Move a wheel, inspect joint cartilage or test the partitions inside a ship. The 54 new history lessons add 108 original questions and 54 links across 52 textbook pages and 42 stage references. We updated 228 science and 177 English activities, repaired 15 physics lookups across 13 references, restored access to 22 original questions and added 184 two-way civics comparisons, including 104 across subjects.

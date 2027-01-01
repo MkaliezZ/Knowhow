@@ -6,6 +6,10 @@
 
 ## 版本记录
 
+**R895 最高点的重力、电子层与故事线索** · [操作说明](handoff/R895/README.md) · [登记倒查](handoff/R895/register-coverage.csv) · [离线包](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R895/Knowhow-R895.zip) · [SHA-256](handoff/R895/SHA256SUMS.txt)
+
+更新理科 230 项和英语 224 项。道德与法治新增 52 项、104 道原创练习和 52 条关联。修正化学 21 处跳转，补回 42 道原题入口，另有两道不计分的自查题，其中橡胶来源题标明了高中教材关联。地理新增 170 组双向对照，含 60 组跨学科。
+
 **R894 车轮轨迹、关节剖面与古船隔舱** · [操作说明](handoff/R894/README.md) · [登记倒查](handoff/R894/register-coverage.csv) · [离线包](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R894/Knowhow-R894.zip) · [SHA-256](handoff/R894/SHA256SUMS.txt)
 
 历史新增 54 项、108 道原创练习和 54 条关联。更新理科 228 项、英语 177 项。修正物理 15 处跳转，恢复 22 道原题的入口。为道德与法治资料增加 184 组双向对照，含 104 组跨学科。
