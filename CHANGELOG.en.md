@@ -6,6 +6,10 @@ Counts, downloads and outstanding checks refer to the versions listed below.
 
 ## Version history
 
+**R882 English storyboards, terrain profiles and science observations** · [Guide](handoff/R882/README.md) · [Register check](handoff/R882/register-coverage.csv) · [Offline ZIP](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R882/Knowhow-R882.zip) · [SHA-256](handoff/R882/SHA256SUMS.txt)
+
+Rearrange sentences in 66 illustrated English lessons, compare sight lines over two ridges and explore 104 computing activities. The 109 new companion views keep the previous activities available. Science gains 78 lessons, 156 original questions and 78 links.
+
 **R881 River sections, skin glands and computing** · [Guide](handoff/R881/README.md) · [Register check](handoff/R881/register-coverage.csv) · [Offline ZIP](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R881/Knowhow-R881.zip) · [SHA-256](handoff/R881/SHA256SUMS.txt)
 
 Raise the water level to measure a river section or follow a droplet to a sweat pore. This build revisits 112 geography lessons, adds 99 science views, updates 23 practice activities and fixes eight controls. The 72 new computing lessons include 144 original questions and 72 links.

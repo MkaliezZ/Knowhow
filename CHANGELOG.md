@@ -6,6 +6,10 @@
 
 ## 版本记录
 
+**R882 英语分镜、双山脊通视与科学观察** · [操作说明](handoff/R882/README.md) · [登记倒查](handoff/R882/register-coverage.csv) · [离线包](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R882/Knowhow-R882.zip) · [SHA-256](handoff/R882/SHA256SUMS.txt)
+
+英语 66 项可看分镜、移动句条和逐句听读。双山脊等 109 项保留旧活动并增加观察视图。更新信息科技 104 项，修正 2 项标注。科学新增 78 项、156 道原创题和 78 条关联。
+
 **R881 河道断面、腺体剖面与信息科技** · [操作说明](handoff/R881/README.md) · [登记倒查](handoff/R881/register-coverage.csv) · [离线包](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R881/Knowhow-R881.zip) · [SHA-256](handoff/R881/SHA256SUMS.txt)
 
 调节水位测河道断面，沿导管看汗液出口。更新地理 112 项，给理科 99 项增加观察视图，更新 23 组加练，修复 8 项无效控件。信息科技新增 72 项、144 道原创题和 72 条关联。

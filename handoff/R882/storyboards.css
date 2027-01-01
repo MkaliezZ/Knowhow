@@ -1,0 +1,13 @@
+.storyboard882 .story-sort{counter-reset:sequence;list-style:none;display:grid;gap:7px;padding:0;margin:8px 0 14px;min-width:0}
+.storyboard882 .story-sort li{counter-increment:sequence;display:flex;align-items:stretch;gap:3px;min-width:0;border:1px solid #cddfdb;background:#f7faf9;border-radius:10px;padding:4px}
+.storyboard882 .story-sort .chosen{border-color:#a86d22;background:#fff7e0}
+.storyboard882 .story-sort button{min-width:36px;min-height:44px;margin:0;background:white;border:1px solid #b2ccc5;border-radius:7px;color:#124940;padding:5px;font-size:16px;line-height:1.35}
+.storyboard882 .story-sort button:disabled{opacity:.43}
+.storyboard882 .story-sort .story-line{flex:1;min-width:0;text-align:left;border-color:transparent;background:transparent;color:#163c45;overflow-wrap:anywhere;white-space:normal;font-size:16px}
+.storyboard882 .story-grab{display:flex;flex:0 0 34px;align-items:center;justify-content:space-evenly;cursor:grab;user-select:none;touch-action:none;color:#396b61}
+.storyboard882 .story-grab::before{content:counter(sequence);font-variant-numeric:tabular-nums;font-weight:bold}
+.storyboard882 .story-line mark{background:#ffe184;color:#183b45;border-radius:3px}
+.storyboard882.english880-quiet .story-line{color:transparent}
+.storyboard882.english880-quiet .story-line mark{background:transparent;color:transparent}
+.storyboard882 .story-sort .sortable-ghost{opacity:.45}
+.storyboard882 .story-sort button:focus-visible{outline:3px solid #276da2}

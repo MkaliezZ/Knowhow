@@ -1,0 +1,26 @@
+.digital882 .project-question{font-size:15px;line-height:1.7;margin:5px 0 10px}
+.digital882 .project-stage{background-color:#f5f9f7;background-image:radial-gradient(#7cabac33 .85px,transparent 1px);background-size:16px 16px;border:1px solid #d2e5df;max-width:620px}
+.digital882 .project-tools{gap:7px;min-width:0}
+.digital882 .project-row,.digital882 .project-choices{min-width:0}
+.digital882 .project-row input{max-width:100%;min-width:0}
+.digital882 .project-choices button{min-height:42px;white-space:normal}
+.digital882 .project-check{min-height:44px;white-space:normal;padding-block:9px}
+.topic-lab[data-model^="digital-882-"] .topic-head strong{flex:1 1 186px;min-width:0}
+@media(max-width:500px){.digital882 .project-stage{margin-inline:-8px}.digital882 .project-choices button{min-height:44px}}
+.digital882 svg text{font-weight:600;font-family:inherit;font-variant-numeric:tabular-nums}
+.digital882 svg [data-tap]{cursor:pointer}
+.digital882 svg [data-tap]:hover{filter:brightness(.95)}
+.digital882 .project-stage:has([data-control]){touch-action:none}
+.digital882 .project-legends{line-height:1.6}
+
+.digital882 .k-actions{display:flex;gap:6px;margin:10px 0 6px;flex-wrap:wrap;align-items:center}
+.digital882 .k-actions button{margin:0;min-width:82px;min-height:42px;flex:auto;font:inherit;font-size:14px;line-height:1.4;font-weight:600;border:1px solid #a5c9c3;border-radius:12px;padding:7px 9px;color:#135753;background:#eff8f6}
+.digital882 .k-actions button:hover{background:#d8f0e9}
+.digital882 .k-actions .active{background:#125f57;color:#fff}
+.digital882 .k-actions [role=status]{font-size:13px;line-height:1.55;color:#485e60;flex-basis:100%;overflow-wrap:anywhere}
+.digital882 .k-actions [role=status]:empty{display:none}
+.digital882 svg [data-control]{cursor:grab}
+.digital882 svg [data-control]:active{cursor:grabbing}
+
+.digital882 svg [data-waypoints]{cursor:grab;touch-action:none}
+.digital882 svg [data-waypoints]:active{cursor:grabbing}
