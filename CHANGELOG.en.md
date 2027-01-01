@@ -6,6 +6,10 @@ Counts, downloads and outstanding checks refer to the versions listed below.
 
 ## Version history
 
+**R883 Solid views, ray paths and rainfall profiles** · [Guide](handoff/R883/README.md) · [Register check](handoff/R883/register-coverage.csv) · [Offline ZIP](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R883/Knowhow-R883.zip) · [SHA-256](handoff/R883/SHA256SUMS.txt)
+
+Update 244 geography, 175 physics, 68 mathematics and 33 English activities. Add 91 practical projects, 182 original questions and 91 links. The national guide supplies suggested themes and grade bands. The individual projects and assessments were developed for Knowhow.
+
 **R882 English storyboards, terrain profiles and science observations** · [Guide](handoff/R882/README.md) · [Register check](handoff/R882/register-coverage.csv) · [Offline ZIP](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R882/Knowhow-R882.zip) · [SHA-256](handoff/R882/SHA256SUMS.txt)
 
 Rearrange sentences in 66 illustrated English lessons, compare sight lines over two ridges and explore 104 computing activities. The 109 new companion views keep the previous activities available. Science gains 78 lessons, 156 original questions and 78 links.

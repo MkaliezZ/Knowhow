@@ -6,6 +6,10 @@
 
 ## 版本记录
 
+**R883 积木三视图、光路与降水剖面** · [操作说明](handoff/R883/README.md) · [登记倒查](handoff/R883/register-coverage.csv) · [离线包](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R883/Knowhow-R883.zip) · [SHA-256](handoff/R883/SHA256SUMS.txt)
+
+地理 244 项、物理 175 项、数学 68 项和英语 33 项更新了互动方式。综合实践活动新增 91 项、182 道原创题和 91 条关联，按指导纲要推荐主题核对年段。
+
 **R882 英语分镜、双山脊通视与科学观察** · [操作说明](handoff/R882/README.md) · [登记倒查](handoff/R882/register-coverage.csv) · [离线包](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R882/Knowhow-R882.zip) · [SHA-256](handoff/R882/SHA256SUMS.txt)
 
 英语 66 项可看分镜、移动句条和逐句听读。双山脊等 109 项保留旧活动并增加观察视图。更新信息科技 104 项，修正 2 项标注。科学新增 78 项、156 道原创题和 78 条关联。

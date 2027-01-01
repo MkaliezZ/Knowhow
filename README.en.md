@@ -4,7 +4,7 @@
 
 Knowhow is an offline study app in Chinese for grades 1–9. Find a topic by grade and subject, explore it with an interactive model, then try a question and apply the idea to a new situation.
 
-**[Download R882 for offline study (development build, 23 subjects, 87 MB)](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R882/Knowhow-R882.zip)** · [Study guide](handoff/R882/README.md) · [SHA-256](handoff/R882/SHA256SUMS.txt) · [Latest release R744 (math and English)](https://github.com/MkaliezZ/Knowhow/releases/latest)
+**[Download R883 for offline study (development build, 23 subjects, 87 MB)](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R883/Knowhow-R883.zip)** · [Study guide](handoff/R883/README.md) · [SHA-256](handoff/R883/SHA256SUMS.txt) · [Latest release R744 (math and English)](https://github.com/MkaliezZ/Knowhow/releases/latest)
 
 Extract the entire ZIP and open `index.html` in a browser. Lessons, exercises, interactive tools and audio work offline. External textbook and curriculum links require internet access.
 
@@ -25,19 +25,19 @@ Extract the entire ZIP and open `index.html` in a browser. Lessons, exercises, i
 
 ![Home screen with subject cards, search and interactive lessons](docs/screenshots/home.png)
 
-Drag a sentence into place and follow the twins through the story. Then slide a storm past an observer and watch the curve change.
+Build a tower one block at a time and compare three views. Then move across a mountain and reverse the wind to find the wet slope.
 
 <p align="center">
-  <a href="docs/screenshots/twin-story.png"><img src="docs/screenshots/twin-story.png" alt="Ordering the twins’ story" width="380"></a>
-  <a href="docs/screenshots/cyclone-track.png"><img src="docs/screenshots/cyclone-track.png" alt="Storm track and observation point" width="380"></a>
+  <a href="docs/screenshots/block-views.png"><img src="docs/screenshots/block-views.png" alt="Stacking blocks and checking three views" width="380"></a>
+  <a href="docs/screenshots/rainfall-transect.png"><img src="docs/screenshots/rainfall-transect.png" alt="Rainfall across a mountain" width="380"></a>
 </p>
 
-[Two ridges](docs/screenshots/ridge-clearance.png) · [Eclipse](docs/screenshots/full-moon-shadow.png) · [Cube perspective](docs/screenshots/block-horizon.png) · [Training samples](docs/screenshots/classifier-split.png) · [Petals](docs/screenshots/petal-cutaway.png) · [Observations](docs/screenshots/first-record.png)
+[Pinhole](docs/screenshots/pinhole-screen.png) · [Pump](docs/screenshots/piston-valves.png) · [Coasting cart](docs/screenshots/coast-comparison.png) · [Restore a circle](docs/screenshots/repair-circle.png) · [Word order](docs/screenshots/prefer-choices.png) · [The two lamps](docs/screenshots/twin-lamps.png)
 
 <details>
 <summary>More activity screenshots</summary>
 
-[River section](docs/screenshots/stream-section.png) · [Skin glands](docs/screenshots/gland-route.png) · [Moonlight](docs/screenshots/lunar-light.png) · [Listening](docs/screenshots/tree-arrows.png) · [Carbon](docs/screenshots/carbon-bonds.png) · [Square](docs/screenshots/square-proof.png) · [Piston](docs/screenshots/piston-stroke.png) · [Frog](docs/screenshots/frog-extension.png) · [Slide to compare](docs/screenshots/latitude-curtain.png) · [Terrain](docs/screenshots/xinjiang-slice.png) · [Prism](docs/screenshots/prism-bench.png) · [Pulley](docs/screenshots/supporting-strands.png) · [Open a cell](docs/screenshots/leaf-window.png) · [Lens](docs/screenshots/ray-junction.png) · [Mountain sightlines](docs/screenshots/ridge-sightline.png) · [Sailboat](docs/screenshots/sail-horizon.png) · [Infrared radiation](docs/screenshots/infrared-paths.png) · [Organs and cells](docs/screenshots/immune-scope.png) · [Calendar](docs/screenshots/intercalary-month.png)
+[English story](docs/screenshots/twin-story.png) · [Two ridges](docs/screenshots/ridge-clearance.png) · [River section](docs/screenshots/stream-section.png) · [Skin glands](docs/screenshots/gland-route.png) · [Moonlight](docs/screenshots/lunar-light.png) · [Listening](docs/screenshots/tree-arrows.png) · [Carbon](docs/screenshots/carbon-bonds.png) · [Square](docs/screenshots/square-proof.png) · [Piston](docs/screenshots/piston-stroke.png) · [Frog](docs/screenshots/frog-extension.png) · [Slide to compare](docs/screenshots/latitude-curtain.png) · [Terrain](docs/screenshots/xinjiang-slice.png) · [Prism](docs/screenshots/prism-bench.png) · [Pulley](docs/screenshots/supporting-strands.png) · [Open a cell](docs/screenshots/leaf-window.png) · [Lens](docs/screenshots/ray-junction.png) · [Mountain sightlines](docs/screenshots/ridge-sightline.png) · [Sailboat](docs/screenshots/sail-horizon.png) · [Infrared radiation](docs/screenshots/infrared-paths.png) · [Organs and cells](docs/screenshots/immune-scope.png) · [Calendar](docs/screenshots/intercalary-month.png)
 
 [Triangle rotation](docs/screenshots/triangle-turn.png) · [Two reflections](docs/screenshots/double-mirror.png) · [English clues](docs/screenshots/clue-caps.png) · [Compare columns](docs/screenshots/reading-gap.png) · [Snail path](docs/screenshots/snail-trace.png)
 
@@ -47,11 +47,11 @@ Drag a sentence into place and follow the twins through the story. Then slide a 
 
 [Ridge visibility](docs/screenshots/line-of-sight.png) · [Earth’s axis](docs/screenshots/tilt-orbit.png) · [English captions](docs/screenshots/moon-caption.png) · [Source comparison](docs/screenshots/archive.png) · [Ballot rules](docs/screenshots/vote.png)
 
-[All 149 new screenshots and activities](handoff/R882/README.md) · [Previous activities](CHANGELOG.en.md)
+[All 152 new screenshots and activities](handoff/R883/README.md) · [Previous activities](CHANGELOG.en.md)
 
 </details>
 
-**Custom activities.** On supported topics, open 定制互动 → 离线编排对照. Record two to four settings, changing one control at a time. Save and import the JSON offline. Use 编排教具 to choose an available lesson, shared or previous model. Imports check the model and its controls. For optional AI generation, run `python3 coach.py` and configure your own API. [Instructions](handoff/R854/README.md#定制互动) · [Coverage by card](handoff/R882/interaction-coverage.csv) · [By grade and subject](handoff/R882/grade-coverage.csv)
+**Custom activities.** On supported topics, open 定制互动 → 离线编排对照. Record two to four settings, changing one control at a time. Save and import the JSON offline. Use 编排教具 to choose an available lesson, shared or previous model. Imports check the model and its controls. For optional AI generation, run `python3 coach.py` and configure your own API. [Instructions](handoff/R854/README.md#定制互动) · [Coverage by card](handoff/R883/interaction-coverage.csv) · [By grade and subject](handoff/R883/grade-coverage.csv)
 
 ## Data and development
 
