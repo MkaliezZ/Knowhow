@@ -4,7 +4,7 @@
 
 Knowhow 是面向一至九年级的离线学习工具。按年级和学科查找知识点，用互动教具试一试，再做基础题和迁移题，看看换个情境还能不能用上。
 
-**[下载 R871 离线学习包（开发版，23 科，约 85 MB）](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R871/Knowhow-R871.zip)** · [使用说明](handoff/R871/README.md) · [SHA-256](handoff/R871/SHA256SUMS.txt) · [最新正式版 R744（数学与英语）](https://github.com/MkaliezZ/Knowhow/releases/latest)
+**[下载 R872 离线学习包（开发版，23 科，约 85 MB）](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R872/Knowhow-R872.zip)** · [使用说明](handoff/R872/README.md) · [SHA-256](handoff/R872/SHA256SUMS.txt) · [最新正式版 R744（数学与英语）](https://github.com/MkaliezZ/Knowhow/releases/latest)
 
 完整解压 ZIP，用浏览器打开 `index.html`。讲解、习题、教具和录音都能离线使用，查看外部教材和课标原页需要联网。
 
@@ -25,19 +25,19 @@ Knowhow 是面向一至九年级的离线学习工具。按年级和学科查找
 
 ![学习首页，可按学科选课、搜索知识点或打开互动课堂](docs/screenshots/home.png)
 
-点开叶肉细胞里的叶绿体，再切换到口腔上皮细胞，看看结构有什么不同。也可以调节透镜焦距，观察光线在哪里相交。
+沿着阿里山的山路往上拖，比较山脚、山腰和山顶的观察记录。再试试挪动展牌，看看推车能否从一侧通过。
 
 <p align="center">
-  <a href="docs/screenshots/leaf-window.png"><img src="docs/screenshots/leaf-window.png" alt="打开细胞局部" width="380"></a>
-  <a href="docs/screenshots/ray-junction.png"><img src="docs/screenshots/ray-junction.png" alt="追踪透镜光路" width="380"></a>
+  <a href="docs/screenshots/alishan-path.png"><img src="docs/screenshots/alishan-path.png" alt="沿阿里山观察" width="380"></a>
+  <a href="docs/screenshots/sign-passage.png"><img src="docs/screenshots/sign-passage.png" alt="给推车留出通道" width="380"></a>
 </p>
 
-[细胞核](docs/screenshots/open-nucleus.png) · [模拟呼吸](docs/screenshots/bottle-breath.png) · [展开纸盒](docs/screenshots/unfold-box.png) · [明天是哪天](docs/screenshots/days-tomorrow.png) · [叶脉拓印](docs/screenshots/vein-stamp.png)
+[内流河](docs/screenshots/river-inland.png) · [水与石块](docs/screenshots/water-displace.png) · [铁环滚动](docs/screenshots/hoop-sun.png) · [迟到对话](docs/screenshots/late-conversation.png) · [旋转北针](docs/screenshots/strike-north.png)
 
 <details>
 <summary>更多互动截图</summary>
 
-[桥梁跨度](docs/screenshots/span-measure.png) · [电源开关](docs/screenshots/series-cell.png) · [纸环表面](docs/screenshots/paper-sides.png) · [义卖预算](docs/screenshots/charity-plan.png) · [材料质感](docs/screenshots/cloud-pulp.png)
+[打开细胞](docs/screenshots/leaf-window.png) · [透镜光路](docs/screenshots/ray-junction.png) · [良渚水库](docs/screenshots/liangzhu-steps.png) · [补全从句](docs/screenshots/visit-which.png) · [双打轮次](docs/screenshots/doubles-order.png)
 
 [三角形旋转](docs/screenshots/triangle-turn.png) · [两次反射](docs/screenshots/double-mirror.png) · [英语推断](docs/screenshots/clue-caps.png) · [表格对读](docs/screenshots/reading-gap.png) · [蜗牛路线](docs/screenshots/snail-trace.png)
 
@@ -47,11 +47,11 @@ Knowhow 是面向一至九年级的离线学习工具。按年级和学科查找
 
 [山脊通视](docs/screenshots/line-of-sight.png) · [地轴倾角](docs/screenshots/tilt-orbit.png) · [英语图注](docs/screenshots/moon-caption.png) · [史料对读](docs/screenshots/archive.png) · [表决规则](docs/screenshots/vote.png)
 
-[本版 203 张截图与操作说明](handoff/R871/README.md) · [往期示例](CHANGELOG.md)
+[本版 152 张截图与操作说明](handoff/R872/README.md) · [往期示例](CHANGELOG.md)
 
 </details>
 
-**定制互动**　在支持的知识点打开「定制互动 → 离线编排对照」，每次只改一个条件，记下两至四组，保存后可断网导入。有两套教具时，可用「编排教具」切换。想让模型帮忙编排，可在解压目录运行 `python3 coach.py` 接入自己的 API。[使用说明](handoff/R854/README.md#定制互动) · [逐卡覆盖](handoff/R871/interaction-coverage.csv) · [分年级清单](handoff/R871/grade-coverage.csv)
+**定制互动**　在支持的知识点打开「定制互动 → 离线编排对照」，每次只改一个条件，记下两至四组，保存后可断网导入。有两套教具时，可用「编排教具」切换。想让模型帮忙编排，可在解压目录运行 `python3 coach.py` 接入自己的 API。[使用说明](handoff/R854/README.md#定制互动) · [逐卡覆盖](handoff/R872/interaction-coverage.csv) · [分年级清单](handoff/R872/grade-coverage.csv)
 
 ## 数据与开发
 

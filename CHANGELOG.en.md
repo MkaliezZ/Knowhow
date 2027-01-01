@@ -6,6 +6,10 @@ Counts, downloads and outstanding checks refer to the versions listed below.
 
 ## Version history
 
+**R872 Mountain trails, English in context and PE replays** · [Study guide](handoff/R872/README.md) · [By grade and subject](handoff/R872/grade-coverage.csv)
+
+Reworks 84 geography, 171 civics and 310 English activities. The 80 new PE lessons include 160 scored exercises and 80 links. Open the previous English matching exercise under the shared activity. The 18,192 original tasks retain their identifiers. Separately, 1,047 practice sets can open a matching parent activity.
+
 **R871 Cells, lenses and visual art** · [Study guide](handoff/R871/README.md) · [By grade and subject](handoff/R871/grade-coverage.csv)
 
 Adds 385 math and 318 English activities, and reworks 89 science activities. The 112 new art lessons include 224 exercises and 112 links. Grade assignments are suggestions within each curriculum stage. Of 18,192 original tasks, 18,192 have task or question support and 0 use a shared activity. Separately, 1,045 matching practice sets can open their parent activity.
