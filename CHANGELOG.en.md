@@ -6,6 +6,10 @@ Counts, downloads and outstanding checks refer to the versions listed below.
 
 ## Version history
 
+**R899 Ball spin, English reading and scale divisions** · [Guide](handoff/R899/README.md) · [Register check](handoff/R899/register-coverage.csv) · [Offline ZIP](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R899/Knowhow-R899.zip) · [SHA-256](handoff/R899/SHA256SUMS.txt)
+
+Compare ball speed and spin in 48 new PE lessons with 96 questions and 48 links. Try 197 updated English and 220 science activities. We corrected 374 English links to 558 original questions, with 42 typed responses and nine interactive figures. The [source index](handoff/R899/edition-index.csv) groups 79,450 references. The [page log](handoff/R899/page-review.csv) distinguishes reviewed pages from unreviewed material.
+
 **R898 Folding nets, pendulums and ink painting** · [Guide](handoff/R898/README.md) · [Register check](handoff/R898/register-coverage.csv) · [Offline ZIP](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R898/Knowhow-R898.zip) · [SHA-256](handoff/R898/SHA256SUMS.txt)
 
 Fold a paper box and turn it over to find opposite faces. We corrected 232 mathematics links across 128 curriculum entries with 410 original questions. Of 205 pairs, 41 now have separate activities at the grades of their textbooks and 164 reuse activities for the same grade and goal. We updated 220 science and 180 English activities and added 56 art topics with 112 new questions and 56 two-way links. The art topics reference 56 pages from 17 textbook volumes and 45 entries in the existing stage register.

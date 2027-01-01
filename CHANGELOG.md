@@ -6,6 +6,10 @@
 
 ## 版本记录
 
+**R899 转速回放、英语读图和分度值** · [操作说明](handoff/R899/README.md) · [登记倒查](handoff/R899/register-coverage.csv) · [离线包](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R899/Knowhow-R899.zip) · [SHA-256](handoff/R899/SHA256SUMS.txt)
+
+体育与健康新增 48 个知识点、96 道原创题和 48 条双向关联。更新理科 220 项、英语 197 项。修正 374 处英语跳转，核对 558 道原题，支持 42 道键入题和 9 道读图题。另附[来源索引](handoff/R899/edition-index.csv)和[逐页核对表](handoff/R899/page-review.csv)。
+
 **R898 折纸盒、摆球和水墨小鱼** · [操作说明](handoff/R898/README.md) · [登记倒查](handoff/R898/register-coverage.csv) · [离线包](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R898/Knowhow-R898.zip) · [SHA-256](handoff/R898/SHA256SUMS.txt)
 
 核对数学 128 条课标和 410 道原题，修正 232 处跳转，为其中 41 组题配独立教具。更新理科 220 项、英语 180 项。美术新增 56 个知识点、112 道原创题和 56 条双向关联。

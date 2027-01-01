@@ -58,6 +58,8 @@ function startStudy(newCards, previous, core, hosted, supplement, grades, audit)
   registerTopics896(grades);
   registerTopics897(grades);
   registerTopics898(grades);
+  registerTopics899(grades);
+  registerEnglishPractice899(pairs899,899,3);
   registerRecords898();
   registerRecords897();
   grades.links.push(...bridges897);
@@ -999,9 +1001,9 @@ function mountConcepts(core, hosted, supplement, grades) {
         buttons.append(b);
       });
       work.append(buttons);
-      if(supportsMedia(e[0])&&!workshops.questionMedia(task)){
+      if((supportsMedia(e[0])||lesson?.practiceTopic)&&!workshops.questionMedia(task)){
         const media=tasks.findIndex(workshops.questionMedia);
-        if(media>=0) work.append(btn('打开'+tasks[media].label+'的听读互动',()=>choose(media),'subtle'));
+        if(media>=0) work.append(btn('打开'+tasks[media].label+(tasks[media].image?'的读图互动':'的听读互动'),()=>choose(media),'subtle'));
       }
     }
     const rail=node('aside','lesson-side');
@@ -1043,7 +1045,8 @@ function mountConcepts(core, hosted, supplement, grades) {
         const picture=node('img');
         picture.src=task.image;picture.alt=task.caption||'题目配图';
         quiz.append(picture);
-        if(e[1]>=1&&e[1]<=9) pictures.mount(quiz,picture,task);
+        if(task.readingFrame)inspectFigure899(quiz,picture,task);
+        else if(e[1]>=1&&e[1]<=9) pictures.mount(quiz,picture,task);
       }
       const options=task.options||[];
       let right=options.indexOf(task.answer);
@@ -1058,10 +1061,30 @@ function mountConcepts(core, hosted, supplement, grades) {
       let choice=-1;
       const optionButtons=[];
       const numeric=!observed && Number.isFinite(task.value);
-      const submit=btn(right<0&&!numeric?'查看参考答案':'核对答案',reveal,'study-primary');
-      if(right>=0||numeric) submit.disabled=true;
+      const short=!observed && !options.length && Array.isArray(task.shortForms) && task.shortForms.length>0;
+      const graded=right>=0||numeric||short;
+      const submit=btn(graded?'核对答案':'查看参考答案',reveal,'study-primary');
+      if(graded) submit.disabled=true;
       const value=node('input');
-      if(numeric) {
+      // Follow normalize_short_text in src/catalog.rs, including case-sensitive entries.
+      const normal=text=>{
+        const joined=text.trim().replace(/\s+/gu,' ').replaceAll('’',"'");
+        return task.caseSensitive?joined:joined.toLowerCase();
+      };
+      if(short){
+        const entry=node('label','number-entry word-entry',task.caseSensitive?'区分大小写':'我的答案');
+        value.type='text';
+        value.lang='en';
+        value.autocomplete='off';
+        value.autocapitalize='none';
+        value.spellcheck=false;
+        value.placeholder='填写英文';
+        value.setAttribute('aria-label',task.caseSensitive?'填写英文，区分大小写':'填写英文');
+        value.oninput=()=>{submit.disabled=!normal(value.value)};
+        value.onkeydown=event=>{if(event.key==='Enter'&&!event.isComposing) submit.click()};
+        entry.append(value);
+        quiz.append(entry);
+      }else if(numeric) {
         const entry=node('label','number-entry','我的答案');
         value.type='text';
         value.inputMode='decimal';
@@ -1115,13 +1138,14 @@ function mountConcepts(core, hosted, supplement, grades) {
         }
       }
       function reveal() {
-        if(output.hidden===false||right>=0 && choice<0||numeric&&!Number.isFinite(numberAnswer())) return;
+        if(output.hidden===false||right>=0 && choice<0||numeric&&!Number.isFinite(numberAnswer())||short&&!normal(value.value)) return;
         output.hidden=false;
         const delta=Math.abs(numberAnswer()-task.value);
-        const correct=numeric?delta<=task.tolerance+Number.EPSILON*Math.abs(task.value):choice===right;
+        const correct=short?task.shortForms.some(form=>normal(form)===normal(value.value)):
+          numeric?delta<=task.tolerance+Number.EPSILON*Math.abs(task.value):choice===right;
         actions.replaceChildren();
-        if(right>=0||numeric) {
-          if(numeric) value.disabled=true;
+        if(graded) {
+          if(numeric||short) value.disabled=true;
           record(correct);
           optionButtons.forEach((b,i)=>{
             b.disabled=true;
@@ -1180,7 +1204,7 @@ function mountConcepts(core, hosted, supplement, grades) {
       box.append(...choices,result,ref(section,url),node('p','',drill.id+' · '+drill.ref));
       work.append(box);
     }
-    if(hosted&&(!/\.r(849|851|852|853|854|855|856|857|858|859|860|861b?|862|863|864|865|866|867|868|869|870|871|872|873|874|875|876|877|878|879|880|881|882|883|884|885|886|887|888|889|890|891|892|893|894|895|896|897|898)\./.test(e[0])||lesson?.origin)) work.append(btn('查看原任务与诊断练习',()=>run(async()=>{
+    if(hosted&&(!/\.r(849|851|852|853|854|855|856|857|858|859|860|861b?|862|863|864|865|866|867|868|869|870|871|872|873|874|875|876|877|878|879|880|881|882|883|884|885|886|887|888|889|890|891|892|893|894|895|896|897|898|899)\./.test(e[0])||lesson?.origin)) work.append(btn('查看原任务与诊断练习',()=>run(async()=>{
       const tid=grades.lessons[e[0]]?.origin||e[0];
       history.pushState(null,'','#topic='+encodeURIComponent(tid));
       await select(tid,false);
