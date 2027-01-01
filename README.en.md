@@ -4,7 +4,7 @@
 
 Knowhow is an offline study app in Chinese for grades 1–9. Find a topic by grade and subject, explore it with an interactive model, then try a question and apply the idea to a new situation.
 
-**[Download R884 for offline study (development build, 23 subjects, 88 MB)](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R884/Knowhow-R884.zip)** · [Study guide](handoff/R884/README.md) · [SHA-256](handoff/R884/SHA256SUMS.txt) · [Latest release R744 (math and English)](https://github.com/MkaliezZ/Knowhow/releases/latest)
+**[Download R885 for offline study (development build, 23 subjects, 88 MB)](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R885/Knowhow-R885.zip)** · [Study guide](handoff/R885/README.md) · [SHA-256](handoff/R885/SHA256SUMS.txt) · [Latest release R744 (math and English)](https://github.com/MkaliezZ/Knowhow/releases/latest)
 
 Extract the entire ZIP and open `index.html` in a browser. Lessons, exercises, interactive tools and audio work offline. External textbook and curriculum links require internet access.
 
@@ -25,14 +25,14 @@ Extract the entire ZIP and open `index.html` in a browser. Lessons, exercises, i
 
 ![Home screen with subject cards, search and interactive lessons](docs/screenshots/home.png)
 
-Open a leaf cell, select a chloroplast and zoom in. Then lower a cylinder into water to find where buoyancy stops increasing.
+Set the latitude to 70° N at the June solstice and follow the Sun through midnight. Then adjust a spinning wheel and a loom to see where yarn piles up.
 
 <p align="center">
-  <a href="docs/screenshots/mesophyll-inside.png"><img src="docs/screenshots/mesophyll-inside.png" alt="Inside a leaf cell" width="380"></a>
-  <a href="docs/screenshots/immersed-plateau.png"><img src="docs/screenshots/immersed-plateau.png" alt="Buoyancy as a cylinder enters water" width="380"></a>
+  <a href="docs/screenshots/midnight-sun-track.png"><img src="docs/screenshots/midnight-sun-track.png" alt="Daylight at the June solstice" width="380"></a>
+  <a href="docs/screenshots/spinning-backlog.png"><img src="docs/screenshots/spinning-backlog.png" alt="Spinning and weaving capacity" width="380"></a>
 </p>
 
-[Kidney](docs/screenshots/renal-transport.png) · [Differential drive](docs/screenshots/differential-track.png) · [Pixel probe](docs/screenshots/digit-probe.png) · [Needlework](docs/screenshots/stitch-spacing.png) · [Three views](docs/screenshots/block-views.png) · [Mountain rainfall](docs/screenshots/rainfall-transect.png)
+[Apparent depth](docs/screenshots/submerged-ray.png) · [Cell probe](docs/screenshots/epithelium-probe.png) · [Andes](docs/screenshots/andes-terraces.png) · [Hot spring](docs/screenshots/geothermal-opening.png) · [School schedule](docs/screenshots/orbital-schedule.png) · [Leaf cell](docs/screenshots/mesophyll-inside.png) · [Buoyancy](docs/screenshots/immersed-plateau.png)
 
 <details>
 <summary>More activity screenshots</summary>
@@ -47,11 +47,11 @@ Open a leaf cell, select a chloroplast and zoom in. Then lower a cylinder into w
 
 [Ridge visibility](docs/screenshots/line-of-sight.png) · [Earth’s axis](docs/screenshots/tilt-orbit.png) · [English captions](docs/screenshots/moon-caption.png) · [Source comparison](docs/screenshots/archive.png) · [Ballot rules](docs/screenshots/vote.png)
 
-[All 158 new screenshots and activities](handoff/R884/README.md) · [Previous activities](CHANGELOG.en.md)
+[All 150 new screenshots and activities](handoff/R885/README.md) · [Previous activities](CHANGELOG.en.md)
 
 </details>
 
-**Custom activities.** On supported topics, open 定制互动 → 离线编排对照. Record two to four settings, changing one control at a time. Save and import the JSON offline. Use 编排教具 to choose an available lesson, shared or previous model. Imports check the model and its controls. For optional AI generation, run `python3 coach.py` and configure your own API. [Instructions](handoff/R854/README.md#定制互动) · [Coverage by card](handoff/R884/interaction-coverage.csv) · [By grade and subject](handoff/R884/grade-coverage.csv)
+**Custom activities.** On supported topics, open 定制互动 → 离线编排对照. Record two to four settings, changing one control at a time. Save and import the JSON offline. Use 编排教具 to choose an available lesson, shared or previous model. Imports check the model and its controls. For optional AI generation, run `python3 coach.py` and configure your own API. [Instructions](handoff/R854/README.md#定制互动) · [Coverage by card](handoff/R885/interaction-coverage.csv) · [By grade and subject](handoff/R885/grade-coverage.csv)
 
 ## Data and development
 

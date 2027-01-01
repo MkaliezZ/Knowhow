@@ -6,6 +6,10 @@ Counts, downloads and outstanding checks refer to the versions listed below.
 
 ## Version history
 
+**R885 Textile production, polar daylight and refraction** · [Guide](handoff/R885/README.md) · [Register check](handoff/R885/register-coverage.csv) · [Offline ZIP](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R885/Knowhow-R885.zip) · [SHA-256](handoff/R885/SHA256SUMS.txt)
+
+Adjust yarn supply and loom capacity, compare daylight across hemispheres, trace refracted light and change the reference cell under a microscope. The update revises 837 activities and adds 76 mathematics lessons with 152 original questions and 76 links. Standard lookups now open a registered question when available in the selected grade. The guide distinguishes original question links from grade-band alignment.
+
 **R884 Leaf cells, buoyancy and wheel paths** · [Guide](handoff/R884/README.md) · [Register check](handoff/R884/register-coverage.csv) · [Offline ZIP](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R884/Knowhow-R884.zip) · [SHA-256](handoff/R884/SHA256SUMS.txt)
 
 Explore 173 biology activities, 55 chemistry and 22 physics activities, plus 161 computing, practical work and PE activities. Add 104 English lessons with 208 original questions and 104 links. Textbook pages establish the grade. Curriculum levels and the grammar appendix supply separate references.

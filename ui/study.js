@@ -1,3 +1,11 @@
+// Preserve the selected example when it has a registered question. Otherwise
+// prefer an actual question among the already grade-filtered options.
+function preferRegisteredPair885(course,code,choices) {
+  const index=choices.findIndex(id=>(course.tasks[id]||course.more[id])?.refs?.some(
+    ([k,scope])=>k===code&&['两题','基础题','迁移题'].includes(scope)));
+  if(index>0)choices.unshift(choices.splice(index,1)[0]);
+  return choices;
+}
 // Both the service and the self-contained download use the same ordered layers.
 function startStudy(newCards, previous, core, hosted, supplement, grades, audit) {
   registerR851();
@@ -36,6 +44,7 @@ function startStudy(newCards, previous, core, hosted, supplement, grades, audit)
   registerTopics882(grades);
   registerTopics883(grades);
   registerTopics884(grades);
+  registerTopics885(grades);
   const extended = {
     ...grades,
     cards:grades.cards.concat(previous.cards, newCards.cards),
@@ -618,6 +627,7 @@ function mountConcepts(core, hosted, supplement, grades) {
           if(mode==='部分'&&selected) continue;
           if(q&&!norm([code,section,goal].join(' ')).includes(q)) continue;
           const choices=Array.from(new Set([selected,...ids].filter(Boolean))).filter(id=>gradeOK(id,d.tasks[id]||d.more[id]));
+          if(mode!=='部分')preferRegisteredPair885(d,code,choices);
           if(choices.length) found.push({d,code,section,url,goal,choices});
         }
       }
@@ -1146,7 +1156,7 @@ function mountConcepts(core, hosted, supplement, grades) {
       box.append(...choices,result,ref(section,url),node('p','',drill.id+' · '+drill.ref));
       work.append(box);
     }
-    if(hosted&&(!/\.r(849|851|852|853|854|855|856|857|858|859|860|861b?|862|863|864|865|866|867|868|869|870|871|872|873|874|875|876|877|878|879|880|881|882|883|884)\./.test(e[0])||lesson?.origin)) work.append(btn('查看原任务与诊断练习',()=>run(async()=>{
+    if(hosted&&(!/\.r(849|851|852|853|854|855|856|857|858|859|860|861b?|862|863|864|865|866|867|868|869|870|871|872|873|874|875|876|877|878|879|880|881|882|883|884|885)\./.test(e[0])||lesson?.origin)) work.append(btn('查看原任务与诊断练习',()=>run(async()=>{
       const tid=grades.lessons[e[0]]?.origin||e[0];
       history.pushState(null,'','#topic='+encodeURIComponent(tid));
       await select(tid,false);

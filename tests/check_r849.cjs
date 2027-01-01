@@ -13,6 +13,7 @@ assert.equal(code.split(hook).length,2);
 const context=vm.createContext({window:{},URL,URLSearchParams,console});
 try{
   vm.runInContext(code.replace(hook,hook+`window.capture={model,grades,workshops,studyR849,remapR849,
+    r885:typeof topics885==='undefined'?null:{topics885,labs885,topic885Key,history885Labs,world885Labs,science885Labs,remaining885Labs,timetable885Labs},
     r884:typeof topics884==='undefined'?null:{topics884,labs884,topic884Key,biology884Labs,chemistry884Labs,studio884Labs},
     r883:typeof topics883==='undefined'?null:{topics883,labs883,topic883Key,geography883Labs,physics883Labs,models883Labs},
     r882:typeof topics882==='undefined'?null:{topics882,labs882,topic882Key,cases882Labs,digital882Labs,storyboard882Labs},
@@ -1816,6 +1817,60 @@ if(context.window.capture.r884){
     }
   }
   console.log('R884',seen.size,'individual models,',topics884.length,'new topics,',pages.size,'source pages,',clauses.size,'stage references');
+}
+if(context.window.capture.r885){
+  const {topics885,labs885,topic885Key,history885Labs,world885Labs,science885Labs,remaining885Labs,timetable885Labs}=context.window.capture.r885;
+  const seen=new Set(),models=new Set(),prompts=new Set(),titles=new Set(),pages=new Set(),clauses=new Set();
+  for(const [bank,subject,total] of [[history885Labs,'历史',268],[world885Labs,'情境',116],[science885Labs,'情境',213],[remaining885Labs,'情境',206],[timetable885Labs,'英语',34],[labs885,'数学',76]]){
+    assert.equal(Object.keys(bank).length,total);
+    for(const [id,entry] of Object.entries(bank)){
+      assert(!seen.has(id)&&entry.title&&entry.model&&typeof entry.run==='function',id);
+      assert(!models.has(entry.model),entry.model);models.add(entry.model);
+      assert(w.has(id)&&w.focused(id),id);
+      assert.equal(m.byKey.get(m.owners.get(id))?.subject,subject==='情境'?(({'math':'数学','biology':'生物','geography':'地理','civics':'道德与法治','science':'科学','chemistry':'化学','physics':'物理','it':'信息科技','pe':'体育与健康','labor':'劳动','practice':'综合实践活动','english':'英语','arts':'艺术','history':'历史'})[id.split('.')[0]]):subject,id);
+      seen.add(id);
+    }
+  }
+  const d=context.window.studyData.find(x=>x.name==='math');
+  for(const [id,t] of Object.entries({...d.tasks,...d.more}))if(!/\.r885\./.test(id)){
+    titles.add(t.title);
+    for(const q of t.pair)prompts.add(q.prompt);
+  }
+  for(const [rows,bank,key] of [[topics885,labs885,topic885Key]]){
+    assert.equal(rows.length,Object.keys(bank).length);
+    for(const [n,grade,volume,page,clause,card,title,rule,goal,peer,why] of rows){
+      const id=key(n),to='math.'+peer,t=d.more[id];
+      assert(m.examples.has(id)&&t.grade===grade&&t.title===title&&!titles.has(title),id);
+      assert.equal(m.owners.get(id),'数学/'+card);
+      titles.add(title);
+      assert.equal(t.ref,'math/moe-math-2025/'+clause);
+      const label=d.standards[t.ref][0],level=['第一学段','第二学段','第三学段','第四学段'][Math.min(3,Math.ceil(grade/2)-1)];
+      assert(label.startsWith(level+' '),id);
+      assert.equal(t.level,level,id);
+      assert.equal(grade,Number(volume[1]),id);
+      const offset={p1a:5,p1b:5,b2b:4,p3b:5,p4a:5,b5a:5,b6b:4,p7a:7,p8b:7,p9a:7}[volume];
+      const img=['p1a','p1b','p3b','p4a'].includes(volume),pos=page+offset;
+      assert(t.book[1]==='印刷第'+page+'页（'+(img?'平台图':'PDF')+'第'+pos+'页）',id);
+      assert(t.book[2].startsWith('https://')&&t.book[2].endsWith(img?'/'+pos+'.jpg':'#page='+pos),id);
+      assert.equal(t.refs[0][1],'学段对照');
+      pages.add(t.book[2]);clauses.add(t.ref);
+      assert(d.standards[t.ref][3].filter(x=>x===id).length===1,id);
+      assert(m.byKey.get(t.card).details.some(x=>x.topic===id&&x.rule===rule&&x.page===Number(d.standards[t.ref][1].split("#page=")[1])-3&&x.page>0),id);
+      for(const [a,b] of [[id,to],[to,id]])assert(m.relations.get(m.owners.get(a)).some(x=>x.start===a&&x.example===b&&x.why&&x.to===m.owners.get(b)),a);
+      const qs=m.exercises(m.examples.get(id));
+      assert.equal(qs.length,2);
+      for(const [i,q] of qs.entries()){
+        assert(q.id===id+(i?'.transfer':'.basic')&&q.prompt&&!prompts.has(q.prompt)&&q.feedback&&q.hint,q.id);
+        assert.equal(new Set(q.options).size,3);
+        assert.equal(q.answer.slice(4),q.options['ABC'.indexOf(q.answer[0])]);
+        prompts.add(q.prompt);
+      }
+    }
+  }
+  if(topics885.length){
+    for(const n of [284,289])assert(clauses.has('math/moe-math-2025/'+n));
+  }
+  console.log('R885',seen.size,'individual models,',topics885.length,'new topics,',pages.size,'source pages,',clauses.size,'stage references');
 }
 const bySubject={};
 const version=w.version||(w.media?'R850':'R849');

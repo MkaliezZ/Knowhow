@@ -6,6 +6,10 @@
 
 ## 版本记录
 
+**R885 纺织工序、极昼与水下视深** · [操作说明](handoff/R885/README.md) · [登记倒查](handoff/R885/register-coverage.csv) · [离线包](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R885/Knowhow-R885.zip) · [SHA-256](handoff/R885/SHA256SUMS.txt)
+
+调节织布能力、切换南北半球、追踪水下折射光路，或在显微示意图中改变参照细胞。共改进 837 项互动。数学新增 76 个知识点、152 道原创题和 76 条关联。课标反查在当前年级优先打开已登记的原题，教材原页与课标学段分别列明。
+
 **R884 细胞局部观察、浮力曲线与差速小车** · [操作说明](handoff/R884/README.md) · [登记倒查](handoff/R884/register-coverage.csv) · [离线包](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R884/Knowhow-R884.zip) · [SHA-256](handoff/R884/SHA256SUMS.txt)
 
 生物 173 项、化学 55 项、物理 22 项和信息科技、劳动、体育与综合实践 161 项更新了互动方式。英语新增 104 个知识点、208 道原创题和 104 条关联，分别标明教材原页与课标级别或语法附录。
