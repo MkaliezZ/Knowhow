@@ -6,6 +6,10 @@
 
 ## 版本记录
 
+**R889 基站换接、骨架试拼与行星距离** · [操作说明](handoff/R889/README.md) · [登记倒查](handoff/R889/register-coverage.csv) · [离线包](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R889/Knowhow-R889.zip) · [SHA-256](handoff/R889/SHA256SUMS.txt)
+
+更新物理、科学、生物和化学共 261 项，数学 76 项。地理新增 24 个知识点、48 道原创题和 24 条关联，核对 24 处原页和 20 条课标或活动示例记录。
+
 **R888 小行星带、分屏观察与英语阅读** · [操作说明](handoff/R888/README.md) · [登记倒查](handoff/R888/register-coverage.csv) · [离线包](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R888/Knowhow-R888.zip) · [SHA-256](handoff/R888/SHA256SUMS.txt)
 
 更新道德与法治 220 项、英语 398 项。科学新增 66 个知识点、132 道原创题和 66 条关联，核对 56 处教材原页和 44 条学段要求。

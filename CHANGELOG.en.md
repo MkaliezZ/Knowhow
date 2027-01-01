@@ -6,6 +6,10 @@ Counts, downloads and outstanding checks refer to the versions listed below.
 
 ## Version history
 
+**R889 Cell towers, fossil assembly and planetary distances** · [Guide](handoff/R889/README.md) · [Register check](handoff/R889/register-coverage.csv) · [Offline ZIP](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R889/Knowhow-R889.zip) · [SHA-256](handoff/R889/SHA256SUMS.txt)
+
+Move a phone between two towers or try fitting a bone into a fossil in 261 revised science activities. The 76 revised maths activities include loading order and stopping conditions. Geography adds 24 topics, 48 original questions and 24 links across 24 textbook pages and 20 curriculum references.
+
 **R888 Asteroids, split views and reading in English** · [Guide](handoff/R888/README.md) · [Register check](handoff/R888/register-coverage.csv) · [Offline ZIP](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R888/Knowhow-R888.zip) · [SHA-256](handoff/R888/SHA256SUMS.txt)
 
 Drag the divider in 220 updated civic activities or trace evidence in 398 revised English activities. The 66 new science topics include 132 original questions and 66 links. We checked 56 textbook pages against 44 stage references.

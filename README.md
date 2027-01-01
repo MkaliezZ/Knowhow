@@ -4,7 +4,7 @@
 
 Knowhow 是面向一至九年级的离线学习工具。按年级和学科查找知识点，用互动教具试一试，再做基础题和迁移题，看看换个情境还能不能用上。
 
-**[下载 R888 离线学习包（开发版，23 科，约 89 MB）](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R888/Knowhow-R888.zip)** · [使用说明](handoff/R888/README.md) · [SHA-256](handoff/R888/SHA256SUMS.txt) · [最新正式版 R744（数学与英语）](https://github.com/MkaliezZ/Knowhow/releases/latest)
+**[下载 R889 离线学习包（开发版，23 科，约 89 MB）](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R889/Knowhow-R889.zip)** · [使用说明](handoff/R889/README.md) · [SHA-256](handoff/R889/SHA256SUMS.txt) · [最新正式版 R744（数学与英语）](https://github.com/MkaliezZ/Knowhow/releases/latest)
 
 完整解压 ZIP，用浏览器打开 `index.html`。讲解、习题、教具和录音都能离线使用，查看外部教材和课标原页需要联网。
 
@@ -25,14 +25,14 @@ Knowhow 是面向一至九年级的离线学习工具。按年级和学科查找
 
 ![学习首页，可按学科选课、搜索知识点或打开互动课堂](docs/screenshots/home.png)
 
-转动小行星带示意图，哪些标记落在两条轨道围出的区域之外？再拖动分隔线，对照塞罕坝两幅图中的植被变化。
+把手机拖向另一座基站，连接在哪一步切换？再把骨块放进骨架，转一转，看哪一端能接上。
 
 <p align="center">
-  <a href="docs/screenshots/asteroid-belt.png"><img src="docs/screenshots/asteroid-belt.png" alt="小行星与参考轨道" width="380"></a>
-  <a href="docs/screenshots/saihanba-screen.png"><img src="docs/screenshots/saihanba-screen.png" alt="塞罕坝植被分屏观察" width="380"></a>
+  <a href="docs/screenshots/mobile-handover.png"><img src="docs/screenshots/mobile-handover.png" alt="手机在两座基站之间切换" width="380"></a>
+  <a href="docs/screenshots/fossil-fit.png"><img src="docs/screenshots/fossil-fit.png" alt="化石骨架试拼" width="380"></a>
 </p>
 
-[蜗牛腹足](docs/screenshots/snail-foot.png) · [风扇运动](docs/screenshots/oscillating-fan.png) · [保温箱](docs/screenshots/insulation-ice.png) · [故事顺序](docs/screenshots/tree-numbering.png) · [被动语态](docs/screenshots/map-passive.png) · [屋顶转面](docs/screenshots/double-eave-turn.png) · [上网时间](docs/screenshots/survey-overlap.png)
+[腺体位置](docs/screenshots/hormone-map.png) · [瓢虫色斑](docs/screenshots/ladybird-spots.png) · [装卸顺序](docs/screenshots/freight-peak.png) · [循环条件](docs/screenshots/loop-threshold.png) · [拼图推理](docs/screenshots/proof-square.png) · [小行星带](docs/screenshots/asteroid-belt.png) · [塞罕坝](docs/screenshots/saihanba-screen.png)
 
 <details>
 <summary>更多互动截图</summary>
@@ -47,11 +47,11 @@ Knowhow 是面向一至九年级的离线学习工具。按年级和学科查找
 
 [山脊通视](docs/screenshots/line-of-sight.png) · [地轴倾角](docs/screenshots/tilt-orbit.png) · [英语图注](docs/screenshots/moon-caption.png) · [史料对读](docs/screenshots/archive.png) · [表决规则](docs/screenshots/vote.png)
 
-[本版 90 张截图与操作说明](handoff/R888/README.md) · [往期示例](CHANGELOG.md)
+[本版 68 张截图与操作说明](handoff/R889/README.md) · [往期示例](CHANGELOG.md)
 
 </details>
 
-**定制互动**　在支持的知识点打开「定制互动 → 离线编排对照」，每次只改一个条件，记下两至四组，保存后可断网导入。在「编排教具」中切换可用的专项、共用或原活动。导入时会核对教具和参数。想让模型帮忙编排，可在解压目录运行 `python3 coach.py` 接入自己的 API。[使用说明](handoff/R854/README.md#定制互动) · [逐卡覆盖](handoff/R888/interaction-coverage.csv) · [分年级清单](handoff/R888/grade-coverage.csv)
+**定制互动**　在支持的知识点打开「定制互动 → 离线编排对照」，每次只改一个条件，记下两至四组，保存后可断网导入。在「编排教具」中切换可用的专项、共用或原活动。导入时会核对教具和参数。想让模型帮忙编排，可在解压目录运行 `python3 coach.py` 接入自己的 API。[使用说明](handoff/R854/README.md#定制互动) · [逐卡覆盖](handoff/R889/interaction-coverage.csv) · [分年级清单](handoff/R889/grade-coverage.csv)
 
 ## 数据与开发
 

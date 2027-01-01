@@ -4,7 +4,7 @@
 
 Knowhow is an offline study app in Chinese for grades 1–9. Find a topic by grade and subject, explore it with an interactive model, then try a question and apply the idea to a new situation.
 
-**[Download R888 for offline study (development build, 23 subjects, 89 MB)](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R888/Knowhow-R888.zip)** · [Study guide](handoff/R888/README.md) · [SHA-256](handoff/R888/SHA256SUMS.txt) · [Latest release R744 (math and English)](https://github.com/MkaliezZ/Knowhow/releases/latest)
+**[Download R889 for offline study (development build, 23 subjects, 89 MB)](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R889/Knowhow-R889.zip)** · [Study guide](handoff/R889/README.md) · [SHA-256](handoff/R889/SHA256SUMS.txt) · [Latest release R744 (math and English)](https://github.com/MkaliezZ/Knowhow/releases/latest)
 
 Extract the entire ZIP and open `index.html` in a browser. Lessons, exercises, interactive tools and audio work offline. External textbook and curriculum links require internet access.
 
@@ -25,14 +25,14 @@ Extract the entire ZIP and open `index.html` in a browser. Lessons, exercises, i
 
 ![Home screen with subject cards, search and interactive lessons](docs/screenshots/home.png)
 
-Turn the model of the asteroid belt. Which markers fall outside the two orbits? Then drag the divider to compare two views of Saihanba.
+Drag a phone into the next tower’s coverage area. When does the connection switch? Then turn a fossil bone to see which end fits.
 
 <p align="center">
-  <a href="docs/screenshots/asteroid-belt.png"><img src="docs/screenshots/asteroid-belt.png" alt="Asteroid belt" width="380"></a>
-  <a href="docs/screenshots/saihanba-screen.png"><img src="docs/screenshots/saihanba-screen.png" alt="Changes in Saihanba" width="380"></a>
+  <a href="docs/screenshots/mobile-handover.png"><img src="docs/screenshots/mobile-handover.png" alt="Handover between cell towers" width="380"></a>
+  <a href="docs/screenshots/fossil-fit.png"><img src="docs/screenshots/fossil-fit.png" alt="Fitting a fossil bone" width="380"></a>
 </p>
 
-[Snail](docs/screenshots/snail-foot.png) · [Fan](docs/screenshots/oscillating-fan.png) · [Insulation](docs/screenshots/insulation-ice.png) · [Story order](docs/screenshots/tree-numbering.png) · [Passive voice](docs/screenshots/map-passive.png) · [Roof profiles](docs/screenshots/double-eave-turn.png) · [Time log](docs/screenshots/survey-overlap.png)
+[Glands](docs/screenshots/hormone-map.png) · [Ladybirds](docs/screenshots/ladybird-spots.png) · [Loading order](docs/screenshots/freight-peak.png) · [Loop exit](docs/screenshots/loop-threshold.png) · [Square proof](docs/screenshots/proof-square.png) · [Asteroids](docs/screenshots/asteroid-belt.png) · [Saihanba](docs/screenshots/saihanba-screen.png)
 
 <details>
 <summary>More activity screenshots</summary>
@@ -47,11 +47,11 @@ Turn the model of the asteroid belt. Which markers fall outside the two orbits? 
 
 [Ridge visibility](docs/screenshots/line-of-sight.png) · [Earth’s axis](docs/screenshots/tilt-orbit.png) · [English captions](docs/screenshots/moon-caption.png) · [Source comparison](docs/screenshots/archive.png) · [Ballot rules](docs/screenshots/vote.png)
 
-[All 90 new screenshots and activities](handoff/R888/README.md) · [Previous activities](CHANGELOG.en.md)
+[All 68 new screenshots and activities](handoff/R889/README.md) · [Previous activities](CHANGELOG.en.md)
 
 </details>
 
-**Custom activities.** On supported topics, open 定制互动 → 离线编排对照. Record two to four settings, changing one control at a time. Save and import the JSON offline. Use 编排教具 to choose an available lesson, shared or previous model. Imports check the model and its controls. For optional AI generation, run `python3 coach.py` and configure your own API. [Instructions](handoff/R854/README.md#定制互动) · [Coverage by card](handoff/R888/interaction-coverage.csv) · [By grade and subject](handoff/R888/grade-coverage.csv)
+**Custom activities.** On supported topics, open 定制互动 → 离线编排对照. Record two to four settings, changing one control at a time. Save and import the JSON offline. Use 编排教具 to choose an available lesson, shared or previous model. Imports check the model and its controls. For optional AI generation, run `python3 coach.py` and configure your own API. [Instructions](handoff/R854/README.md#定制互动) · [Coverage by card](handoff/R889/interaction-coverage.csv) · [By grade and subject](handoff/R889/grade-coverage.csv)
 
 ## Data and development
 
