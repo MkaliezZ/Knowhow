@@ -4,7 +4,7 @@
 
 Knowhow 是面向一至九年级的离线学习工具。按年级和学科查找知识点，用互动教具试一试，再做基础题和迁移题，看看换个情境还能不能用上。
 
-**[下载 R899 离线学习包（开发版，23 科，约 91 MB）](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R899/Knowhow-R899.zip)** · [使用说明](handoff/R899/README.md) · [SHA-256](handoff/R899/SHA256SUMS.txt) · [最新正式版 R744（数学与英语）](https://github.com/MkaliezZ/Knowhow/releases/latest)
+**[下载 R900 离线学习包（开发版，23 科，约 92 MB）](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R900/Knowhow-R900.zip)** · [使用说明](handoff/R900/README.md) · [SHA-256](handoff/R900/SHA256SUMS.txt) · [最新正式版 R744（数学与英语）](https://github.com/MkaliezZ/Knowhow/releases/latest)
 
 完整解压 ZIP，用浏览器打开 `index.html`。讲解、习题、教具和录音都能离线使用，查看外部教材和课标原页需要联网。
 
@@ -25,14 +25,14 @@ Knowhow 是面向一至九年级的离线学习工具。按年级和学科查找
 
 ![学习首页，可按学科选课、搜索知识点或打开互动课堂](docs/screenshots/home.png)
 
-两只球用相同时间走过相同距离，转得也一样快吗？再调慢水流，看水钟的刻度要怎么标。
+绕纸筒两圈的彩线有多长？在展开图上追踪同一个点。再卷起扇形纸，看两条直边怎样合拢。
 
 <p align="center">
-  <a href="docs/screenshots/marked-ball-replay.png"><img src="docs/screenshots/marked-ball-replay.png" alt="球的平移和旋转" width="380"></a>
-  <a href="docs/screenshots/clock-flow-steps.png"><img src="docs/screenshots/clock-flow-steps.png" alt="水钟的流量和刻度" width="380"></a>
+  <a href="docs/screenshots/helix-and-strip.png"><img src="docs/screenshots/helix-and-strip.png" alt="绕线和展开图" width="380"></a>
+  <a href="docs/screenshots/cone-paper-bending.png"><img src="docs/screenshots/cone-paper-bending.png" alt="把扇形卷成圆锥" width="380"></a>
 </p>
 
-[温度计](docs/screenshots/thermometer-ticks.png) · [多次试转](docs/screenshots/motor-repeat-test.png) · [微米换算](docs/screenshots/nano-and-micro.png) · [活动人数](docs/screenshots/event-checkins.png) · [营业日](docs/screenshots/open-on-tuesday.png) · [观察卡](docs/screenshots/farm-reading-strip.png) · [复数拼写](docs/screenshots/type-a-plural.png) · [大小写](docs/screenshots/polite-thanks-case.png)
+[多边形内角](docs/screenshots/seven-triangle-slices.png) · [小孔成像](docs/screenshots/pinhole-screen-scale.png) · [温度](docs/screenshots/crossing-zero-scale.png) · [波形时间尺](docs/screenshots/sound-time-scales.png) · [纸旗旋转](docs/screenshots/paper-flag-sweep.png) · [书架净高](docs/screenshots/two-shelf-clearance.png) · [英语预算](docs/screenshots/budget-amounts.png) · [显微镜](docs/screenshots/microscope-fibre-window.png)
 
 <details>
 <summary>更多互动截图</summary>
@@ -47,11 +47,11 @@ Knowhow 是面向一至九年级的离线学习工具。按年级和学科查找
 
 [山脊通视](docs/screenshots/line-of-sight.png) · [地轴倾角](docs/screenshots/tilt-orbit.png) · [英语图注](docs/screenshots/moon-caption.png) · [史料对读](docs/screenshots/archive.png) · [表决规则](docs/screenshots/vote.png)
 
-[本版 92 张截图与操作说明](handoff/R899/README.md) · [往期示例](CHANGELOG.md)
+[本版 104 张截图与操作说明](handoff/R900/README.md) · [往期示例](CHANGELOG.md)
 
 </details>
 
-**定制互动**　在支持的知识点打开「定制互动 → 离线编排对照」，每次只改一个条件，记下两至四组，保存后可断网导入。在「编排教具」中切换可用的专项、共用或原活动。导入时会核对教具和参数。想让模型帮忙编排，可在解压目录运行 `python3 coach.py` 接入自己的 API。[使用说明](handoff/R854/README.md#定制互动) · [逐卡覆盖](handoff/R899/interaction-coverage.csv) · [分年级清单](handoff/R899/grade-coverage.csv)
+**定制互动**　在支持的知识点打开「定制互动 → 离线编排对照」，每次只改一个条件，记下两至四组，保存后可断网导入。在「编排教具」中切换可用的专项、共用或原活动。导入时会核对教具和参数。想让模型帮忙编排，可在解压目录运行 `python3 coach.py` 接入自己的 API。[使用说明](handoff/R854/README.md#定制互动) · [逐卡覆盖](handoff/R900/interaction-coverage.csv) · [分年级清单](handoff/R900/grade-coverage.csv)
 
 ## 数据与开发
 

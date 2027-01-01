@@ -6,6 +6,10 @@
 
 ## 版本记录
 
+**R900 圆锥展开、绕线与劳动实践** · [操作说明](handoff/R900/README.md) · [登记倒查](handoff/R900/register-coverage.csv) · [离线包](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R900/Knowhow-R900.zip) · [SHA-256](handoff/R900/SHA256SUMS.txt)
+
+数学更新 32 项，可卷起圆锥纸样、对照彩线和展开图。劳动新增 50 个知识点、100 道原创题和 50 条双向关联，附[逐页记录](handoff/R900/page-review.csv)。科学与物理更新 210 项，英语更新 183 项，核对 394 处英语跳转和 592 道原题。
+
 **R899 转速回放、英语读图和分度值** · [操作说明](handoff/R899/README.md) · [登记倒查](handoff/R899/register-coverage.csv) · [离线包](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R899/Knowhow-R899.zip) · [SHA-256](handoff/R899/SHA256SUMS.txt)
 
 体育与健康新增 48 个知识点、96 道原创题和 48 条双向关联。更新理科 220 项、英语 197 项。修正 374 处英语跳转，核对 558 道原题，支持 42 道键入题和 9 道读图题。另附[来源索引](handoff/R899/edition-index.csv)和[逐页核对表](handoff/R899/page-review.csv)。

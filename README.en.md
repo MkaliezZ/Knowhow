@@ -4,7 +4,7 @@
 
 Knowhow is an offline study app in Chinese for grades 1–9. Find a topic by grade and subject, explore it with an interactive model, then try a question and apply the idea to a new situation.
 
-**[Download R899 for offline study (development build, 23 subjects, 91 MB)](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R899/Knowhow-R899.zip)** · [Study guide](handoff/R899/README.md) · [SHA-256](handoff/R899/SHA256SUMS.txt) · [Latest release R744 (math and English)](https://github.com/MkaliezZ/Knowhow/releases/latest)
+**[Download R900 for offline study (development build, 23 subjects, 92 MB)](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R900/Knowhow-R900.zip)** · [Study guide](handoff/R900/README.md) · [SHA-256](handoff/R900/SHA256SUMS.txt) · [Latest release R744 (math and English)](https://github.com/MkaliezZ/Knowhow/releases/latest)
 
 Extract the entire ZIP and open `index.html` in a browser. Lessons, exercises, interactive tools and audio work offline. External textbook and curriculum links require internet access.
 
@@ -25,14 +25,14 @@ Extract the entire ZIP and open `index.html` in a browser. Lessons, exercises, i
 
 ![Home screen with subject cards, search and interactive lessons](docs/screenshots/home.png)
 
-Two balls travel the same distance in the same time. Do they spin equally fast? Then see how the water level changes when the flow slows.
+How long is a ribbon wound twice around a cylinder? Trace it on a flat sheet. Then roll a sector into a cone and watch its two straight edges meet.
 
 <p align="center">
-  <a href="docs/screenshots/marked-ball-replay.png"><img src="docs/screenshots/marked-ball-replay.png" alt="Speed and spin" width="380"></a>
-  <a href="docs/screenshots/clock-flow-steps.png"><img src="docs/screenshots/clock-flow-steps.png" alt="Water clock" width="380"></a>
+  <a href="docs/screenshots/helix-and-strip.png"><img src="docs/screenshots/helix-and-strip.png" alt="A helix and its flat pattern" width="380"></a>
+  <a href="docs/screenshots/cone-paper-bending.png"><img src="docs/screenshots/cone-paper-bending.png" alt="Rolling a cone" width="380"></a>
 </p>
 
-[Temperature](docs/screenshots/thermometer-ticks.png) · [Motor trials](docs/screenshots/motor-repeat-test.png) · [Micrometres](docs/screenshots/nano-and-micro.png) · [Attendance](docs/screenshots/event-checkins.png) · [Opening hours](docs/screenshots/open-on-tuesday.png) · [Farm records](docs/screenshots/farm-reading-strip.png) · [Plurals](docs/screenshots/type-a-plural.png) · [Uppercase](docs/screenshots/polite-thanks-case.png)
+[Polygon angles](docs/screenshots/seven-triangle-slices.png) · [Aperture](docs/screenshots/pinhole-screen-scale.png) · [Temperature](docs/screenshots/crossing-zero-scale.png) · [Sound scale](docs/screenshots/sound-time-scales.png) · [Paper flag](docs/screenshots/paper-flag-sweep.png) · [Shelf space](docs/screenshots/two-shelf-clearance.png) · [English budget](docs/screenshots/budget-amounts.png) · [Microscope](docs/screenshots/microscope-fibre-window.png)
 
 <details>
 <summary>More activity screenshots</summary>
@@ -47,11 +47,11 @@ Two balls travel the same distance in the same time. Do they spin equally fast? 
 
 [Ridge visibility](docs/screenshots/line-of-sight.png) · [Earth’s axis](docs/screenshots/tilt-orbit.png) · [English captions](docs/screenshots/moon-caption.png) · [Source comparison](docs/screenshots/archive.png) · [Ballot rules](docs/screenshots/vote.png)
 
-[All 92 new screenshots and activities](handoff/R899/README.md) · [Previous activities](CHANGELOG.en.md)
+[All 104 new screenshots and activities](handoff/R900/README.md) · [Previous activities](CHANGELOG.en.md)
 
 </details>
 
-**Custom activities.** On supported topics, open 定制互动 → 离线编排对照. Record two to four settings, changing one control at a time. Save and import the JSON offline. Use 编排教具 to choose an available lesson, shared or previous model. Imports check the model and its controls. For optional AI generation, run `python3 coach.py` and configure your own API. [Instructions](handoff/R854/README.md#定制互动) · [Coverage by card](handoff/R899/interaction-coverage.csv) · [By grade and subject](handoff/R899/grade-coverage.csv)
+**Custom activities.** On supported topics, open 定制互动 → 离线编排对照. Record two to four settings, changing one control at a time. Save and import the JSON offline. Use 编排教具 to choose an available lesson, shared or previous model. Imports check the model and its controls. For optional AI generation, run `python3 coach.py` and configure your own API. [Instructions](handoff/R854/README.md#定制互动) · [Coverage by card](handoff/R900/interaction-coverage.csv) · [By grade and subject](handoff/R900/grade-coverage.csv)
 
 ## Data and development
 

@@ -6,6 +6,10 @@ Counts, downloads and outstanding checks refer to the versions listed below.
 
 ## Version history
 
+**R900 Paper cones, helices and practical work** · [Guide](handoff/R900/README.md) · [Register check](handoff/R900/register-coverage.csv) · [Offline ZIP](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R900/Knowhow-R900.zip) · [SHA-256](handoff/R900/SHA256SUMS.txt)
+
+Roll a sector into a cone or trace a helix across a flat sheet in 32 revised geometry activities. We added 50 practical work lessons with 100 original questions and 50 links, updated 210 physics and science activities and 183 English activities, and checked 394 English links covering 592 original questions. See the [page review](handoff/R900/page-review.csv).
+
 **R899 Ball spin, English reading and scale divisions** · [Guide](handoff/R899/README.md) · [Register check](handoff/R899/register-coverage.csv) · [Offline ZIP](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R899/Knowhow-R899.zip) · [SHA-256](handoff/R899/SHA256SUMS.txt)
 
 Compare ball speed and spin in 48 new PE lessons with 96 questions and 48 links. Try 197 updated English and 220 science activities. We corrected 374 English links to 558 original questions, with 42 typed responses and nine interactive figures. The [source index](handoff/R899/edition-index.csv) groups 79,450 references. The [page log](handoff/R899/page-review.csv) distinguishes reviewed pages from unreviewed material.

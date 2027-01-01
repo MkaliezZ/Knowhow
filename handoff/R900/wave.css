@@ -1,0 +1,37 @@
+.project-lab.wave900 .project-stage{background:#eef4ee;border:1px solid #a2bec9;border-radius:16px;box-shadow:0 6px 22px #123e460b}
+.wave900 .project-stage svg{font:600 14px system-ui,sans-serif;letter-spacing:0;font-variant-numeric:tabular-nums}
+.wave900 .project-stage [data-tap]{cursor:pointer;touch-action:manipulation}
+.wave900 .project-stage [data-control]{touch-action:none}
+.wave900 .project-stage [data-control]:active{cursor:grabbing}
+.wave900 .project-stage :is([data-control],[data-tap]):hover{filter:saturate(1.3) brightness(.94)}
+.wave900 .project-tools{padding:10px 12px;background:#f1f7fa;border-radius:12px}
+.wave900 .project-choices button{min-height:40px;white-space:normal}
+.wave900 .project-row output{font-weight:650;font-variant-numeric:tabular-nums}
+.wave900 .project-row input{accent-color:#147365}
+.wave900 .project-question{color:#1a444b}
+.wave900 .project-check{background:#19425c}
+.wave900 .project-legends{padding:8px 10px;background:#fff5da;border-radius:8px;color:#5a4019}
+@media(max-width:500px){.wave900 .project-stage{margin-inline:-8px}.wave900 .project-tools{padding:8px 7px}.wave900 .project-choices button{min-height:44px}}
+@media(prefers-reduced-motion:no-preference){.wave900 .project-stage :is([data-control],[data-tap]){transition:filter .14s ease}}
+
+.project-lab.wave900{--h900-ink:#12435d;--h900-ink2:#20577a;--h900-tint:#e8f4fb}
+.wave900 .h900-origin{display:block;margin-top:7px;overflow-wrap:anywhere;line-height:1.55;font-size:13px}
+.wave900 .h900-archive{margin-top:7px;border:1px solid #c1d4d6;border-radius:12px;padding:8px 10px;color:var(--h900-ink);font-size:14px}
+.wave900 .h900-archive summary{cursor:pointer;font-weight:650;padding-block:6px}
+.wave900 .h900-archive button{margin:5px 6px 0 0;min-height:40px}
+.wave900 .h900-archive [hidden],.wave900 .h900-archive p:empty{display:none}
+.wave900 .h900-archive p{margin:7px 0;line-height:1.6}
+.wave900 .h900-tools{display:flex;align-items:center;flex-wrap:wrap}
+.wave900 .h900-tools span{color:var(--h900-ink2);font-weight:650;padding:4px}
+.wave900 .h900-still{max-width:580px;margin:auto}
+.wave900 .h900-still svg{display:block;width:100%;border-radius:8px;overflow:hidden}
+.wave900 .h900-panning{cursor:grab;touch-action:none;user-select:none}
+.wave900 .h900-panning:active{cursor:grabbing}
+@media(forced-colors:active){.wave900 .project-choices button[aria-pressed=true]{outline:2px solid Highlight}}
+.wave900 .p900-play{display:flex;align-items:center;gap:6px;flex-wrap:wrap;width:100%;padding-block:7px}
+.wave900 .p900-play span{font-size:13px;font-weight:600;color:#30516c;margin-right:auto;overflow-wrap:anywhere}
+.wave900 .p900-play button{min-height:39px;padding:6px 10px;border:1px solid #bcd4df;color:#16435e;background:#f6fafc;border-radius:10px;font:inherit;font-size:14px;cursor:pointer}
+.wave900 .p900-play button[aria-pressed]{min-width:56px;background:#125378;color:white}
+.wave900 .p900-play button[aria-pressed="true"]{background:#944821}
+.wave900 .p900-play button:focus-visible{outline:3px solid #ba5934;outline-offset:1px}
+.wave900 .p900-play button:hover{box-shadow:0 1px 5px #2338543b}
