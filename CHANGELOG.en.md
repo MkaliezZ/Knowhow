@@ -6,6 +6,10 @@ Counts, downloads and outstanding checks refer to the versions listed below.
 
 ## Version history
 
+**R874 Sailboats, infrared radiation and hands-on design** · [Study guide](handoff/R874/README.md) · [By grade and subject](handoff/R874/grade-coverage.csv)
+
+Try 86 revised science and 94 chemistry activities. The final 49 unmatched practice sets now have their own diagrams and controls. Among 1,400 sets, 306 have a direct activity or resource and 1,094 open the corresponding lesson activity. Grades 1–9 gain 99 labor education topics, 198 questions and 99 links. Grades within each stage are suggestions. The examples reference 26 pages of the 2022 standards and link separately to 37 stage requirements in the 2025 revision.
+
 **R873 Fossil reconstructions, bronze bells and English listening** · [Study guide](handoff/R873/README.md) · [By grade and subject](handoff/R873/grade-coverage.csv)
 
 Updates 89 biology, 39 history, 20 project-based and 321 English listening and picture activities. The 74 new English lessons for grades 1–2 link to 67 textbook pages across 4 volumes. Their 148 classroom observation prompts are unscored. The original recordings remain available offline. Separately, 1,094 practice sets can open a matching parent activity.

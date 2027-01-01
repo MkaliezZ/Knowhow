@@ -1,0 +1,20 @@
+.project-lab.chemistry874{--h874-ink:#214361;--h874-ink2:#405b94;--h874-tint:#e8f4fb}
+.chemistry874 .project-stage{background:var(--h874-tint);box-shadow:0 0 0 1px #21436115}
+.chemistry874 .project-stage svg,.chemistry874 .h874-still svg{font:550 14px system-ui,sans-serif;font-variant-numeric:tabular-nums}
+.chemistry874 .project-row strong,.chemistry874 .h874-origin{color:var(--h874-ink)}
+.chemistry874 .project-choices button[aria-pressed=true],.chemistry874 .project-check{background:var(--h874-ink);color:#fff}
+.chemistry874 .project-row input{accent-color:var(--h874-ink)}
+.chemistry874 .project-legends{border-inline-start:3px solid #357db3;padding:6px 12px;background:var(--h874-tint);color:var(--h874-ink)}
+.chemistry874 .h874-origin{display:block;margin-top:7px;overflow-wrap:anywhere;line-height:1.55;font-size:13px}
+.chemistry874 .h874-archive{margin-top:7px;border:1px solid #c1d4d6;border-radius:12px;padding:8px 10px;color:var(--h874-ink);font-size:14px}
+.chemistry874 .h874-archive summary{cursor:pointer;font-weight:650;padding-block:6px}
+.chemistry874 .h874-archive button{margin:5px 6px 0 0;min-height:40px}
+.chemistry874 .h874-archive [hidden],.chemistry874 .h874-archive p:empty{display:none}
+.chemistry874 .h874-archive p{margin:7px 0;line-height:1.6}
+.chemistry874 .h874-tools{display:flex;align-items:center;flex-wrap:wrap}
+.chemistry874 .h874-tools span{color:var(--h874-ink2);font-weight:650;padding:4px}
+.chemistry874 .h874-still{max-width:580px;margin:auto}
+.chemistry874 .h874-still svg{display:block;width:100%;border-radius:8px;overflow:hidden}
+.chemistry874 .h874-panning{cursor:grab;touch-action:none;user-select:none}
+.chemistry874 .h874-panning:active{cursor:grabbing}
+@media(forced-colors:active){.chemistry874 .project-choices button[aria-pressed=true]{outline:2px solid Highlight}}

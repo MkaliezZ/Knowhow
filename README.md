@@ -4,7 +4,7 @@
 
 Knowhow 是面向一至九年级的离线学习工具。按年级和学科查找知识点，用互动教具试一试，再做基础题和迁移题，看看换个情境还能不能用上。
 
-**[下载 R873 离线学习包（开发版，23 科，约 85 MB）](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R873/Knowhow-R873.zip)** · [使用说明](handoff/R873/README.md) · [SHA-256](handoff/R873/SHA256SUMS.txt) · [最新正式版 R744（数学与英语）](https://github.com/MkaliezZ/Knowhow/releases/latest)
+**[下载 R874 离线学习包（开发版，23 科，约 85 MB）](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R874/Knowhow-R874.zip)** · [使用说明](handoff/R874/README.md) · [SHA-256](handoff/R874/SHA256SUMS.txt) · [最新正式版 R744（数学与英语）](https://github.com/MkaliezZ/Knowhow/releases/latest)
 
 完整解压 ZIP，用浏览器打开 `index.html`。讲解、习题、教具和录音都能离线使用，查看外部教材和课标原页需要联网。
 
@@ -25,19 +25,19 @@ Knowhow 是面向一至九年级的离线学习工具。按年级和学科查找
 
 ![学习首页，可按学科选课、搜索知识点或打开互动课堂](docs/screenshots/home.png)
 
-拖动分界线，看看奇虾复原图上的哪些细节能在化石上找到。再从上到下清点编钟，试试把镈钟计入下层后，总数会变成多少。
+远处的帆船驶近时，先看到帆顶还是船身？把船拖近，换成平面再观察。还可以追踪地表发出的红外辐射，看看哪些光路穿过了大气。
 
 <p align="center">
-  <a href="docs/screenshots/fossil-wipe.png"><img src="docs/screenshots/fossil-wipe.png" alt="奇虾化石与复原" width="380"></a>
-  <a href="docs/screenshots/bell-layers.png"><img src="docs/screenshots/bell-layers.png" alt="逐层清点编钟" width="380"></a>
+  <a href="docs/screenshots/sail-horizon.png"><img src="docs/screenshots/sail-horizon.png" alt="帆船与海平面" width="380"></a>
+  <a href="docs/screenshots/infrared-paths.png"><img src="docs/screenshots/infrared-paths.png" alt="地表红外辐射" width="380"></a>
 </p>
 
-[家兔胸腔](docs/screenshots/rabbit-chest.png) · [英语赛跑](docs/screenshots/runner-timing.png) · [四季接片](docs/screenshots/hear-film.png) · [收纳盒试装](docs/screenshots/fit-tray.png) · [街景对照](docs/screenshots/hear-street.png)
+[草履虫观察](docs/screenshots/paramecium-track.png) · [扎染纹样](docs/screenshots/indigo-fold.png) · [采样温度](docs/screenshots/temp-sampling.png) · [灯笼弯曲](docs/screenshots/lantern-curve.png) · [托盘圆角](docs/screenshots/rounded-tray.png)
 
 <details>
 <summary>更多互动截图</summary>
 
-[打开细胞](docs/screenshots/leaf-window.png) · [透镜光路](docs/screenshots/ray-junction.png) · [沿阿里山观察](docs/screenshots/alishan-path.png) · [水与石块](docs/screenshots/water-displace.png) · [铁环滚动](docs/screenshots/hoop-sun.png)
+[打开细胞](docs/screenshots/leaf-window.png) · [透镜光路](docs/screenshots/ray-junction.png) · [山脊通视](docs/screenshots/ridge-sightline.png) · [奇虾复原](docs/screenshots/fossil-wipe.png) · [编钟清点](docs/screenshots/bell-layers.png)
 
 [三角形旋转](docs/screenshots/triangle-turn.png) · [两次反射](docs/screenshots/double-mirror.png) · [英语推断](docs/screenshots/clue-caps.png) · [表格对读](docs/screenshots/reading-gap.png) · [蜗牛路线](docs/screenshots/snail-trace.png)
 
@@ -47,11 +47,11 @@ Knowhow 是面向一至九年级的离线学习工具。按年级和学科查找
 
 [山脊通视](docs/screenshots/line-of-sight.png) · [地轴倾角](docs/screenshots/tilt-orbit.png) · [英语图注](docs/screenshots/moon-caption.png) · [史料对读](docs/screenshots/archive.png) · [表决规则](docs/screenshots/vote.png)
 
-[本版 66 张截图与操作说明](handoff/R873/README.md) · [往期示例](CHANGELOG.md)
+[本版 100 张截图与操作说明](handoff/R874/README.md) · [往期示例](CHANGELOG.md)
 
 </details>
 
-**定制互动**　在支持的知识点打开「定制互动 → 离线编排对照」，每次只改一个条件，记下两至四组，保存后可断网导入。有两套教具时，可用「编排教具」切换。想让模型帮忙编排，可在解压目录运行 `python3 coach.py` 接入自己的 API。[使用说明](handoff/R854/README.md#定制互动) · [逐卡覆盖](handoff/R873/interaction-coverage.csv) · [分年级清单](handoff/R873/grade-coverage.csv)
+**定制互动**　在支持的知识点打开「定制互动 → 离线编排对照」，每次只改一个条件，记下两至四组，保存后可断网导入。有两套教具时，可用「编排教具」切换。想让模型帮忙编排，可在解压目录运行 `python3 coach.py` 接入自己的 API。[使用说明](handoff/R854/README.md#定制互动) · [逐卡覆盖](handoff/R874/interaction-coverage.csv) · [分年级清单](handoff/R874/grade-coverage.csv)
 
 ## 数据与开发
 
