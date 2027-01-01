@@ -6,6 +6,10 @@
 
 ## 版本记录
 
+**R879 几何作图、碳结构与科学观察** · [操作说明](handoff/R879/README.md) · [登记倒查](handoff/R879/register-coverage.csv) · [离线包](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R879/Knowhow-R879.zip) · [SHA-256](handoff/R879/SHA256SUMS.txt)
+
+转动两种碳结构，移动端点检验四边形，或统一问卷的时间范围。更新数学 125 项、化学 126 项，给 37 项早期活动增加配套视图。科学增加 93 项、186 道原创题和 93 条关联。按登记编号倒查时，列出能打开的活动，并单独统计题目直接登记。
+
 **R878 四冲程、生命结构与体育观察** · [操作说明](handoff/R878/README.md) · [分年级清单](handoff/R878/grade-coverage.csv)
 
 转动曲轴查看气门，伸展蛙的后肢，点开蹼。物理更新 139 项，生物更新 109 项。历史与道德与法治的 7 项归类或选择活动保留原题，新增互动图。体育与健康新增 82 个知识点、164 道题和 82 条关联。按项目编排的教师用书单列建议年级。

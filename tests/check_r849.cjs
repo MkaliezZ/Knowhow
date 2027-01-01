@@ -13,6 +13,7 @@ assert.equal(code.split(hook).length,2);
 const context=vm.createContext({window:{},URL,URLSearchParams,console});
 try{
   vm.runInContext(code.replace(hook,hook+`window.capture={model,grades,workshops,studyR849,remapR849,
+    r879:typeof topics879==='undefined'?null:{topics879,labs879,topic879Key,math879Labs,chemistry879Labs,evidence879Labs},
     r878:typeof topics878==='undefined'?null:{topics878,labs878,topic878Key,physics878Labs,biology878Labs,cases878Labs},
     r877:typeof topics877==='undefined'?null:{topics877,labs877,topic877Key,geography877Labs,chemistry877Labs},
     r876:typeof topics876==='undefined'?null:{topics876,labs876,topic876Key,physics876Labs,science876Labs,civics876Labs},
@@ -1508,6 +1509,56 @@ if(context.window.capture.r878){
     }
   }
   console.log('R878',seen.size,'individual models,',topics878.length,'new topics,',pages.size,'textbook pages,',clauses.size,'stage references');
+}
+if(context.window.capture.r879){
+  const {topics879,labs879,topic879Key,math879Labs,chemistry879Labs,evidence879Labs}=context.window.capture.r879;
+  const seen=new Set(),models=new Set(),prompts=new Set(),titles=new Set(),pages=new Set(),clauses=new Set();
+  for(const [bank,subject,total] of [[math879Labs,'数学',125],[chemistry879Labs,'化学',126],[evidence879Labs,'情境',37],[labs879,'科学',93]]){
+    assert.equal(Object.keys(bank).length,total);
+    for(const [id,entry] of Object.entries(bank)){
+      assert(!seen.has(id)&&entry.title&&entry.model&&typeof entry.run==='function',id);
+      assert(!models.has(entry.model),entry.model);models.add(entry.model);
+      assert(w.has(id)&&w.focused(id),id);
+      assert.equal(m.byKey.get(m.owners.get(id))?.subject,subject==='情境'?(({'science':'科学','pe':'体育与健康','practice':'综合实践活动'})[id.split('.')[0]]):subject,id);
+      seen.add(id);
+    }
+  }
+  const d=context.window.studyData.find(x=>x.name==='science');
+  for(const [id,t] of Object.entries({...d.tasks,...d.more}))if(!/\.r879\./.test(id)){
+    titles.add(t.title);
+    for(const q of t.pair)prompts.add(q.prompt);
+  }
+  for(const [rows,bank,key] of [[topics879,labs879,topic879Key]]){
+    assert.equal(rows.length,Object.keys(bank).length);
+    for(const [n,grade,volume,page,clause,card,title,rule,goal,peer,why] of rows){
+      const id=key(n),to='science.'+peer,t=d.more[id];
+      assert(m.examples.has(id)&&t.grade===grade&&t.title===title&&!titles.has(title),id);
+      assert.equal(m.owners.get(id),'科学/'+card);
+      titles.add(title);
+      assert.equal(t.ref,'science/moe-science-2025/'+clause);
+      assert.equal(t.refs[0][1],'学段对照');
+      const level='第'+'一二三四'[grade<=2?0:grade<=4?1:grade<=6?2:3]+'学段';
+      assert(d.standards[t.ref][0].startsWith(level),id);
+      assert.equal(grade,Number(volume[0]),id);
+      const fig=page+(grade<7?(['4b','5b','6b'].includes(volume)?3:5):(['8a','9a'].includes(volume)?6:7));
+      assert(t.book[1]==='印刷第'+page+'页（PDF 第'+fig+'页）',id);
+      assert(t.book[2].startsWith('https://')&&t.book[2].endsWith('#page='+fig),id);
+      pages.add(t.book[2]);clauses.add(t.ref);
+      if(t.bookExtra)pages.add(t.bookExtra[2]);
+      assert(d.standards[t.ref][3].filter(x=>x===id).length===1,id);
+      assert(m.byKey.get(t.card).details.some(x=>x.topic===id&&x.rule===rule&&x.page>0),id);
+      for(const [a,b] of [[id,to],[to,id]])assert(m.relations.get(m.owners.get(a)).some(x=>x.start===a&&x.example===b&&x.why&&x.to===m.owners.get(b)),a);
+      const qs=m.exercises(m.examples.get(id));
+      assert.equal(qs.length,2);
+      for(const [i,q] of qs.entries()){
+        assert(q.id===id+(i?'.transfer':'.basic')&&q.prompt&&!prompts.has(q.prompt)&&q.feedback&&q.hint,q.id);
+        assert.equal(new Set(q.options).size,3);
+        assert.equal(q.answer.slice(4),q.options['ABC'.indexOf(q.answer[0])]);
+        prompts.add(q.prompt);
+      }
+    }
+  }
+  console.log('R879',seen.size,'individual models,',topics879.length,'new topics,',pages.size,'textbook pages,',clauses.size,'stage references');
 }
 const bySubject={};
 const version=w.version||(w.media?'R850':'R849');

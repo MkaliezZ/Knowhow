@@ -6,6 +6,10 @@ Counts, downloads and outstanding checks refer to the versions listed below.
 
 ## Version history
 
+**R879 Geometry, carbon structures and school science** · [Guide](handoff/R879/README.md) · [Register check](handoff/R879/register-coverage.csv) · [Offline ZIP](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R879/Knowhow-R879.zip) · [SHA-256](handoff/R879/SHA256SUMS.txt)
+
+Rotate a carbon structure, test a geometric claim by moving one endpoint, or compare survey responses under the same time window. This build updates 125 math and 126 chemistry activities, pairs 37 earlier exercises with new diagrams, and adds 93 science tasks, 186 graded questions and 93 links. The register check distinguishes a reachable activity from a direct question reference.
+
 **R878 Engines, living structures and PE observations** · [Study guide](handoff/R878/README.md) · [By grade and subject](handoff/R878/grade-coverage.csv)
 
 Turn a crankshaft, follow the position of each valve, extend a frog’s hind leg and inspect its webbing. The update revises 139 physics and 109 biology activities. Seven history and civics activities now have interactive diagrams alongside their earlier questions. PE gains 82 lessons, 164 questions and 82 links. Lesson grades for thematic teacher guides are suggestions.

@@ -1,0 +1,30 @@
+.project-lab.math879{--h879-ink:#164449;--h879-ink2:#20577a;--h879-tint:#edf7f0}
+.math879 .project-stage{background:var(--h879-tint);box-shadow:0 0 0 1px #16444915}
+.math879 .project-stage svg,.math879 .h879-still svg{font:550 14px system-ui,sans-serif;font-variant-numeric:tabular-nums}
+.math879 .project-row strong,.math879 .h879-origin{color:var(--h879-ink)}
+.math879 .project-choices button[aria-pressed=true],.math879 .project-check{background:var(--h879-ink);color:#fff}
+.math879 .project-row input{accent-color:var(--h879-ink)}
+.math879 .project-legends{border-inline-start:3px solid #357db3;padding:6px 12px;background:var(--h879-tint);color:var(--h879-ink)}
+.math879 .h879-origin{display:block;margin-top:7px;overflow-wrap:anywhere;line-height:1.55;font-size:13px}
+.math879 .h879-archive{margin-top:7px;border:1px solid #c1d4d6;border-radius:12px;padding:8px 10px;color:var(--h879-ink);font-size:14px}
+.math879 .h879-archive summary{cursor:pointer;font-weight:650;padding-block:6px}
+.math879 .h879-archive button{margin:5px 6px 0 0;min-height:40px}
+.math879 .h879-archive [hidden],.math879 .h879-archive p:empty{display:none}
+.math879 .h879-archive p{margin:7px 0;line-height:1.6}
+.math879 .h879-tools{display:flex;align-items:center;flex-wrap:wrap}
+.math879 .h879-tools span{color:var(--h879-ink2);font-weight:650;padding:4px}
+.math879 .h879-still{max-width:580px;margin:auto}
+.math879 .h879-still svg{display:block;width:100%;border-radius:8px;overflow:hidden}
+.math879 .h879-panning{cursor:grab;touch-action:none;user-select:none}
+.math879 .h879-panning:active{cursor:grabbing}
+@media(forced-colors:active){.math879 .project-choices button[aria-pressed=true]{outline:2px solid Highlight}}
+.math879 .p879-play{display:flex;align-items:center;gap:6px;flex-wrap:wrap;width:100%;padding-block:7px}
+.math879 .p879-play span{font-size:13px;font-weight:600;color:#30516c;margin-right:auto;overflow-wrap:anywhere}
+.math879 .p879-play button{min-height:39px;padding:6px 10px;border:1px solid #bcd4df;color:#16435e;background:#f6fafc;border-radius:10px;font:inherit;font-size:14px;cursor:pointer}
+.math879 .p879-play button[aria-pressed]{min-width:56px;background:#1b605b;color:white}
+.math879 .p879-play button[aria-pressed="true"]{background:#944821}
+.math879 .p879-play button:focus-visible{outline:3px solid #ba5934;outline-offset:1px}
+.math879 .p879-play button:hover{box-shadow:0 1px 5px #2338543b}
+.math879 .project-stage svg [data-tap]{cursor:pointer}
+@media(max-width:500px){.math879 .p879-play span{flex:1 1 100%}.math879 .p879-play button{flex:1 1 auto;padding:8px 5px}}
+.math879 .project-stage [data-compass]{cursor:grab;touch-action:none}.math879 .project-stage [data-compass]:active{cursor:grabbing}
