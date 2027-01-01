@@ -13,6 +13,7 @@ assert.equal(code.split(hook).length,2);
 const context=vm.createContext({window:{},URL,URLSearchParams,console});
 try{
   vm.runInContext(code.replace(hook,hook+`window.capture={model,grades,workshops,studyR849,remapR849,
+    r893:typeof topics893==='undefined'?null:{topics893,labs893,topic893Key,evidence893Labs,mechanism893Labs,bridges893},
     r892:typeof topics892==='undefined'?null:{topics892,labs892,topic892Key,lingua892Labs,inquiry892Labs,focus892Labs,comparisons892},
     r891:typeof topics891==='undefined'?null:{topics891,labs891,topic891Key,stats891Labs,quantity891Labs},
     r890:typeof topics890==='undefined'?null:{topics890,labs890,topic890Key,human890Labs,math890Labs},
@@ -2355,6 +2356,81 @@ if(context.window.capture.r892){
     }
   }
   console.log('R892',seen.size,'individual models,',topics892.length,'new topics,',pages.size,'source pages,',clauses.size,'stage references');
+}
+if(context.window.capture.r893){
+  const {topics893,labs893,topic893Key,evidence893Labs,mechanism893Labs,bridges893}=context.window.capture.r893;
+  const seen=new Set(),models=new Set(),prompts=new Set(),titles=new Set(),pages=new Set(),clauses=new Set();
+  for(const [bank,subject,total] of [[evidence893Labs,'情境',188],[mechanism893Labs,'情境',218],[labs893,'情境',56]]){
+    assert.equal(Object.keys(bank).length,total);
+    for(const [id,entry] of Object.entries(bank)){
+      assert(!seen.has(id)&&entry.title&&entry.model&&typeof entry.run==='function',id);
+      assert(!models.has(entry.model),entry.model);models.add(entry.model);
+      assert(w.has(id)&&w.focused(id),id);
+      assert.equal(m.byKey.get(m.owners.get(id))?.subject,subject==='情境'?(({'math':'数学','biology':'生物','geography':'地理','civics':'道德与法治','science':'科学','chemistry':'化学','physics':'物理','it':'信息科技','pe':'体育与健康','labor':'劳动','practice':'综合实践活动','english':'英语','arts':'艺术','history':'历史'})[id.split('.')[0]]):subject,id);
+      seen.add(id);
+    }
+  }
+  const sourceIds=new Set(),targetIds=new Set(),reasons=new Set();
+  let cross=0;
+  for(const [from,to,why,a,b,kind] of bridges893){
+    assert.equal(kind,'compare');
+    assert(why&&why.length>=15&&!reasons.has(why));
+    reasons.add(why);
+    assert.equal(m.owners.get(a),from);
+    assert.equal(m.owners.get(b),to);
+    assert(m.byKey.get(from).material&&!m.byKey.get(to).material,a);
+    assert(!sourceIds.has(a)&&!targetIds.has(b),a);
+    sourceIds.add(a);targetIds.add(b);
+    if(m.byKey.get(from).subject!==m.byKey.get(to).subject)cross++;
+    for(const [k,t,id,peer] of [[from,to,a,b],[to,from,b,a]]){
+      assert(!id.includes('@')&&m.examples.get(id)[1]>=1&&m.examples.get(id)[1]<=9,id);
+      assert(w.has(id)&&w.focused(id),id);
+      assert(m.exercises(m.examples.get(id)).length>=2,id);
+      assert.equal(m.relations.get(k).filter(r=>r.start===id&&r.example===peer&&r.scope===kind&&r.why===why&&r.to===t).length,1,id);
+    }
+  }
+  assert.equal(sourceIds.size,123);
+  assert.equal(cross,64);
+  console.log('R893 material comparisons',sourceIds.size,'cross-subject',cross);
+  const d=context.window.studyData.find(x=>x.name==='chemistry');
+  for(const [id,t] of Object.entries({...d.tasks,...d.more}))if(!/\.r893\./.test(id)){
+    titles.add(t.title);
+    for(const q of t.pair)prompts.add(q.prompt);
+  }
+  for(const [rows,bank,key] of [[topics893,labs893,topic893Key]]){
+    assert.equal(rows.length,Object.keys(bank).length);
+    for(const [n,grade,volume,page,clause,card,title,rule,goal,peer,why] of rows){
+      const id=key(n),to='chemistry.'+peer,t=d.more[id];
+      assert(m.examples.has(id)&&t.grade===grade&&t.title===title&&!titles.has(title),id);
+      assert.equal(m.owners.get(id),'化学/'+card);
+      titles.add(title);
+      assert.equal(t.ref,'chemistry/moe-chemistry-2025/'+clause);
+      const [label,url]=d.standards[t.ref],printed=Number(url.split('#page=')[1])-3;
+      assert(label.includes('第'+printed)&&printed>0,id);
+      assert.equal(t.level,'第四学段',id);
+      assert.equal(grade,Number(volume[1]),id);
+      assert([9].includes(grade)&&grade===t.bookGrade&&grade===t.scheduledGrade,id);
+      const offset={c9a:8,c9b:8}[volume];
+      assert(Number.isInteger(offset)&&Number.isInteger(page)&&page>0,id);
+      const pos=page+offset;
+      assert(t.book[1]==='印刷第'+page+'页（'+'PDF'+'第'+pos+'页）',id);
+      assert(t.book[2].startsWith('https://')&&t.book[2].endsWith('#page='+pos),id);
+      assert.equal(t.refs[0][1],'学段对照');
+      pages.add(t.book[2]);clauses.add(t.ref);
+      assert(d.standards[t.ref][3].filter(x=>x===id).length===1,id);
+      assert(m.byKey.get(t.card).details.some(x=>x.topic===id&&x.rule===rule&&x.page===Number(d.standards[t.ref][1].split("#page=")[1])-3&&x.page>0),id);
+      for(const [a,b] of [[id,to],[to,id]])assert(m.relations.get(m.owners.get(a)).some(x=>x.start===a&&x.example===b&&x.why&&x.to===m.owners.get(b)),a);
+      const qs=m.exercises(m.examples.get(id));
+      assert.equal(qs.length,2);
+      for(const [i,q] of qs.entries()){
+        assert(q.id===id+(i?'.transfer':'.basic')&&q.prompt&&!prompts.has(q.prompt)&&q.feedback&&q.hint,q.id);
+        assert.equal(new Set(q.options).size,3);
+        assert.equal(q.answer.slice(4),q.options['ABC'.indexOf(q.answer[0])]);
+        prompts.add(q.prompt);
+      }
+    }
+  }
+  console.log('R893',seen.size,'individual models,',topics893.length,'new topics,',pages.size,'source pages,',clauses.size,'stage references');
 }
 const bySubject={};
 const version=w.version||(w.media?'R850':'R849');

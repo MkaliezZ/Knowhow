@@ -6,6 +6,10 @@
 
 ## 版本记录
 
+**R893 花的剖面、扬声器与原子计数** · [操作说明](handoff/R893/README.md) · [登记倒查](handoff/R893/register-coverage.csv) · [离线包](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R893/Knowhow-R893.zip) · [SHA-256](handoff/R893/SHA256SUMS.txt)
+
+化学新增 56 项、112 道原创练习和 56 条关联。更新理科 218 项、英语 188 项，为 123 份资料补充双向对照，含 64 组跨学科。
+
 **R892 细胞剖面、欧姆定律与跨课对照** · [操作说明](handoff/R892/README.md) · [登记倒查](handoff/R892/register-coverage.csv) · [离线包](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R892/Knowhow-R892.zip) · [SHA-256](handoff/R892/SHA256SUMS.txt)
 
 点开细胞边界和细胞核，在同一电压下比较两组电流。物理新增 64 项、128 道原创练习和 64 条关联。更新理科 170 项、英语 223 项及其他互动 14 项。另补 114 组双向对照，其中 35 组跨学科。
@@ -24,7 +28,7 @@
 
 **R888 小行星带、分屏观察与英语阅读** · [操作说明](handoff/R888/README.md) · [登记倒查](handoff/R888/register-coverage.csv) · [离线包](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R888/Knowhow-R888.zip) · [SHA-256](handoff/R888/SHA256SUMS.txt)
 
-更新道德与法治 220 项、英语 398 项。科学新增 66 个知识点、132 道原创题和 66 条关联，核对 56 处教材原页和 44 条学段要求。
+更新道德与法治 220 项、英语 398 项。科学新增 66 个知识点、132 道原创题和 66 条关联，核对 62 处教材原页和 59 条学段要求。
 
 **R887 屋顶观察、时间线与英语证据** · [操作说明](handoff/R887/README.md) · [登记倒查](handoff/R887/register-coverage.csv) · [离线包](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R887/Knowhow-R887.zip) · [SHA-256](handoff/R887/SHA256SUMS.txt)
 

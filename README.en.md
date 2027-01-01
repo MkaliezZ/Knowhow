@@ -4,7 +4,7 @@
 
 Knowhow is an offline study app in Chinese for grades 1–9. Find a topic by grade and subject, explore it with an interactive model, then try a question and apply the idea to a new situation.
 
-**[Download R892 for offline study (development build, 23 subjects, 90 MB)](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R892/Knowhow-R892.zip)** · [Study guide](handoff/R892/README.md) · [SHA-256](handoff/R892/SHA256SUMS.txt) · [Latest release R744 (math and English)](https://github.com/MkaliezZ/Knowhow/releases/latest)
+**[Download R893 for offline study (development build, 23 subjects, 90 MB)](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R893/Knowhow-R893.zip)** · [Study guide](handoff/R893/README.md) · [SHA-256](handoff/R893/SHA256SUMS.txt) · [Latest release R744 (math and English)](https://github.com/MkaliezZ/Knowhow/releases/latest)
 
 Extract the entire ZIP and open `index.html` in a browser. Lessons, exercises, interactive tools and audio work offline. External textbook and curriculum links require internet access.
 
@@ -25,14 +25,14 @@ Extract the entire ZIP and open `index.html` in a browser. Lessons, exercises, i
 
 ![Home screen with subject cards, search and interactive lessons](docs/screenshots/home.png)
 
-Open a nucleus and compare plant and animal cells. Then hold the voltage steady. Which resistor carries more current?
+Follow the current through a speaker. Where is the diaphragm when the signal reaches its peak? Then open a kernel and find the part that stores food.
 
 <p align="center">
-  <a href="docs/screenshots/inside-nucleus.png"><img src="docs/screenshots/inside-nucleus.png" alt="A closer look at a nucleus" width="380"></a>
-  <a href="docs/screenshots/ohm-curves.png"><img src="docs/screenshots/ohm-curves.png" alt="Reading two current–voltage curves" width="380"></a>
+  <a href="docs/screenshots/speaker-cutaway.png"><img src="docs/screenshots/speaker-cutaway.png" alt="A speaker at the peak of the signal" width="380"></a>
+  <a href="docs/screenshots/kernel-exploded.png"><img src="docs/screenshots/kernel-exploded.png" alt="A corn kernel in section" width="380"></a>
 </p>
 
-[Microscope](docs/screenshots/field-target.png) · [Pulley](docs/screenshots/pulley-distance.png) · [Brine](docs/screenshots/back-to-brine.png) · [Shaduf](docs/screenshots/shaduf-weight.png) · [Shadows](docs/screenshots/shadow-notebook.png) · [Weather](docs/screenshots/rain-advice.png) · [Odometer](docs/screenshots/odometer-hours.png)
+[Flower](docs/screenshots/ovule-detail.png) · [Sound waves](docs/screenshots/overtone-window.png) · [Nucleus](docs/screenshots/carbon-nucleus.png) · [Survey](docs/screenshots/poll-denominator.png) · [Oxygen](docs/screenshots/oxygen-regroup.png) · [Electron shells](docs/screenshots/shell-misplacement.png) · [Recycling](docs/screenshots/recovery-loss.png)
 
 <details>
 <summary>More activity screenshots</summary>
@@ -47,11 +47,11 @@ Open a nucleus and compare plant and animal cells. Then hold the voltage steady.
 
 [Ridge visibility](docs/screenshots/line-of-sight.png) · [Earth’s axis](docs/screenshots/tilt-orbit.png) · [English captions](docs/screenshots/moon-caption.png) · [Source comparison](docs/screenshots/archive.png) · [Ballot rules](docs/screenshots/vote.png)
 
-[All 76 new screenshots and activities](handoff/R892/README.md) · [Previous activities](CHANGELOG.en.md)
+[All 80 new screenshots and activities](handoff/R893/README.md) · [Previous activities](CHANGELOG.en.md)
 
 </details>
 
-**Custom activities.** On supported topics, open 定制互动 → 离线编排对照. Record two to four settings, changing one control at a time. Save and import the JSON offline. Use 编排教具 to choose an available lesson, shared or previous model. Imports check the model and its controls. For optional AI generation, run `python3 coach.py` and configure your own API. [Instructions](handoff/R854/README.md#定制互动) · [Coverage by card](handoff/R892/interaction-coverage.csv) · [By grade and subject](handoff/R892/grade-coverage.csv)
+**Custom activities.** On supported topics, open 定制互动 → 离线编排对照. Record two to four settings, changing one control at a time. Save and import the JSON offline. Use 编排教具 to choose an available lesson, shared or previous model. Imports check the model and its controls. For optional AI generation, run `python3 coach.py` and configure your own API. [Instructions](handoff/R854/README.md#定制互动) · [Coverage by card](handoff/R893/interaction-coverage.csv) · [By grade and subject](handoff/R893/grade-coverage.csv)
 
 ## Data and development
 

@@ -6,6 +6,10 @@ Counts, downloads and outstanding checks refer to the versions listed below.
 
 ## Version history
 
+**R893 Inside a flower, speaker motion and counting atoms** · [Guide](handoff/R893/README.md) · [Register check](handoff/R893/register-coverage.csv) · [Offline ZIP](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R893/Knowhow-R893.zip) · [SHA-256](handoff/R893/SHA256SUMS.txt)
+
+Open a flower to find the ovules, or change the current through a speaker coil. The 56 new chemistry lessons have 112 original questions and 56 links. We checked 46 textbook pages and 29 curriculum references, updated 218 science and 188 English activities and connected 123 supporting materials with lessons. Of those comparisons, 64 cross subjects.
+
 **R892 Inside a cell, Ohm’s law and comparisons across lessons** · [Guide](handoff/R892/README.md) · [Register check](handoff/R892/register-coverage.csv) · [Offline ZIP](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R892/Knowhow-R892.zip) · [SHA-256](handoff/R892/SHA256SUMS.txt)
 
 Select a cell boundary or nucleus, or compare currents at a fixed voltage. The 64 new physics lessons include 128 original questions and 64 links, with 56 textbook pages and 43 curriculum references. Updated 170 science, 223 English and 14 other activities. The 114 new two-way comparisons include 35 across subjects.
@@ -24,7 +28,7 @@ Move a phone between two towers or try fitting a bone into a fossil in 261 revis
 
 **R888 Asteroids, split views and reading in English** · [Guide](handoff/R888/README.md) · [Register check](handoff/R888/register-coverage.csv) · [Offline ZIP](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R888/Knowhow-R888.zip) · [SHA-256](handoff/R888/SHA256SUMS.txt)
 
-Drag the divider in 220 updated civic activities or trace evidence in 398 revised English activities. The 66 new science topics include 132 original questions and 66 links. We checked 56 textbook pages against 44 stage references.
+Drag the divider in 220 updated civic activities or trace evidence in 398 revised English activities. The 66 new science topics include 132 original questions and 66 links. We checked 62 textbook pages against 59 stage references.
 
 **R887 Roof profiles, timelines and evidence in English** · [Guide](handoff/R887/README.md) · [Register check](handoff/R887/register-coverage.csv) · [Offline ZIP](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R887/Knowhow-R887.zip) · [SHA-256](handoff/R887/SHA256SUMS.txt)
 

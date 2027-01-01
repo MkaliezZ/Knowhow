@@ -1,0 +1,27 @@
+.topic-lab[data-model^="evidence-893-"] .topic-head strong{flex:1 1 182px;min-width:0}
+.evidence893 .project-stage{background-color:#f6f8f3;background-image:radial-gradient(#73b3a832 .9px,transparent 1px);border:1px solid #c4ded6;background-size:14px 14px;max-width:690px;margin-inline:auto}
+.evidence893 svg text{pointer-events:none;font-weight:600}
+.evidence893 .project-row,.evidence893 .project-choices,.evidence893 .project-row input{min-width:0;max-width:100%}
+.evidence893 .project-choices button{min-height:44px;white-space:normal;overflow-wrap:anywhere;flex:1 1 auto}
+.evidence893 .project-choices button[aria-pressed="true"]{box-shadow:inset 0 -3px #16474024}
+.evidence893 .project-row strong,.evidence893 .project-row output{white-space:normal}
+.evidence893 .project-question,.evidence893 .project-legends{line-height:1.66;overflow-wrap:anywhere}
+.evidence893 svg [data-control]{cursor:grab}
+.evidence893 svg [data-control]:active{cursor:grabbing}
+.evidence893 svg [data-tap]{cursor:pointer}
+@media(max-width:500px){.evidence893 .project-stage{margin-inline:-6px}.evidence893 .project-choices button{padding:7px 9px}}
+.evidence893 .project-row:has(input){display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center}
+.evidence893 .project-row:has(input) input{width:100%;margin-inline:0}
+.evidence893 .project-stage:has([data-vertical]){touch-action:none}
+@media(max-width:450px){.evidence893 .k-actions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}.evidence893 .k-actions [role=status]{grid-column:1/-1}}
+.evidence893 .my-evidence button{margin:0 .45em .4em 0;min-height:44px}
+.evidence893 .my-evidence button:disabled{opacity:.63;cursor:default}
+.evidence893 .my-evidence input{font:inherit}
+.evidence893 .project-stage svg [data-tap]:hover{filter:brightness(.94)}
+.evidence893 .project-row:has(input) output{max-width:88px}
+.evidence893 .project-row:has(input) strong{max-width:100px}
+@media(prefers-reduced-motion:no-preference){
+  .evidence893 svg [data-part] {animation:evidence-893-in .14s ease-out}
+  .evidence893 .project-stage:active [data-part]{animation:none}
+  @keyframes evidence-893-in{from{opacity:.76}to{opacity:1}}
+}
