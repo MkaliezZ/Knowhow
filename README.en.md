@@ -4,7 +4,7 @@
 
 Knowhow is an offline study app in Chinese for grades 1–9. Find a topic by grade and subject, explore it with an interactive model, then try a question and apply the idea to a new situation.
 
-**[Download R886 for offline study (development build, 23 subjects, 88 MB)](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R886/Knowhow-R886.zip)** · [Study guide](handoff/R886/README.md) · [SHA-256](handoff/R886/SHA256SUMS.txt) · [Latest release R744 (math and English)](https://github.com/MkaliezZ/Knowhow/releases/latest)
+**[Download R887 for offline study (development build, 23 subjects, 89 MB)](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R887/Knowhow-R887.zip)** · [Study guide](handoff/R887/README.md) · [SHA-256](handoff/R887/SHA256SUMS.txt) · [Latest release R744 (math and English)](https://github.com/MkaliezZ/Knowhow/releases/latest)
 
 Extract the entire ZIP and open `index.html` in a browser. Lessons, exercises, interactive tools and audio work offline. External textbook and curriculum links require internet access.
 
@@ -25,14 +25,14 @@ Extract the entire ZIP and open `index.html` in a browser. Lessons, exercises, i
 
 ![Home screen with subject cards, search and interactive lessons](docs/screenshots/home.png)
 
-Zoom in on a pottery join. Does the pattern continue across the break? Match each object in the sky to its English category and check the three connections.
+Turn two double-eaved roofs to compare their ends. Slide the two time bars together to see how much time the activities actually took.
 
 <p align="center">
-  <a href="docs/screenshots/ceramic-seam.png"><img src="docs/screenshots/ceramic-seam.png" alt="Matching pottery at the seam" width="380"></a>
-  <a href="docs/screenshots/celestial-matching.png"><img src="docs/screenshots/celestial-matching.png" alt="Names and classes of celestial objects" width="380"></a>
+  <a href="docs/screenshots/double-eave-turn.png"><img src="docs/screenshots/double-eave-turn.png" alt="Two roof profiles" width="380"></a>
+  <a href="docs/screenshots/survey-overlap.png"><img src="docs/screenshots/survey-overlap.png" alt="Overlapping study sessions" width="380"></a>
 </p>
 
-[Nerve bundle](docs/screenshots/nerve-bundle.png) · [Pupil](docs/screenshots/pupil-layers.png) · [Lighting](docs/screenshots/night-light-spill.png) · [Landscape](docs/screenshots/landscape-distances.png) · [Until eight](docs/screenshots/curtain-until.png) · [Leaf cell](docs/screenshots/mesophyll-inside.png) · [Buoyancy](docs/screenshots/immersed-plateau.png)
+[Rover](docs/screenshots/rover-route.png) · [Editing](docs/screenshots/parallel-editing.png) · [Space report](docs/screenshots/space-claims.png) · [Ink gap](docs/screenshots/ink-gap.png) · [Pottery](docs/screenshots/ceramic-seam.png) · [Leaf cell](docs/screenshots/mesophyll-inside.png) · [Buoyancy](docs/screenshots/immersed-plateau.png)
 
 <details>
 <summary>More activity screenshots</summary>
@@ -47,11 +47,11 @@ Zoom in on a pottery join. Does the pattern continue across the break? Match eac
 
 [Ridge visibility](docs/screenshots/line-of-sight.png) · [Earth’s axis](docs/screenshots/tilt-orbit.png) · [English captions](docs/screenshots/moon-caption.png) · [Source comparison](docs/screenshots/archive.png) · [Ballot rules](docs/screenshots/vote.png)
 
-[All 108 new screenshots and activities](handoff/R886/README.md) · [Previous activities](CHANGELOG.en.md)
+[All 56 new screenshots and activities](handoff/R887/README.md) · [Previous activities](CHANGELOG.en.md)
 
 </details>
 
-**Custom activities.** On supported topics, open 定制互动 → 离线编排对照. Record two to four settings, changing one control at a time. Save and import the JSON offline. Use 编排教具 to choose an available lesson, shared or previous model. Imports check the model and its controls. For optional AI generation, run `python3 coach.py` and configure your own API. [Instructions](handoff/R854/README.md#定制互动) · [Coverage by card](handoff/R886/interaction-coverage.csv) · [By grade and subject](handoff/R886/grade-coverage.csv)
+**Custom activities.** On supported topics, open 定制互动 → 离线编排对照. Record two to four settings, changing one control at a time. Save and import the JSON offline. Use 编排教具 to choose an available lesson, shared or previous model. Imports check the model and its controls. For optional AI generation, run `python3 coach.py` and configure your own API. [Instructions](handoff/R854/README.md#定制互动) · [Coverage by card](handoff/R887/interaction-coverage.csv) · [By grade and subject](handoff/R887/grade-coverage.csv)
 
 ## Data and development
 

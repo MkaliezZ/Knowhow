@@ -6,6 +6,10 @@ Counts, downloads and outstanding checks refer to the versions listed below.
 
 ## Version history
 
+**R887 Roof profiles, timelines and evidence in English** · [Guide](handoff/R887/README.md) · [Register check](handoff/R887/register-coverage.csv) · [Offline ZIP](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R887/Knowhow-R887.zip) · [SHA-256](handoff/R887/SHA256SUMS.txt)
+
+Explore 230 civic activities and 374 English activities. The 28 new art lessons include 56 original questions and 28 links. We checked 28 textbook pages and used 22 existing stage references. The server returned 403 for the standards PDF.
+
 **R886 Lighting, pottery and English picture activities** · [Guide](handoff/R886/README.md) · [Register check](handoff/R886/register-coverage.csv) · [Offline ZIP](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R886/Knowhow-R886.zip) · [SHA-256](handoff/R886/SHA256SUMS.txt)
 
 Explore 269 civic activities, 90 art activities and 460 English activities. The update adds 66 biology lessons with 132 original questions and 66 links.

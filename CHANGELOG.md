@@ -6,6 +6,10 @@
 
 ## 版本记录
 
+**R887 屋顶观察、时间线与英语证据** · [操作说明](handoff/R887/README.md) · [登记倒查](handoff/R887/register-coverage.csv) · [离线包](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R887/Knowhow-R887.zip) · [SHA-256](handoff/R887/SHA256SUMS.txt)
+
+更新道德与法治 230 项和英语 374 项。艺术新增 28 个知识点、56 道原创题和 28 条关联。
+
 **R886 光照调查、陶片拼合与英语连线** · [操作说明](handoff/R886/README.md) · [登记倒查](handoff/R886/register-coverage.csv) · [离线包](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R886/Knowhow-R886.zip) · [SHA-256](handoff/R886/SHA256SUMS.txt)
 
 更新道德与法治 269 项、艺术 90 项、英语 460 项。生物新增 66 个知识点、132 道原创题和 66 条关联。
