@@ -4,7 +4,7 @@
 
 Knowhow 是面向一至九年级的离线学习工具。按年级和学科查找知识点，用互动教具试一试，再做基础题和迁移题，看看换个情境还能不能用上。
 
-**[下载 R880 离线学习包（开发版，23 科，约 87 MB）](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R880/Knowhow-R880.zip)** · [使用说明](handoff/R880/README.md) · [SHA-256](handoff/R880/SHA256SUMS.txt) · [最新正式版 R744（数学与英语）](https://github.com/MkaliezZ/Knowhow/releases/latest)
+**[下载 R881 离线学习包（开发版，23 科，约 87 MB）](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R881/Knowhow-R881.zip)** · [使用说明](handoff/R881/README.md) · [SHA-256](handoff/R881/SHA256SUMS.txt) · [最新正式版 R744（数学与英语）](https://github.com/MkaliezZ/Knowhow/releases/latest)
 
 完整解压 ZIP，用浏览器打开 `index.html`。讲解、习题、教具和录音都能离线使用，查看外部教材和课标原页需要联网。
 
@@ -25,19 +25,19 @@ Knowhow 是面向一至九年级的离线学习工具。按年级和学科查找
 
 ![学习首页，可按学科选课、搜索知识点或打开互动课堂](docs/screenshots/home.png)
 
-把月球拖到离朔位 120° 的位置，看看可见月面有多少被照亮。再点果树旁的水壶，听听这次是谁给谁浇水。
+把河水调深半米，看看断面上有多大面积被水覆盖。再点皮肤剖面上的腺体，沿导管追踪分泌物的去向。
 
 <p align="center">
-  <a href="docs/screenshots/lunar-light.png"><img src="docs/screenshots/lunar-light.png" alt="月面受光与反射" width="380"></a>
-  <a href="docs/screenshots/tree-arrows.png"><img src="docs/screenshots/tree-arrows.png" alt="果树旁的英语听读" width="380"></a>
+  <a href="docs/screenshots/stream-section.png"><img src="docs/screenshots/stream-section.png" alt="河道横断面测量" width="380"></a>
+  <a href="docs/screenshots/gland-route.png"><img src="docs/screenshots/gland-route.png" alt="皮肤腺体与出口" width="380"></a>
 </p>
 
-[开门空间](docs/screenshots/swinging-door.png) · [折射光路](docs/screenshots/air-water-rays.png) · [中位数](docs/screenshots/median-links.png) · [扫描复原](docs/screenshots/pixel-scan.png) · [查找次数](docs/screenshots/search-cost.png) · [直尺装盒](docs/screenshots/ruler-box.png)
+[公转方向](docs/screenshots/axis-direction.png) · [岩石取景](docs/screenshots/rock-loupe.png) · [洞穴沉积](docs/screenshots/cave-deposits.png) · [电机传动](docs/screenshots/shaft-marker.png) · [透视灭点](docs/screenshots/vanishing-guides.png) · [曝光时刻](docs/screenshots/moving-exposure.png)
 
 <details>
 <summary>更多互动截图</summary>
 
-[碳结构](docs/screenshots/carbon-bonds.png) · [正方形](docs/screenshots/square-proof.png) · [活塞](docs/screenshots/piston-stroke.png) · [蛙的后肢](docs/screenshots/frog-extension.png) · [留图对照](docs/screenshots/latitude-curtain.png) · [地形剖面](docs/screenshots/xinjiang-slice.png) · [白光色带](docs/screenshots/prism-bench.png) · [滑轮绕法](docs/screenshots/supporting-strands.png) · [打开细胞](docs/screenshots/leaf-window.png) · [透镜光路](docs/screenshots/ray-junction.png) · [山脊通视](docs/screenshots/ridge-sightline.png) · [帆船与海平面](docs/screenshots/sail-horizon.png) · [地表辐射](docs/screenshots/infrared-paths.png) · [器官与细胞](docs/screenshots/immune-scope.png) · [历法](docs/screenshots/intercalary-month.png)
+[月面受光](docs/screenshots/lunar-light.png) · [英语听读](docs/screenshots/tree-arrows.png) · [碳结构](docs/screenshots/carbon-bonds.png) · [正方形](docs/screenshots/square-proof.png) · [活塞](docs/screenshots/piston-stroke.png) · [蛙的后肢](docs/screenshots/frog-extension.png) · [留图对照](docs/screenshots/latitude-curtain.png) · [地形剖面](docs/screenshots/xinjiang-slice.png) · [白光色带](docs/screenshots/prism-bench.png) · [滑轮绕法](docs/screenshots/supporting-strands.png) · [打开细胞](docs/screenshots/leaf-window.png) · [透镜光路](docs/screenshots/ray-junction.png) · [山脊通视](docs/screenshots/ridge-sightline.png) · [帆船与海平面](docs/screenshots/sail-horizon.png) · [地表辐射](docs/screenshots/infrared-paths.png) · [器官与细胞](docs/screenshots/immune-scope.png) · [历法](docs/screenshots/intercalary-month.png)
 
 [三角形旋转](docs/screenshots/triangle-turn.png) · [两次反射](docs/screenshots/double-mirror.png) · [英语推断](docs/screenshots/clue-caps.png) · [表格对读](docs/screenshots/reading-gap.png) · [蜗牛路线](docs/screenshots/snail-trace.png)
 
@@ -47,11 +47,11 @@ Knowhow 是面向一至九年级的离线学习工具。按年级和学科查找
 
 [山脊通视](docs/screenshots/line-of-sight.png) · [地轴倾角](docs/screenshots/tilt-orbit.png) · [英语图注](docs/screenshots/moon-caption.png) · [史料对读](docs/screenshots/archive.png) · [表决规则](docs/screenshots/vote.png)
 
-[本版 233 张截图与操作说明](handoff/R880/README.md) · [往期示例](CHANGELOG.md)
+[本版 162 张截图与操作说明](handoff/R881/README.md) · [往期示例](CHANGELOG.md)
 
 </details>
 
-**定制互动**　在支持的知识点打开「定制互动 → 离线编排对照」，每次只改一个条件，记下两至四组，保存后可断网导入。有两套教具时，可用「编排教具」切换。想让模型帮忙编排，可在解压目录运行 `python3 coach.py` 接入自己的 API。[使用说明](handoff/R854/README.md#定制互动) · [逐卡覆盖](handoff/R880/interaction-coverage.csv) · [分年级清单](handoff/R880/grade-coverage.csv)
+**定制互动**　在支持的知识点打开「定制互动 → 离线编排对照」，每次只改一个条件，记下两至四组，保存后可断网导入。在「编排教具」中切换可用的专项、共用或原活动。导入时会核对教具和参数。想让模型帮忙编排，可在解压目录运行 `python3 coach.py` 接入自己的 API。[使用说明](handoff/R854/README.md#定制互动) · [逐卡覆盖](handoff/R881/interaction-coverage.csv) · [分年级清单](handoff/R881/grade-coverage.csv)
 
 ## 数据与开发
 

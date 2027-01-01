@@ -10,7 +10,10 @@ const workshops = (() => {
   const button=(text,click,cls='')=>{
     const b=make('button',text,cls); b.type='button'; b.onclick=click; return b;
   };
-  const routes=new Map();
+  const routes=new Map(),previousRoutes=new Map(),lastSeen=new Map();
+  // Retain the preceding renderer for saved activities. It stays outside
+  // the current lesson count and must be looked up by the same lesson id.
+  const previous=id=>companionLessons.get(id)||previousRoutes.get(id)?create(id,'previous'):null;
   function add(ids,model,title,run){
     for(const id of ids) {
       if(routes.has(id)) throw Error('Duplicate model '+id);
@@ -26,8 +29,10 @@ const workshops = (() => {
     'science.lunar-calendar-and-phase-cycle','geography.r848.004'],'moon','月相观察窗',moonLab);
   add(['history.r847.001'],'layers','地层里的后来者',layersLab);
 
-  for(const bank of [projectLabs,itLabs,atlasLabs,artLabs,historyLabs,particleLabs,earthLabs,forcesLabs,matterLabs,sourceLabs,atlasPlusLabs,organismLabs,forumLabs,fieldLabs,physicsPlusLabs,cellPlusLabs,geoNewLabs,mathPlusLabs,geometryLabs,englishPlusLabs,deepLabs,opticLabs,chemPlusLabs,historyPlusLabs,earthMoreLabs,artsPlusLabs,sportPlusLabs,laborPlusLabs,primaryMoreLabs,itPlusLabs,sportMoreLabs,mechanicsLabs,expandLabs,artsMoreLabs,algebraLabs,timetableLabs,learnLabs,geoPlusLabs,numbersLabs,englishMoreLabs,practiceMoreLabs,physics861Labs,maths861Labs,humanLabs,topics861Labs,itExtra861Labs,physical862Labs,geometry862Labs,plantsLabs,chem862Labs,labs862,chemistry863Labs,maths863Labs,reading863Labs,discovery863Labs,labs863,biology864Labs,maths864Labs,reading864Labs,labs864,history865Labs,maths865Labs,reading865Labs,labs865,civics866Labs,maths866Labs,reading866Labs,labs866,human867Labs,maths867Labs,reading867Labs,labs867,other868Labs,maths868Labs,reading868Labs,labs868,atlas869Labs,maths869Labs,reading869Labs,labs869,history870Labs,maths870Labs,reading870Labs,labs870,lab871Labs,maths871Labs,reading871Labs,labs871,civics872Labs,atlas872Labs,reading872Labs,labs872,history873Labs,biology873Labs,reading873Labs,labs873,chemistry874Labs,science874Labs,practice874Labs,labs874,history875Labs,biology875Labs,civics875Labs,labs875,physics876Labs,science876Labs,civics876Labs,labs876,geography877Labs,chemistry877Labs,labs877,physics878Labs,biology878Labs,cases878Labs,labs878,math879Labs,chemistry879Labs,labs879,science880Labs,english880Labs,labs880]){
+  for(const bank of [projectLabs,itLabs,atlasLabs,artLabs,historyLabs,particleLabs,earthLabs,forcesLabs,matterLabs,sourceLabs,atlasPlusLabs,organismLabs,forumLabs,fieldLabs,physicsPlusLabs,cellPlusLabs,geoNewLabs,mathPlusLabs,geometryLabs,englishPlusLabs,deepLabs,opticLabs,chemPlusLabs,historyPlusLabs,earthMoreLabs,artsPlusLabs,sportPlusLabs,laborPlusLabs,primaryMoreLabs,itPlusLabs,sportMoreLabs,mechanicsLabs,expandLabs,artsMoreLabs,algebraLabs,timetableLabs,learnLabs,geoPlusLabs,numbersLabs,englishMoreLabs,practiceMoreLabs,physics861Labs,maths861Labs,humanLabs,topics861Labs,itExtra861Labs,physical862Labs,geometry862Labs,plantsLabs,chem862Labs,labs862,chemistry863Labs,maths863Labs,reading863Labs,discovery863Labs,labs863,biology864Labs,maths864Labs,reading864Labs,labs864,history865Labs,maths865Labs,reading865Labs,labs865,civics866Labs,maths866Labs,reading866Labs,labs866,human867Labs,maths867Labs,reading867Labs,labs867,other868Labs,maths868Labs,reading868Labs,labs868,atlas869Labs,maths869Labs,reading869Labs,labs869,history870Labs,maths870Labs,reading870Labs,labs870,lab871Labs,maths871Labs,reading871Labs,labs871,civics872Labs,atlas872Labs,reading872Labs,labs872,history873Labs,biology873Labs,reading873Labs,labs873,chemistry874Labs,science874Labs,practice874Labs,labs874,history875Labs,biology875Labs,civics875Labs,labs875,physics876Labs,science876Labs,civics876Labs,labs876,geography877Labs,chemistry877Labs,labs877,physics878Labs,biology878Labs,cases878Labs,labs878,math879Labs,chemistry879Labs,labs879,science880Labs,english880Labs,labs880,geography881Labs,variants881Labs,labs881]){
     for(const [id,{model,title,run}] of Object.entries(bank)){
+      if(lastSeen.has(id))previousRoutes.set(id,lastSeen.get(id));
+      lastSeen.set(id,{model,title,run});
       if(bank===atlasPlusLabs && Object.hasOwn(atlas869Labs,id))continue;
       if(bank===atlas869Labs && !Object.hasOwn(atlasPlusLabs,id))throw Error('No earlier geography model '+id);
       if(bank===historyLabs && Object.hasOwn(history870Labs,id))continue;
@@ -75,6 +80,10 @@ const workshops = (() => {
       if(bank===science880Labs && (!Object.hasOwn(discovery863Labs,id)||Object.hasOwn(science874Labs,id)||Object.hasOwn(science876Labs,id)))throw Error('No eligible science model '+id);
       if(bank===englishMoreLabs && Object.hasOwn(english880Labs,id))continue;
       if(bank===english880Labs && !Object.hasOwn(englishMoreLabs,id))throw Error('No earlier illustrated reading '+id);
+      if([atlasPlusLabs,earthLabs,sourceLabs].includes(bank) && Object.hasOwn(geography881Labs,id))continue;
+      if(bank===geography881Labs && (![atlasPlusLabs,earthLabs,sourceLabs].some(b=>Object.hasOwn(b,id))||[atlas869Labs,atlas872Labs,history873Labs].some(b=>Object.hasOwn(b,id))))throw Error('No eligible geography activity '+id);
+      if([artLabs,humanLabs,discovery863Labs,history865Labs].includes(bank) && Object.hasOwn(variants881Labs,id))continue;
+      if(bank===variants881Labs && !id.startsWith('english.') && ![artLabs,humanLabs,discovery863Labs,history865Labs].some(b=>Object.hasOwn(b,id)))throw Error('No original activity '+id);
       add([id],model,title,run);
     }
   }
@@ -180,14 +189,18 @@ const workshops = (() => {
       modes.append(button(name,()=>{columns=!!i;paint()}));
     root.append(wrap,code,modes);paint();
   });
+  lastSeen.clear();
   const companionLessons=new Map();
-  for(const [id,lab] of [...Object.entries(evidence879Labs),...Object.entries(reasoning880Labs)]){
+  for(const [id,lab] of [...Object.entries(evidence879Labs),...Object.entries(reasoning880Labs),...Object.entries(evidence881Labs)]){
     if(companionLessons.has(id)||(!routes.has(id)&&!topicLabs.has(id)))throw Error('Unknown or duplicate paired activity '+id);
-    companionLessons.set(id,routes.get(id));
+    const restored=restored881Labs[id];
+    if(restored&&restored.model!==routes.get(id)?.model)throw Error('Earlier activity has changed '+id);
+    companionLessons.set(id,restored||routes.get(id));
     routes.set(id,lab);
   }
   function create(id,original=false){
-    const route=original?companionLessons.get(id):routes.get(id);
+    const route=original==='previous'?(companionLessons.get(id)||previousRoutes.get(id)):
+      original?companionLessons.get(id):routes.get(id);
     if (!route) {
       const box=topicLabs.create(id);
       if(box.querySelector('.topic-figure')){
@@ -341,7 +354,7 @@ const workshops = (() => {
       lesson.pair.some(questionMedia);
   }
   const prefersFocused=k=>Object.hasOwn(organismScenes,k)||Object.hasOwn(forumScenes,k)||Object.hasOwn(forcesScenes,k)||Object.hasOwn(sourceScenes,k)||Object.hasOwn(studioCards,k)||Object.hasOwn(matterScenes,k);
-  const focusedBanks=[physicsPlusLabs,cellPlusLabs,geoNewLabs,mathPlusLabs,geometryLabs,englishPlusLabs,deepLabs,opticLabs,chemPlusLabs,historyPlusLabs,earthMoreLabs,artsPlusLabs,sportPlusLabs,laborPlusLabs,primaryMoreLabs,itPlusLabs,sportMoreLabs,mechanicsLabs,expandLabs,artsMoreLabs,algebraLabs,timetableLabs,learnLabs,geoPlusLabs,numbersLabs,englishMoreLabs,practiceMoreLabs,physics861Labs,maths861Labs,humanLabs,topics861Labs,itExtra861Labs,physical862Labs,geometry862Labs,plantsLabs,chem862Labs,labs862,chemistry863Labs,maths863Labs,reading863Labs,discovery863Labs,labs863,biology864Labs,maths864Labs,reading864Labs,labs864,history865Labs,maths865Labs,reading865Labs,labs865,civics866Labs,maths866Labs,reading866Labs,labs866,human867Labs,maths867Labs,reading867Labs,labs867,other868Labs,maths868Labs,reading868Labs,labs868,atlas869Labs,maths869Labs,reading869Labs,labs869,history870Labs,maths870Labs,reading870Labs,labs870,lab871Labs,maths871Labs,reading871Labs,labs871,civics872Labs,atlas872Labs,reading872Labs,labs872,history873Labs,biology873Labs,reading873Labs,labs873,chemistry874Labs,science874Labs,practice874Labs,labs874,history875Labs,biology875Labs,civics875Labs,labs875,physics876Labs,science876Labs,civics876Labs,labs876,geography877Labs,chemistry877Labs,labs877,physics878Labs,biology878Labs,cases878Labs,labs878,math879Labs,chemistry879Labs,labs879,science880Labs,english880Labs,labs880];
-  return {version:'R880',focused:id=>companionLessons.has(id)||focusedBanks.some(bank=>Object.hasOwn(bank,id)),prefersFocused,paired:id=>languagePairs.has(id),media,questionMedia,has:id=>topicLabs.has(id)||routes.has(id),create,hasCard,card,dispose,
+  const focusedBanks=[physicsPlusLabs,cellPlusLabs,geoNewLabs,mathPlusLabs,geometryLabs,englishPlusLabs,deepLabs,opticLabs,chemPlusLabs,historyPlusLabs,earthMoreLabs,artsPlusLabs,sportPlusLabs,laborPlusLabs,primaryMoreLabs,itPlusLabs,sportMoreLabs,mechanicsLabs,expandLabs,artsMoreLabs,algebraLabs,timetableLabs,learnLabs,geoPlusLabs,numbersLabs,englishMoreLabs,practiceMoreLabs,physics861Labs,maths861Labs,humanLabs,topics861Labs,itExtra861Labs,physical862Labs,geometry862Labs,plantsLabs,chem862Labs,labs862,chemistry863Labs,maths863Labs,reading863Labs,discovery863Labs,labs863,biology864Labs,maths864Labs,reading864Labs,labs864,history865Labs,maths865Labs,reading865Labs,labs865,civics866Labs,maths866Labs,reading866Labs,labs866,human867Labs,maths867Labs,reading867Labs,labs867,other868Labs,maths868Labs,reading868Labs,labs868,atlas869Labs,maths869Labs,reading869Labs,labs869,history870Labs,maths870Labs,reading870Labs,labs870,lab871Labs,maths871Labs,reading871Labs,labs871,civics872Labs,atlas872Labs,reading872Labs,labs872,history873Labs,biology873Labs,reading873Labs,labs873,chemistry874Labs,science874Labs,practice874Labs,labs874,history875Labs,biology875Labs,civics875Labs,labs875,physics876Labs,science876Labs,civics876Labs,labs876,geography877Labs,chemistry877Labs,labs877,physics878Labs,biology878Labs,cases878Labs,labs878,math879Labs,chemistry879Labs,labs879,science880Labs,english880Labs,labs880,geography881Labs,variants881Labs,labs881];
+  return {version:'R881',previous,focused:id=>companionLessons.has(id)||focusedBanks.some(bank=>Object.hasOwn(bank,id)),prefersFocused,paired:id=>languagePairs.has(id),media,questionMedia,has:id=>topicLabs.has(id)||routes.has(id),create,hasCard,card,dispose,
     ids:()=>[...routes.keys()],keys:()=>[...new Set([...studyLabs.keys(),...special.keys(),...Object.keys(replacements),...Object.keys(languageScenes),...Object.keys(guided),...Object.keys(independent)])]};
 })();

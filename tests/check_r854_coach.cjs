@@ -47,6 +47,16 @@ async function main(){
       const box=p.locator('.scene-coach');
       await box.locator('summary').first().click();
       const before=await p.locator('.mini-quiz').getAttribute('data-question');
+      // R881 exposes both the new diagram and the original three-field
+      // beam experiment. Replay the old format through the real model picker.
+      const prior=box.locator('select[aria-label="编排教具"] option').filter({hasText:'原活动 · 弯曲时'});
+      const legacyBeam=await prior.count();
+      if(legacyBeam){
+        const drop=box.locator('select[aria-label="编排教具"]');
+        assert.equal(await drop.inputValue(),'0');
+        await p.locator('.lesson-rule > .topic-lab > .case-extension > summary').first().click();
+        if(!offline)await drop.selectOption(await prior.getAttribute('value'));
+      }
       const orig=p.locator('.lesson-rule > .topic-lab .field-lab input').first();
       await orig.press('Home');
       const submit=box.locator('.coach-generate-plan');
@@ -96,6 +106,7 @@ async function main(){
         }
         await upload(saved);assert.match(await status.innerText(),/已导入/);
       }
+      if(legacyBeam)assert.equal(await box.locator('select[aria-label="编排教具"]').inputValue(),await prior.getAttribute('value'));
       await box.getByRole('button',{name:'弯得更深'}).click();
       const selected=box.locator('.investigation-view input').first();
       assert.equal(await selected.inputValue(),'40');
@@ -119,6 +130,22 @@ async function main(){
       assert.deepEqual(local.scene.settings.conditions.map(x=>x.values[0]),[28,0]);
       assert.equal(await p.locator('.mini-quiz').getAttribute('data-question'),before);
       assert(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));
+      if(legacyBeam){
+        const models=box.locator('select[aria-label="编排教具"]');
+        await models.selectOption('0');
+        await box.getByText('离线编排对照').click();
+        await box.getByText('记下第 1 组').click();
+        await selected.press('Home');
+        await box.getByText('记下第 2 组').click();
+        await box.getByText('预览活动').click();
+        const newer=await download();
+        assert.deepEqual(newer.scene.settings.conditions.map(c=>c.values),[[57,0],[0,0]]);
+        await upload(saved);
+        assert.equal(await models.inputValue(),await prior.getAttribute('value'));
+        await upload(newer);
+        assert.equal(await models.inputValue(),'0');
+        assert.equal(await selected.inputValue(),'57');
+      }
       await goto('化学/元素周期律');
       await box.locator('summary').first().click();
       await upload(local);assert.match(await status.innerText(),/不符/);
