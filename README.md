@@ -4,7 +4,7 @@
 
 Knowhow 是面向一至九年级的离线学习工具。按年级和学科查找知识点，用互动教具试一试，再做基础题和迁移题，看看换个情境还能不能用上。
 
-**[下载 R877 离线学习包（开发版，23 科，约 86 MB）](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R877/Knowhow-R877.zip)** · [使用说明](handoff/R877/README.md) · [SHA-256](handoff/R877/SHA256SUMS.txt) · [最新正式版 R744（数学与英语）](https://github.com/MkaliezZ/Knowhow/releases/latest)
+**[下载 R878 离线学习包（开发版，23 科，约 86 MB）](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R878/Knowhow-R878.zip)** · [使用说明](handoff/R878/README.md) · [SHA-256](handoff/R878/SHA256SUMS.txt) · [最新正式版 R744（数学与英语）](https://github.com/MkaliezZ/Knowhow/releases/latest)
 
 完整解压 ZIP，用浏览器打开 `index.html`。讲解、习题、教具和录音都能离线使用，查看外部教材和课标原页需要联网。
 
@@ -25,19 +25,19 @@ Knowhow 是面向一至九年级的离线学习工具。按年级和学科查找
 
 ![学习首页，可按学科选课、搜索知识点或打开互动课堂](docs/screenshots/home.png)
 
-把北纬 40° 的日晷留作甲图，再把纬度调到 75°。拖动分界线，或把两图一起放大，看看倾角变了多少。
+把曲轴转到 450°，看哪个气门开着。再伸展青蛙的后肢，点开蹼，观察划水面积怎样变化。
 
 <p align="center">
-  <a href="docs/screenshots/latitude-curtain.png"><img src="docs/screenshots/latitude-curtain.png" alt="比较两地日晷倾角" width="380"></a>
-  <a href="docs/screenshots/xinjiang-slice.png"><img src="docs/screenshots/xinjiang-slice.png" alt="沿新疆地形剖面找天山" width="380"></a>
+  <a href="docs/screenshots/piston-stroke.png"><img src="docs/screenshots/piston-stroke.png" alt="曲轴、气门与活塞" width="380"></a>
+  <a href="docs/screenshots/frog-extension.png"><img src="docs/screenshots/frog-extension.png" alt="蛙的后肢与蹼" width="380"></a>
 </p>
 
-[并排查看](docs/screenshots/latitude-pair.png) · [河谷道路](docs/screenshots/loess-valley.png) · [水的分解](docs/screenshots/particle-recombination.png) · [能源份额](docs/screenshots/total-share.png) · [扇形卷帽](docs/screenshots/cone-cap.png) · [风筝横档](docs/screenshots/kite-symmetry.png)
+[凝固平台](docs/screenshots/cooling-plateau.png) · [砝码放反](docs/screenshots/pan-reversal.png) · [蜥蜴颈部](docs/screenshots/lizard-neck.png) · [湿地蓄水](docs/screenshots/wetland-storage.png) · [历法月首](docs/screenshots/month-wheel.png) · [小组分工](docs/screenshots/group-voice.png)
 
 <details>
 <summary>更多互动截图</summary>
 
-[白光色带](docs/screenshots/prism-bench.png) · [滑轮绕法](docs/screenshots/supporting-strands.png) · [打开细胞](docs/screenshots/leaf-window.png) · [透镜光路](docs/screenshots/ray-junction.png) · [山脊通视](docs/screenshots/ridge-sightline.png) · [帆船与海平面](docs/screenshots/sail-horizon.png) · [地表辐射](docs/screenshots/infrared-paths.png) · [器官与细胞](docs/screenshots/immune-scope.png) · [历法](docs/screenshots/intercalary-month.png)
+[留图对照](docs/screenshots/latitude-curtain.png) · [地形剖面](docs/screenshots/xinjiang-slice.png) · [白光色带](docs/screenshots/prism-bench.png) · [滑轮绕法](docs/screenshots/supporting-strands.png) · [打开细胞](docs/screenshots/leaf-window.png) · [透镜光路](docs/screenshots/ray-junction.png) · [山脊通视](docs/screenshots/ridge-sightline.png) · [帆船与海平面](docs/screenshots/sail-horizon.png) · [地表辐射](docs/screenshots/infrared-paths.png) · [器官与细胞](docs/screenshots/immune-scope.png) · [历法](docs/screenshots/intercalary-month.png)
 
 [三角形旋转](docs/screenshots/triangle-turn.png) · [两次反射](docs/screenshots/double-mirror.png) · [英语推断](docs/screenshots/clue-caps.png) · [表格对读](docs/screenshots/reading-gap.png) · [蜗牛路线](docs/screenshots/snail-trace.png)
 
@@ -47,11 +47,11 @@ Knowhow 是面向一至九年级的离线学习工具。按年级和学科查找
 
 [山脊通视](docs/screenshots/line-of-sight.png) · [地轴倾角](docs/screenshots/tilt-orbit.png) · [英语图注](docs/screenshots/moon-caption.png) · [史料对读](docs/screenshots/archive.png) · [表决规则](docs/screenshots/vote.png)
 
-[本版 159 张截图与操作说明](handoff/R877/README.md) · [往期示例](CHANGELOG.md)
+[本版 212 张截图与操作说明](handoff/R878/README.md) · [往期示例](CHANGELOG.md)
 
 </details>
 
-**定制互动**　在支持的知识点打开「定制互动 → 离线编排对照」，每次只改一个条件，记下两至四组，保存后可断网导入。有两套教具时，可用「编排教具」切换。想让模型帮忙编排，可在解压目录运行 `python3 coach.py` 接入自己的 API。[使用说明](handoff/R854/README.md#定制互动) · [逐卡覆盖](handoff/R877/interaction-coverage.csv) · [分年级清单](handoff/R877/grade-coverage.csv)
+**定制互动**　在支持的知识点打开「定制互动 → 离线编排对照」，每次只改一个条件，记下两至四组，保存后可断网导入。有两套教具时，可用「编排教具」切换。想让模型帮忙编排，可在解压目录运行 `python3 coach.py` 接入自己的 API。[使用说明](handoff/R854/README.md#定制互动) · [逐卡覆盖](handoff/R878/interaction-coverage.csv) · [分年级清单](handoff/R878/grade-coverage.csv)
 
 ## 数据与开发
 

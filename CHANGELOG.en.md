@@ -6,6 +6,10 @@ Counts, downloads and outstanding checks refer to the versions listed below.
 
 ## Version history
 
+**R878 Engines, living structures and PE observations** · [Study guide](handoff/R878/README.md) · [By grade and subject](handoff/R878/grade-coverage.csv)
+
+Turn a crankshaft, follow the position of each valve, extend a frog’s hind leg and inspect its webbing. The update revises 139 physics and 109 biology activities. Seven history and civics activities now have interactive diagrams alongside their earlier questions. PE gains 82 lessons, 164 questions and 82 links. Lesson grades for thematic teacher guides are suggestions.
+
 **R877 Compare observations, read maps and explore chemistry and art** · [Study guide](handoff/R877/README.md) · [By grade and subject](handoff/R877/grade-coverage.csv)
 
 Pin a diagram, change a setting and compare the two views with a divider or linked zoom. This works offline. Some earlier diagrams support comparison only. The update revises 92 geography and 103 chemistry activities, and adds 93 art lessons with 186 questions and 93 links.

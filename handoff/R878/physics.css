@@ -1,0 +1,29 @@
+.project-lab.physics878{--h878-ink:#12435d;--h878-ink2:#20577a;--h878-tint:#e8f4fb}
+.physics878 .project-stage{background:var(--h878-tint);box-shadow:0 0 0 1px #12435d15}
+.physics878 .project-stage svg,.physics878 .h878-still svg{font:550 14px system-ui,sans-serif;font-variant-numeric:tabular-nums}
+.physics878 .project-row strong,.physics878 .h878-origin{color:var(--h878-ink)}
+.physics878 .project-choices button[aria-pressed=true],.physics878 .project-check{background:var(--h878-ink);color:#fff}
+.physics878 .project-row input{accent-color:var(--h878-ink)}
+.physics878 .project-legends{border-inline-start:3px solid #357db3;padding:6px 12px;background:var(--h878-tint);color:var(--h878-ink)}
+.physics878 .h878-origin{display:block;margin-top:7px;overflow-wrap:anywhere;line-height:1.55;font-size:13px}
+.physics878 .h878-archive{margin-top:7px;border:1px solid #c1d4d6;border-radius:12px;padding:8px 10px;color:var(--h878-ink);font-size:14px}
+.physics878 .h878-archive summary{cursor:pointer;font-weight:650;padding-block:6px}
+.physics878 .h878-archive button{margin:5px 6px 0 0;min-height:40px}
+.physics878 .h878-archive [hidden],.physics878 .h878-archive p:empty{display:none}
+.physics878 .h878-archive p{margin:7px 0;line-height:1.6}
+.physics878 .h878-tools{display:flex;align-items:center;flex-wrap:wrap}
+.physics878 .h878-tools span{color:var(--h878-ink2);font-weight:650;padding:4px}
+.physics878 .h878-still{max-width:580px;margin:auto}
+.physics878 .h878-still svg{display:block;width:100%;border-radius:8px;overflow:hidden}
+.physics878 .h878-panning{cursor:grab;touch-action:none;user-select:none}
+.physics878 .h878-panning:active{cursor:grabbing}
+@media(forced-colors:active){.physics878 .project-choices button[aria-pressed=true]{outline:2px solid Highlight}}
+.physics878 .p878-play{display:flex;align-items:center;gap:6px;flex-wrap:wrap;width:100%;padding-block:7px}
+.physics878 .p878-play span{font-size:13px;font-weight:600;color:#30516c;margin-right:auto;overflow-wrap:anywhere}
+.physics878 .p878-play button{min-height:39px;padding:6px 10px;border:1px solid #bcd4df;color:#16435e;background:#f6fafc;border-radius:10px;font:inherit;font-size:14px;cursor:pointer}
+.physics878 .p878-play button[aria-pressed]{min-width:56px;background:#125378;color:white}
+.physics878 .p878-play button[aria-pressed="true"]{background:#944821}
+.physics878 .p878-play button:focus-visible{outline:3px solid #ba5934;outline-offset:1px}
+.physics878 .p878-play button:hover{box-shadow:0 1px 5px #2338543b}
+.physics878 .project-stage svg [data-tap]{cursor:pointer}
+@media(max-width:500px){.physics878 .p878-play span{flex:1 1 100%}.physics878 .p878-play button{flex:1 1 auto;padding:8px 5px}}

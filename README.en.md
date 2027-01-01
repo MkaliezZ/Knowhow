@@ -4,7 +4,7 @@
 
 Knowhow is an offline study app in Chinese for grades 1–9. Find a topic by grade and subject, explore it with an interactive model, then try a question and apply the idea to a new situation.
 
-**[Download R877 for offline study (development build, 23 subjects, 86 MB)](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R877/Knowhow-R877.zip)** · [Study guide](handoff/R877/README.md) · [SHA-256](handoff/R877/SHA256SUMS.txt) · [Latest release R744 (math and English)](https://github.com/MkaliezZ/Knowhow/releases/latest)
+**[Download R878 for offline study (development build, 23 subjects, 86 MB)](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R878/Knowhow-R878.zip)** · [Study guide](handoff/R878/README.md) · [SHA-256](handoff/R878/SHA256SUMS.txt) · [Latest release R744 (math and English)](https://github.com/MkaliezZ/Knowhow/releases/latest)
 
 Extract the entire ZIP and open `index.html` in a browser. Lessons, exercises, interactive tools and audio work offline. External textbook and curriculum links require internet access.
 
@@ -25,19 +25,19 @@ Extract the entire ZIP and open `index.html` in a browser. Lessons, exercises, i
 
 ![Home screen with subject cards, search and interactive lessons](docs/screenshots/home.png)
 
-Keep the sundial at 40° N as a reference, then move it to 75° N. Slide the divider or zoom in on both views. What changes?
+Move the crankshaft to 450°. Which valves are open? Now extend the frog’s hind leg and tap the webbing to see what changes.
 
 <p align="center">
-  <a href="docs/screenshots/latitude-curtain.png"><img src="docs/screenshots/latitude-curtain.png" alt="Slide between two sundial settings" width="380"></a>
-  <a href="docs/screenshots/xinjiang-slice.png"><img src="docs/screenshots/xinjiang-slice.png" alt="Tracing a mountain cross section" width="380"></a>
+  <a href="docs/screenshots/piston-stroke.png"><img src="docs/screenshots/piston-stroke.png" alt="Crankshaft and piston" width="380"></a>
+  <a href="docs/screenshots/frog-extension.png"><img src="docs/screenshots/frog-extension.png" alt="A frog’s hind leg and webbing" width="380"></a>
 </p>
 
-[Side by side](docs/screenshots/latitude-pair.png) · [Valley roads](docs/screenshots/loess-valley.png) · [Water molecules](docs/screenshots/particle-recombination.png) · [Energy share](docs/screenshots/total-share.png) · [Cone hat](docs/screenshots/cone-cap.png) · [Kite frame](docs/screenshots/kite-symmetry.png)
+[Freezing curve](docs/screenshots/cooling-plateau.png) · [Reversed balance](docs/screenshots/pan-reversal.png) · [Lizard neck](docs/screenshots/lizard-neck.png) · [Wetlands](docs/screenshots/wetland-storage.png) · [Calendar](docs/screenshots/month-wheel.png) · [Equal participation](docs/screenshots/group-voice.png)
 
 <details>
 <summary>More activity screenshots</summary>
 
-[Prism](docs/screenshots/prism-bench.png) · [Pulley](docs/screenshots/supporting-strands.png) · [Open a cell](docs/screenshots/leaf-window.png) · [Lens](docs/screenshots/ray-junction.png) · [Mountain sightlines](docs/screenshots/ridge-sightline.png) · [Sailboat](docs/screenshots/sail-horizon.png) · [Infrared radiation](docs/screenshots/infrared-paths.png) · [Organs and cells](docs/screenshots/immune-scope.png) · [Calendar](docs/screenshots/intercalary-month.png)
+[Slide to compare](docs/screenshots/latitude-curtain.png) · [Terrain](docs/screenshots/xinjiang-slice.png) · [Prism](docs/screenshots/prism-bench.png) · [Pulley](docs/screenshots/supporting-strands.png) · [Open a cell](docs/screenshots/leaf-window.png) · [Lens](docs/screenshots/ray-junction.png) · [Mountain sightlines](docs/screenshots/ridge-sightline.png) · [Sailboat](docs/screenshots/sail-horizon.png) · [Infrared radiation](docs/screenshots/infrared-paths.png) · [Organs and cells](docs/screenshots/immune-scope.png) · [Calendar](docs/screenshots/intercalary-month.png)
 
 [Triangle rotation](docs/screenshots/triangle-turn.png) · [Two reflections](docs/screenshots/double-mirror.png) · [English clues](docs/screenshots/clue-caps.png) · [Compare columns](docs/screenshots/reading-gap.png) · [Snail path](docs/screenshots/snail-trace.png)
 
@@ -47,11 +47,11 @@ Keep the sundial at 40° N as a reference, then move it to 75° N. Slide the div
 
 [Ridge visibility](docs/screenshots/line-of-sight.png) · [Earth’s axis](docs/screenshots/tilt-orbit.png) · [English captions](docs/screenshots/moon-caption.png) · [Source comparison](docs/screenshots/archive.png) · [Ballot rules](docs/screenshots/vote.png)
 
-[All 159 new screenshots and activities](handoff/R877/README.md) · [Previous activities](CHANGELOG.en.md)
+[All 212 new screenshots and activities](handoff/R878/README.md) · [Previous activities](CHANGELOG.en.md)
 
 </details>
 
-**Custom activities.** On supported topics, open 定制互动 → 离线编排对照. Record two to four settings, changing one control at a time. Save and import the JSON offline. Where both models are available, switch between them in 编排教具. For optional AI generation, run `python3 coach.py` and configure your own API. [Instructions](handoff/R854/README.md#定制互动) · [Coverage by card](handoff/R877/interaction-coverage.csv) · [By grade and subject](handoff/R877/grade-coverage.csv)
+**Custom activities.** On supported topics, open 定制互动 → 离线编排对照. Record two to four settings, changing one control at a time. Save and import the JSON offline. Where both models are available, switch between them in 编排教具. For optional AI generation, run `python3 coach.py` and configure your own API. [Instructions](handoff/R854/README.md#定制互动) · [Coverage by card](handoff/R878/interaction-coverage.csv) · [By grade and subject](handoff/R878/grade-coverage.csv)
 
 ## Data and development
 
