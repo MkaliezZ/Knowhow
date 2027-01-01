@@ -13,6 +13,7 @@ assert.equal(code.split(hook).length,2);
 const context=vm.createContext({window:{},URL,URLSearchParams,console});
 try{
   vm.runInContext(code.replace(hook,hook+`window.capture={model,grades,workshops,studyR849,remapR849,
+    r892:typeof topics892==='undefined'?null:{topics892,labs892,topic892Key,lingua892Labs,inquiry892Labs,focus892Labs,comparisons892},
     r891:typeof topics891==='undefined'?null:{topics891,labs891,topic891Key,stats891Labs,quantity891Labs},
     r890:typeof topics890==='undefined'?null:{topics890,labs890,topic890Key,human890Labs,math890Labs},
     r889:typeof topics889==='undefined'?null:{topics889,labs889,topic889Key,nature889Labs,math889Labs},
@@ -2270,6 +2271,90 @@ if(context.window.capture.r891){
     }
   }
   console.log('R891',seen.size,'individual models,',topics891.length,'new topics,',pages.size,'source pages,',clauses.size,'stage references');
+}
+if(context.window.capture.r892){
+  const {topics892,labs892,topic892Key,lingua892Labs,inquiry892Labs,focus892Labs,comparisons892}=context.window.capture.r892;
+  const seen=new Set(),models=new Set(),prompts=new Set(),titles=new Set(),pages=new Set(),clauses=new Set();
+  for(const [bank,subject,total] of [[lingua892Labs,'情境',223],[inquiry892Labs,'情境',170],[focus892Labs,'情境',14],[labs892,'情境',64]]){
+    assert.equal(Object.keys(bank).length,total);
+    for(const [id,entry] of Object.entries(bank)){
+      assert(!seen.has(id)&&entry.title&&entry.model&&typeof entry.run==='function',id);
+      assert(!models.has(entry.model),entry.model);models.add(entry.model);
+      assert(w.has(id)&&w.focused(id),id);
+      assert.equal(m.byKey.get(m.owners.get(id))?.subject,subject==='情境'?(({'math':'数学','biology':'生物','geography':'地理','civics':'道德与法治','science':'科学','chemistry':'化学','physics':'物理','it':'信息科技','pe':'体育与健康','labor':'劳动','practice':'综合实践活动','english':'英语','arts':'艺术','history':'历史'})[id.split('.')[0]]):subject,id);
+      seen.add(id);
+    }
+  }
+  // Confirm both routes and both worked examples in each comparison.
+  const curated=new Set(), endpoints=new Set();
+  let cross=0;
+  for(const [from,to,why,a,b,kind] of comparisons892){
+    assert.equal(kind,'compare');
+    assert(why&&why.length>=15&&from!==to&&a!==b);
+    assert.equal(m.owners.get(a),from);
+    assert.equal(m.owners.get(b),to);
+    const pair=[from,to].sort().join('|');
+    assert(!curated.has(pair),pair);
+    curated.add(pair);
+    if(m.byKey.get(from).subject!==m.byKey.get(to).subject)cross++;
+    for(const [k,t,id,peer] of [[from,to,a,b],[to,from,b,a]]){
+      endpoints.add(k);
+      assert(!m.byKey.get(k).material&&!id.includes('@'),id);
+      assert(m.examples.get(id)[1]>=1&&m.examples.get(id)[1]<=9,id);
+      assert(w.has(id)&&w.focused(id),id);
+      assert(m.exercises(m.examples.get(id)).length>=2,id);
+      assert.equal(m.relations.get(k).filter(r=>r.start===id&&r.example===peer&&r.scope===kind&&r.why===why&&r.to===t).length,1,id);
+    }
+  }
+  assert.equal(curated.size,114);
+  assert.equal(cross,35);
+  assert.equal(endpoints.size,195);
+  const inScope=id=>id&&!id.includes('@')&&m.examples.has(id)&&m.examples.get(id)[1]>=1&&m.examples.get(id)[1]<=9;
+  const scopedCards=new Set([...m.owners].filter(([id,k])=>inScope(id)&&!m.byKey.get(k).material).map(([,k])=>k));
+  for(const k of scopedCards){
+    const links=m.relations.get(k).filter(r=>r.to!==k&&scopedCards.has(r.to)&&inScope(r.start)&&inScope(r.example)&&r.why);
+    assert(links.length,k+' has no grade 1–9 comparison');
+  }
+  console.log('R892 comparisons',curated.size,'cross-subject',cross,'linked grade 1–9 cards',scopedCards.size);
+  const d=context.window.studyData.find(x=>x.name==='physics');
+  for(const [id,t] of Object.entries({...d.tasks,...d.more}))if(!/\.r892\./.test(id)){
+    titles.add(t.title);
+    for(const q of t.pair)prompts.add(q.prompt);
+  }
+  for(const [rows,bank,key] of [[topics892,labs892,topic892Key]]){
+    assert.equal(rows.length,Object.keys(bank).length);
+    for(const [n,grade,volume,page,clause,card,title,rule,goal,peer,why] of rows){
+      const id=key(n),to='physics.'+peer,t=d.more[id];
+      assert(m.examples.has(id)&&t.grade===grade&&t.title===title&&!titles.has(title),id);
+      assert.equal(m.owners.get(id),'物理/'+card);
+      titles.add(title);
+      assert.equal(t.ref,'physics/moe-physics-2025/'+clause);
+      const [label,url]=d.standards[t.ref],printed=Number(url.split('#page=')[1])-3;
+      assert(label.includes('第'+printed)&&printed>0,id);
+      assert.equal(t.level,'第四学段',id);
+      assert.equal(grade,Number(volume[1]),id);
+      assert([8,9].includes(grade)&&grade===t.bookGrade&&grade===t.scheduledGrade,id);
+      const offset={p8a:7,p8b:5,p9a:7}[volume];
+      assert(Number.isInteger(offset)&&Number.isInteger(page)&&page>0,id);
+      const pos=page+offset;
+      assert(t.book[1]==='印刷第'+page+'页（'+'PDF'+'第'+pos+'页）',id);
+      assert(t.book[2].startsWith('https://')&&t.book[2].endsWith('#page='+pos),id);
+      assert.equal(t.refs[0][1],'学段对照');
+      pages.add(t.book[2]);clauses.add(t.ref);
+      assert(d.standards[t.ref][3].filter(x=>x===id).length===1,id);
+      assert(m.byKey.get(t.card).details.some(x=>x.topic===id&&x.rule===rule&&x.page===Number(d.standards[t.ref][1].split("#page=")[1])-3&&x.page>0),id);
+      for(const [a,b] of [[id,to],[to,id]])assert(m.relations.get(m.owners.get(a)).some(x=>x.start===a&&x.example===b&&x.why&&x.to===m.owners.get(b)),a);
+      const qs=m.exercises(m.examples.get(id));
+      assert.equal(qs.length,2);
+      for(const [i,q] of qs.entries()){
+        assert(q.id===id+(i?'.transfer':'.basic')&&q.prompt&&!prompts.has(q.prompt)&&q.feedback&&q.hint,q.id);
+        assert.equal(new Set(q.options).size,3);
+        assert.equal(q.answer.slice(4),q.options['ABC'.indexOf(q.answer[0])]);
+        prompts.add(q.prompt);
+      }
+    }
+  }
+  console.log('R892',seen.size,'individual models,',topics892.length,'new topics,',pages.size,'source pages,',clauses.size,'stage references');
 }
 const bySubject={};
 const version=w.version||(w.media?'R850':'R849');

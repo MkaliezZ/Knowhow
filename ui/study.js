@@ -51,6 +51,8 @@ function startStudy(newCards, previous, core, hosted, supplement, grades, audit)
   registerTopics889(grades);
   registerTopics890(grades);
   registerTopics891(grades);
+  registerTopics892(grades);
+  grades.links.push(...comparisons892);
   const extended = {
     ...grades,
     cards:grades.cards.concat(previous.cards, newCards.cards),
@@ -1162,7 +1164,7 @@ function mountConcepts(core, hosted, supplement, grades) {
       box.append(...choices,result,ref(section,url),node('p','',drill.id+' · '+drill.ref));
       work.append(box);
     }
-    if(hosted&&(!/\.r(849|851|852|853|854|855|856|857|858|859|860|861b?|862|863|864|865|866|867|868|869|870|871|872|873|874|875|876|877|878|879|880|881|882|883|884|885|886|887|888|889|890|891)\./.test(e[0])||lesson?.origin)) work.append(btn('查看原任务与诊断练习',()=>run(async()=>{
+    if(hosted&&(!/\.r(849|851|852|853|854|855|856|857|858|859|860|861b?|862|863|864|865|866|867|868|869|870|871|872|873|874|875|876|877|878|879|880|881|882|883|884|885|886|887|888|889|890|891|892)\./.test(e[0])||lesson?.origin)) work.append(btn('查看原任务与诊断练习',()=>run(async()=>{
       const tid=grades.lessons[e[0]]?.origin||e[0];
       history.pushState(null,'','#topic='+encodeURIComponent(tid));
       await select(tid,false);
@@ -1172,7 +1174,11 @@ function mountConcepts(core, hosted, supplement, grades) {
     const relevant=relations.get(k).filter(r=>r.to!==k);
     // Keep the selected example's evidence first, even on densely linked cards.
     const peers=[], linked=new Set();
-    for(const r of [...relevant.filter(r=>r.start===e[0]),...relevant.filter(r=>r.start!==e[0])]) {
+    // Prefer the selected lesson's own comparisons before removing duplicate destinations.
+    // On a compulsory lesson, keep links to the same stage ahead of senior examples.
+    const compulsory=id=>examples.get(id)?.[1]>=1&&examples.get(id)[1]<=9;
+    const rank=r=>(compulsory(e[0])&&!compulsory(r.example)?4:0)+(r.start===e[0]?0:2)+(r.scope==='compare'?0:1);
+    for(const r of relevant.sort((a,b)=>rank(a)-rank(b))) {
       if(linked.has(r.to)) continue;
       peers.push(r); linked.add(r.to);
       if(peers.length===4) break;
@@ -1181,7 +1187,7 @@ function mountConcepts(core, hosted, supplement, grades) {
       rail.append(node('h3','','关联知识点'));
       for(const route of peers) {
         const dest=byKey.get(route.to), sample=examples.get(route.example);
-        const label=(dest.subject===c.subject?'':'跨科')+(route.scope===2?'观察活动':route.forward?'应用':'回顾');
+        const label=(dest.subject===c.subject?'':'跨科')+(route.scope==='compare'?'对照':route.scope===2?'观察活动':route.forward?'应用':'回顾');
         const b=btn('',()=>openCard(dest,route.example,grades.transferFrom[route.start]?.includes(route.example)?1:0),'related-card');
         b.append(node('small','',label+' · '+dest.subject+' · '+gradeText(sample[1])),
           node('strong','',dest.title+'  →'),node('span','',route.why));

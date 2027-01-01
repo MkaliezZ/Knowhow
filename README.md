@@ -4,7 +4,7 @@
 
 Knowhow 是面向一至九年级的离线学习工具。按年级和学科查找知识点，用互动教具试一试，再做基础题和迁移题，看看换个情境还能不能用上。
 
-**[下载 R891 离线学习包（开发版，23 科，约 89 MB）](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R891/Knowhow-R891.zip)** · [使用说明](handoff/R891/README.md) · [SHA-256](handoff/R891/SHA256SUMS.txt) · [最新正式版 R744（数学与英语）](https://github.com/MkaliezZ/Knowhow/releases/latest)
+**[下载 R892 离线学习包（开发版，23 科，约 90 MB）](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R892/Knowhow-R892.zip)** · [使用说明](handoff/R892/README.md) · [SHA-256](handoff/R892/SHA256SUMS.txt) · [最新正式版 R744（数学与英语）](https://github.com/MkaliezZ/Knowhow/releases/latest)
 
 完整解压 ZIP，用浏览器打开 `index.html`。讲解、习题、教具和录音都能离线使用，查看外部教材和课标原页需要联网。
 
@@ -25,14 +25,14 @@ Knowhow 是面向一至九年级的离线学习工具。按年级和学科查找
 
 ![学习首页，可按学科选课、搜索知识点或打开互动课堂](docs/screenshots/home.png)
 
-点一下纸样的外边，折成立方体时它会和哪条边合在一起？再把气球调成又大又红，听听英语里两个词的先后。
+点开细胞核，比较动植物细胞。再把电压调到相同的值，哪个电阻通过的电流更大？
 
 <p align="center">
-  <a href="docs/screenshots/net-edge-match.png"><img src="docs/screenshots/net-edge-match.png" alt="纸盒剪口配对" width="380"></a>
-  <a href="docs/screenshots/balloon-directions.png"><img src="docs/screenshots/balloon-directions.png" alt="听指令改变气球大小和颜色" width="380"></a>
+  <a href="docs/screenshots/inside-nucleus.png"><img src="docs/screenshots/inside-nucleus.png" alt="动植物细胞与核内示意" width="380"></a>
+  <a href="docs/screenshots/ohm-curves.png"><img src="docs/screenshots/ohm-curves.png" alt="欧姆定律与两条伏安曲线" width="380"></a>
 </p>
 
-[七巧板](docs/screenshots/tangram-sail.png) · [直方图](docs/screenshots/histogram-span.png) · [转盘](docs/screenshots/spinner-pairs.png) · [田界](docs/screenshots/shared-border.png) · [糖水](docs/screenshots/matched-water.png) · [旧校园](docs/screenshots/campus-rebuild.png) · [叶肉细胞](docs/screenshots/mesophyll-inside.png)
+[显微镜](docs/screenshots/field-target.png) · [滑轮组](docs/screenshots/pulley-distance.png) · [盐田补水](docs/screenshots/back-to-brine.png) · [桔槔取水](docs/screenshots/shaduf-weight.png) · [影长记录](docs/screenshots/shadow-notebook.png) · [英语问答](docs/screenshots/rain-advice.png) · [里程仪](docs/screenshots/odometer-hours.png)
 
 <details>
 <summary>更多互动截图</summary>
@@ -47,11 +47,11 @@ Knowhow 是面向一至九年级的离线学习工具。按年级和学科查找
 
 [山脊通视](docs/screenshots/line-of-sight.png) · [地轴倾角](docs/screenshots/tilt-orbit.png) · [英语图注](docs/screenshots/moon-caption.png) · [史料对读](docs/screenshots/archive.png) · [表决规则](docs/screenshots/vote.png)
 
-[本版 52 张截图与操作说明](handoff/R891/README.md) · [往期示例](CHANGELOG.md)
+[本版 76 张截图与操作说明](handoff/R892/README.md) · [往期示例](CHANGELOG.md)
 
 </details>
 
-**定制互动**　在支持的知识点打开「定制互动 → 离线编排对照」，每次只改一个条件，记下两至四组，保存后可断网导入。在「编排教具」中切换可用的专项、共用或原活动。导入时会核对教具和参数。想让模型帮忙编排，可在解压目录运行 `python3 coach.py` 接入自己的 API。[使用说明](handoff/R854/README.md#定制互动) · [逐卡覆盖](handoff/R891/interaction-coverage.csv) · [分年级清单](handoff/R891/grade-coverage.csv)
+**定制互动**　在支持的知识点打开「定制互动 → 离线编排对照」，每次只改一个条件，记下两至四组，保存后可断网导入。在「编排教具」中切换可用的专项、共用或原活动。导入时会核对教具和参数。想让模型帮忙编排，可在解压目录运行 `python3 coach.py` 接入自己的 API。[使用说明](handoff/R854/README.md#定制互动) · [逐卡覆盖](handoff/R892/interaction-coverage.csv) · [分年级清单](handoff/R892/grade-coverage.csv)
 
 ## 数据与开发
 

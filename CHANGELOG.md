@@ -6,6 +6,10 @@
 
 ## 版本记录
 
+**R892 细胞剖面、欧姆定律与跨课对照** · [操作说明](handoff/R892/README.md) · [登记倒查](handoff/R892/register-coverage.csv) · [离线包](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R892/Knowhow-R892.zip) · [SHA-256](handoff/R892/SHA256SUMS.txt)
+
+点开细胞边界和细胞核，在同一电压下比较两组电流。物理新增 64 项、128 道原创练习和 64 条关联。更新理科 170 项、英语 223 项及其他互动 14 项。另补 114 组双向对照，其中 35 组跨学科。
+
 **R891 纸盒接缝、直方图与英语听说** · [操作说明](handoff/R891/README.md) · [登记倒查](handoff/R891/register-coverage.csv) · [离线包](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R891/Knowhow-R891.zip) · [SHA-256](handoff/R891/SHA256SUMS.txt)
 
 更新数学互动 198 项。英语新增 91 个知识点和 91 条关联，一、二年级配 24 道不计分的课堂观察提示，三至九年级配 158 道计分题。对照 17 册教材的 91 个印刷页和 57 条学段或语法附录。

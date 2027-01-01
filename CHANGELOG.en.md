@@ -6,6 +6,10 @@ Counts, downloads and outstanding checks refer to the versions listed below.
 
 ## Version history
 
+**R892 Inside a cell, Ohm’s law and comparisons across lessons** · [Guide](handoff/R892/README.md) · [Register check](handoff/R892/register-coverage.csv) · [Offline ZIP](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R892/Knowhow-R892.zip) · [SHA-256](handoff/R892/SHA256SUMS.txt)
+
+Select a cell boundary or nucleus, or compare currents at a fixed voltage. The 64 new physics lessons include 128 original questions and 64 links, with 56 textbook pages and 43 curriculum references. Updated 170 science, 223 English and 14 other activities. The 114 new two-way comparisons include 35 across subjects.
+
 **R891 Cube nets, histograms and spoken English** · [Guide](handoff/R891/README.md) · [Register check](handoff/R891/register-coverage.csv) · [Offline ZIP](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R891/Knowhow-R891.zip) · [SHA-256](handoff/R891/SHA256SUMS.txt)
 
 Tap a cut edge to find its partner, or slide the ends of a histogram interval. The 198 revised maths activities include 82 on quantities. The 91 new English topics add 91 links, 24 unscored observation prompts in grades 1–2 and 158 scored questions in grades 3–9. We checked 91 printed pages across 17 textbooks and 57 stage or grammar entries.
