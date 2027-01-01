@@ -13,6 +13,7 @@ assert.equal(code.split(hook).length,2);
 const context=vm.createContext({window:{},URL,URLSearchParams,console});
 try{
   vm.runInContext(code.replace(hook,hook+`window.capture={model,grades,workshops,studyR849,remapR849,
+    r888:typeof topics888==='undefined'?null:{topics888,labs888,topic888Key,civicMore888Labs,reading888Labs,pages888Labs},
     r887:typeof topics887==='undefined'?null:{topics887,labs887,topic887Key,civicMore887Labs,reading887Labs,lessons887Labs},
     r886:typeof topics886==='undefined'?null:{topics886,labs886,topic886Key,civics886Labs,art886Labs,reading886Labs,lessons886Labs},
     r885:typeof topics885==='undefined'?null:{topics885,labs885,topic885Key,history885Labs,world885Labs,science885Labs,remaining885Labs,timetable885Labs},
@@ -1974,6 +1975,56 @@ if(context.window.capture.r887){
     }
   }
   console.log('R887',seen.size,'individual models,',topics887.length,'new topics,',pages.size,'source pages,',clauses.size,'stage references');
+}
+if(context.window.capture.r888){
+  const {topics888,labs888,topic888Key,civicMore888Labs,reading888Labs,pages888Labs}=context.window.capture.r888;
+  const seen=new Set(),models=new Set(),prompts=new Set(),titles=new Set(),pages=new Set(),clauses=new Set();
+  for(const [bank,subject,total] of [[civicMore888Labs,'情境',220],[reading888Labs,'情境',184],[pages888Labs,'情境',214],[labs888,'情境',66]]){
+    assert.equal(Object.keys(bank).length,total);
+    for(const [id,entry] of Object.entries(bank)){
+      assert(!seen.has(id)&&entry.title&&entry.model&&typeof entry.run==='function',id);
+      assert(!models.has(entry.model),entry.model);models.add(entry.model);
+      assert(w.has(id)&&w.focused(id),id);
+      assert.equal(m.byKey.get(m.owners.get(id))?.subject,subject==='情境'?(({'math':'数学','biology':'生物','geography':'地理','civics':'道德与法治','science':'科学','chemistry':'化学','physics':'物理','it':'信息科技','pe':'体育与健康','labor':'劳动','practice':'综合实践活动','english':'英语','arts':'艺术','history':'历史'})[id.split('.')[0]]):subject,id);
+      seen.add(id);
+    }
+  }
+  const d=context.window.studyData.find(x=>x.name==='science');
+  for(const [id,t] of Object.entries({...d.tasks,...d.more}))if(!/\.r888\./.test(id)){
+    titles.add(t.title);
+    for(const q of t.pair)prompts.add(q.prompt);
+  }
+  for(const [rows,bank,key] of [[topics888,labs888,topic888Key]]){
+    assert.equal(rows.length,Object.keys(bank).length);
+    for(const [n,grade,volume,page,clause,card,title,rule,goal,peer,why] of rows){
+      const id=key(n),to='science.'+peer,t=d.more[id];
+      assert(m.examples.has(id)&&t.grade===grade&&t.title===title&&!titles.has(title),id);
+      assert.equal(m.owners.get(id),'科学/'+card);
+      titles.add(title);
+      assert.equal(t.ref,'science/moe-science-2025/'+clause);
+      assert.equal(t.refs[0][1],'学段对照');
+      const level='第'+'一二三四'[grade<=2?0:grade<=4?1:grade<=6?2:3]+'学段';
+      assert(d.standards[t.ref][0].startsWith(level),id);
+      assert.equal(grade,Number(volume[0]),id);
+      const fig=page+(grade<7?(['4b','5b','6b'].includes(volume)?3:5):(['8a','9a'].includes(volume)?6:7));
+      assert(t.book[1]==='印刷第'+page+'页（PDF 第'+fig+'页）',id);
+      assert(t.book[2].startsWith('https://')&&t.book[2].endsWith('#page='+fig),id);
+      pages.add(t.book[2]);clauses.add(t.ref);
+      if(t.bookExtra)pages.add(t.bookExtra[2]);
+      assert(d.standards[t.ref][3].filter(x=>x===id).length===1,id);
+      assert(m.byKey.get(t.card).details.some(x=>x.topic===id&&x.rule===rule&&x.page>0),id);
+      for(const [a,b] of [[id,to],[to,id]])assert(m.relations.get(m.owners.get(a)).some(x=>x.start===a&&x.example===b&&x.why&&x.to===m.owners.get(b)),a);
+      const qs=m.exercises(m.examples.get(id));
+      assert.equal(qs.length,2);
+      for(const [i,q] of qs.entries()){
+        assert(q.id===id+(i?'.transfer':'.basic')&&q.prompt&&!prompts.has(q.prompt)&&q.feedback&&q.hint,q.id);
+        assert.equal(new Set(q.options).size,3);
+        assert.equal(q.answer.slice(4),q.options['ABC'.indexOf(q.answer[0])]);
+        prompts.add(q.prompt);
+      }
+    }
+  }
+  console.log('R888',seen.size,'individual models,',topics888.length,'new topics,',pages.size,'source pages,',clauses.size,'stage references');
 }
 const bySubject={};
 const version=w.version||(w.media?'R850':'R849');

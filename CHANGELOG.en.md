@@ -6,6 +6,10 @@ Counts, downloads and outstanding checks refer to the versions listed below.
 
 ## Version history
 
+**R888 Asteroids, split views and reading in English** · [Guide](handoff/R888/README.md) · [Register check](handoff/R888/register-coverage.csv) · [Offline ZIP](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R888/Knowhow-R888.zip) · [SHA-256](handoff/R888/SHA256SUMS.txt)
+
+Drag the divider in 220 updated civic activities or trace evidence in 398 revised English activities. The 66 new science topics include 132 original questions and 66 links. We checked 56 textbook pages against 44 stage references.
+
 **R887 Roof profiles, timelines and evidence in English** · [Guide](handoff/R887/README.md) · [Register check](handoff/R887/register-coverage.csv) · [Offline ZIP](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R887/Knowhow-R887.zip) · [SHA-256](handoff/R887/SHA256SUMS.txt)
 
 Explore 230 civic activities and 374 English activities. The 28 new art lessons include 56 original questions and 28 links. We checked 28 textbook pages and used 22 existing stage references. The server returned 403 for the standards PDF.

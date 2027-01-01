@@ -6,6 +6,10 @@
 
 ## 版本记录
 
+**R888 小行星带、分屏观察与英语阅读** · [操作说明](handoff/R888/README.md) · [登记倒查](handoff/R888/register-coverage.csv) · [离线包](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R888/Knowhow-R888.zip) · [SHA-256](handoff/R888/SHA256SUMS.txt)
+
+更新道德与法治 220 项、英语 398 项。科学新增 66 个知识点、132 道原创题和 66 条关联，核对 56 处教材原页和 44 条学段要求。
+
 **R887 屋顶观察、时间线与英语证据** · [操作说明](handoff/R887/README.md) · [登记倒查](handoff/R887/register-coverage.csv) · [离线包](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R887/Knowhow-R887.zip) · [SHA-256](handoff/R887/SHA256SUMS.txt)
 
 更新道德与法治 230 项和英语 374 项。艺术新增 28 个知识点、56 道原创题和 28 条关联。
