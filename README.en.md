@@ -4,7 +4,7 @@
 
 Knowhow is an offline study app in Chinese for grades 1–9. Find a topic by grade and subject, explore it with an interactive model, then try a question and apply the idea to a new situation.
 
-**[Download R900 for offline study (development build, 23 subjects, 92 MB)](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R900/Knowhow-R900.zip)** · [Study guide](handoff/R900/README.md) · [SHA-256](handoff/R900/SHA256SUMS.txt) · [Latest release R744 (math and English)](https://github.com/MkaliezZ/Knowhow/releases/latest)
+**[Download R901 for offline study (development build, 23 subjects, 92 MB)](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R901/Knowhow-R901.zip)** · [Study guide](handoff/R901/README.md) · [SHA-256](handoff/R901/SHA256SUMS.txt) · [Latest release R744 (math and English)](https://github.com/MkaliezZ/Knowhow/releases/latest)
 
 Extract the entire ZIP and open `index.html` in a browser. Lessons, exercises, interactive tools and audio work offline. External textbook and curriculum links require internet access.
 
@@ -25,14 +25,14 @@ Extract the entire ZIP and open `index.html` in a browser. Lessons, exercises, i
 
 ![Home screen with subject cards, search and interactive lessons](docs/screenshots/home.png)
 
-How long is a ribbon wound twice around a cylinder? Trace it on a flat sheet. Then roll a sector into a cone and watch its two straight edges meet.
+How much of a globe can you see from one spot? Move the camera to find the horizon. Then rearrange a radar chart and see how its shape changes even when the scores stay the same.
 
 <p align="center">
-  <a href="docs/screenshots/helix-and-strip.png"><img src="docs/screenshots/helix-and-strip.png" alt="A helix and its flat pattern" width="380"></a>
-  <a href="docs/screenshots/cone-paper-bending.png"><img src="docs/screenshots/cone-paper-bending.png" alt="Rolling a cone" width="380"></a>
+  <a href="docs/screenshots/horizon-tangent-globe.png"><img src="docs/screenshots/horizon-tangent-globe.png" alt="Finding the horizon" width="380"></a>
+  <a href="docs/screenshots/radar-axis-order.png"><img src="docs/screenshots/radar-axis-order.png" alt="Reordering a radar chart" width="380"></a>
 </p>
 
-[Polygon angles](docs/screenshots/seven-triangle-slices.png) · [Aperture](docs/screenshots/pinhole-screen-scale.png) · [Temperature](docs/screenshots/crossing-zero-scale.png) · [Sound scale](docs/screenshots/sound-time-scales.png) · [Paper flag](docs/screenshots/paper-flag-sweep.png) · [Shelf space](docs/screenshots/two-shelf-clearance.png) · [English budget](docs/screenshots/budget-amounts.png) · [Microscope](docs/screenshots/microscope-fibre-window.png)
+[Clouds and rain](docs/screenshots/cloud-curtain-observations.png) · [A polar section](docs/screenshots/south-polar-section.png) · [Watersheds](docs/screenshots/parallel-valley-raindrop.png) · [Album timing](docs/screenshots/album-overlap-seconds.png) · [Save a copy](docs/screenshots/bird-file-copy.png) · [Two alarms](docs/screenshots/timer-and-alarm.png) · [Shadows](docs/screenshots/shadow-story.png) · [A postcard](docs/screenshots/postcard-scene.png)
 
 <details>
 <summary>More activity screenshots</summary>
@@ -47,11 +47,11 @@ How long is a ribbon wound twice around a cylinder? Trace it on a flat sheet. Th
 
 [Ridge visibility](docs/screenshots/line-of-sight.png) · [Earth’s axis](docs/screenshots/tilt-orbit.png) · [English captions](docs/screenshots/moon-caption.png) · [Source comparison](docs/screenshots/archive.png) · [Ballot rules](docs/screenshots/vote.png)
 
-[All 104 new screenshots and activities](handoff/R900/README.md) · [Previous activities](CHANGELOG.en.md)
+[All 96 new screenshots and activities](handoff/R901/README.md) · [Previous activities](CHANGELOG.en.md)
 
 </details>
 
-**Custom activities.** On supported topics, open 定制互动 → 离线编排对照. Record two to four settings, changing one control at a time. Save and import the JSON offline. Use 编排教具 to choose an available lesson, shared or previous model. Imports check the model and its controls. For optional AI generation, run `python3 coach.py` and configure your own API. [Instructions](handoff/R854/README.md#定制互动) · [Coverage by card](handoff/R900/interaction-coverage.csv) · [By grade and subject](handoff/R900/grade-coverage.csv)
+**Custom activities.** On supported topics, open 定制互动 → 离线编排对照. Record two to four settings, changing one control at a time. Save and import the JSON offline. Use 编排教具 to choose an available lesson, shared or previous model. Imports check the model and its controls. For optional AI generation, run `python3 coach.py` and configure your own API. [Instructions](handoff/R854/README.md#定制互动) · [Coverage by card](handoff/R901/interaction-coverage.csv) · [By grade and subject](handoff/R901/grade-coverage.csv)
 
 ## Data and development
 

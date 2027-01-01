@@ -6,6 +6,10 @@
 
 ## 版本记录
 
+**R901 球面视野、云图和信息记录** · [操作说明](handoff/R901/README.md) · [登记倒查](handoff/R901/register-coverage.csv) · [离线包](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R901/Knowhow-R901.zip) · [SHA-256](handoff/R901/SHA256SUMS.txt)
+
+地理更新 32 项，可转动球面、对照云图与地面降雨。信息科技新增 48 个知识点、96 道原创题和 48 条双向关联，附[逐页记录](handoff/R901/page-review.csv)。化学更新 217 项、英语更新 186 项，核对五年级英语的 294 处跳转和 504 道原题。
+
 **R900 圆锥展开、绕线与劳动实践** · [操作说明](handoff/R900/README.md) · [登记倒查](handoff/R900/register-coverage.csv) · [离线包](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R900/Knowhow-R900.zip) · [SHA-256](handoff/R900/SHA256SUMS.txt)
 
 数学更新 32 项，可卷起圆锥纸样、对照彩线和展开图。劳动新增 50 个知识点、100 道原创题和 50 条双向关联，附[逐页记录](handoff/R900/page-review.csv)。科学与物理更新 210 项，英语更新 183 项，核对 394 处英语跳转和 592 道原题。

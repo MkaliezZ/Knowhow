@@ -60,6 +60,8 @@ function startStudy(newCards, previous, core, hosted, supplement, grades, audit)
   registerTopics898(grades);
   registerTopics899(grades);
   registerTopics900(grades);
+  registerTopics901(grades);
+  registerEnglishPractice899(pairs901,901,5);
   registerEnglishPractice899(pairs900,900,4);
   registerEnglishPractice899(pairs899,899,3);
   registerRecords898();
@@ -1206,7 +1208,7 @@ function mountConcepts(core, hosted, supplement, grades) {
       box.append(...choices,result,ref(section,url),node('p','',drill.id+' · '+drill.ref));
       work.append(box);
     }
-    if(hosted&&(!/\.r(849|851|852|853|854|855|856|857|858|859|860|861b?|862|863|864|865|866|867|868|869|870|871|872|873|874|875|876|877|878|879|880|881|882|883|884|885|886|887|888|889|890|891|892|893|894|895|896|897|898|899|900)\./.test(e[0])||lesson?.origin)) work.append(btn('查看原任务与诊断练习',()=>run(async()=>{
+    if(hosted&&(!/\.r(849|851|852|853|854|855|856|857|858|859|860|861b?|862|863|864|865|866|867|868|869|870|871|872|873|874|875|876|877|878|879|880|881|882|883|884|885|886|887|888|889|890|891|892|893|894|895|896|897|898|899|900|901)\./.test(e[0])||lesson?.origin)) work.append(btn('查看原任务与诊断练习',()=>run(async()=>{
       const tid=grades.lessons[e[0]]?.origin||e[0];
       history.pushState(null,'','#topic='+encodeURIComponent(tid));
       await select(tid,false);

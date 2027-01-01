@@ -6,6 +6,10 @@ Counts, downloads and outstanding checks refer to the versions listed below.
 
 ## Version history
 
+**R901 Globe views, satellite images and digital records** · [Guide](handoff/R901/README.md) · [Register check](handoff/R901/register-coverage.csv) · [Offline ZIP](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R901/Knowhow-R901.zip) · [SHA-256](handoff/R901/SHA256SUMS.txt)
+
+Compare satellite images with rainfall records in 32 revised geography activities. We added 48 IT lessons with 96 original questions and 48 links, updated 217 chemistry and 186 English activities, and checked 294 links to 504 grade 5 English questions. See the [page review](handoff/R901/page-review.csv).
+
 **R900 Paper cones, helices and practical work** · [Guide](handoff/R900/README.md) · [Register check](handoff/R900/register-coverage.csv) · [Offline ZIP](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R900/Knowhow-R900.zip) · [SHA-256](handoff/R900/SHA256SUMS.txt)
 
 Roll a sector into a cone or trace a helix across a flat sheet in 32 revised geometry activities. We added 50 practical work lessons with 100 original questions and 50 links, updated 210 physics and science activities and 183 English activities, and checked 394 English links covering 592 original questions. See the [page review](handoff/R900/page-review.csv).

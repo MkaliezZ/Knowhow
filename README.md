@@ -4,7 +4,7 @@
 
 Knowhow 是面向一至九年级的离线学习工具。按年级和学科查找知识点，用互动教具试一试，再做基础题和迁移题，看看换个情境还能不能用上。
 
-**[下载 R900 离线学习包（开发版，23 科，约 92 MB）](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R900/Knowhow-R900.zip)** · [使用说明](handoff/R900/README.md) · [SHA-256](handoff/R900/SHA256SUMS.txt) · [最新正式版 R744（数学与英语）](https://github.com/MkaliezZ/Knowhow/releases/latest)
+**[下载 R901 离线学习包（开发版，23 科，约 92 MB）](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R901/Knowhow-R901.zip)** · [使用说明](handoff/R901/README.md) · [SHA-256](handoff/R901/SHA256SUMS.txt) · [最新正式版 R744（数学与英语）](https://github.com/MkaliezZ/Knowhow/releases/latest)
 
 完整解压 ZIP，用浏览器打开 `index.html`。讲解、习题、教具和录音都能离线使用，查看外部教材和课标原页需要联网。
 
@@ -25,14 +25,14 @@ Knowhow 是面向一至九年级的离线学习工具。按年级和学科查找
 
 ![学习首页，可按学科选课、搜索知识点或打开互动课堂](docs/screenshots/home.png)
 
-绕纸筒两圈的彩线有多长？在展开图上追踪同一个点。再卷起扇形纸，看两条直边怎样合拢。
+站在一个位置，能看到多少球面？移动相机，找出标记刚好消失的地方。再给雷达图的坐标轴换个顺序，看分数不变时图形怎样改变。
 
 <p align="center">
-  <a href="docs/screenshots/helix-and-strip.png"><img src="docs/screenshots/helix-and-strip.png" alt="绕线和展开图" width="380"></a>
-  <a href="docs/screenshots/cone-paper-bending.png"><img src="docs/screenshots/cone-paper-bending.png" alt="把扇形卷成圆锥" width="380"></a>
+  <a href="docs/screenshots/horizon-tangent-globe.png"><img src="docs/screenshots/horizon-tangent-globe.png" alt="球面视野" width="380"></a>
+  <a href="docs/screenshots/radar-axis-order.png"><img src="docs/screenshots/radar-axis-order.png" alt="重排雷达图" width="380"></a>
 </p>
 
-[多边形内角](docs/screenshots/seven-triangle-slices.png) · [小孔成像](docs/screenshots/pinhole-screen-scale.png) · [温度](docs/screenshots/crossing-zero-scale.png) · [波形时间尺](docs/screenshots/sound-time-scales.png) · [纸旗旋转](docs/screenshots/paper-flag-sweep.png) · [书架净高](docs/screenshots/two-shelf-clearance.png) · [英语预算](docs/screenshots/budget-amounts.png) · [显微镜](docs/screenshots/microscope-fibre-window.png)
+[云区和降雨](docs/screenshots/cloud-curtain-observations.png) · [极地剖面](docs/screenshots/south-polar-section.png) · [分水岭](docs/screenshots/parallel-valley-raindrop.png) · [相册计时](docs/screenshots/album-overlap-seconds.png) · [保留原图](docs/screenshots/bird-file-copy.png) · [两只铃](docs/screenshots/timer-and-alarm.png) · [影长对比](docs/screenshots/shadow-story.png) · [明信片](docs/screenshots/postcard-scene.png)
 
 <details>
 <summary>更多互动截图</summary>
@@ -47,11 +47,11 @@ Knowhow 是面向一至九年级的离线学习工具。按年级和学科查找
 
 [山脊通视](docs/screenshots/line-of-sight.png) · [地轴倾角](docs/screenshots/tilt-orbit.png) · [英语图注](docs/screenshots/moon-caption.png) · [史料对读](docs/screenshots/archive.png) · [表决规则](docs/screenshots/vote.png)
 
-[本版 104 张截图与操作说明](handoff/R900/README.md) · [往期示例](CHANGELOG.md)
+[本版 96 张截图与操作说明](handoff/R901/README.md) · [往期示例](CHANGELOG.md)
 
 </details>
 
-**定制互动**　在支持的知识点打开「定制互动 → 离线编排对照」，每次只改一个条件，记下两至四组，保存后可断网导入。在「编排教具」中切换可用的专项、共用或原活动。导入时会核对教具和参数。想让模型帮忙编排，可在解压目录运行 `python3 coach.py` 接入自己的 API。[使用说明](handoff/R854/README.md#定制互动) · [逐卡覆盖](handoff/R900/interaction-coverage.csv) · [分年级清单](handoff/R900/grade-coverage.csv)
+**定制互动**　在支持的知识点打开「定制互动 → 离线编排对照」，每次只改一个条件，记下两至四组，保存后可断网导入。在「编排教具」中切换可用的专项、共用或原活动。导入时会核对教具和参数。想让模型帮忙编排，可在解压目录运行 `python3 coach.py` 接入自己的 API。[使用说明](handoff/R854/README.md#定制互动) · [逐卡覆盖](handoff/R901/interaction-coverage.csv) · [分年级清单](handoff/R901/grade-coverage.csv)
 
 ## 数据与开发
 
