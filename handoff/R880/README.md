@@ -1,0 +1,75 @@
+# R880 · 月面受光、看图听读与劳动实践
+
+[完整离线包](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R880/Knowhow-R880.zip) · [校验值](SHA256SUMS.txt) · [逐卡清单](interaction-coverage.csv) · [定制活动和自备 API](../R854/README.md#定制互动) · [开源依赖](../../NOTICE.md)
+
+完整解压后打开 `index.html`。首页与导航保留原有布局和 R833 标识。从知识库进入具体任务，也可以在「课标与原题」查编号。先操作、再展开解释，原有共用教具可在下方展开。教具不计分，配套题按原流程判分。仅查看外部原件和可选的在线生成需要联网。
+
+## 试一试
+
+| 截图 | 操作与观察 |
+| --- | --- |
+| [活动先后](../../docs/screenshots/before-after.png) · [路线转向](../../docs/screenshots/read-turn.png) · [植物照料](../../docs/screenshots/plant-directions.png) · [排序连线](../../docs/screenshots/median-links.png) | 读路标、换连接词，比较句子里先出现的动作和实际先做的动作。拖动数卡，验证中位数取法。 |
+| [标记容量](../../docs/screenshots/class-labels.png) · [扫描还原](../../docs/screenshots/pixel-scan.png) · [重复单元](../../docs/screenshots/signal-period.png) · [累加次数](../../docs/screenshots/first-value.png) · [查找比较](../../docs/screenshots/search-cost.png) · [输入与判断](../../docs/screenshots/cart-logic.png) · [旋钮与开关](../../docs/screenshots/angle-switch.png) · [阈值边界](../../docs/screenshots/light-threshold.png) · [两路信号](../../docs/screenshots/gate-logic.png) · [输出偏差](../../docs/screenshots/fan-replay.png) · [消息分段](../../docs/screenshots/card-packets.png) · [位数与格数](../../docs/screenshots/color-bits.png) | 记录每一步。换协议、换阈值，找第一处与预期不同的结果。 |
+| [同时筛选](../../docs/screenshots/shelf-filter.png) · [重排与平均](../../docs/screenshots/mean-rows.png) · [评分轴](../../docs/screenshots/axis-radar.png) · [区间趋势](../../docs/screenshots/local-trend.png) · [总量与份额](../../docs/screenshots/share-area.png) · [保留区间](../../docs/screenshots/search-window.png) · [选择排序](../../docs/screenshots/minimum-round.png) · [冒泡过程](../../docs/screenshots/bubble-step.png) · [分桶拼接](../../docs/screenshots/bucket-merge.png) · [保留旧值](../../docs/screenshots/update-order.png) · [一笔路径](../../docs/screenshots/bridge-path.png) · [累计用时](../../docs/screenshots/path-sums.png) · [同步更新](../../docs/screenshots/grid-step.png) · [反向映射](../../docs/screenshots/light-range.png) · [到达计数](../../docs/screenshots/rising-edge.png) · [触碰切换](../../docs/screenshots/touch-events.png) · [停止优先](../../docs/screenshots/stop-model.png) | 筛选、重排与统计，再逐步回放操作。 |
+| [训练与检验](../../docs/screenshots/holdout-line.png) · [前文频次](../../docs/screenshots/next-card.png) · [注意力权重](../../docs/screenshots/attention-weights.png) · [抽样温度](../../docs/screenshots/sampling-temp.png) · [局部响应](../../docs/screenshots/local-window.png) · [坐标与距离](../../docs/screenshots/feature-space.png) · [连接权重](../../docs/screenshots/node-flow.png) · [样例中心](../../docs/screenshots/class-centers.png) · [预测误差](../../docs/screenshots/regression-gap.png) · [移盘回放](../../docs/screenshots/disk-trace.png) · [最大值更新](../../docs/screenshots/max-record.png) · [固定总数](../../docs/screenshots/wheel-cases.png) · [全连接计数](../../docs/screenshots/layer-weights.png) | 固定记录、改变参数。看留出样例的错分、注意力权重、移动窗口与预测误差。 |
+| [昼夜参照](../../docs/screenshots/rotating-ground.png) · [太阳时差](../../docs/screenshots/solar-clock.png) · [地轴指向](../../docs/screenshots/orbit-axis.png) · [半年后对照](../../docs/screenshots/opposite-orbit.png) · [月面受光](../../docs/screenshots/lunar-light.png) · [火星通信](../../docs/screenshots/mars-delay.png) · [八颗行星](../../docs/screenshots/planet-order.png) · [晨昏投影](../../docs/screenshots/shadow-heading.png) · [太阳记录](../../docs/screenshots/sun-diary.png) · [傍晚天空](../../docs/screenshots/evening-sky.png) · [集热面](../../docs/screenshots/collector-angle.png) · [影与小孔像](../../docs/screenshots/shadow-pinhole.png) · [两束成像](../../docs/screenshots/pinhole-path.png) · [挡片与影子](../../docs/screenshots/point-shadow.png) · [观察窗](../../docs/screenshots/clear-screen.png) · [反射与发光](../../docs/screenshots/light-off.png) · [空气与水](../../docs/screenshots/air-water-rays.png) | 固定观察者或光源，拖动地球、月球和光路上的黄点。 |
+| [云量估计](../../docs/screenshots/cloud-tenths.png) · [云的移动](../../docs/screenshots/cloud-motion.png) · [地点与时刻](../../docs/screenshots/site-readings.png) · [气温降水](../../docs/screenshots/monthly-climate.png) · [采样时刻](../../docs/screenshots/hourly-max.png) · [下渗路径](../../docs/screenshots/water-infiltration.png) · [径流路径](../../docs/screenshots/water-runoff.png) · [雨雪与冷暖](../../docs/screenshots/rain-layer.png) · [岩层先后](../../docs/screenshots/layers-flip.png) · [冲刷搬运](../../docs/screenshots/erosion-trace.png) · [连续观察](../../docs/screenshots/daily-object.png) · [季节迹象](../../docs/screenshots/season-clues.png) · [海陆估计](../../docs/screenshots/sea-sampling.png) · [淡水比例](../../docs/screenshots/water-stock.png) · [空气与体积](../../docs/screenshots/moving-air.png) · [干空气](../../docs/screenshots/air-fractions.png) · [杯中水位](../../docs/screenshots/vessel-width.png) | 换时间、地点或水的去向，比较记录里的变化。 |
+| [沸腾记录](../../docs/screenshots/boil-curve.png) · [冰点读数](../../docs/screenshots/freezing-point.png) · [结冰体积](../../docs/screenshots/ice-expansion.png) · [露和霜](../../docs/screenshots/dew-frost.png) · [晒干条件](../../docs/screenshots/drying-rate.png) · [蒸发析出](../../docs/screenshots/salt-mass.png) · [溶解限度](../../docs/screenshots/dissolution-limit.png) · [静置分层](../../docs/screenshots/settled-layers.png) · [过滤去向](../../docs/screenshots/filter-grid.png) · [液面热胀](../../docs/screenshots/thermal-level.png) · [载荷与支承](../../docs/screenshots/base-load.png) · [两力平衡](../../docs/screenshots/paired-forces.png) · [车宽与门宽](../../docs/screenshots/door-width.png) · [开门扫过范围](../../docs/screenshots/swinging-door.png) · [测量再反馈](../../docs/screenshots/feedback-loop.png) · [集水记录](../../docs/screenshots/leak-volume.png) · [工序产出](../../docs/screenshots/production-count.png) · [黑白袋升温](../../docs/screenshots/bag-heating.png) · [太阳热](../../docs/screenshots/water-collector.png) · [共同偏差](../../docs/screenshots/shared-bias.png) · [用料上限](../../docs/screenshots/block-budget.png) · [贴纸位置](../../docs/screenshots/reach-label.png) · [观察角度](../../docs/screenshots/observation-face.png) · [暗盒推断](../../docs/screenshots/hidden-path.png) · [材料性能](../../docs/screenshots/sample-purpose.png) · [线材选择](../../docs/screenshots/wire-choice.png) | 比较同一时段的读数，改变容器、载荷与空间条件。 |
+| [取景水域](../../docs/screenshots/river-viewfinder.png) · [校报对焦](../../docs/screenshots/school-reporter.png) · [故事动作](../../docs/screenshots/bread-share.png) · [插画与观察](../../docs/screenshots/space-photo.png) · [双线索](../../docs/screenshots/clue-pair.png) · [活动词槽](../../docs/screenshots/sentence-slot.png) · [彩虹餐盘](../../docs/screenshots/rainbow-plate.png) · [亲属关系](../../docs/screenshots/family-brothers.png) · [单件指令](../../docs/screenshots/single-object.png) · [客厅音量](../../docs/screenshots/quiet-living.png) · [果树箭头](../../docs/screenshots/tree-arrows.png) · [指代动物](../../docs/screenshots/picture-reference.png) · [看图辨季](../../docs/screenshots/picture-weather.png) · [雨天日记](../../docs/screenshots/diary-rain.png) · [物件交接](../../docs/screenshots/paper-exchange.png) · [添加轮廓](../../docs/screenshots/sketch-detail.png) · [导览顺序](../../docs/screenshots/pasture-tour.png) · [故事猜想](../../docs/screenshots/story-reveal.png) · [场景问答](../../docs/screenshots/scene-reply.png) · [步道与车道](../../docs/screenshots/street-lanes.png) · [固定图卡](../../docs/screenshots/fruit-slots.png) | 点图找线索。设备有本地英文语音时可先遮住字幕再听。 |
+| [同物不同动作](../../docs/screenshots/picture-actions.png) · [照片间隔](../../docs/screenshots/photo-years.png) · [喊话与照片](../../docs/screenshots/reported-gift.png) · [角色与本领](../../docs/screenshots/skill-traits.png) · [生命过程记录](../../docs/screenshots/cycle-record.png) · [家书日期](../../docs/screenshots/month-letter.png) · [营地任务](../../docs/screenshots/camping-clues.png) · [明信片地名](../../docs/screenshots/postcard-location.png) · [动作词组](../../docs/screenshots/travel-verb.png) · [旅行署名](../../docs/screenshots/travel-credit.png) · [动物帮忙](../../docs/screenshots/animal-help.png) · [运动会报道](../../docs/screenshots/sports-frame.png) · [等候和行走](../../docs/screenshots/waiting-place.png) · [照片背面](../../docs/screenshots/photo-back.png) · [纪念意义](../../docs/screenshots/picture-memory.png) · [下船途中](../../docs/screenshots/boat-arrival.png) · [房间位置](../../docs/screenshots/room-angle.png) · [回放与直播](../../docs/screenshots/frame-time.png) · [折叠动作](../../docs/screenshots/paper-fold.png) · [节目人数](../../docs/screenshots/stage-count.png) | 按叙事进度查看前后画面，区分动作、地点与照片没有交代的信息。 |
+| [推近镜头](../../docs/screenshots/camera-push.png) · [河道山路](../../docs/screenshots/map-destination.png) · [海拔对比](../../docs/screenshots/summit-zoom.png) · [合作过程](../../docs/screenshots/team-picture.png) · [山中活动](../../docs/screenshots/wind-hill.png) · [节气资料](../../docs/screenshots/season-source.png) · [心情推测](../../docs/screenshots/emotion-inference.png) · [表达修订](../../docs/screenshots/caption-revision.png) · [标签与画面](../../docs/screenshots/artwork-detail.png) · [款式与评价](../../docs/screenshots/style-opinion.png) · [后续推测](../../docs/screenshots/next-shot.png) · [镜头时间取证](../../docs/screenshots/scene-period.png) · [广告查证](../../docs/screenshots/ad-facts.png) · [海报形状](../../docs/screenshots/poster-shape.png) · [回忆照片](../../docs/screenshots/memoir-frame.png) · [画面转场](../../docs/screenshots/dot-transition.png) · [导览证据](../../docs/screenshots/guide-evidence.png) · [校园报道](../../docs/screenshots/school-report.png) · [小册子顺序](../../docs/screenshots/booklet-plan.png) · [云与积水](../../docs/screenshots/storm-evidence.png) · [镜头远近](../../docs/screenshots/distant-boat.png) | 放大、切换注释或追踪镜头。检验画面能否支持一句说明。 |
+| [多面检查](../../docs/screenshots/bowl-check.png) · [套杯收纳](../../docs/screenshots/cup-stack.png) · [床单居中](../../docs/screenshots/sheet-center.png) · [袖口折法](../../docs/screenshots/sleeve-fold.png) · [纸边支承](../../docs/screenshots/artbook-base.png) · [杯底与圈](../../docs/screenshots/cup-circle.png) · [盆栽记录](../../docs/screenshots/pot-tracker.png) · [花心空位](../../docs/screenshots/flower-space.png) · [拖地退路](../../docs/screenshots/floor-exit.png) · [旋转直尺](../../docs/screenshots/ruler-box.png) · [折入纸角](../../docs/screenshots/folded-corner.png) · [孔径与沥水](../../docs/screenshots/drain-slot.png) · [窗口计数](../../docs/screenshots/fish-window.png) · [泥条成形](../../docs/screenshots/clay-rings.png) · [编片松紧](../../docs/screenshots/weave-edge.png) · [工具交接](../../docs/screenshots/broom-handoff.png) · [板面水痕](../../docs/screenshots/board-streak.png) · [袜子配对](../../docs/screenshots/sock-search.png) · [分类夹位置](../../docs/screenshots/book-divider.png) · [寄件防滑](../../docs/screenshots/parcel-padding.png) · [备品数量](../../docs/screenshots/table-count.png) · [翻页与接缝](../../docs/screenshots/binding-check.png) · [讲解接棒](../../docs/screenshots/guide-handoff.png) | 把叠放、收纳、排布与交接放到具体空间里，逐项检查有没有遗漏。 |
+| [一平勺](../../docs/screenshots/level-scoop.png) · [厚度视角](../../docs/screenshots/cut-thickness.png) · [双刻度](../../docs/screenshots/paired-scale.png) · [菜畦走道](../../docs/screenshots/garden-aisle.png) · [纸穗连接](../../docs/screenshots/paper-tassel.png) · [图标复印](../../docs/screenshots/mono-icon.png) · [许可范围](../../docs/screenshots/authorized-zone.png) | 移动量勺、开口与走道，核对单位、边界和操作空间。 |
+| [置换空间](../../docs/screenshots/shelf-swap.png) · [按键功能](../../docs/screenshots/fan-controls.png) · [衣物体积](../../docs/screenshots/laundry-space.png) · [杆影位置](../../docs/screenshots/rod-shadow.png) · [提线长度](../../docs/screenshots/kite-tether.png) · [代领记录](../../docs/screenshots/pickup-record.png) · [岗位覆盖](../../docs/screenshots/service-posts.png) · [分组配菜](../../docs/screenshots/side-orders.png) · [岗位转移](../../docs/screenshots/crop-roles.png) · [周长接缝](../../docs/screenshots/board-outline.png) · [杯槽尺寸](../../docs/screenshots/cup-clearance.png) · [抢答时刻](../../docs/screenshots/buzzer-timing.png) · [单据核对](../../docs/screenshots/receipt-clues.png) · [有效回访](../../docs/screenshots/reply-count.png) | 从物品摆放到任务交接，先调整条件，再检查空间和记录。 |
+| [箱盖对合](../../docs/screenshots/luggage-fold.png) · [两端提手](../../docs/screenshots/handle-load.png) · [行程分袋](../../docs/screenshots/laundry-bag.png) · [侧面遮挡](../../docs/screenshots/title-view.png) · [累计读数](../../docs/screenshots/meter-start.png) · [引线终点](../../docs/screenshots/trace-leader.png) · [在家用餐](../../docs/screenshots/table-attendance.png) · [图案闭合](../../docs/screenshots/tile-closing.png) · [绣片走线](../../docs/screenshots/thread-route.png) · [补片位置](../../docs/screenshots/pocket-patch.png) · [书立朝向](../../docs/screenshots/bookend-foot.png) · [两视图对位](../../docs/screenshots/slot-match.png) · [左右配件](../../docs/screenshots/desk-mirror.png) · [吸附位置](../../docs/screenshots/snap-position.png) | 从不同方向检查物品的对位和遮挡。换一处尺寸，核对另一面。 |
+| [外出日程](../../docs/screenshots/outing-lunch.png) · [展线方向](../../docs/screenshots/exhibit-exit.png) · [回访人数](../../docs/screenshots/returning-visitors.png) · [实点差额](../../docs/screenshots/actual-inventory.png) · [副本排期](../../docs/screenshots/book-copies.png) · [展字辨识](../../docs/screenshots/sign-at-distance.png) · [回访配对](../../docs/screenshots/return-pairs.png) | 检查先后、重叠与遗漏，比较改变统计范围带来的差别。 |
+
+## 内容和依据
+
+- [科学](science.js)更新 128 项。把地球转到上午九点，再换成跟随地面转动的视角。月相实验拖到离朔位 120° 的位置，检查可见月面的亮区比例。平面试装还能查看门扇开到 60° 时有没有在中途碰柱。
+- [英语](english.js)更新 117 项看图活动。点果树上的水滴、水壶和果实，听清动作由谁完成。可慢速、遮住字幕或恢复文字。仅用设备已有的本地英语语音，找不到时自动回到文字。原题录音保留。
+- [排序与推理](reasoning.js)包括 42 项信息科技、3 项英语和 1 项数学。可以改变目标编号、播放查找过程，也可以让两端采用不同读图顺序，查看错位的像素。记号、抽样与预测均使用课堂示例数据。
+- [劳动](topics.js)新增 65 项、130 道原创题和 65 条关联。取材自[教育部《义务教育劳动课程标准》（2022 年版）](https://www.moe.gov.cn/srcsite/A26/s8001/202204/W020220420582367012450.pdf)的 22 个印刷页，对照现有 2025 学段登记 32 条。录入建议学习年级，原件按学段编排。纸面练习用于预演和复核，实际完成情况还需结合学生的劳动过程和作品。
+
+## 覆盖和限制
+
+[按登记条目倒查](register-coverage.csv)列出 13 科的 4,103 条现有义务教育登记，综合实践另列 31 项活动和 125 个推荐主题。每行依次给出分组、编号、一至九年级任务数、有专项互动的任务数、任务中也列明该编号的数量、其中明确关联基础题或迁移题的数量，以及一个示例任务编号。课程建议、学段对照和仅任务关系都不计为题目直接登记。排除高中与往期扩展登记。每条至少有一个专项互动可达，仍需分别核实教材缺项和单题依据。
+
+原有 291 项沿用任务编号，新增 65 个补充入口。原题和九科图谱数字不变。表中计入了按题目接入的媒体和语境配对。它只反映入口覆盖，不能证明所有教材内容都已收录或所有交互深度相同。
+
+| 原库主任务接入方式 | R879 | R880 |
+| --- | ---: | ---: |
+| 按任务或题目接入教具、语境配对或媒体 | 18,192 | 18,192 |
+| 使用所在卡片的共用教具 | 0 | 0 |
+| 没有内置教具 | 0 | 0 |
+| 合计 | 18,192 | 18,192 |
+
+[分年级清单](grade-coverage.csv)按学习页年级列出 14 门学科的 92 组记录。另有补充入口 2,989 个，其中 2,989 个按任务或题目接入，0 个未单独接入。
+
+[加练规则](../R865/variants.js)按原任务编号、学习年级、标题和学习目标核对。1,400 组中，306 组已有按任务或题目接入的内容。其余 1,094 组均可打开原任务的专用教具。加练保留自身的题目、资料和进度。复用数列在清单最后一栏，不计作新模型或新知识点。
+
+[原库主任务](../R849/coverage.csv)包含资料，同一知识点可能有多个任务。多项任务也可以用同一模型探索不同条件。是否已接入不能代替逐项教学审查，年级和教材覆盖仍在补查。[缺件记录](../R848/README.md)
+
+## 核验
+
+构建脚本固定使用 R879 底包。以下命令在仓库根目录执行，浏览器测试需要 Node、Playwright 和 Chrome。
+
+```sh
+python3.13 handoff/R880/build.py
+python3.13 -m zipfile -e handoff/R880/Knowhow-R880.zip target/r880-check
+node tests/check_r849.cjs target/r880-check
+node tests/check_r880_models.cjs
+node tests/check_r877_compare.cjs target/r880-check/index.html
+node tests/check_r880_grades.cjs target/r880-check
+node tests/check_r880_scope.cjs target/r880-check --check
+node tests/check_r833_ui.cjs target/r880-check/index.html --r848
+for version in 849 850 851 852 853 854 855 856 857 858 859 860 861 862 863 864 865 866 867 868 869 870 871 872 873 874 875 876 877 878 879 880
+do
+  node tests/check_r${version}_ui.cjs target/r880-check/index.html
+done
+node tests/check_r849_coach.cjs target/r880-check
+node tests/check_r854_coach.cjs target/r880-check
+node tests/check_r854_controls.cjs target/r880-check
+```
+
+更改映射时，运行 `python3.13 handoff/R880/build.py --preview target/r880-check` 和 `node tests/check_r849.cjs target/r880-check --write`，再执行 `python3.13 handoff/R880/build.py --write`。解压到新目录后重跑核验。

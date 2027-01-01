@@ -26,7 +26,7 @@ const workshops = (() => {
     'science.lunar-calendar-and-phase-cycle','geography.r848.004'],'moon','月相观察窗',moonLab);
   add(['history.r847.001'],'layers','地层里的后来者',layersLab);
 
-  for(const bank of [projectLabs,itLabs,atlasLabs,artLabs,historyLabs,particleLabs,earthLabs,forcesLabs,matterLabs,sourceLabs,atlasPlusLabs,organismLabs,forumLabs,fieldLabs,physicsPlusLabs,cellPlusLabs,geoNewLabs,mathPlusLabs,geometryLabs,englishPlusLabs,deepLabs,opticLabs,chemPlusLabs,historyPlusLabs,earthMoreLabs,artsPlusLabs,sportPlusLabs,laborPlusLabs,primaryMoreLabs,itPlusLabs,sportMoreLabs,mechanicsLabs,expandLabs,artsMoreLabs,algebraLabs,timetableLabs,learnLabs,geoPlusLabs,numbersLabs,englishMoreLabs,practiceMoreLabs,physics861Labs,maths861Labs,humanLabs,topics861Labs,itExtra861Labs,physical862Labs,geometry862Labs,plantsLabs,chem862Labs,labs862,chemistry863Labs,maths863Labs,reading863Labs,discovery863Labs,labs863,biology864Labs,maths864Labs,reading864Labs,labs864,history865Labs,maths865Labs,reading865Labs,labs865,civics866Labs,maths866Labs,reading866Labs,labs866,human867Labs,maths867Labs,reading867Labs,labs867,other868Labs,maths868Labs,reading868Labs,labs868,atlas869Labs,maths869Labs,reading869Labs,labs869,history870Labs,maths870Labs,reading870Labs,labs870,lab871Labs,maths871Labs,reading871Labs,labs871,civics872Labs,atlas872Labs,reading872Labs,labs872,history873Labs,biology873Labs,reading873Labs,labs873,chemistry874Labs,science874Labs,practice874Labs,labs874,history875Labs,biology875Labs,civics875Labs,labs875,physics876Labs,science876Labs,civics876Labs,labs876,geography877Labs,chemistry877Labs,labs877,physics878Labs,biology878Labs,cases878Labs,labs878,math879Labs,chemistry879Labs,labs879]){
+  for(const bank of [projectLabs,itLabs,atlasLabs,artLabs,historyLabs,particleLabs,earthLabs,forcesLabs,matterLabs,sourceLabs,atlasPlusLabs,organismLabs,forumLabs,fieldLabs,physicsPlusLabs,cellPlusLabs,geoNewLabs,mathPlusLabs,geometryLabs,englishPlusLabs,deepLabs,opticLabs,chemPlusLabs,historyPlusLabs,earthMoreLabs,artsPlusLabs,sportPlusLabs,laborPlusLabs,primaryMoreLabs,itPlusLabs,sportMoreLabs,mechanicsLabs,expandLabs,artsMoreLabs,algebraLabs,timetableLabs,learnLabs,geoPlusLabs,numbersLabs,englishMoreLabs,practiceMoreLabs,physics861Labs,maths861Labs,humanLabs,topics861Labs,itExtra861Labs,physical862Labs,geometry862Labs,plantsLabs,chem862Labs,labs862,chemistry863Labs,maths863Labs,reading863Labs,discovery863Labs,labs863,biology864Labs,maths864Labs,reading864Labs,labs864,history865Labs,maths865Labs,reading865Labs,labs865,civics866Labs,maths866Labs,reading866Labs,labs866,human867Labs,maths867Labs,reading867Labs,labs867,other868Labs,maths868Labs,reading868Labs,labs868,atlas869Labs,maths869Labs,reading869Labs,labs869,history870Labs,maths870Labs,reading870Labs,labs870,lab871Labs,maths871Labs,reading871Labs,labs871,civics872Labs,atlas872Labs,reading872Labs,labs872,history873Labs,biology873Labs,reading873Labs,labs873,chemistry874Labs,science874Labs,practice874Labs,labs874,history875Labs,biology875Labs,civics875Labs,labs875,physics876Labs,science876Labs,civics876Labs,labs876,geography877Labs,chemistry877Labs,labs877,physics878Labs,biology878Labs,cases878Labs,labs878,math879Labs,chemistry879Labs,labs879,science880Labs,english880Labs,labs880]){
     for(const [id,{model,title,run}] of Object.entries(bank)){
       if(bank===atlasPlusLabs && Object.hasOwn(atlas869Labs,id))continue;
       if(bank===atlas869Labs && !Object.hasOwn(atlasPlusLabs,id))throw Error('No earlier geography model '+id);
@@ -71,6 +71,10 @@ const workshops = (() => {
       if(bank===math879Labs && !Object.hasOwn(geometry862Labs,id))throw Error('No earlier geometry activity '+id);
       if(bank===chemistry863Labs && Object.hasOwn(chemistry879Labs,id))continue;
       if(bank===chemistry879Labs && (!Object.hasOwn(chemistry863Labs,id)||Object.hasOwn(chemistry874Labs,id)))throw Error('No eligible chemistry activity '+id);
+      if(bank===discovery863Labs && Object.hasOwn(science880Labs,id))continue;
+      if(bank===science880Labs && (!Object.hasOwn(discovery863Labs,id)||Object.hasOwn(science874Labs,id)||Object.hasOwn(science876Labs,id)))throw Error('No eligible science model '+id);
+      if(bank===englishMoreLabs && Object.hasOwn(english880Labs,id))continue;
+      if(bank===english880Labs && !Object.hasOwn(englishMoreLabs,id))throw Error('No earlier illustrated reading '+id);
       add([id],model,title,run);
     }
   }
@@ -177,8 +181,8 @@ const workshops = (() => {
     root.append(wrap,code,modes);paint();
   });
   const companionLessons=new Map();
-  for(const [id,lab] of Object.entries(evidence879Labs)){
-    if(!routes.has(id)&&!topicLabs.has(id))throw Error('Unknown paired activity '+id);
+  for(const [id,lab] of [...Object.entries(evidence879Labs),...Object.entries(reasoning880Labs)]){
+    if(companionLessons.has(id)||(!routes.has(id)&&!topicLabs.has(id)))throw Error('Unknown or duplicate paired activity '+id);
     companionLessons.set(id,routes.get(id));
     routes.set(id,lab);
   }
@@ -213,13 +217,22 @@ const workshops = (() => {
     box.append(head);
     route.run(box,out,id);
     box.append(out);
-    observationCompare.mount(box);
-    if(!original&&companionLessons.has(id)){
+    // Capture the controls and picture of this activity only. A nested
+    // sequence or pixel editor may have its own independent comparison.
+    const paired=!original&&companionLessons.has(id);
+    const source=paired?box.querySelector('.project-lab'):box;
+    observationCompare.mount(source);
+    if(paired){
+      const panel=source.querySelector(':scope > .obs-pair');
+      if(panel)box.append(panel);
       const extra=make('details','','case-extension');
       extra.append(make('summary','换个角度 · 打开原活动'));
       extra.ontoggle=()=>{
         if(extra.open&&extra.children.length===1)extra.append(create(id,true));
       };
+      if(id==='math.median-ordered'||id==='it.encode-and-reconstruct-an-image-with-a-shared-scan-order'){
+        extra.append(create(id,true));
+      }
       box.append(extra);
     }
     if(Object.hasOwn(cases878Labs,id)){
@@ -328,7 +341,7 @@ const workshops = (() => {
       lesson.pair.some(questionMedia);
   }
   const prefersFocused=k=>Object.hasOwn(organismScenes,k)||Object.hasOwn(forumScenes,k)||Object.hasOwn(forcesScenes,k)||Object.hasOwn(sourceScenes,k)||Object.hasOwn(studioCards,k)||Object.hasOwn(matterScenes,k);
-  const focusedBanks=[physicsPlusLabs,cellPlusLabs,geoNewLabs,mathPlusLabs,geometryLabs,englishPlusLabs,deepLabs,opticLabs,chemPlusLabs,historyPlusLabs,earthMoreLabs,artsPlusLabs,sportPlusLabs,laborPlusLabs,primaryMoreLabs,itPlusLabs,sportMoreLabs,mechanicsLabs,expandLabs,artsMoreLabs,algebraLabs,timetableLabs,learnLabs,geoPlusLabs,numbersLabs,englishMoreLabs,practiceMoreLabs,physics861Labs,maths861Labs,humanLabs,topics861Labs,itExtra861Labs,physical862Labs,geometry862Labs,plantsLabs,chem862Labs,labs862,chemistry863Labs,maths863Labs,reading863Labs,discovery863Labs,labs863,biology864Labs,maths864Labs,reading864Labs,labs864,history865Labs,maths865Labs,reading865Labs,labs865,civics866Labs,maths866Labs,reading866Labs,labs866,human867Labs,maths867Labs,reading867Labs,labs867,other868Labs,maths868Labs,reading868Labs,labs868,atlas869Labs,maths869Labs,reading869Labs,labs869,history870Labs,maths870Labs,reading870Labs,labs870,lab871Labs,maths871Labs,reading871Labs,labs871,civics872Labs,atlas872Labs,reading872Labs,labs872,history873Labs,biology873Labs,reading873Labs,labs873,chemistry874Labs,science874Labs,practice874Labs,labs874,history875Labs,biology875Labs,civics875Labs,labs875,physics876Labs,science876Labs,civics876Labs,labs876,geography877Labs,chemistry877Labs,labs877,physics878Labs,biology878Labs,cases878Labs,labs878,math879Labs,chemistry879Labs,labs879];
-  return {version:'R879',focused:id=>companionLessons.has(id)||focusedBanks.some(bank=>Object.hasOwn(bank,id)),prefersFocused,paired:id=>languagePairs.has(id),media,questionMedia,has:id=>topicLabs.has(id)||routes.has(id),create,hasCard,card,dispose,
+  const focusedBanks=[physicsPlusLabs,cellPlusLabs,geoNewLabs,mathPlusLabs,geometryLabs,englishPlusLabs,deepLabs,opticLabs,chemPlusLabs,historyPlusLabs,earthMoreLabs,artsPlusLabs,sportPlusLabs,laborPlusLabs,primaryMoreLabs,itPlusLabs,sportMoreLabs,mechanicsLabs,expandLabs,artsMoreLabs,algebraLabs,timetableLabs,learnLabs,geoPlusLabs,numbersLabs,englishMoreLabs,practiceMoreLabs,physics861Labs,maths861Labs,humanLabs,topics861Labs,itExtra861Labs,physical862Labs,geometry862Labs,plantsLabs,chem862Labs,labs862,chemistry863Labs,maths863Labs,reading863Labs,discovery863Labs,labs863,biology864Labs,maths864Labs,reading864Labs,labs864,history865Labs,maths865Labs,reading865Labs,labs865,civics866Labs,maths866Labs,reading866Labs,labs866,human867Labs,maths867Labs,reading867Labs,labs867,other868Labs,maths868Labs,reading868Labs,labs868,atlas869Labs,maths869Labs,reading869Labs,labs869,history870Labs,maths870Labs,reading870Labs,labs870,lab871Labs,maths871Labs,reading871Labs,labs871,civics872Labs,atlas872Labs,reading872Labs,labs872,history873Labs,biology873Labs,reading873Labs,labs873,chemistry874Labs,science874Labs,practice874Labs,labs874,history875Labs,biology875Labs,civics875Labs,labs875,physics876Labs,science876Labs,civics876Labs,labs876,geography877Labs,chemistry877Labs,labs877,physics878Labs,biology878Labs,cases878Labs,labs878,math879Labs,chemistry879Labs,labs879,science880Labs,english880Labs,labs880];
+  return {version:'R880',focused:id=>companionLessons.has(id)||focusedBanks.some(bank=>Object.hasOwn(bank,id)),prefersFocused,paired:id=>languagePairs.has(id),media,questionMedia,has:id=>topicLabs.has(id)||routes.has(id),create,hasCard,card,dispose,
     ids:()=>[...routes.keys()],keys:()=>[...new Set([...studyLabs.keys(),...special.keys(),...Object.keys(replacements),...Object.keys(languageScenes),...Object.keys(guided),...Object.keys(independent)])]};
 })();

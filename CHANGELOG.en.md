@@ -6,6 +6,10 @@ Counts, downloads and outstanding checks refer to the versions listed below.
 
 ## Version history
 
+**R880 Moon phases, picture cues and practical skills** · [Guide](handoff/R880/README.md) · [Register check](handoff/R880/register-coverage.csv) · [Offline ZIP](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R880/Knowhow-R880.zip) · [SHA-256](handoff/R880/SHA256SUMS.txt)
+
+Move the Moon, change an English picture cue, and trace the effect of a single input on a model. This build revises 128 science and 117 English activities, adds 46 companion views and introduces 65 practical skills, 130 graded questions and 65 links. English speech uses local voices when available. Captions work offline.
+
 **R879 Geometry, carbon structures and school science** · [Guide](handoff/R879/README.md) · [Register check](handoff/R879/register-coverage.csv) · [Offline ZIP](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R879/Knowhow-R879.zip) · [SHA-256](handoff/R879/SHA256SUMS.txt)
 
 Rotate a carbon structure, test a geometric claim by moving one endpoint, or compare survey responses under the same time window. This build updates 125 math and 126 chemistry activities, pairs 37 earlier exercises with new diagrams, and adds 93 science tasks, 186 graded questions and 93 links. The register check distinguishes a reachable activity from a direct question reference.

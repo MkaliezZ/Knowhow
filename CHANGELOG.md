@@ -6,6 +6,10 @@
 
 ## 版本记录
 
+**R880 月面受光、看图听读与劳动实践** · [操作说明](handoff/R880/README.md) · [登记倒查](handoff/R880/register-coverage.csv) · [离线包](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R880/Knowhow-R880.zip) · [SHA-256](handoff/R880/SHA256SUMS.txt)
+
+移动月球，改变画面指向，追踪输入变化对结果的影响。更新科学 128 项、英语 117 项，给 46 项早期活动增加交互视图。劳动增加 65 项、130 道原创题和 65 条关联。英文朗读只用设备本地语音，保留离线字幕。
+
 **R879 几何作图、碳结构与科学观察** · [操作说明](handoff/R879/README.md) · [登记倒查](handoff/R879/register-coverage.csv) · [离线包](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R879/Knowhow-R879.zip) · [SHA-256](handoff/R879/SHA256SUMS.txt)
 
 转动两种碳结构，移动端点检验四边形，或统一问卷的时间范围。更新数学 125 项、化学 126 项，给 37 项早期活动增加配套视图。科学增加 93 项、186 道原创题和 93 条关联。按登记编号倒查时，列出能打开的活动，并单独统计题目直接登记。

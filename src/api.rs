@@ -344,7 +344,11 @@ pub fn router(graph: Catalog, path: &path::Path) -> Result<Router> {
                         "\n",
                         include_str!("../handoff/R879/math.css"),
                         "\n",
-                        include_str!("../handoff/R879/chemistry.css")
+                        include_str!("../handoff/R879/chemistry.css"),
+                        "\n",
+                        include_str!("../handoff/R880/science.css"),
+                        "\n",
+                        include_str!("../handoff/R880/english.css")
                     ),
                 )
             }),
@@ -753,6 +757,14 @@ pub fn router(graph: Catalog, path: &path::Path) -> Result<Router> {
                         include_str!("../handoff/R879/evidence.js"),
                         "\n",
                         include_str!("../handoff/R879/topics.js"),
+                        "\n",
+                        include_str!("../handoff/R880/science.js"),
+                        "\n",
+                        include_str!("../handoff/R880/english.js"),
+                        "\n",
+                        include_str!("../handoff/R880/reasoning.js"),
+                        "\n",
+                        include_str!("../handoff/R880/topics.js"),
                         "\n",
                         include_str!("../ui/workshops.js"),
                         "\n",
