@@ -6,6 +6,10 @@ Counts, downloads and outstanding checks refer to the versions listed below.
 
 ## Version history
 
+**R873 Fossil reconstructions, bronze bells and English listening** · [Study guide](handoff/R873/README.md) · [By grade and subject](handoff/R873/grade-coverage.csv)
+
+Updates 89 biology, 39 history, 20 project-based and 321 English listening and picture activities. The 74 new English lessons for grades 1–2 link to 67 textbook pages across 4 volumes. Their 148 classroom observation prompts are unscored. The original recordings remain available offline. Separately, 1,094 practice sets can open a matching parent activity.
+
 **R872 Mountain trails, English in context and PE replays** · [Study guide](handoff/R872/README.md) · [By grade and subject](handoff/R872/grade-coverage.csv)
 
 Reworks 84 geography, 171 civics and 310 English activities. The 80 new PE lessons include 160 scored exercises and 80 links. Open the previous English matching exercise under the shared activity. The 18,192 original tasks retain their identifiers. Separately, 1,047 practice sets can open a matching parent activity.

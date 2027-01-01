@@ -4,7 +4,7 @@
 
 Knowhow is an offline study app in Chinese for grades 1–9. Find a topic by grade and subject, explore it with an interactive model, then try a question and apply the idea to a new situation.
 
-**[Download R872 for offline study (development build, 23 subjects, 85 MB)](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R872/Knowhow-R872.zip)** · [Study guide](handoff/R872/README.md) · [SHA-256](handoff/R872/SHA256SUMS.txt) · [Latest release R744 (math and English)](https://github.com/MkaliezZ/Knowhow/releases/latest)
+**[Download R873 for offline study (development build, 23 subjects, 85 MB)](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R873/Knowhow-R873.zip)** · [Study guide](handoff/R873/README.md) · [SHA-256](handoff/R873/SHA256SUMS.txt) · [Latest release R744 (math and English)](https://github.com/MkaliezZ/Knowhow/releases/latest)
 
 Extract the entire ZIP and open `index.html` in a browser. Lessons, exercises, interactive tools and audio work offline. External textbook and curriculum links require internet access.
 
@@ -25,19 +25,19 @@ Extract the entire ZIP and open `index.html` in a browser. Lessons, exercises, i
 
 ![Home screen with subject cards, search and interactive lessons](docs/screenshots/home.png)
 
-Drag the marker up Alishan and compare the observations at three elevations. Then move the sign and check whether a cart can get through.
+Slide between fossil traces and a reconstruction of Anomalocaris. Count the bells by tier and see how the total changes when you include the additional bó bell.
 
 <p align="center">
-  <a href="docs/screenshots/alishan-path.png"><img src="docs/screenshots/alishan-path.png" alt="Climbing Alishan" width="380"></a>
-  <a href="docs/screenshots/sign-passage.png"><img src="docs/screenshots/sign-passage.png" alt="Clearance for a cart" width="380"></a>
+  <a href="docs/screenshots/fossil-wipe.png"><img src="docs/screenshots/fossil-wipe.png" alt="Fossil traces and reconstruction" width="380"></a>
+  <a href="docs/screenshots/bell-layers.png"><img src="docs/screenshots/bell-layers.png" alt="Counting bells by tier" width="380"></a>
 </p>
 
-[River route](docs/screenshots/river-inland.png) · [Water displacement](docs/screenshots/water-displace.png) · [Rolling hoop](docs/screenshots/hoop-sun.png) · [Waiting time](docs/screenshots/late-conversation.png) · [Rotating north](docs/screenshots/strike-north.png)
+[Rabbit anatomy](docs/screenshots/rabbit-chest.png) · [English race](docs/screenshots/runner-timing.png) · [Film strip](docs/screenshots/hear-film.png) · [Fit a pencil](docs/screenshots/fit-tray.png) · [Two street views](docs/screenshots/hear-street.png)
 
 <details>
 <summary>More activity screenshots</summary>
 
-[Open a cell](docs/screenshots/leaf-window.png) · [Lens](docs/screenshots/ray-junction.png) · [Water storage](docs/screenshots/liangzhu-steps.png) · [Sentence builder](docs/screenshots/visit-which.png) · [Doubles rotation](docs/screenshots/doubles-order.png)
+[Open a cell](docs/screenshots/leaf-window.png) · [Lens](docs/screenshots/ray-junction.png) · [Climbing Alishan](docs/screenshots/alishan-path.png) · [Water displacement](docs/screenshots/water-displace.png) · [Rolling hoop](docs/screenshots/hoop-sun.png)
 
 [Triangle rotation](docs/screenshots/triangle-turn.png) · [Two reflections](docs/screenshots/double-mirror.png) · [English clues](docs/screenshots/clue-caps.png) · [Compare columns](docs/screenshots/reading-gap.png) · [Snail path](docs/screenshots/snail-trace.png)
 
@@ -47,11 +47,11 @@ Drag the marker up Alishan and compare the observations at three elevations. The
 
 [Ridge visibility](docs/screenshots/line-of-sight.png) · [Earth’s axis](docs/screenshots/tilt-orbit.png) · [English captions](docs/screenshots/moon-caption.png) · [Source comparison](docs/screenshots/archive.png) · [Ballot rules](docs/screenshots/vote.png)
 
-[All 152 new screenshots and activities](handoff/R872/README.md) · [Previous activities](CHANGELOG.en.md)
+[All 66 new screenshots and activities](handoff/R873/README.md) · [Previous activities](CHANGELOG.en.md)
 
 </details>
 
-**Custom activities.** On supported topics, open 定制互动 → 离线编排对照. Record two to four settings, changing one control at a time. Save and import the JSON offline. Where both models are available, switch between them in 编排教具. For optional AI generation, run `python3 coach.py` and configure your own API. [Instructions](handoff/R854/README.md#定制互动) · [Coverage by card](handoff/R872/interaction-coverage.csv) · [By grade and subject](handoff/R872/grade-coverage.csv)
+**Custom activities.** On supported topics, open 定制互动 → 离线编排对照. Record two to four settings, changing one control at a time. Save and import the JSON offline. Where both models are available, switch between them in 编排教具. For optional AI generation, run `python3 coach.py` and configure your own API. [Instructions](handoff/R854/README.md#定制互动) · [Coverage by card](handoff/R873/interaction-coverage.csv) · [By grade and subject](handoff/R873/grade-coverage.csv)
 
 ## Data and development
 

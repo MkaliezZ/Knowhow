@@ -13,6 +13,7 @@ assert.equal(code.split(hook).length,2);
 const context=vm.createContext({window:{},URL,URLSearchParams,console});
 try{
   vm.runInContext(code.replace(hook,hook+`window.capture={model,grades,workshops,studyR849,remapR849,
+    r873:typeof topics873==='undefined'?null:{topics873,labs873,topic873Key,history873Labs,biology873Labs,reading873Labs},
     r872:typeof topics872==='undefined'?null:{topics872,labs872,topic872Key,civics872Labs,atlas872Labs,reading872Labs},
     r871:typeof topics871==='undefined'?null:{topics871,labs871,topic871Key,lab871Labs,maths871Labs,reading871Labs},
     r870:typeof topics870==='undefined'?null:{topics870,labs870,topic870Key,historyLabs,history870Labs,maths870Labs,reading870Labs},
@@ -1181,6 +1182,59 @@ if(context.window.capture.r872){
     }
   }
   console.log('R872',seen.size,'individual models,',topics872.length,'new topics,',pages.size,'textbook pages,',clauses.size,'stage references');
+}
+if(context.window.capture.r873){
+  const {topics873,labs873,topic873Key,history873Labs,biology873Labs,reading873Labs}=context.window.capture.r873;
+  const seen=new Set(),models=new Set(),prompts=new Set(),titles=new Set(),pages=new Set(),clauses=new Set();
+  for(const [bank,subject,total] of [[history873Labs,'文史实践',59],[biology873Labs,'生物',89],[reading873Labs,'英语',321],[labs873,'英语',74]]){
+    assert.equal(Object.keys(bank).length,total);
+    for(const [id,entry] of Object.entries(bank)){
+      assert(!seen.has(id)&&entry.title&&entry.model&&typeof entry.run==='function',id);
+      assert(!models.has(entry.model),entry.model);models.add(entry.model);
+      assert(w.has(id)&&w.focused(id),id);
+      assert.equal(m.byKey.get(m.owners.get(id))?.subject,subject==='文史实践'?(id.startsWith('history.')?'历史':'综合实践活动'):subject,id);
+      seen.add(id);
+    }
+  }
+  const d=context.window.studyData.find(x=>x.name==='english');
+  for(const [id,t] of Object.entries({...d.tasks,...d.more}))if(!/\.r873\./.test(id)){
+    titles.add(t.title);
+    for(const q of t.pair)prompts.add(q.prompt);
+  }
+  for(const [rows,bank,key] of [[topics873,labs873,topic873Key]]){
+    assert.equal(rows.length,Object.keys(bank).length);
+    for(const [n,grade,volume,page,unit,card,title,rule,goal,peer,why] of rows){
+      const id=key(n),to='english.'+peer,t=d.more[id];
+      assert(m.examples.has(id)&&t.grade===grade&&t.title===title&&!titles.has(title),id);
+      assert.equal(m.owners.get(id),'英语/'+card);
+      titles.add(title);
+      assert([1,2].includes(grade)&&grade===Number(volume[0]),id);
+      assert.equal(t.ref,null,id);
+      assert.equal(t.refs.length,0,id);
+      assert.equal(t.status,'课堂观察',id);
+      assert.equal(t.level,'预备级',id);
+      assert.equal(t.bookGrade,grade,id);
+      assert.equal(t.scheduledGrade,grade,id);
+      const pdf=page+(volume.endsWith('a')?5:4);
+      assert(t.book[1].includes(unit)&&t.book[1].includes('印刷第'+page+'页')&&t.book[1].includes('PDF第'+pdf+'页'),id);
+      assert(t.book[2].includes('TapXWorld/ChinaTextbook/b35804d')&&t.book[2].endsWith('#page='+pdf),id);
+      pages.add(t.book[2]);clauses.add(volume);
+      assert(m.byKey.get(t.card).details.some(x=>x.topic===id&&x.rule===rule&&x.title===title),id);
+      for(const [a,b] of [[id,to],[to,id]])assert(m.relations.get(m.owners.get(a)).some(x=>x.start===a&&x.example===b&&x.why&&x.to===m.owners.get(b)),a);
+      const qs=m.exercises(m.examples.get(id));
+      assert.equal(qs.length,2);
+      assert.equal(grades.lessons[id].usage,'课堂观察',id);
+      assert(qs.every(q=>q.label.startsWith('听说活动')),id);
+      for(const [i,q] of qs.entries()){
+        assert(q.id===id+(i?'.transfer':'.basic')&&q.prompt&&!prompts.has(q.prompt)&&q.feedback&&q.hint,q.id);
+        assert.equal(new Set(q.options).size,3);
+        assert.equal(q.answer.slice(4),q.options['ABC'.indexOf(q.answer[0])]);
+        prompts.add(q.prompt);
+      }
+    }
+  }
+  assert.equal(prompts.size>=2*topics873.length,true);
+  console.log('R873',seen.size,'individual models,',topics873.length,'new topics,',pages.size,'textbook pages,',clauses.size,'books');
 }
 const bySubject={};
 const version=w.version||(w.media?'R850':'R849');
