@@ -4,7 +4,7 @@
 
 Knowhow 是面向一至九年级的离线学习工具。按年级和学科查找知识点，用互动教具试一试，再做基础题和迁移题，看看换个情境还能不能用上。
 
-**[下载 R885 离线学习包（开发版，23 科，约 88 MB）](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R885/Knowhow-R885.zip)** · [使用说明](handoff/R885/README.md) · [SHA-256](handoff/R885/SHA256SUMS.txt) · [最新正式版 R744（数学与英语）](https://github.com/MkaliezZ/Knowhow/releases/latest)
+**[下载 R886 离线学习包（开发版，23 科，约 88 MB）](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R886/Knowhow-R886.zip)** · [使用说明](handoff/R886/README.md) · [SHA-256](handoff/R886/SHA256SUMS.txt) · [最新正式版 R744（数学与英语）](https://github.com/MkaliezZ/Knowhow/releases/latest)
 
 完整解压 ZIP，用浏览器打开 `index.html`。讲解、习题、教具和录音都能离线使用，查看外部教材和课标原页需要联网。
 
@@ -25,14 +25,14 @@ Knowhow 是面向一至九年级的离线学习工具。按年级和学科查找
 
 ![学习首页，可按学科选课、搜索知识点或打开互动课堂](docs/screenshots/home.png)
 
-把纬度拨到北纬 70°，看夏至午夜太阳是否落下。再调整供纱量和织布能力，找出纱线在哪一步堆积。
+把陶片拼上去，放大接缝检查纹样是不是连得上。再把太阳、地球和月球连到对应的英文类别，逐条核对。
 
 <p align="center">
-  <a href="docs/screenshots/midnight-sun-track.png"><img src="docs/screenshots/midnight-sun-track.png" alt="夏至极昼与地方太阳时" width="380"></a>
-  <a href="docs/screenshots/spinning-backlog.png"><img src="docs/screenshots/spinning-backlog.png" alt="纺纱与织布的产能" width="380"></a>
+  <a href="docs/screenshots/ceramic-seam.png"><img src="docs/screenshots/ceramic-seam.png" alt="陶片接缝放大观察" width="380"></a>
+  <a href="docs/screenshots/celestial-matching.png"><img src="docs/screenshots/celestial-matching.png" alt="天体与英语类别连线" width="380"></a>
 </p>
 
-[水下视深](docs/screenshots/submerged-ray.png) · [细胞取样](docs/screenshots/epithelium-probe.png) · [安第斯梯田](docs/screenshots/andes-terraces.png) · [地热泉](docs/screenshots/geothermal-opening.png) · [英语日程](docs/screenshots/orbital-schedule.png) · [叶肉细胞](docs/screenshots/mesophyll-inside.png) · [浮力曲线](docs/screenshots/immersed-plateau.png)
+[神经横断面](docs/screenshots/nerve-bundle.png) · [瞳孔](docs/screenshots/pupil-layers.png) · [光照调查](docs/screenshots/night-light-spill.png) · [山水三远法](docs/screenshots/landscape-distances.png) · [八点启幕](docs/screenshots/curtain-until.png) · [叶肉细胞](docs/screenshots/mesophyll-inside.png) · [浮力曲线](docs/screenshots/immersed-plateau.png)
 
 <details>
 <summary>更多互动截图</summary>
@@ -47,11 +47,11 @@ Knowhow 是面向一至九年级的离线学习工具。按年级和学科查找
 
 [山脊通视](docs/screenshots/line-of-sight.png) · [地轴倾角](docs/screenshots/tilt-orbit.png) · [英语图注](docs/screenshots/moon-caption.png) · [史料对读](docs/screenshots/archive.png) · [表决规则](docs/screenshots/vote.png)
 
-[本版 150 张截图与操作说明](handoff/R885/README.md) · [往期示例](CHANGELOG.md)
+[本版 108 张截图与操作说明](handoff/R886/README.md) · [往期示例](CHANGELOG.md)
 
 </details>
 
-**定制互动**　在支持的知识点打开「定制互动 → 离线编排对照」，每次只改一个条件，记下两至四组，保存后可断网导入。在「编排教具」中切换可用的专项、共用或原活动。导入时会核对教具和参数。想让模型帮忙编排，可在解压目录运行 `python3 coach.py` 接入自己的 API。[使用说明](handoff/R854/README.md#定制互动) · [逐卡覆盖](handoff/R885/interaction-coverage.csv) · [分年级清单](handoff/R885/grade-coverage.csv)
+**定制互动**　在支持的知识点打开「定制互动 → 离线编排对照」，每次只改一个条件，记下两至四组，保存后可断网导入。在「编排教具」中切换可用的专项、共用或原活动。导入时会核对教具和参数。想让模型帮忙编排，可在解压目录运行 `python3 coach.py` 接入自己的 API。[使用说明](handoff/R854/README.md#定制互动) · [逐卡覆盖](handoff/R886/interaction-coverage.csv) · [分年级清单](handoff/R886/grade-coverage.csv)
 
 ## 数据与开发
 

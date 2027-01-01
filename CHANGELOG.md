@@ -6,6 +6,10 @@
 
 ## 版本记录
 
+**R886 光照调查、陶片拼合与英语连线** · [操作说明](handoff/R886/README.md) · [登记倒查](handoff/R886/register-coverage.csv) · [离线包](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R886/Knowhow-R886.zip) · [SHA-256](handoff/R886/SHA256SUMS.txt)
+
+更新道德与法治 269 项、艺术 90 项、英语 460 项。生物新增 66 个知识点、132 道原创题和 66 条关联。
+
 **R885 纺织工序、极昼与水下视深** · [操作说明](handoff/R885/README.md) · [登记倒查](handoff/R885/register-coverage.csv) · [离线包](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R885/Knowhow-R885.zip) · [SHA-256](handoff/R885/SHA256SUMS.txt)
 
 调节织布能力、切换南北半球、追踪水下折射光路，或在显微示意图中改变参照细胞。共改进 837 项互动。数学新增 76 个知识点、152 道原创题和 76 条关联。课标反查在当前年级优先打开已登记的原题，教材原页与课标学段分别列明。

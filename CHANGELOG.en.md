@@ -6,6 +6,10 @@ Counts, downloads and outstanding checks refer to the versions listed below.
 
 ## Version history
 
+**R886 Lighting, pottery and English picture activities** · [Guide](handoff/R886/README.md) · [Register check](handoff/R886/register-coverage.csv) · [Offline ZIP](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R886/Knowhow-R886.zip) · [SHA-256](handoff/R886/SHA256SUMS.txt)
+
+Explore 269 civic activities, 90 art activities and 460 English activities. The update adds 66 biology lessons with 132 original questions and 66 links.
+
 **R885 Textile production, polar daylight and refraction** · [Guide](handoff/R885/README.md) · [Register check](handoff/R885/register-coverage.csv) · [Offline ZIP](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R885/Knowhow-R885.zip) · [SHA-256](handoff/R885/SHA256SUMS.txt)
 
 Adjust yarn supply and loom capacity, compare daylight across hemispheres, trace refracted light and change the reference cell under a microscope. The update revises 837 activities and adds 76 mathematics lessons with 152 original questions and 76 links. Standard lookups now open a registered question when available in the selected grade. The guide distinguishes original question links from grade-band alignment.
