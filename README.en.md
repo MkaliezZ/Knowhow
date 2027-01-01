@@ -4,7 +4,7 @@
 
 Knowhow is an offline study app in Chinese for grades 1–9. Find a topic by grade and subject, explore it with an interactive model, then try a question and apply the idea to a new situation.
 
-**[Download R889 for offline study (development build, 23 subjects, 89 MB)](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R889/Knowhow-R889.zip)** · [Study guide](handoff/R889/README.md) · [SHA-256](handoff/R889/SHA256SUMS.txt) · [Latest release R744 (math and English)](https://github.com/MkaliezZ/Knowhow/releases/latest)
+**[Download R890 for offline study (development build, 23 subjects, 89 MB)](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R890/Knowhow-R890.zip)** · [Study guide](handoff/R890/README.md) · [SHA-256](handoff/R890/SHA256SUMS.txt) · [Latest release R744 (math and English)](https://github.com/MkaliezZ/Knowhow/releases/latest)
 
 Extract the entire ZIP and open `index.html` in a browser. Lessons, exercises, interactive tools and audio work offline. External textbook and curriculum links require internet access.
 
@@ -25,14 +25,14 @@ Extract the entire ZIP and open `index.html` in a browser. Lessons, exercises, i
 
 ![Home screen with subject cards, search and interactive lessons](docs/screenshots/home.png)
 
-Drag a phone into the next tower’s coverage area. When does the connection switch? Then turn a fossil bone to see which end fits.
+Move a teammate sideways. How many passing lanes are open? Then raise the water level and compare the field with the channels around it.
 
 <p align="center">
-  <a href="docs/screenshots/mobile-handover.png"><img src="docs/screenshots/mobile-handover.png" alt="Handover between cell towers" width="380"></a>
-  <a href="docs/screenshots/fossil-fit.png"><img src="docs/screenshots/fossil-fit.png" alt="Fitting a fossil bone" width="380"></a>
+  <a href="docs/screenshots/support-triangle.png"><img src="docs/screenshots/support-triangle.png" alt="Finding an open passing lane" width="380"></a>
+  <a href="docs/screenshots/raised-field.png"><img src="docs/screenshots/raised-field.png" alt="Water level in a raised field" width="380"></a>
 </p>
 
-[Glands](docs/screenshots/hormone-map.png) · [Ladybirds](docs/screenshots/ladybird-spots.png) · [Loading order](docs/screenshots/freight-peak.png) · [Loop exit](docs/screenshots/loop-threshold.png) · [Square proof](docs/screenshots/proof-square.png) · [Asteroids](docs/screenshots/asteroid-belt.png) · [Saihanba](docs/screenshots/saihanba-screen.png)
+[Doubles bracket](docs/screenshots/doubles-bye.png) · [Square roots](docs/screenshots/square-root-path.png) · [Ring areas](docs/screenshots/equal-rings.png) · [Profit target](docs/screenshots/sales-threshold.png) · [Pottery](docs/screenshots/pot-evidence.png) · [Fossil](docs/screenshots/fossil-fit.png) · [Cell towers](docs/screenshots/mobile-handover.png)
 
 <details>
 <summary>More activity screenshots</summary>
@@ -47,11 +47,11 @@ Drag a phone into the next tower’s coverage area. When does the connection swi
 
 [Ridge visibility](docs/screenshots/line-of-sight.png) · [Earth’s axis](docs/screenshots/tilt-orbit.png) · [English captions](docs/screenshots/moon-caption.png) · [Source comparison](docs/screenshots/archive.png) · [Ballot rules](docs/screenshots/vote.png)
 
-[All 68 new screenshots and activities](handoff/R889/README.md) · [Previous activities](CHANGELOG.en.md)
+[All 68 new screenshots and activities](handoff/R890/README.md) · [Previous activities](CHANGELOG.en.md)
 
 </details>
 
-**Custom activities.** On supported topics, open 定制互动 → 离线编排对照. Record two to four settings, changing one control at a time. Save and import the JSON offline. Use 编排教具 to choose an available lesson, shared or previous model. Imports check the model and its controls. For optional AI generation, run `python3 coach.py` and configure your own API. [Instructions](handoff/R854/README.md#定制互动) · [Coverage by card](handoff/R889/interaction-coverage.csv) · [By grade and subject](handoff/R889/grade-coverage.csv)
+**Custom activities.** On supported topics, open 定制互动 → 离线编排对照. Record two to four settings, changing one control at a time. Save and import the JSON offline. Use 编排教具 to choose an available lesson, shared or previous model. Imports check the model and its controls. For optional AI generation, run `python3 coach.py` and configure your own API. [Instructions](handoff/R854/README.md#定制互动) · [Coverage by card](handoff/R890/interaction-coverage.csv) · [By grade and subject](handoff/R890/grade-coverage.csv)
 
 ## Data and development
 

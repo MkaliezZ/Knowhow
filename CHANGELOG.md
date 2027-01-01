@@ -6,6 +6,10 @@
 
 ## 版本记录
 
+**R890 球场接应、垛田水位与代数验算** · [操作说明](handoff/R890/README.md) · [登记倒查](handoff/R890/register-coverage.csv) · [离线包](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R890/Knowhow-R890.zip) · [SHA-256](handoff/R890/SHA256SUMS.txt)
+
+体育与健康新增 48 个知识点、96 道原创题和 48 条关联。29 项按教师用书的水平和单元建议学习年级。另更新八科互动 250 项和数学 85 项。
+
 **R889 基站换接、骨架试拼与行星距离** · [操作说明](handoff/R889/README.md) · [登记倒查](handoff/R889/register-coverage.csv) · [离线包](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R889/Knowhow-R889.zip) · [SHA-256](handoff/R889/SHA256SUMS.txt)
 
 更新物理、科学、生物和化学共 261 项，数学 76 项。地理新增 24 个知识点、48 道原创题和 24 条关联，核对 24 处原页和 20 条课标或活动示例记录。

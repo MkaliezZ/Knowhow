@@ -1,0 +1,14 @@
+.human890 .project-stage{background-color:#f9f8f2;background-image:radial-gradient(#bfa66c40 1px,transparent 1px);background-size:15px 15px;border:1px solid #c8ded9;max-width:640px;margin-inline:auto}
+.human890 .project-question{line-height:1.7;margin:4px 0 10px}
+.human890 svg text{font-weight:600;pointer-events:none;font-family:inherit;font-variant-numeric:tabular-nums}
+.human890 svg [data-tap]{cursor:pointer}
+.human890 svg [data-control]{cursor:grab}
+.human890 svg [data-control]:active{cursor:grabbing}
+.human890 .project-stage:has([data-control]){touch-action:none}
+.human890 .project-row,.human890 .project-choices,.human890 .project-row input{max-width:100%;min-width:0}
+.human890 .project-row strong,.human890 .project-row output{white-space:normal}
+.human890 .project-check,.human890 .project-choices button{white-space:normal;min-height:43px}
+.human890 .project-legends{line-height:1.6}
+.topic-lab[data-model^="human-890-"] .topic-head strong{flex:1 1 180px;min-width:0}
+@media (hover:hover){.human890 svg [data-tap]:hover{filter:brightness(.93)}}
+@media(max-width:500px){.human890 .project-stage{margin-inline:-6px}.human890 .project-choices button{min-height:44px}}

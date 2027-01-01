@@ -6,6 +6,10 @@ Counts, downloads and outstanding checks refer to the versions listed below.
 
 ## Version history
 
+**R890 Passing lanes, raised fields and algebra** · [Guide](handoff/R890/README.md) · [Register check](handoff/R890/register-coverage.csv) · [Offline ZIP](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R890/Knowhow-R890.zip) · [SHA-256](handoff/R890/SHA256SUMS.txt)
+
+Move a receiver into space and replay a pass. The 48 new PE topics include 96 original questions and 48 links. We checked 47 textbook pages and 33 curriculum entries. For 29 topics drawn from teaching guides, the grade is a suggested placement. This batch also updates 250 activities across eight subjects and 85 maths activities.
+
 **R889 Cell towers, fossil assembly and planetary distances** · [Guide](handoff/R889/README.md) · [Register check](handoff/R889/register-coverage.csv) · [Offline ZIP](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R889/Knowhow-R889.zip) · [SHA-256](handoff/R889/SHA256SUMS.txt)
 
 Move a phone between two towers or try fitting a bone into a fossil in 261 revised science activities. The 76 revised maths activities include loading order and stopping conditions. Geography adds 24 topics, 48 original questions and 24 links across 24 textbook pages and 20 curriculum references.
