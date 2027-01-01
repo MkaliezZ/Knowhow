@@ -1,0 +1,26 @@
+.biology875 .project-question{font-size:15px;line-height:1.7;margin:5px 0 10px}
+.biology875 .project-stage{background-color:#f5f9f7;background-image:radial-gradient(#7cabac33 .85px,transparent 1px);background-size:16px 16px;border:1px solid #d2e5df;max-width:620px}
+.biology875 .project-tools{gap:7px;min-width:0}
+.biology875 .project-row,.biology875 .project-choices{min-width:0}
+.biology875 .project-row input{max-width:100%;min-width:0}
+.biology875 .project-choices button{min-height:42px;white-space:normal}
+.biology875 .project-check{min-height:44px;white-space:normal;padding-block:9px}
+.topic-lab[data-model^="biology-875-"] .topic-head strong{flex:1 1 186px;min-width:0}
+@media(max-width:500px){.biology875 .project-stage{margin-inline:-8px}.biology875 .project-choices button{min-height:44px}}
+.biology875 svg text{font-weight:600;font-family:inherit;font-variant-numeric:tabular-nums}
+.biology875 svg [data-tap]{cursor:pointer}
+.biology875 svg [data-tap]:hover{filter:brightness(.95)}
+.biology875 .project-stage:has([data-control]){touch-action:none}
+.biology875 .project-legends{line-height:1.6}
+
+.biology875 .k-actions{display:flex;gap:6px;margin:10px 0 6px;flex-wrap:wrap;align-items:center}
+.biology875 .k-actions button{margin:0;min-width:82px;min-height:42px;flex:auto;font:inherit;font-size:14px;line-height:1.4;font-weight:600;border:1px solid #a5c9c3;border-radius:12px;padding:7px 9px;color:#135753;background:#eff8f6}
+.biology875 .k-actions button:hover{background:#d8f0e9}
+.biology875 .k-actions .active{background:#125f57;color:#fff}
+.biology875 .k-actions [role=status]{font-size:13px;line-height:1.55;color:#485e60;flex-basis:100%;overflow-wrap:anywhere}
+.biology875 .k-actions [role=status]:empty{display:none}
+.biology875 svg [data-control]{cursor:grab}
+.biology875 svg [data-control]:active{cursor:grabbing}
+
+.biology875 svg [data-waypoints]{cursor:grab;touch-action:none}
+.biology875 svg [data-waypoints]:active{cursor:grabbing}

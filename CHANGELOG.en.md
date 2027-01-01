@@ -6,6 +6,10 @@ Counts, downloads and outstanding checks refer to the versions listed below.
 
 ## Version history
 
+**R875 Organs, calendars and information technology** · [Study guide](handoff/R875/README.md) · [By grade and subject](handoff/R875/grade-coverage.csv)
+
+Explore 91 revised biology, 80 history and 95 civics activities. Grades 1–9 gain 76 IT lessons, 152 questions and 76 links, with 76 pages from the teacher guides and 39 separate stage references. The AI volume is placed in grade 9 as a suggested sequence for grades 7–9.
+
 **R874 Sailboats, infrared radiation and hands-on design** · [Study guide](handoff/R874/README.md) · [By grade and subject](handoff/R874/grade-coverage.csv)
 
 Try 86 revised science and 94 chemistry activities. The final 49 unmatched practice sets now have their own diagrams and controls. Among 1,400 sets, 306 have a direct activity or resource and 1,094 open the corresponding lesson activity. Grades 1–9 gain 99 labor education topics, 198 questions and 99 links. Grades within each stage are suggestions. The examples reference 26 pages of the 2022 standards and link separately to 37 stage requirements in the 2025 revision.

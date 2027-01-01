@@ -13,6 +13,7 @@ assert.equal(code.split(hook).length,2);
 const context=vm.createContext({window:{},URL,URLSearchParams,console});
 try{
   vm.runInContext(code.replace(hook,hook+`window.capture={model,grades,workshops,studyR849,remapR849,
+    r875:typeof topics875==='undefined'?null:{topics875,labs875,topic875Key,history875Labs,biology875Labs,civics875Labs},
     r874:typeof topics874==='undefined'?null:{topics874,labs874,topic874Key,chemistry874Labs,science874Labs,practice874Labs},
     r873:typeof topics873==='undefined'?null:{topics873,labs873,topic873Key,history873Labs,biology873Labs,reading873Labs},
     r872:typeof topics872==='undefined'?null:{topics872,labs872,topic872Key,civics872Labs,atlas872Labs,reading872Labs},
@@ -72,7 +73,7 @@ for(const d of data.courses) {
     themes+=Object.values(t.activities||{}).filter(a=>a.length===5).length;
     for(const [i,q] of t.pair.entries()) {
       assert(q.prompt&&q.answer&&q.feedback&&actual[i].id===q.id,q.id);
-      if(id.includes('.r849.')||id.includes('.r857.')||id.includes('.r858.')||id.includes('.r859.')||id.includes('.r860.')||/\.r861b?\./.test(id)||id.includes('.r865.')||id.includes('.r866.')||id.includes('.r867.')||id.includes('.r868.')||id.includes('.r869.')||id.includes('.r870.')||id.includes('.r871.')||id.includes('.r872.')||id.includes('.r874.'))extra++;
+      if(id.includes('.r849.')||id.includes('.r857.')||id.includes('.r858.')||id.includes('.r859.')||id.includes('.r860.')||/\.r861b?\./.test(id)||id.includes('.r865.')||id.includes('.r866.')||id.includes('.r867.')||id.includes('.r868.')||id.includes('.r869.')||id.includes('.r870.')||id.includes('.r871.')||id.includes('.r872.')||id.includes('.r874.')||id.includes('.r875.'))extra++;
       else {assert(expected.delete(q.id),q.id);originals++}
       if(q.audio){assert(fs.existsSync(path.join(dir,'audio',q.audio)),q.audio);audio++}
       if(q.image)images++;
@@ -81,7 +82,7 @@ for(const d of data.courses) {
   }
 }
 assert.equal(expected.size,0);
-assert.equal(extra,54+(context.window.capture.r857?48:0)+(context.window.capture.r858?54:0)+(context.window.capture.r859?72:0)+(context.window.capture.r860?124:0)+(context.window.capture.r861?228:0)+(context.window.capture.r865?.topics865.length||0)*2+(context.window.capture.r866?.topics866.length||0)*2+(context.window.capture.r867?.topics867.length||0)*2+(context.window.capture.r868?.topics868.length||0)*2+(context.window.capture.r869?.topics869.length||0)*2+(context.window.capture.r870?.topics870.length||0)*2+(context.window.capture.r871?.topics871.length||0)*2+(context.window.capture.r872?.topics872.length||0)*2+(context.window.capture.r874?.topics874.length||0)*2);
+assert.equal(extra,54+(context.window.capture.r857?48:0)+(context.window.capture.r858?54:0)+(context.window.capture.r859?72:0)+(context.window.capture.r860?124:0)+(context.window.capture.r861?228:0)+(context.window.capture.r865?.topics865.length||0)*2+(context.window.capture.r866?.topics866.length||0)*2+(context.window.capture.r867?.topics867.length||0)*2+(context.window.capture.r868?.topics868.length||0)*2+(context.window.capture.r869?.topics869.length||0)*2+(context.window.capture.r870?.topics870.length||0)*2+(context.window.capture.r871?.topics871.length||0)*2+(context.window.capture.r872?.topics872.length||0)*2+(context.window.capture.r874?.topics874.length||0)*2+(context.window.capture.r875?.topics875.length||0)*2);
 assert.equal(themes,125+(context.window.capture.r859?36:0)+(context.window.capture.r860?62:0)+(context.window.capture.r868?.topics868.length||0));
 const geographic=context.window.humanities.find(d=>d.name==='geography');
 for(let i=1;i<=26;i++){
@@ -1298,6 +1299,52 @@ if(context.window.capture.r874){
     }
   }
   console.log('R874',seen.size,'individual models,',topics874.length,'new topics,',pages.size,'source pages,',clauses.size,'stage references');
+}
+if(context.window.capture.r875){
+  const {topics875,labs875,topic875Key,history875Labs,biology875Labs,civics875Labs}=context.window.capture.r875;
+  const seen=new Set(),models=new Set(),prompts=new Set(),titles=new Set(),pages=new Set(),clauses=new Set();
+  for(const [bank,subject,total] of [[history875Labs,'历史',80],[biology875Labs,'生物',91],[civics875Labs,'道德与法治',95],[labs875,'信息科技',76]]){
+    assert.equal(Object.keys(bank).length,total);
+    for(const [id,entry] of Object.entries(bank)){
+      assert(!seen.has(id)&&entry.title&&entry.model&&typeof entry.run==='function',id);
+      assert(!models.has(entry.model),entry.model);models.add(entry.model);
+      assert(w.has(id)&&w.focused(id),id);
+      assert.equal(m.byKey.get(m.owners.get(id))?.subject,subject,id);
+      seen.add(id);
+    }
+  }
+  const d=data.courses.find(x=>x.name==='it');
+  for(const [id,t] of Object.entries({...d.tasks,...d.more}))if(!/\.r875\./.test(id)){
+    titles.add(t.title);
+    for(const q of t.pair)prompts.add(q.prompt);
+  }
+  for(const [rows,bank,key] of [[topics875,labs875,topic875Key]]){
+    assert.equal(rows.length,Object.keys(bank).length);
+    for(const [n,grade,page,clause,card,title,rule,goal,peer,why] of rows){
+      const id=key(n),to='it.'+peer,t=d.more[id];
+      assert(m.examples.has(id)&&t.grade===grade&&t.title===title&&!titles.has(title),id);
+      assert.equal(m.owners.get(id),'信息科技/'+card);
+      titles.add(title);
+      assert.equal(t.ref,'information-technology/moe-information-technology-2025/'+clause);
+      assert.equal(t.refs[0][1],'学段对照');
+      const fig=page+(grade===2?2:1);
+      assert(t.book[1]==='印刷第'+page+'页（国家平台第'+fig+'图）',id);
+      assert(t.book[2].startsWith('https://r2-ndr.ykt.cbern.com.cn/')&&t.book[2].endsWith('/transcode/image/'+fig+'.jpg'),id);
+      pages.add(t.book[2]);clauses.add(t.ref);
+      assert(d.standards[t.ref][3].filter(x=>x===id).length===1,id);
+      assert(m.byKey.get(t.card).details.some(x=>x.topic===id&&x.rule===rule&&x.page>0),id);
+      for(const [a,b] of [[id,to],[to,id]])assert(m.relations.get(m.owners.get(a)).some(x=>x.start===a&&x.example===b&&x.why&&x.to===m.owners.get(b)),a);
+      const qs=m.exercises(m.examples.get(id));
+      assert.equal(qs.length,2);
+      for(const [i,q] of qs.entries()){
+        assert(q.id===id+(i?'.transfer':'.basic')&&q.prompt&&!prompts.has(q.prompt)&&q.feedback&&q.hint,q.id);
+        assert.equal(new Set(q.options).size,3);
+        assert.equal(q.answer.slice(4),q.options['ABC'.indexOf(q.answer[0])]);
+        prompts.add(q.prompt);
+      }
+    }
+  }
+  console.log('R875',seen.size,'individual models,',topics875.length,'new topics,',pages.size,'guide pages,',clauses.size,'stage references');
 }
 const bySubject={};
 const version=w.version||(w.media?'R850':'R849');

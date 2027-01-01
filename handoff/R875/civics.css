@@ -1,0 +1,9 @@
+.civics875 .project-stage{background:#ecf4f2;isolation:isolate}
+.civics875 .project-stage svg{height:auto;display:block;width:100%}
+.civics875 [data-tap],.civics875 [data-control]{-webkit-tap-highlight-color:transparent}
+.civics875 [data-tap]{cursor:pointer}
+.civics875 [data-control]{cursor:grab;touch-action:none}
+.civics875 [data-control]:active{cursor:grabbing}
+.civics875 .project-stage text{font-variant-numeric:tabular-nums;user-select:none}
+.civics875 .project-tools :focus-visible{outline:3px solid #98622b;outline-offset:3px}
+@media(hover:hover){.civics875 [data-tap]:hover{filter:brightness(.93)}}
