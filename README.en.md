@@ -4,7 +4,7 @@
 
 Knowhow is an offline study app in Chinese for grades 1–9. Find a topic by grade and subject, explore it with an interactive model, then try a question and apply the idea to a new situation.
 
-**[Download R897 for offline study (development build, 23 subjects, 91 MB)](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R897/Knowhow-R897.zip)** · [Study guide](handoff/R897/README.md) · [SHA-256](handoff/R897/SHA256SUMS.txt) · [Latest release R744 (math and English)](https://github.com/MkaliezZ/Knowhow/releases/latest)
+**[Download R898 for offline study (development build, 23 subjects, 91 MB)](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R898/Knowhow-R898.zip)** · [Study guide](handoff/R898/README.md) · [SHA-256](handoff/R898/SHA256SUMS.txt) · [Latest release R744 (math and English)](https://github.com/MkaliezZ/Knowhow/releases/latest)
 
 Extract the entire ZIP and open `index.html` in a browser. Lessons, exercises, interactive tools and audio work offline. External textbook and curriculum links require internet access.
 
@@ -25,14 +25,14 @@ Extract the entire ZIP and open `index.html` in a browser. Lessons, exercises, i
 
 ![Home screen with subject cards, search and interactive lessons](docs/screenshots/home.png)
 
-Open the ovary to find an ovule. Then change the exposure time and see how the stars appear to move around the north celestial pole.
+Fold the two lids towards the same opening. Which face stays uncovered? Then inspect a plant cell and find its chloroplasts.
 
 <p align="center">
-  <a href="docs/screenshots/flower-ovule-cut.png"><img src="docs/screenshots/flower-ovule-cut.png" alt="An ovule inside the ovary" width="380"></a>
-  <a href="docs/screenshots/polar-star-trails.png"><img src="docs/screenshots/polar-star-trails.png" alt="Star trails around the north celestial pole" width="380"></a>
+  <a href="docs/screenshots/overlapping-flaps.png"><img src="docs/screenshots/overlapping-flaps.png" alt="Two flaps aimed at the same face" width="380"></a>
+  <a href="docs/screenshots/mesophyll-detail.png"><img src="docs/screenshots/mesophyll-detail.png" alt="Inside a leaf cell" width="380"></a>
 </p>
 
-[Current](docs/screenshots/electron-drift-pair.png) · [Electric heating](docs/screenshots/heating-double-current.png) · [Eclipse](docs/screenshots/totality-track.png) · [Nephron](docs/screenshots/nephron-limits.png) · [Ruler](docs/screenshots/ruler-both-ends.png) · [Climate graph](docs/screenshots/climate-both-axes.png) · [Rotation](docs/screenshots/rotate-and-orbit.png) · [Spelling](docs/screenshots/quiet-quite-pair.png)
+[Layers](docs/screenshots/solid-cube-layers.png) · [Angle bisector](docs/screenshots/bisector-equal-arcs.png) · [Liquid pressure](docs/screenshots/slanted-tank-depth.png) · [Pendulum](docs/screenshots/pendulum-return-path.png) · [Orbit](docs/screenshots/satellite-energy-share.png) · [Ink fish](docs/screenshots/ink-fish-motion.png) · [Pronouns](docs/screenshots/kitten-pronoun.png) · [Shared hobbies](docs/screenshots/shared-swimming.png)
 
 <details>
 <summary>More activity screenshots</summary>
@@ -47,11 +47,11 @@ Open the ovary to find an ovule. Then change the exposure time and see how the s
 
 [Ridge visibility](docs/screenshots/line-of-sight.png) · [Earth’s axis](docs/screenshots/tilt-orbit.png) · [English captions](docs/screenshots/moon-caption.png) · [Source comparison](docs/screenshots/archive.png) · [Ballot rules](docs/screenshots/vote.png)
 
-[All 96 new screenshots and activities](handoff/R897/README.md) · [Previous activities](CHANGELOG.en.md)
+[All 100 new screenshots and activities](handoff/R898/README.md) · [Previous activities](CHANGELOG.en.md)
 
 </details>
 
-**Custom activities.** On supported topics, open 定制互动 → 离线编排对照. Record two to four settings, changing one control at a time. Save and import the JSON offline. Use 编排教具 to choose an available lesson, shared or previous model. Imports check the model and its controls. For optional AI generation, run `python3 coach.py` and configure your own API. [Instructions](handoff/R854/README.md#定制互动) · [Coverage by card](handoff/R897/interaction-coverage.csv) · [By grade and subject](handoff/R897/grade-coverage.csv)
+**Custom activities.** On supported topics, open 定制互动 → 离线编排对照. Record two to four settings, changing one control at a time. Save and import the JSON offline. Use 编排教具 to choose an available lesson, shared or previous model. Imports check the model and its controls. For optional AI generation, run `python3 coach.py` and configure your own API. [Instructions](handoff/R854/README.md#定制互动) · [Coverage by card](handoff/R898/interaction-coverage.csv) · [By grade and subject](handoff/R898/grade-coverage.csv)
 
 ## Data and development
 

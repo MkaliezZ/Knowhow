@@ -6,6 +6,10 @@ Counts, downloads and outstanding checks refer to the versions listed below.
 
 ## Version history
 
+**R898 Folding nets, pendulums and ink painting** · [Guide](handoff/R898/README.md) · [Register check](handoff/R898/register-coverage.csv) · [Offline ZIP](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R898/Knowhow-R898.zip) · [SHA-256](handoff/R898/SHA256SUMS.txt)
+
+Fold a paper box and turn it over to find opposite faces. We corrected 232 mathematics links across 128 curriculum entries with 410 original questions. Of 205 pairs, 41 now have separate activities at the grades of their textbooks and 164 reuse activities for the same grade and goal. We updated 220 science and 180 English activities and added 56 art topics with 112 new questions and 56 two-way links. The art topics reference 56 pages from 17 textbook volumes and 45 entries in the existing stage register.
+
 **R897 Inside a flower, star trails and the direction of current** · [Guide](handoff/R897/README.md) · [Register check](handoff/R897/register-coverage.csv) · [Offline ZIP](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R897/Knowhow-R897.zip) · [SHA-256](handoff/R897/SHA256SUMS.txt)
 
 Open a flower to find the ovules or trace a star trail. We updated 226 science and 205 English activities. The 56 lower secondary science lessons add 112 original questions and 56 links across 56 textbook pages and 46 stage references. We repaired 111 science lookups across 86 references. Of 148 questions in those pairs, 134 directly match the references. The rest are six other questions from the bank and eight new exercises. Geography and history gained 169 two-way comparisons, including 35 across subjects.

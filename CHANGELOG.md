@@ -6,6 +6,10 @@
 
 ## 版本记录
 
+**R898 折纸盒、摆球和水墨小鱼** · [操作说明](handoff/R898/README.md) · [登记倒查](handoff/R898/register-coverage.csv) · [离线包](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R898/Knowhow-R898.zip) · [SHA-256](handoff/R898/SHA256SUMS.txt)
+
+核对数学 128 条课标和 410 道原题，修正 232 处跳转，为其中 41 组题配独立教具。更新理科 220 项、英语 180 项。美术新增 56 个知识点、112 道原创题和 56 条双向关联。
+
 **R897 花的剖面、星轨和电流方向** · [操作说明](handoff/R897/README.md) · [登记倒查](handoff/R897/register-coverage.csv) · [离线包](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R897/Knowhow-R897.zip) · [SHA-256](handoff/R897/SHA256SUMS.txt)
 
 更新理科 226 项和英语 205 项。初中科学新增 56 项、112 道原创练习和 56 条关联。修正科学 111 处跳转。题组中的 134 道原题有逐题对应，另配 6 道同目标原题和 8 道自编题。地理与历史新增 169 组双向对照，含 35 组跨学科。

@@ -58,7 +58,9 @@ async function check(browser, width) {
           (typeof topics894==='undefined'?0:topics894.length)+
           (typeof topics895==='undefined'?0:topics895.length)+
           (typeof topics896==='undefined'?0:topics896.length)+
+          // Extended courses, including the R898 art additions, are already counted via d.more above.
           (typeof topics897==='undefined'?0:topics897.length)+
+          (typeof recordLabs898==='undefined'?0:pairs898.length)+
           (typeof recordLabs897==='undefined'?0:pairs897.length)+
           (typeof recordLabs896==='undefined'?0:pairs896.length)+
           (typeof recordLabs895==='undefined'?0:Object.keys(recordLabs895).length)+

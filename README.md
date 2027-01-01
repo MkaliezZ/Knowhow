@@ -4,7 +4,7 @@
 
 Knowhow 是面向一至九年级的离线学习工具。按年级和学科查找知识点，用互动教具试一试，再做基础题和迁移题，看看换个情境还能不能用上。
 
-**[下载 R897 离线学习包（开发版，23 科，约 91 MB）](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R897/Knowhow-R897.zip)** · [使用说明](handoff/R897/README.md) · [SHA-256](handoff/R897/SHA256SUMS.txt) · [最新正式版 R744（数学与英语）](https://github.com/MkaliezZ/Knowhow/releases/latest)
+**[下载 R898 离线学习包（开发版，23 科，约 91 MB）](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R898/Knowhow-R898.zip)** · [使用说明](handoff/R898/README.md) · [SHA-256](handoff/R898/SHA256SUMS.txt) · [最新正式版 R744（数学与英语）](https://github.com/MkaliezZ/Knowhow/releases/latest)
 
 完整解压 ZIP，用浏览器打开 `index.html`。讲解、习题、教具和录音都能离线使用，查看外部教材和课标原页需要联网。
 
@@ -25,14 +25,14 @@ Knowhow 是面向一至九年级的离线学习工具。按年级和学科查找
 
 ![学习首页，可按学科选课、搜索知识点或打开互动课堂](docs/screenshots/home.png)
 
-打开子房，找到一枚胚珠。再调长曝光时间，看看北天极周围的星星会留下怎样的轨迹。
+把两片盖子都折向同一端，哪一面会空着？再放大叶肉细胞，找出里面的叶绿体。
 
 <p align="center">
-  <a href="docs/screenshots/flower-ovule-cut.png"><img src="docs/screenshots/flower-ovule-cut.png" alt="子房内的胚珠" width="380"></a>
-  <a href="docs/screenshots/polar-star-trails.png"><img src="docs/screenshots/polar-star-trails.png" alt="北天极周围的星轨" width="380"></a>
+  <a href="docs/screenshots/overlapping-flaps.png"><img src="docs/screenshots/overlapping-flaps.png" alt="两片盖子折向同一面" width="380"></a>
+  <a href="docs/screenshots/mesophyll-detail.png"><img src="docs/screenshots/mesophyll-detail.png" alt="放大叶肉细胞" width="380"></a>
 </p>
 
-[电流方向](docs/screenshots/electron-drift-pair.png) · [电热](docs/screenshots/heating-double-current.png) · [全食带](docs/screenshots/totality-track.png) · [肾单位](docs/screenshots/nephron-limits.png) · [断尺](docs/screenshots/ruler-both-ends.png) · [气候图](docs/screenshots/climate-both-axes.png) · [自转和公转](docs/screenshots/rotate-and-orbit.png) · [近形词](docs/screenshots/quiet-quite-pair.png)
+[积木分层](docs/screenshots/solid-cube-layers.png) · [角平分线](docs/screenshots/bisector-equal-arcs.png) · [液体压强](docs/screenshots/slanted-tank-depth.png) · [理想摆](docs/screenshots/pendulum-return-path.png) · [椭圆轨道](docs/screenshots/satellite-energy-share.png) · [水墨小鱼](docs/screenshots/ink-fish-motion.png) · [代词指代](docs/screenshots/kitten-pronoun.png) · [共同爱好](docs/screenshots/shared-swimming.png)
 
 <details>
 <summary>更多互动截图</summary>
@@ -47,11 +47,11 @@ Knowhow 是面向一至九年级的离线学习工具。按年级和学科查找
 
 [山脊通视](docs/screenshots/line-of-sight.png) · [地轴倾角](docs/screenshots/tilt-orbit.png) · [英语图注](docs/screenshots/moon-caption.png) · [史料对读](docs/screenshots/archive.png) · [表决规则](docs/screenshots/vote.png)
 
-[本版 96 张截图与操作说明](handoff/R897/README.md) · [往期示例](CHANGELOG.md)
+[本版 100 张截图与操作说明](handoff/R898/README.md) · [往期示例](CHANGELOG.md)
 
 </details>
 
-**定制互动**　在支持的知识点打开「定制互动 → 离线编排对照」，每次只改一个条件，记下两至四组，保存后可断网导入。在「编排教具」中切换可用的专项、共用或原活动。导入时会核对教具和参数。想让模型帮忙编排，可在解压目录运行 `python3 coach.py` 接入自己的 API。[使用说明](handoff/R854/README.md#定制互动) · [逐卡覆盖](handoff/R897/interaction-coverage.csv) · [分年级清单](handoff/R897/grade-coverage.csv)
+**定制互动**　在支持的知识点打开「定制互动 → 离线编排对照」，每次只改一个条件，记下两至四组，保存后可断网导入。在「编排教具」中切换可用的专项、共用或原活动。导入时会核对教具和参数。想让模型帮忙编排，可在解压目录运行 `python3 coach.py` 接入自己的 API。[使用说明](handoff/R854/README.md#定制互动) · [逐卡覆盖](handoff/R898/interaction-coverage.csv) · [分年级清单](handoff/R898/grade-coverage.csv)
 
 ## 数据与开发
 

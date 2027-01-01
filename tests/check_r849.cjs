@@ -13,6 +13,7 @@ assert.equal(code.split(hook).length,2);
 const context=vm.createContext({window:{},URL,URLSearchParams,console});
 try{
   vm.runInContext(code.replace(hook,hook+`window.capture={model,grades,workshops,studyR849,remapR849,
+    r898:typeof topics898==='undefined'?null:{topics898,labs898,topic898Key,contrast898Labs,kinetic898Labs,recordLabs898,pairs898,recoveredKey898},
     r897:typeof topics897==='undefined'?null:{topics897,labs897,topic897Key,scenes897Labs,spectrum897Labs,recordLabs897,pairs897,recoveredKey897,bridges897},
     r896:typeof topics896==='undefined'?null:{topics896,labs896,topic896Key,source896Labs,horizon896Labs,recordLabs896,pairs896,additional896,recoveredKey896,bridges896},
     r895:typeof topics895==='undefined'?null:{topics895,labs895,topic895Key,narrative895Labs,field895Labs,recordLabs895,pairs895,additional895,recoveredKey895,bridges895},
@@ -95,7 +96,7 @@ for(const d of data.courses) {
     themes+=Object.values(t.activities||{}).filter(a=>a.length===5).length;
     for(const [i,q] of t.pair.entries()) {
       assert(q.prompt&&q.answer&&q.feedback&&actual[i].id===q.id,q.id);
-      if(id.includes('.r849.')||id.includes('.r857.')||id.includes('.r858.')||id.includes('.r859.')||id.includes('.r860.')||/\.r861b?\./.test(id)||id.includes('.r865.')||id.includes('.r866.')||id.includes('.r867.')||id.includes('.r868.')||id.includes('.r869.')||id.includes('.r870.')||id.includes('.r871.')||id.includes('.r872.')||id.includes('.r874.')||id.includes('.r875.')||id.includes('.r876.')||id.includes('.r877.')||id.includes('.r878.')||id.includes('.r880.')||id.includes('.r881.')||id.includes('.r883.')||id.includes('.r887.')||id.includes('.r890.'))extra++;
+      if(id.includes('.r849.')||id.includes('.r857.')||id.includes('.r858.')||id.includes('.r859.')||id.includes('.r860.')||/\.r861b?\./.test(id)||id.includes('.r865.')||id.includes('.r866.')||id.includes('.r867.')||id.includes('.r868.')||id.includes('.r869.')||id.includes('.r870.')||id.includes('.r871.')||id.includes('.r872.')||id.includes('.r874.')||id.includes('.r875.')||id.includes('.r876.')||id.includes('.r877.')||id.includes('.r878.')||id.includes('.r880.')||id.includes('.r881.')||id.includes('.r883.')||id.includes('.r887.')||id.includes('.r890.')||id.includes('.r898.'))extra++;
       else {assert(expected.delete(q.id),q.id);originals++}
       if(q.audio){assert(fs.existsSync(path.join(dir,'audio',q.audio)),q.audio);audio++}
       if(q.image)images++;
@@ -104,7 +105,7 @@ for(const d of data.courses) {
   }
 }
 assert.equal(expected.size,0);
-assert.equal(extra,54+(context.window.capture.r857?48:0)+(context.window.capture.r858?54:0)+(context.window.capture.r859?72:0)+(context.window.capture.r860?124:0)+(context.window.capture.r861?228:0)+(context.window.capture.r865?.topics865.length||0)*2+(context.window.capture.r866?.topics866.length||0)*2+(context.window.capture.r867?.topics867.length||0)*2+(context.window.capture.r868?.topics868.length||0)*2+(context.window.capture.r869?.topics869.length||0)*2+(context.window.capture.r870?.topics870.length||0)*2+(context.window.capture.r871?.topics871.length||0)*2+(context.window.capture.r872?.topics872.length||0)*2+(context.window.capture.r874?.topics874.length||0)*2+(context.window.capture.r875?.topics875.length||0)*2+(context.window.capture.r876?.topics876.length||0)*2+(context.window.capture.r877?.topics877.length||0)*2+(context.window.capture.r878?.topics878.length||0)*2+(context.window.capture.r880?.topics880.length||0)*2+(context.window.capture.r881?.topics881.length||0)*2+(context.window.capture.r883?.topics883.length||0)*2+(context.window.capture.r887?.topics887.length||0)*2+(context.window.capture.r890?.topics890.length||0)*2);
+assert.equal(extra,54+(context.window.capture.r857?48:0)+(context.window.capture.r858?54:0)+(context.window.capture.r859?72:0)+(context.window.capture.r860?124:0)+(context.window.capture.r861?228:0)+(context.window.capture.r865?.topics865.length||0)*2+(context.window.capture.r866?.topics866.length||0)*2+(context.window.capture.r867?.topics867.length||0)*2+(context.window.capture.r868?.topics868.length||0)*2+(context.window.capture.r869?.topics869.length||0)*2+(context.window.capture.r870?.topics870.length||0)*2+(context.window.capture.r871?.topics871.length||0)*2+(context.window.capture.r872?.topics872.length||0)*2+(context.window.capture.r874?.topics874.length||0)*2+(context.window.capture.r875?.topics875.length||0)*2+(context.window.capture.r876?.topics876.length||0)*2+(context.window.capture.r877?.topics877.length||0)*2+(context.window.capture.r878?.topics878.length||0)*2+(context.window.capture.r880?.topics880.length||0)*2+(context.window.capture.r881?.topics881.length||0)*2+(context.window.capture.r883?.topics883.length||0)*2+(context.window.capture.r887?.topics887.length||0)*2+(context.window.capture.r890?.topics890.length||0)*2+(context.window.capture.r898?.topics898.length||0)*2);
 assert.equal(themes,125+(context.window.capture.r859?36:0)+(context.window.capture.r860?62:0)+(context.window.capture.r868?.topics868.length||0)+(context.window.capture.r876?.topics876.length||0)+(context.window.capture.r883?.topics883.length||0));
 const geographic=context.window.humanities.find(d=>d.name==='geography');
 for(let i=1;i<=26;i++){
@@ -2971,6 +2972,139 @@ if(context.window.capture.r897){
     }
   }
   console.log('R897',seen.size,'individual models,',topics897.length,'new topics,',pages.size,'source pages,',clauses.size,'stage references');
+}
+if(context.window.capture.r898){
+  const {topics898,labs898,topic898Key,contrast898Labs,kinetic898Labs,recordLabs898,pairs898,recoveredKey898}=context.window.capture.r898;
+  const seen=new Set(),models=new Set(),prompts=new Set(),titles=new Set(),pages=new Set(),clauses=new Set();
+  for(const [bank,subject,total] of [[contrast898Labs,'情境',180],[kinetic898Labs,'情境',220],[recordLabs898,'情境',41],[labs898,'情境',56]]){
+    assert.equal(Object.keys(bank).length,total);
+    for(const [id,entry] of Object.entries(bank)){
+      assert(!seen.has(id)&&entry.title&&entry.model&&typeof entry.run==='function',id);
+      assert(!models.has(entry.model),entry.model);models.add(entry.model);
+      assert(w.has(id)&&w.focused(id),id);
+      assert.equal(m.byKey.get(m.owners.get(id))?.subject,subject==='情境'?(({'math':'数学','biology':'生物','geography':'地理','civics':'道德与法治','science':'科学','chemistry':'化学','physics':'物理','it':'信息科技','pe':'体育与健康','labor':'劳动','practice':'综合实践活动','english':'英语','arts':'艺术','history':'历史'})[id.split('.')[0]]):subject,id);
+      seen.add(id);
+    }
+  }
+  {
+    const course=context.window.studyData.find(c=>c.name==='math');
+    const original=name=>JSON.parse(fs.readFileSync(path.join(root,'content',name,'math.json'),'utf8'));
+    const source=original('subjects'),bank=new Map(source.questions.map(q=>[q.id,q])),topics=new Map(source.topics.map(q=>[q.id,q]));
+    const refs=original('standards')['moe-math-2025'];
+    const codes=new Set(),lookups=new Set(),answers=new Set(),covered=new Set();
+    let linked=0,figures=0,numeric=0,direct=0,shared=0,routes=0;
+    for(const [i,[parent,targets,pair,book,serial,separate]] of pairs898.entries()){
+      const id=recoveredKey898(i),item=course.more[id],peer=course.tasks[parent];
+      assert(item&&item.book?.[2]&&peer,id);
+      assert.equal(Object.hasOwn(recordLabs898,id),separate,id);
+      assert.equal(m.owners.get(id),item.card);
+      assert.equal(separate,Boolean(book&&book[3]>peer.grade),id);
+      if(separate){
+        assert.equal(item.grade,book[3],id);
+        assert.equal(item.title,recordLabs898[id].title,id);
+        assert.equal(item.goal,recordLabs898[id].goal,id);
+      }else{
+        assert.equal(peer.title,item.title.replace(/ · 加练 [0-9]+$/,''),id);
+        assert.equal(peer.grade,item.grade,id);
+        assert.equal(peer.goal,item.goal,id);
+      }
+      assert.equal(item.grade,item.scheduledGrade,id);
+      if(book){
+        assert(topics.get(parent).editions.some(e=>e.grade===item.bookGrade&&book[3]===e.grade&&e.reference===item.book[2]&&e.location===item.book[1]&&pair.every(([k])=>e.diagnostic_questions?.includes(k))),id);
+        if(book[3]!==item.grade)assert(item.note.includes(book[3]+'年级教材'),id);
+      }
+      assert.equal(m.owners.get(parent),item.card,id);
+      assert(w.focused(parent),id);
+      if(separate)direct++;
+      else{assert(id.startsWith(parent+'@'),id);shared++}
+      const qs=m.exercises(m.examples.get(id));
+      assert.equal(qs.length,2);
+      for(const [j,[key,prompt,options,answer,hint,feedback,unit,tolerance,figure]] of pair.entries()){
+        const q=bank.get(key);
+        assert(!answers.has(key),key);
+        assert(q,key);
+        assert.equal(q.topic,parent);
+        answers.add(key);
+        if(j<2)assert.equal(Boolean(q.transfer),j===1,key);
+        assert.equal(prompt,q.prompt);
+        assert.equal(hint,q.hint);
+        assert.equal(feedback,q.feedback);
+        if(targets.some(([n])=>refs[n].questions.includes(key)))linked++;
+        else assert.fail(key);
+        if(figure){
+          figures++;
+          assert.equal(JSON.stringify(figure),JSON.stringify(q.figure));
+          assert.equal(qs[j].caption,q.figure.caption);
+          assert(qs[j].image.startsWith('data:image/svg+xml'),key);
+        }else assert(!q.figure,key);
+        if(q.type==='number'){
+          assert.equal(answer,q.value);
+          assert.equal(unit,q.unit);assert.equal(tolerance,q.tolerance);
+          assert.equal(qs[j].value,q.value);numeric++;
+        }else{
+          assert.equal(q.type,'choice');
+          assert.deepEqual([...options],q.options);
+          assert.equal(answer,q.correct);
+          if(j<2){
+            assert.deepEqual([...qs[j].options],q.options);
+            assert.equal(qs[j].answer.slice(4),options[answer]);
+          }
+        }
+        if(j<2){
+          assert.equal(qs[j].id,key);
+          assert.equal(qs[j].prompt,prompt);
+          assert.equal(qs[j].feedback,feedback);
+        }
+      }
+      for(const [n,kind] of targets){
+        const ref='math/moe-math-2025/'+n,linked=course.standards[ref][3];
+        assert(!linked.includes(parent)&&linked.filter(k=>k===id).length===1,ref);
+        const hits=pair.map(row=>refs[n].questions.includes(row[0]));
+        assert(hits[0]||hits[1],id);
+        assert.equal(kind,hits[0]&&hits[1]?'两题':hits[0]?'基础题':'迁移题',id);
+        assert(item.refs.some(([k,scope])=>k===ref&&scope===kind),ref);
+        for(const key of refs[n].questions)if(bank.get(key)?.topic===parent)covered.add(key);
+        codes.add(n);lookups.add(parent+'#'+n);routes++;
+      }
+    }
+    for(const key of answers)assert(covered.has(key),key);
+    assert.deepEqual([codes.size,lookups.size,routes,direct,shared,answers.size,covered.size,linked,figures,numeric],[128,232,232,41,164,410,537,410,13,115]);
+    console.log('R898 math lookups',lookups.size,'registered originals selected',answers.size,'available',covered.size);
+  }
+  const d=data.courses.find(x=>x.name==='arts');
+  for(const [id,t] of Object.entries({...d.tasks,...d.more}))if(!/\.r898\./.test(id)){
+    titles.add(t.title);
+    for(const q of t.pair)prompts.add(q.prompt);
+  }
+  for(const [rows,bank,key] of [[topics898,labs898,topic898Key]]){
+    assert.equal(rows.length,Object.keys(bank).length);
+    for(const [n,grade,volume,page,clause,card,title,rule,goal,peer,why] of rows){
+      const id=key(n),to='arts.'+peer,t=d.more[id];
+      assert(m.examples.has(id)&&t.grade===grade&&t.title===title&&!titles.has(title),id);
+      assert.equal(m.owners.get(id),'艺术/'+card);
+      titles.add(title);
+      assert.equal(t.ref,'arts/moe-arts-2025/'+clause);
+      assert.equal(t.refs[0][1],'学段对照');
+      assert.equal(grade,Number(volume[0]),id);
+      assert(d.standards[t.ref][0].startsWith('第'+'一二三四'[grade<3?0:grade<6?1:grade<8?2:3]+'学段'),id);
+      const fig=page+(['4b','5b','6b','9b'].includes(volume)?5:7);
+      assert(t.book[1]==='印刷第'+page+'页（国家平台第'+fig+'图）',id);
+      assert(t.book[2].startsWith('https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/')&&t.book[2].endsWith('/transcode/image/'+fig+'.jpg'),id);
+      pages.add(t.book[2]);clauses.add(t.ref);
+      assert(d.standards[t.ref][3].filter(x=>x===id).length===1,id);
+      assert(m.byKey.get(t.card).details.some(x=>x.topic===id&&x.rule===rule&&x.page>0),id);
+      for(const [a,b] of [[id,to],[to,id]])assert(m.relations.get(m.owners.get(a)).some(x=>x.start===a&&x.example===b&&x.why&&x.to===m.owners.get(b)),a);
+      const qs=m.exercises(m.examples.get(id));
+      assert.equal(qs.length,2);
+      for(const [i,q] of qs.entries()){
+        assert(q.id===id+(i?'.transfer':'.basic')&&q.prompt&&!prompts.has(q.prompt)&&q.feedback&&q.hint,q.id);
+        assert.equal(new Set(q.options).size,3);
+        assert.equal(q.answer.slice(4),q.options['ABC'.indexOf(q.answer[0])]);
+        prompts.add(q.prompt);
+      }
+    }
+  }
+  console.log('R898',seen.size,'individual models,',topics898.length,'new topics,',pages.size,'source pages,',clauses.size,'stage references');
 }
 const bySubject={};
 const version=w.version||(w.media?'R850':'R849');
