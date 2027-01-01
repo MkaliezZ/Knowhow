@@ -4,7 +4,7 @@
 
 Knowhow is an offline study app in Chinese for grades 1–9. Find a topic by grade and subject, explore it with an interactive model, then try a question and apply the idea to a new situation.
 
-**[Download R895 for offline study (development build, 23 subjects, 90 MB)](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R895/Knowhow-R895.zip)** · [Study guide](handoff/R895/README.md) · [SHA-256](handoff/R895/SHA256SUMS.txt) · [Latest release R744 (math and English)](https://github.com/MkaliezZ/Knowhow/releases/latest)
+**[Download R896 for offline study (development build, 23 subjects, 90 MB)](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R896/Knowhow-R896.zip)** · [Study guide](handoff/R896/README.md) · [SHA-256](handoff/R896/SHA256SUMS.txt) · [Latest release R744 (math and English)](https://github.com/MkaliezZ/Knowhow/releases/latest)
 
 Extract the entire ZIP and open `index.html` in a browser. Lessons, exercises, interactive tools and audio work offline. External textbook and curriculum links require internet access.
 
@@ -25,14 +25,14 @@ Extract the entire ZIP and open `index.html` in a browser. Lessons, exercises, i
 
 ![Home screen with subject cards, search and interactive lessons](docs/screenshots/home.png)
 
-Pause the ball where its speed falls to zero. What happens to gravity? Then add an electron and see which numbers change.
+Pull the membrane down and watch the balloons expand. Then move the relay until a signal from the far side of the Moon can reach Earth.
 
 <p align="center">
-  <a href="docs/screenshots/upward-apex.png"><img src="docs/screenshots/upward-apex.png" alt="Gravity at the highest point" width="380"></a>
-  <a href="docs/screenshots/electron-shell-angle.png"><img src="docs/screenshots/electron-shell-angle.png" alt="Adding an electron" width="380"></a>
+  <a href="docs/screenshots/lung-bell-model.png"><img src="docs/screenshots/lung-bell-model.png" alt="A working model of breathing" width="380"></a>
+  <a href="docs/screenshots/lunar-relay-path.png"><img src="docs/screenshots/lunar-relay-path.png" alt="Relaying a signal past the Moon" width="380"></a>
 </p>
 
-[Balance](docs/screenshots/beam-counterweight.png) · [Suspension](docs/screenshots/suspension-crossing.png) · [Braking](docs/screenshots/braking-ledger.png) · [Sodium](docs/screenshots/sodium-serving.png) · [Book cover](docs/screenshots/cover-my-book.png) · [Timetable](docs/screenshots/schedule-bands.png) · [Cycling](docs/screenshots/cycling-scene.png) · [Rain clues](docs/screenshots/rain-clues.png)
+[Gill detail](docs/screenshots/gill-closeup.png) · [Kidney](docs/screenshots/kidney-inside.png) · [Valve](docs/screenshots/valve-backflow.png) · [Orbit](docs/screenshots/orbital-vectors.png) · [Filter](docs/screenshots/filter-and-screen.png) · [Wave height](docs/screenshots/boat-wave-height.png) · [Underground water](docs/screenshots/karez-flow.png) · [Park area](docs/screenshots/park-share.png)
 
 <details>
 <summary>More activity screenshots</summary>
@@ -47,11 +47,11 @@ Pause the ball where its speed falls to zero. What happens to gravity? Then add 
 
 [Ridge visibility](docs/screenshots/line-of-sight.png) · [Earth’s axis](docs/screenshots/tilt-orbit.png) · [English captions](docs/screenshots/moon-caption.png) · [Source comparison](docs/screenshots/archive.png) · [Ballot rules](docs/screenshots/vote.png)
 
-[All 80 new screenshots and activities](handoff/R895/README.md) · [Previous activities](CHANGELOG.en.md)
+[All 92 new screenshots and activities](handoff/R896/README.md) · [Previous activities](CHANGELOG.en.md)
 
 </details>
 
-**Custom activities.** On supported topics, open 定制互动 → 离线编排对照. Record two to four settings, changing one control at a time. Save and import the JSON offline. Use 编排教具 to choose an available lesson, shared or previous model. Imports check the model and its controls. For optional AI generation, run `python3 coach.py` and configure your own API. [Instructions](handoff/R854/README.md#定制互动) · [Coverage by card](handoff/R895/interaction-coverage.csv) · [By grade and subject](handoff/R895/grade-coverage.csv)
+**Custom activities.** On supported topics, open 定制互动 → 离线编排对照. Record two to four settings, changing one control at a time. Save and import the JSON offline. Use 编排教具 to choose an available lesson, shared or previous model. Imports check the model and its controls. For optional AI generation, run `python3 coach.py` and configure your own API. [Instructions](handoff/R854/README.md#定制互动) · [Coverage by card](handoff/R896/interaction-coverage.csv) · [By grade and subject](handoff/R896/grade-coverage.csv)
 
 ## Data and development
 

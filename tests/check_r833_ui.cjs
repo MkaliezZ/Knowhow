@@ -57,6 +57,8 @@ async function check(browser, width) {
           (typeof topics893==='undefined'?0:topics893.length)+
           (typeof topics894==='undefined'?0:topics894.length)+
           (typeof topics895==='undefined'?0:topics895.length)+
+          (typeof topics896==='undefined'?0:topics896.length)+
+          (typeof recordLabs896==='undefined'?0:pairs896.length)+
           (typeof recordLabs895==='undefined'?0:Object.keys(recordLabs895).length)+
           (typeof recordLabs894==='undefined'?0:Object.keys(recordLabs894).length)+
           (typeof sciencePoints==='undefined'?0:sciencePoints.length)+

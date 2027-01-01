@@ -4,7 +4,7 @@
 
 Knowhow 是面向一至九年级的离线学习工具。按年级和学科查找知识点，用互动教具试一试，再做基础题和迁移题，看看换个情境还能不能用上。
 
-**[下载 R895 离线学习包（开发版，23 科，约 90 MB）](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R895/Knowhow-R895.zip)** · [使用说明](handoff/R895/README.md) · [SHA-256](handoff/R895/SHA256SUMS.txt) · [最新正式版 R744（数学与英语）](https://github.com/MkaliezZ/Knowhow/releases/latest)
+**[下载 R896 离线学习包（开发版，23 科，约 90 MB）](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R896/Knowhow-R896.zip)** · [使用说明](handoff/R896/README.md) · [SHA-256](handoff/R896/SHA256SUMS.txt) · [最新正式版 R744（数学与英语）](https://github.com/MkaliezZ/Knowhow/releases/latest)
 
 完整解压 ZIP，用浏览器打开 `index.html`。讲解、习题、教具和录音都能离线使用，查看外部教材和课标原页需要联网。
 
@@ -25,14 +25,14 @@ Knowhow 是面向一至九年级的离线学习工具。按年级和学科查找
 
 ![学习首页，可按学科选课、搜索知识点或打开互动课堂](docs/screenshots/home.png)
 
-把抛起的球停在最高点，速度变成了零，重力呢？再给原子加一个电子，看看哪些数字变了。
+向下拉动底膜，观察气球如何膨大。再移动中继点，看看月球背面的信号怎样才能传回地球。
 
 <p align="center">
-  <a href="docs/screenshots/upward-apex.png"><img src="docs/screenshots/upward-apex.png" alt="最高点的速度与重力" width="380"></a>
-  <a href="docs/screenshots/electron-shell-angle.png"><img src="docs/screenshots/electron-shell-angle.png" alt="添加一个电子前后" width="380"></a>
+  <a href="docs/screenshots/lung-bell-model.png"><img src="docs/screenshots/lung-bell-model.png" alt="模拟呼吸时底膜与气球的变化" width="380"></a>
+  <a href="docs/screenshots/lunar-relay-path.png"><img src="docs/screenshots/lunar-relay-path.png" alt="月背通信的两段路径" width="380"></a>
 </p>
 
-[天平](docs/screenshots/beam-counterweight.png) · [两次悬挂](docs/screenshots/suspension-crossing.png) · [制动](docs/screenshots/braking-ledger.png) · [每份钠含量](docs/screenshots/sodium-serving.png) · [包书皮](docs/screenshots/cover-my-book.png) · [课表](docs/screenshots/schedule-bands.png) · [骑行故事](docs/screenshots/cycling-scene.png) · [雨中推测](docs/screenshots/rain-clues.png)
+[鱼鳃](docs/screenshots/gill-closeup.png) · [肾脏](docs/screenshots/kidney-inside.png) · [瓣膜](docs/screenshots/valve-backflow.png) · [轨道](docs/screenshots/orbital-vectors.png) · [滤片](docs/screenshots/filter-and-screen.png) · [船舷与浪高](docs/screenshots/boat-wave-height.png) · [地下水道](docs/screenshots/karez-flow.png) · [公园面积](docs/screenshots/park-share.png)
 
 <details>
 <summary>更多互动截图</summary>
@@ -47,11 +47,11 @@ Knowhow 是面向一至九年级的离线学习工具。按年级和学科查找
 
 [山脊通视](docs/screenshots/line-of-sight.png) · [地轴倾角](docs/screenshots/tilt-orbit.png) · [英语图注](docs/screenshots/moon-caption.png) · [史料对读](docs/screenshots/archive.png) · [表决规则](docs/screenshots/vote.png)
 
-[本版 80 张截图与操作说明](handoff/R895/README.md) · [往期示例](CHANGELOG.md)
+[本版 92 张截图与操作说明](handoff/R896/README.md) · [往期示例](CHANGELOG.md)
 
 </details>
 
-**定制互动**　在支持的知识点打开「定制互动 → 离线编排对照」，每次只改一个条件，记下两至四组，保存后可断网导入。在「编排教具」中切换可用的专项、共用或原活动。导入时会核对教具和参数。想让模型帮忙编排，可在解压目录运行 `python3 coach.py` 接入自己的 API。[使用说明](handoff/R854/README.md#定制互动) · [逐卡覆盖](handoff/R895/interaction-coverage.csv) · [分年级清单](handoff/R895/grade-coverage.csv)
+**定制互动**　在支持的知识点打开「定制互动 → 离线编排对照」，每次只改一个条件，记下两至四组，保存后可断网导入。在「编排教具」中切换可用的专项、共用或原活动。导入时会核对教具和参数。想让模型帮忙编排，可在解压目录运行 `python3 coach.py` 接入自己的 API。[使用说明](handoff/R854/README.md#定制互动) · [逐卡覆盖](handoff/R896/interaction-coverage.csv) · [分年级清单](handoff/R896/grade-coverage.csv)
 
 ## 数据与开发
 

@@ -6,6 +6,10 @@ Counts, downloads and outstanding checks refer to the versions listed below.
 
 ## Version history
 
+**R896 Breathing, orbital motion and a relay beyond the Moon** · [Guide](handoff/R896/README.md) · [Register check](handoff/R896/register-coverage.csv) · [Offline ZIP](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R896/Knowhow-R896.zip) · [SHA-256](handoff/R896/SHA256SUMS.txt)
+
+Pull the diaphragm model down or route a signal from the far side of the Moon. We updated 220 science activities and 205 English activities. The 48 primary science lessons add 96 original questions and 48 links across 48 textbook pages and 46 stage references. We repaired 75 biology lookups across 56 references, restored access to 102 original questions and added nine ungraded self-checks. Geography gained 170 two-way comparisons, including 51 across subjects.
+
 **R895 Gravity at the top, electron shells and story clues** · [Guide](handoff/R895/README.md) · [Register check](handoff/R895/register-coverage.csv) · [Offline ZIP](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R895/Knowhow-R895.zip) · [SHA-256](handoff/R895/SHA256SUMS.txt)
 
 Pause a ball at its highest point or rotate an electron shell. We updated 230 science activities and 224 English stories. The 52 civics lessons add 104 original questions and 52 links across 52 textbook pages and 36 stage references. We repaired 21 chemistry lookups across 17 references, restored access to 42 original questions and added two ungraded self-checks. The rubber comparison is also linked to an upper secondary textbook. Geography gained 170 two-way comparisons, including 60 across subjects.

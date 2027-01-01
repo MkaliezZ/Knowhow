@@ -6,6 +6,10 @@
 
 ## 版本记录
 
+**R896 呼吸模型、轨道与月背通信** · [操作说明](handoff/R896/README.md) · [登记倒查](handoff/R896/register-coverage.csv) · [离线包](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R896/Knowhow-R896.zip) · [SHA-256](handoff/R896/SHA256SUMS.txt)
+
+更新理科 220 项和英语 205 项。小学科学新增 48 项、96 道原创练习和 48 条关联。修正生物 75 处跳转，补回 102 道原题入口，另有九道不计分的自查题。地理新增 170 组双向对照，含 51 组跨学科。
+
 **R895 最高点的重力、电子层与故事线索** · [操作说明](handoff/R895/README.md) · [登记倒查](handoff/R895/register-coverage.csv) · [离线包](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R895/Knowhow-R895.zip) · [SHA-256](handoff/R895/SHA256SUMS.txt)
 
 更新理科 230 项和英语 224 项。道德与法治新增 52 项、104 道原创练习和 52 条关联。修正化学 21 处跳转，补回 42 道原题入口，另有两道不计分的自查题，其中橡胶来源题标明了高中教材关联。地理新增 170 组双向对照，含 60 组跨学科。
