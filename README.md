@@ -4,7 +4,7 @@
 
 Knowhow 是面向一至九年级的离线学习工具。按年级和学科查找知识点，用互动教具试一试，再做基础题和迁移题，看看换个情境还能不能用上。
 
-**[下载 R893 离线学习包（开发版，23 科，约 90 MB）](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R893/Knowhow-R893.zip)** · [使用说明](handoff/R893/README.md) · [SHA-256](handoff/R893/SHA256SUMS.txt) · [最新正式版 R744（数学与英语）](https://github.com/MkaliezZ/Knowhow/releases/latest)
+**[下载 R894 离线学习包（开发版，23 科，约 90 MB）](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R894/Knowhow-R894.zip)** · [使用说明](handoff/R894/README.md) · [SHA-256](handoff/R894/SHA256SUMS.txt) · [最新正式版 R744（数学与英语）](https://github.com/MkaliezZ/Knowhow/releases/latest)
 
 完整解压 ZIP，用浏览器打开 `index.html`。讲解、习题、教具和录音都能离线使用，查看外部教材和课标原页需要联网。
 
@@ -25,14 +25,14 @@ Knowhow 是面向一至九年级的离线学习工具。按年级和学科查找
 
 ![学习首页，可按学科选课、搜索知识点或打开互动课堂](docs/screenshots/home.png)
 
-把电流调到波峰，扬声器的振膜移到哪里？再点开一粒玉米，找出主要储藏营养的部分。
+跟着滚动的车轮走，轮边的点画出什么轨迹？再打开叶肉细胞，点一下叶绿体，放大看它的内部。
 
 <p align="center">
-  <a href="docs/screenshots/speaker-cutaway.png"><img src="docs/screenshots/speaker-cutaway.png" alt="扬声器在信号波峰时的剖面" width="380"></a>
-  <a href="docs/screenshots/kernel-exploded.png"><img src="docs/screenshots/kernel-exploded.png" alt="剖开玉米籽粒观察胚乳" width="380"></a>
+  <a href="docs/screenshots/rim-trace.png"><img src="docs/screenshots/rim-trace.png" alt="车轮滚动时轮边的轨迹" width="380"></a>
+  <a href="docs/screenshots/chloroplast-window.png"><img src="docs/screenshots/chloroplast-window.png" alt="打开叶肉细胞放大叶绿体" width="380"></a>
 </p>
 
-[花的剖面](docs/screenshots/ovule-detail.png) · [波形比较](docs/screenshots/overtone-window.png) · [碳原子核](docs/screenshots/carbon-nucleus.png) · [英语调查](docs/screenshots/poll-denominator.png) · [氧原子分组](docs/screenshots/oxygen-regroup.png) · [电子层纠错](docs/screenshots/shell-misplacement.png) · [金属回收](docs/screenshots/recovery-loss.png)
+[平面镜](docs/screenshots/plane-mirror-pair.png) · [凸透镜](docs/screenshots/ray-meeting.png) · [推门力臂](docs/screenshots/hinge-moment.png) · [视网膜](docs/screenshots/retina-window.png) · [关节软骨](docs/screenshots/articular-surface.png) · [古船隔舱](docs/screenshots/ship-bulkhead.png) · [水力鼓风](docs/screenshots/water-bellows.png) · [英语改口](docs/screenshots/revised-clock.png)
 
 <details>
 <summary>更多互动截图</summary>
@@ -47,11 +47,11 @@ Knowhow 是面向一至九年级的离线学习工具。按年级和学科查找
 
 [山脊通视](docs/screenshots/line-of-sight.png) · [地轴倾角](docs/screenshots/tilt-orbit.png) · [英语图注](docs/screenshots/moon-caption.png) · [史料对读](docs/screenshots/archive.png) · [表决规则](docs/screenshots/vote.png)
 
-[本版 80 张截图与操作说明](handoff/R893/README.md) · [往期示例](CHANGELOG.md)
+[本版 76 张截图与操作说明](handoff/R894/README.md) · [往期示例](CHANGELOG.md)
 
 </details>
 
-**定制互动**　在支持的知识点打开「定制互动 → 离线编排对照」，每次只改一个条件，记下两至四组，保存后可断网导入。在「编排教具」中切换可用的专项、共用或原活动。导入时会核对教具和参数。想让模型帮忙编排，可在解压目录运行 `python3 coach.py` 接入自己的 API。[使用说明](handoff/R854/README.md#定制互动) · [逐卡覆盖](handoff/R893/interaction-coverage.csv) · [分年级清单](handoff/R893/grade-coverage.csv)
+**定制互动**　在支持的知识点打开「定制互动 → 离线编排对照」，每次只改一个条件，记下两至四组，保存后可断网导入。在「编排教具」中切换可用的专项、共用或原活动。导入时会核对教具和参数。想让模型帮忙编排，可在解压目录运行 `python3 coach.py` 接入自己的 API。[使用说明](handoff/R854/README.md#定制互动) · [逐卡覆盖](handoff/R894/interaction-coverage.csv) · [分年级清单](handoff/R894/grade-coverage.csv)
 
 ## 数据与开发
 

@@ -4,7 +4,7 @@
 
 Knowhow is an offline study app in Chinese for grades 1–9. Find a topic by grade and subject, explore it with an interactive model, then try a question and apply the idea to a new situation.
 
-**[Download R893 for offline study (development build, 23 subjects, 90 MB)](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R893/Knowhow-R893.zip)** · [Study guide](handoff/R893/README.md) · [SHA-256](handoff/R893/SHA256SUMS.txt) · [Latest release R744 (math and English)](https://github.com/MkaliezZ/Knowhow/releases/latest)
+**[Download R894 for offline study (development build, 23 subjects, 90 MB)](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R894/Knowhow-R894.zip)** · [Study guide](handoff/R894/README.md) · [SHA-256](handoff/R894/SHA256SUMS.txt) · [Latest release R744 (math and English)](https://github.com/MkaliezZ/Knowhow/releases/latest)
 
 Extract the entire ZIP and open `index.html` in a browser. Lessons, exercises, interactive tools and audio work offline. External textbook and curriculum links require internet access.
 
@@ -25,14 +25,14 @@ Extract the entire ZIP and open `index.html` in a browser. Lessons, exercises, i
 
 ![Home screen with subject cards, search and interactive lessons](docs/screenshots/home.png)
 
-Follow the current through a speaker. Where is the diaphragm when the signal reaches its peak? Then open a kernel and find the part that stores food.
+Trace a point on the rim of a rolling wheel. Then open a leaf cell and magnify a chloroplast.
 
 <p align="center">
-  <a href="docs/screenshots/speaker-cutaway.png"><img src="docs/screenshots/speaker-cutaway.png" alt="A speaker at the peak of the signal" width="380"></a>
-  <a href="docs/screenshots/kernel-exploded.png"><img src="docs/screenshots/kernel-exploded.png" alt="A corn kernel in section" width="380"></a>
+  <a href="docs/screenshots/rim-trace.png"><img src="docs/screenshots/rim-trace.png" alt="Tracing a point on a rolling wheel" width="380"></a>
+  <a href="docs/screenshots/chloroplast-window.png"><img src="docs/screenshots/chloroplast-window.png" alt="A closer look at a chloroplast" width="380"></a>
 </p>
 
-[Flower](docs/screenshots/ovule-detail.png) · [Sound waves](docs/screenshots/overtone-window.png) · [Nucleus](docs/screenshots/carbon-nucleus.png) · [Survey](docs/screenshots/poll-denominator.png) · [Oxygen](docs/screenshots/oxygen-regroup.png) · [Electron shells](docs/screenshots/shell-misplacement.png) · [Recycling](docs/screenshots/recovery-loss.png)
+[Mirror](docs/screenshots/plane-mirror-pair.png) · [Lens](docs/screenshots/ray-meeting.png) · [Push a door](docs/screenshots/hinge-moment.png) · [Retina](docs/screenshots/retina-window.png) · [Cartilage](docs/screenshots/articular-surface.png) · [Ship compartments](docs/screenshots/ship-bulkhead.png) · [Waterwheel](docs/screenshots/water-bellows.png) · [Revised time](docs/screenshots/revised-clock.png)
 
 <details>
 <summary>More activity screenshots</summary>
@@ -47,11 +47,11 @@ Follow the current through a speaker. Where is the diaphragm when the signal rea
 
 [Ridge visibility](docs/screenshots/line-of-sight.png) · [Earth’s axis](docs/screenshots/tilt-orbit.png) · [English captions](docs/screenshots/moon-caption.png) · [Source comparison](docs/screenshots/archive.png) · [Ballot rules](docs/screenshots/vote.png)
 
-[All 80 new screenshots and activities](handoff/R893/README.md) · [Previous activities](CHANGELOG.en.md)
+[All 76 new screenshots and activities](handoff/R894/README.md) · [Previous activities](CHANGELOG.en.md)
 
 </details>
 
-**Custom activities.** On supported topics, open 定制互动 → 离线编排对照. Record two to four settings, changing one control at a time. Save and import the JSON offline. Use 编排教具 to choose an available lesson, shared or previous model. Imports check the model and its controls. For optional AI generation, run `python3 coach.py` and configure your own API. [Instructions](handoff/R854/README.md#定制互动) · [Coverage by card](handoff/R893/interaction-coverage.csv) · [By grade and subject](handoff/R893/grade-coverage.csv)
+**Custom activities.** On supported topics, open 定制互动 → 离线编排对照. Record two to four settings, changing one control at a time. Save and import the JSON offline. Use 编排教具 to choose an available lesson, shared or previous model. Imports check the model and its controls. For optional AI generation, run `python3 coach.py` and configure your own API. [Instructions](handoff/R854/README.md#定制互动) · [Coverage by card](handoff/R894/interaction-coverage.csv) · [By grade and subject](handoff/R894/grade-coverage.csv)
 
 ## Data and development
 

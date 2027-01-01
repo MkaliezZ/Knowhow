@@ -6,6 +6,10 @@ Counts, downloads and outstanding checks refer to the versions listed below.
 
 ## Version history
 
+**R894 Wheel traces, joint anatomy and watertight compartments** · [Guide](handoff/R894/README.md) · [Register check](handoff/R894/register-coverage.csv) · [Offline ZIP](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R894/Knowhow-R894.zip) · [SHA-256](handoff/R894/SHA256SUMS.txt)
+
+Move a wheel, inspect joint cartilage or test the partitions inside a ship. The 54 new history lessons add 108 original questions and 54 links across 52 textbook pages and 42 stage references. We updated 228 science and 177 English activities, repaired 15 physics lookups across 13 references, restored access to 22 original questions and added 184 two-way civics comparisons, including 104 across subjects.
+
 **R893 Inside a flower, speaker motion and counting atoms** · [Guide](handoff/R893/README.md) · [Register check](handoff/R893/register-coverage.csv) · [Offline ZIP](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R893/Knowhow-R893.zip) · [SHA-256](handoff/R893/SHA256SUMS.txt)
 
 Open a flower to find the ovules, or change the current through a speaker coil. The 56 new chemistry lessons have 112 original questions and 56 links. We checked 46 textbook pages and 29 curriculum references, updated 218 science and 188 English activities and connected 123 supporting materials with lessons. Of those comparisons, 64 cross subjects.

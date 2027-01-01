@@ -6,6 +6,10 @@
 
 ## 版本记录
 
+**R894 车轮轨迹、关节剖面与古船隔舱** · [操作说明](handoff/R894/README.md) · [登记倒查](handoff/R894/register-coverage.csv) · [离线包](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R894/Knowhow-R894.zip) · [SHA-256](handoff/R894/SHA256SUMS.txt)
+
+历史新增 54 项、108 道原创练习和 54 条关联。更新理科 228 项、英语 177 项。修正物理 15 处跳转，恢复 22 道原题的入口。为道德与法治资料增加 184 组双向对照，含 104 组跨学科。
+
 **R893 花的剖面、扬声器与原子计数** · [操作说明](handoff/R893/README.md) · [登记倒查](handoff/R893/register-coverage.csv) · [离线包](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R893/Knowhow-R893.zip) · [SHA-256](handoff/R893/SHA256SUMS.txt)
 
 化学新增 56 项、112 道原创练习和 56 条关联。更新理科 218 项、英语 188 项，为 123 份资料补充双向对照，含 64 组跨学科。
