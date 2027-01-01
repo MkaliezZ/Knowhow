@@ -6,6 +6,10 @@ Counts, downloads and outstanding checks refer to the versions listed below.
 
 ## Version history
 
+**R876 Physics experiments, science observations and practical projects** · [Study guide](handoff/R876/README.md) · [By grade and subject](handoff/R876/grade-coverage.csv)
+
+Try 100 updated physics activities, 102 science investigations and 91 civics models. Compare pulley arrangements, adjust a sundial and replay school queues. Integrated practice gains 89 lessons, 178 questions and 89 links across grades 1–9. The activities draw on 83 previously catalogued themes. Grade placements are suggestions.
+
 **R875 Organs, calendars and information technology** · [Study guide](handoff/R875/README.md) · [By grade and subject](handoff/R875/grade-coverage.csv)
 
 Explore 91 revised biology, 80 history and 95 civics activities. Grades 1–9 gain 76 IT lessons, 152 questions and 76 links, with 76 pages from the teacher guides and 39 separate stage references. The AI volume is placed in grade 9 as a suggested sequence for grades 7–9.

@@ -1,0 +1,26 @@
+.science876 .project-question{font-size:15px;line-height:1.7;margin:5px 0 10px}
+.science876 .project-stage{background-color:#f5f9f7;background-image:radial-gradient(#7cabac33 .85px,transparent 1px);background-size:16px 16px;border:1px solid #d2e5df;max-width:620px}
+.science876 .project-tools{gap:7px;min-width:0}
+.science876 .project-row,.science876 .project-choices{min-width:0}
+.science876 .project-row input{max-width:100%;min-width:0}
+.science876 .project-choices button{min-height:42px;white-space:normal}
+.science876 .project-check{min-height:44px;white-space:normal;padding-block:9px}
+.topic-lab[data-model^="science-876-"] .topic-head strong{flex:1 1 186px;min-width:0}
+@media(max-width:500px){.science876 .project-stage{margin-inline:-8px}.science876 .project-choices button{min-height:44px}}
+.science876 svg text{font-weight:600;font-family:inherit;font-variant-numeric:tabular-nums}
+.science876 svg [data-tap]{cursor:pointer}
+.science876 svg [data-tap]:hover{filter:brightness(.95)}
+.science876 .project-stage:has([data-control]){touch-action:none}
+.science876 .project-legends{line-height:1.6}
+
+.science876 .k-actions{display:flex;gap:6px;margin:10px 0 6px;flex-wrap:wrap;align-items:center}
+.science876 .k-actions button{margin:0;min-width:82px;min-height:42px;flex:auto;font:inherit;font-size:14px;line-height:1.4;font-weight:600;border:1px solid #a5c9c3;border-radius:12px;padding:7px 9px;color:#135753;background:#eff8f6}
+.science876 .k-actions button:hover{background:#d8f0e9}
+.science876 .k-actions .active{background:#125f57;color:#fff}
+.science876 .k-actions [role=status]{font-size:13px;line-height:1.55;color:#485e60;flex-basis:100%;overflow-wrap:anywhere}
+.science876 .k-actions [role=status]:empty{display:none}
+.science876 svg [data-control]{cursor:grab}
+.science876 svg [data-control]:active{cursor:grabbing}
+
+.science876 svg [data-waypoints]{cursor:grab;touch-action:none}
+.science876 svg [data-waypoints]:active{cursor:grabbing}
