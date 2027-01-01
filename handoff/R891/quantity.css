@@ -1,0 +1,15 @@
+.project-lab.quantity891 .project-stage{background:#e6f5f4;border:1px solid #a2bec9;border-radius:16px;box-shadow:0 6px 22px #123e460b}
+.quantity891 .project-stage svg{font:600 14px system-ui,sans-serif;letter-spacing:0;font-variant-numeric:tabular-nums}
+.quantity891 .project-stage [data-tap]{cursor:pointer;touch-action:manipulation}
+.quantity891 .project-stage [data-control]{touch-action:none}
+.quantity891 .project-stage [data-control]:active{cursor:grabbing}
+.quantity891 .project-stage :is([data-control],[data-tap]):hover{filter:saturate(1.3) brightness(.94)}
+.quantity891 .project-tools{padding:10px 12px;background:#f5f8ff;border-radius:12px}
+.quantity891 .project-choices button{min-height:40px;white-space:normal}
+.quantity891 .project-row output{font-weight:650;font-variant-numeric:tabular-nums}
+.quantity891 .project-row input{accent-color:#147365}
+.quantity891 .project-question{color:#1a444b}
+.quantity891 .project-check{background:#114c58}
+.quantity891 .project-legends{padding:8px 10px;background:#fff5da;border-radius:8px;color:#5a4019}
+@media(max-width:500px){.quantity891 .project-stage{margin-inline:-8px}.quantity891 .project-tools{padding:8px 7px}.quantity891 .project-choices button{min-height:44px}}
+@media(prefers-reduced-motion:no-preference){.quantity891 .project-stage :is([data-control],[data-tap]){transition:filter .14s ease}}

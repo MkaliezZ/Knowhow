@@ -6,6 +6,10 @@ Counts, downloads and outstanding checks refer to the versions listed below.
 
 ## Version history
 
+**R891 Cube nets, histograms and spoken English** · [Guide](handoff/R891/README.md) · [Register check](handoff/R891/register-coverage.csv) · [Offline ZIP](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R891/Knowhow-R891.zip) · [SHA-256](handoff/R891/SHA256SUMS.txt)
+
+Tap a cut edge to find its partner, or slide the ends of a histogram interval. The 198 revised maths activities include 82 on quantities. The 91 new English topics add 91 links, 24 unscored observation prompts in grades 1–2 and 158 scored questions in grades 3–9. We checked 91 printed pages across 17 textbooks and 57 stage or grammar entries.
+
 **R890 Passing lanes, raised fields and algebra** · [Guide](handoff/R890/README.md) · [Register check](handoff/R890/register-coverage.csv) · [Offline ZIP](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R890/Knowhow-R890.zip) · [SHA-256](handoff/R890/SHA256SUMS.txt)
 
 Move a receiver into space and replay a pass. The 48 new PE topics include 96 original questions and 48 links. We checked 47 textbook pages and 33 curriculum entries. For 29 topics drawn from teaching guides, the grade is a suggested placement. This batch also updates 250 activities across eight subjects and 85 maths activities.

@@ -13,6 +13,7 @@ assert.equal(code.split(hook).length,2);
 const context=vm.createContext({window:{},URL,URLSearchParams,console});
 try{
   vm.runInContext(code.replace(hook,hook+`window.capture={model,grades,workshops,studyR849,remapR849,
+    r891:typeof topics891==='undefined'?null:{topics891,labs891,topic891Key,stats891Labs,quantity891Labs},
     r890:typeof topics890==='undefined'?null:{topics890,labs890,topic890Key,human890Labs,math890Labs},
     r889:typeof topics889==='undefined'?null:{topics889,labs889,topic889Key,nature889Labs,math889Labs},
     r888:typeof topics888==='undefined'?null:{topics888,labs888,topic888Key,civicMore888Labs,reading888Labs,pages888Labs},
@@ -2198,6 +2199,77 @@ if(context.window.capture.r890){
     }
   }
   console.log('R890',seen.size,'individual models,',topics890.length,'new topics,',pages.size,'source pages,',clauses.size,'stage references');
+}
+if(context.window.capture.r891){
+  const {topics891,labs891,topic891Key,stats891Labs,quantity891Labs}=context.window.capture.r891;
+  const starts=topics891.filter(([,g])=>g<=2);
+  assert.equal(starts.length,12);
+  assert.equal(new Set(topics891.map(([,g])=>g)).size,9);
+  assert.equal(new Set(topics891.map(([,g,v])=>v)).size,17);
+  const seen=new Set(),models=new Set(),prompts=new Set(),titles=new Set(),pages=new Set(),clauses=new Set();
+  for(const [bank,subject,total] of [[stats891Labs,'情境',116],[quantity891Labs,'情境',82],[labs891,'情境',91]]){
+    assert.equal(Object.keys(bank).length,total);
+    for(const [id,entry] of Object.entries(bank)){
+      assert(!seen.has(id)&&entry.title&&entry.model&&typeof entry.run==='function',id);
+      assert(!models.has(entry.model),entry.model);models.add(entry.model);
+      assert(w.has(id)&&w.focused(id),id);
+      assert.equal(m.byKey.get(m.owners.get(id))?.subject,subject==='情境'?(({'math':'数学','biology':'生物','geography':'地理','civics':'道德与法治','science':'科学','chemistry':'化学','physics':'物理','it':'信息科技','pe':'体育与健康','labor':'劳动','practice':'综合实践活动','english':'英语','arts':'艺术','history':'历史'})[id.split('.')[0]]):subject,id);
+      seen.add(id);
+    }
+  }
+  const d=context.window.studyData.find(x=>x.name==='english');
+  for(const [id,t] of Object.entries({...d.tasks,...d.more}))if(!/\.r891\./.test(id)){
+    titles.add(t.title);
+    for(const q of t.pair)prompts.add(q.prompt);
+  }
+  for(const [rows,bank,key] of [[topics891,labs891,topic891Key]]){
+    assert.equal(rows.length,Object.keys(bank).length);
+    for(const [n,grade,volume,page,clause,card,title,rule,goal,peer,why] of rows){
+      const id=key(n),to='english.'+peer,t=d.more[id];
+      assert(m.examples.has(id)&&t.grade===grade&&t.title===title&&!titles.has(title),id);
+      assert.equal(m.owners.get(id),'英语/'+card);
+      titles.add(title);
+      assert.equal(t.bookGrade,grade,id);
+      assert.equal(t.scheduledGrade,grade,id);
+      assert.equal(grade,Number(volume[0]),id);
+      const fig=page+(grade<3?(volume.endsWith('a')?5:4):volume==='5b'?6:grade<7?5:9);
+      if(grade<=2){
+        assert.equal(t.ref,null,id);
+        assert.equal(t.refs.length,0,id);
+        assert.equal(t.status,'课堂观察',id);
+        assert.equal(t.level,'预备级',id);
+        assert.equal(grades.lessons[id].usage,'课堂观察',id);
+        assert(t.book[1].includes(clause)&&t.book[2].includes('TapXWorld/ChinaTextbook/b35804d'),id);
+        assert(t.readings[0][1].endsWith('W020220420582343217634.pdf#page=14'),id);
+        assert(m.exercises(m.examples.get(id)).every(q=>q.label.startsWith('听说活动')),id);
+      }else{
+        assert.equal(t.ref,'english/en-comp-2025/'+clause);
+        const text=d.standards[t.ref][0],appendix=text.startsWith('附录 4 ');
+        assert.equal(t.refs[0][1],appendix?'语法附录对照':'学段对照');
+        const level=grade<=4?'一级':grade<=6?'二级':'三级';
+        assert(appendix||text.startsWith(level+' '),id);
+        assert.equal(t.level,level,id);
+        assert(d.standards[t.ref][3].filter(x=>x===id).length===1,id);
+        clauses.add(t.ref);
+      }
+      assert(t.book[1].endsWith('印刷第'+page+'页（PDF 第'+fig+'页）'),id);
+      assert(t.book[2].startsWith('https://')&&t.book[2].endsWith('#page='+fig),id);
+      pages.add(t.book[2]);
+      for(const row of t.readings||[])if(!row[0].includes('课程方案'))pages.add(row[1]);
+      assert(m.byKey.get(t.card).details.some(x=>x.topic===id&&x.rule===rule&&x.title===title&&
+        (grade<=2?!x.ref:x.page===Number(d.standards[t.ref][1].split("#page=")[1])-3&&x.page>0)),id);
+      for(const [a,b] of [[id,to],[to,id]])assert(m.relations.get(m.owners.get(a)).some(x=>x.start===a&&x.example===b&&x.why&&x.to===m.owners.get(b)),a);
+      const qs=m.exercises(m.examples.get(id));
+      assert.equal(qs.length,2);
+      for(const [i,q] of qs.entries()){
+        assert(q.id===id+(i?'.transfer':'.basic')&&q.prompt&&!prompts.has(q.prompt)&&q.feedback&&q.hint,q.id);
+        assert.equal(new Set(q.options).size,3);
+        assert.equal(q.answer.slice(4),q.options['ABC'.indexOf(q.answer[0])]);
+        prompts.add(q.prompt);
+      }
+    }
+  }
+  console.log('R891',seen.size,'individual models,',topics891.length,'new topics,',pages.size,'source pages,',clauses.size,'stage references');
 }
 const bySubject={};
 const version=w.version||(w.media?'R850':'R849');

@@ -6,6 +6,10 @@
 
 ## 版本记录
 
+**R891 纸盒接缝、直方图与英语听说** · [操作说明](handoff/R891/README.md) · [登记倒查](handoff/R891/register-coverage.csv) · [离线包](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R891/Knowhow-R891.zip) · [SHA-256](handoff/R891/SHA256SUMS.txt)
+
+更新数学互动 198 项。英语新增 91 个知识点和 91 条关联，一、二年级配 24 道不计分的课堂观察提示，三至九年级配 158 道计分题。对照 17 册教材的 91 个印刷页和 57 条学段或语法附录。
+
 **R890 球场接应、垛田水位与代数验算** · [操作说明](handoff/R890/README.md) · [登记倒查](handoff/R890/register-coverage.csv) · [离线包](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R890/Knowhow-R890.zip) · [SHA-256](handoff/R890/SHA256SUMS.txt)
 
 体育与健康新增 48 个知识点、96 道原创题和 48 条关联。29 项按教师用书的水平和单元建议学习年级。另更新八科互动 250 项和数学 85 项。
