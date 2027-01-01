@@ -6,6 +6,10 @@
 
 ## 版本记录
 
+**R897 花的剖面、星轨和电流方向** · [操作说明](handoff/R897/README.md) · [登记倒查](handoff/R897/register-coverage.csv) · [离线包](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R897/Knowhow-R897.zip) · [SHA-256](handoff/R897/SHA256SUMS.txt)
+
+更新理科 226 项和英语 205 项。初中科学新增 56 项、112 道原创练习和 56 条关联。修正科学 111 处跳转。题组中的 134 道原题有逐题对应，另配 6 道同目标原题和 8 道自编题。地理与历史新增 169 组双向对照，含 35 组跨学科。
+
 **R896 呼吸模型、轨道与月背通信** · [操作说明](handoff/R896/README.md) · [登记倒查](handoff/R896/register-coverage.csv) · [离线包](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R896/Knowhow-R896.zip) · [SHA-256](handoff/R896/SHA256SUMS.txt)
 
 更新理科 220 项和英语 205 项。小学科学新增 48 项、96 道原创练习和 48 条关联。修正生物 75 处跳转，补回 102 道原题入口，另有九道不计分的自查题。地理新增 170 组双向对照，含 51 组跨学科。

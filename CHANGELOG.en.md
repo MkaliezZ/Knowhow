@@ -6,6 +6,10 @@ Counts, downloads and outstanding checks refer to the versions listed below.
 
 ## Version history
 
+**R897 Inside a flower, star trails and the direction of current** · [Guide](handoff/R897/README.md) · [Register check](handoff/R897/register-coverage.csv) · [Offline ZIP](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R897/Knowhow-R897.zip) · [SHA-256](handoff/R897/SHA256SUMS.txt)
+
+Open a flower to find the ovules or trace a star trail. We updated 226 science and 205 English activities. The 56 lower secondary science lessons add 112 original questions and 56 links across 56 textbook pages and 46 stage references. We repaired 111 science lookups across 86 references. Of 148 questions in those pairs, 134 directly match the references. The rest are six other questions from the bank and eight new exercises. Geography and history gained 169 two-way comparisons, including 35 across subjects.
+
 **R896 Breathing, orbital motion and a relay beyond the Moon** · [Guide](handoff/R896/README.md) · [Register check](handoff/R896/register-coverage.csv) · [Offline ZIP](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R896/Knowhow-R896.zip) · [SHA-256](handoff/R896/SHA256SUMS.txt)
 
 Pull the diaphragm model down or route a signal from the far side of the Moon. We updated 220 science activities and 205 English activities. The 48 primary science lessons add 96 original questions and 48 links across 48 textbook pages and 46 stage references. We repaired 75 biology lookups across 56 references, restored access to 102 original questions and added nine ungraded self-checks. Geography gained 170 two-way comparisons, including 51 across subjects.

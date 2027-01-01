@@ -1,0 +1,30 @@
+.topic-lab[data-model^="scenes-897-"] .topic-head strong{flex:1 1 180px;min-width:0}
+.scenes897 .project-stage{background:#eff5f7;background-image:radial-gradient(#658ebb26 .9px,transparent 1px);background-size:15px 15px;border:1px solid #c2dad9;max-width:690px;margin-inline:auto}
+.scenes897 svg text{font-weight:600;pointer-events:none}
+.scenes897 .project-row,.scenes897 .project-choices,.scenes897 .project-row input{min-width:0;max-width:100%}
+.scenes897 .project-choices button{min-height:44px;white-space:normal;overflow-wrap:anywhere;flex:1 1 auto}
+.scenes897 .project-row:has(input){display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center}
+.scenes897 .project-row:has(input) input{margin:0;width:100%}
+.scenes897 .project-row strong,.scenes897 .project-row output{white-space:normal}
+.scenes897 .project-row:has(input) strong{max-width:110px}
+.scenes897 .project-question,.scenes897 .project-legends,.scenes897~.topic-result{line-height:1.6;overflow-wrap:anywhere;white-space:pre-line}
+.scenes897 .project-check{white-space:normal;min-height:44px}
+.scenes897 svg [data-tap]{cursor:pointer}
+.scenes897 svg [data-control]{cursor:grab}
+.scenes897 svg [data-control]:active{cursor:grabbing}
+.scenes897 .project-stage:has([data-control]){touch-action:none}
+.scenes897 .note-view:not(.enlarged){display:contents}
+.scenes897 .note-view.enlarged{max-width:365px;margin:0 auto;overflow:hidden;aspect-ratio:180/200;border-radius:12px}
+.scenes897 .note-view.enlarged .project-stage{box-sizing:border-box;max-width:none;width:200%;margin:0;padding:0;border:none;border-radius:0;transform:translateX(-50%)}
+.scenes897 .enlarged [data-part=outer]{display:none}
+.scenes897 .note-cue{font-weight:650;line-height:1.5;overflow-wrap:anywhere;margin:0 0 8px}
+.scenes897.english880-quiet .note-cue{display:none}
+.scenes897 .note-zoom{display:block;margin:8px auto 0;font-size:14px;width:100%;min-height:44px;background:#e6f2ee;color:#116151;border:1px solid #b9d6cc;border-radius:10px}
+.scenes897 .note-zoom[aria-pressed=true]{background:#116151;color:#fff}
+@media(max-width:500px){.scenes897 .project-stage{margin-inline:-5px}}
+.scenes897 .note-detail{display:block;font-size:14px;line-height:1.5;color:#174a47;background:#edf6f2;border-radius:9px;padding:8px 12px;margin:6px 0 0;overflow-wrap:anywhere}
+.scenes897 .note-detail[hidden],.scenes897.english880-quiet .note-detail{display:none}
+@media(max-width:500px){
+  .scenes897 .k-actions{display:grid;grid-template-columns:1fr 1fr}
+  .scenes897 .k-actions [role=status]{grid-column:1/-1}
+}
