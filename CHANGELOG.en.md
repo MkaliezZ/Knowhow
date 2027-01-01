@@ -6,6 +6,10 @@ Counts, downloads and outstanding checks refer to the versions listed below.
 
 ## Version history
 
+**R884 Leaf cells, buoyancy and wheel paths** · [Guide](handoff/R884/README.md) · [Register check](handoff/R884/register-coverage.csv) · [Offline ZIP](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R884/Knowhow-R884.zip) · [SHA-256](handoff/R884/SHA256SUMS.txt)
+
+Explore 173 biology activities, 55 chemistry and 22 physics activities, plus 161 computing, practical work and PE activities. Add 104 English lessons with 208 original questions and 104 links. Textbook pages establish the grade. Curriculum levels and the grammar appendix supply separate references.
+
 **R883 Solid views, ray paths and rainfall profiles** · [Guide](handoff/R883/README.md) · [Register check](handoff/R883/register-coverage.csv) · [Offline ZIP](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R883/Knowhow-R883.zip) · [SHA-256](handoff/R883/SHA256SUMS.txt)
 
 Update 244 geography, 175 physics, 68 mathematics and 33 English activities. Add 91 practical projects, 182 original questions and 91 links. The national guide supplies suggested themes and grade bands. The individual projects and assessments were developed for Knowhow.

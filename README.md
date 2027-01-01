@@ -4,7 +4,7 @@
 
 Knowhow 是面向一至九年级的离线学习工具。按年级和学科查找知识点，用互动教具试一试，再做基础题和迁移题，看看换个情境还能不能用上。
 
-**[下载 R883 离线学习包（开发版，23 科，约 87 MB）](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R883/Knowhow-R883.zip)** · [使用说明](handoff/R883/README.md) · [SHA-256](handoff/R883/SHA256SUMS.txt) · [最新正式版 R744（数学与英语）](https://github.com/MkaliezZ/Knowhow/releases/latest)
+**[下载 R884 离线学习包（开发版，23 科，约 88 MB）](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R884/Knowhow-R884.zip)** · [使用说明](handoff/R884/README.md) · [SHA-256](handoff/R884/SHA256SUMS.txt) · [最新正式版 R744（数学与英语）](https://github.com/MkaliezZ/Knowhow/releases/latest)
 
 完整解压 ZIP，用浏览器打开 `index.html`。讲解、习题、教具和录音都能离线使用，查看外部教材和课标原页需要联网。
 
@@ -25,19 +25,19 @@ Knowhow 是面向一至九年级的离线学习工具。按年级和学科查找
 
 ![学习首页，可按学科选课、搜索知识点或打开互动课堂](docs/screenshots/home.png)
 
-点黄格给积木加一层，比较正面、右面和俯视图。再沿山地剖面移动，反转风向，看看哪一侧更容易降雨。
+点开叶肉细胞，选中叶绿体，拖动倍率尺观察局部。再把柱体压入水中，找出浮力曲线从哪里开始变平。
 
 <p align="center">
-  <a href="docs/screenshots/block-views.png"><img src="docs/screenshots/block-views.png" alt="积木与三视图" width="380"></a>
-  <a href="docs/screenshots/rainfall-transect.png"><img src="docs/screenshots/rainfall-transect.png" alt="山地降水剖面" width="380"></a>
+  <a href="docs/screenshots/mesophyll-inside.png"><img src="docs/screenshots/mesophyll-inside.png" alt="叶肉细胞的局部观察" width="380"></a>
+  <a href="docs/screenshots/immersed-plateau.png"><img src="docs/screenshots/immersed-plateau.png" alt="柱体浸没和浮力曲线" width="380"></a>
 </p>
 
-[小孔成像](docs/screenshots/pinhole-screen.png) · [水泵阀门](docs/screenshots/piston-valves.png) · [小车阻力](docs/screenshots/coast-comparison.png) · [圆弧修复](docs/screenshots/repair-circle.png) · [英语偏好](docs/screenshots/prefer-choices.png) · [两灯光影](docs/screenshots/twin-lamps.png)
+[肾单位](docs/screenshots/renal-transport.png) · [差速小车](docs/screenshots/differential-track.png) · [像素辨认](docs/screenshots/digit-probe.png) · [刺绣针距](docs/screenshots/stitch-spacing.png) · [积木三视图](docs/screenshots/block-views.png) · [山地降水](docs/screenshots/rainfall-transect.png)
 
 <details>
 <summary>更多互动截图</summary>
 
-[英语分镜](docs/screenshots/twin-story.png) · [双山脊通视](docs/screenshots/ridge-clearance.png) · [河道断面](docs/screenshots/stream-section.png) · [皮肤剖面](docs/screenshots/gland-route.png) · [月面受光](docs/screenshots/lunar-light.png) · [英语听读](docs/screenshots/tree-arrows.png) · [碳结构](docs/screenshots/carbon-bonds.png) · [正方形](docs/screenshots/square-proof.png) · [活塞](docs/screenshots/piston-stroke.png) · [蛙的后肢](docs/screenshots/frog-extension.png) · [留图对照](docs/screenshots/latitude-curtain.png) · [地形剖面](docs/screenshots/xinjiang-slice.png) · [白光色带](docs/screenshots/prism-bench.png) · [滑轮绕法](docs/screenshots/supporting-strands.png) · [打开细胞](docs/screenshots/leaf-window.png) · [透镜光路](docs/screenshots/ray-junction.png) · [山脊通视](docs/screenshots/ridge-sightline.png) · [帆船与海平面](docs/screenshots/sail-horizon.png) · [地表辐射](docs/screenshots/infrared-paths.png) · [器官与细胞](docs/screenshots/immune-scope.png) · [历法](docs/screenshots/intercalary-month.png)
+[小孔成像](docs/screenshots/pinhole-screen.png) · [水泵阀门](docs/screenshots/piston-valves.png) · [小车阻力](docs/screenshots/coast-comparison.png) · [圆弧修复](docs/screenshots/repair-circle.png) · [英语偏好](docs/screenshots/prefer-choices.png) · [英语分镜](docs/screenshots/twin-story.png) · [双山脊通视](docs/screenshots/ridge-clearance.png) · [河道断面](docs/screenshots/stream-section.png) · [皮肤剖面](docs/screenshots/gland-route.png) · [月面受光](docs/screenshots/lunar-light.png) · [英语听读](docs/screenshots/tree-arrows.png) · [碳结构](docs/screenshots/carbon-bonds.png) · [正方形](docs/screenshots/square-proof.png) · [活塞](docs/screenshots/piston-stroke.png) · [蛙的后肢](docs/screenshots/frog-extension.png) · [留图对照](docs/screenshots/latitude-curtain.png) · [地形剖面](docs/screenshots/xinjiang-slice.png) · [白光色带](docs/screenshots/prism-bench.png) · [滑轮绕法](docs/screenshots/supporting-strands.png) · [打开细胞](docs/screenshots/leaf-window.png) · [透镜光路](docs/screenshots/ray-junction.png) · [山脊通视](docs/screenshots/ridge-sightline.png) · [帆船与海平面](docs/screenshots/sail-horizon.png) · [地表辐射](docs/screenshots/infrared-paths.png) · [器官与细胞](docs/screenshots/immune-scope.png) · [历法](docs/screenshots/intercalary-month.png)
 
 [三角形旋转](docs/screenshots/triangle-turn.png) · [两次反射](docs/screenshots/double-mirror.png) · [英语推断](docs/screenshots/clue-caps.png) · [表格对读](docs/screenshots/reading-gap.png) · [蜗牛路线](docs/screenshots/snail-trace.png)
 
@@ -47,11 +47,11 @@ Knowhow 是面向一至九年级的离线学习工具。按年级和学科查找
 
 [山脊通视](docs/screenshots/line-of-sight.png) · [地轴倾角](docs/screenshots/tilt-orbit.png) · [英语图注](docs/screenshots/moon-caption.png) · [史料对读](docs/screenshots/archive.png) · [表决规则](docs/screenshots/vote.png)
 
-[本版 152 张截图与操作说明](handoff/R883/README.md) · [往期示例](CHANGELOG.md)
+[本版 158 张截图与操作说明](handoff/R884/README.md) · [往期示例](CHANGELOG.md)
 
 </details>
 
-**定制互动**　在支持的知识点打开「定制互动 → 离线编排对照」，每次只改一个条件，记下两至四组，保存后可断网导入。在「编排教具」中切换可用的专项、共用或原活动。导入时会核对教具和参数。想让模型帮忙编排，可在解压目录运行 `python3 coach.py` 接入自己的 API。[使用说明](handoff/R854/README.md#定制互动) · [逐卡覆盖](handoff/R883/interaction-coverage.csv) · [分年级清单](handoff/R883/grade-coverage.csv)
+**定制互动**　在支持的知识点打开「定制互动 → 离线编排对照」，每次只改一个条件，记下两至四组，保存后可断网导入。在「编排教具」中切换可用的专项、共用或原活动。导入时会核对教具和参数。想让模型帮忙编排，可在解压目录运行 `python3 coach.py` 接入自己的 API。[使用说明](handoff/R854/README.md#定制互动) · [逐卡覆盖](handoff/R884/interaction-coverage.csv) · [分年级清单](handoff/R884/grade-coverage.csv)
 
 ## 数据与开发
 
