@@ -1,0 +1,85 @@
+.topic-lab > .obs-pair {
+  margin-block-start: .65rem;
+  border: 1px solid #c3d8d7;
+  border-radius: 12px;
+  color: #28484f;
+  background: #fff;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.topic-lab > .obs-pair > summary {
+  padding: .67rem .8rem;
+  cursor: pointer;
+  color: #155856;
+  font: 650 .91rem/1.5 system-ui, sans-serif;
+}
+.obs-body { padding: 0 12px 12px; font-size: .91rem; line-height: 1.55; }
+.obs-body .obs-tip {margin: 0 0 .75rem; font-size: .86rem; color: #47656c;}
+.obs-caption,.obs-buttons {display:flex;gap:.36rem;align-items:center;flex-wrap:wrap;}
+.obs-caption {justify-content:space-between;margin: .35rem 0; font-size: .83rem;}
+.obs-caption strong {color:#11655b;}
+.obs-caption strong:last-child {color:#305788;}
+.obs-viewport {
+  position:relative;
+  isolation:isolate;
+  overflow:hidden;
+  background:#f4f8f6;
+  border-radius:9px;
+  aspect-ratio:var(--obs-ratio,1.8);
+  touch-action:none;
+}
+.obs-pair .obs-frame,.obs-pair .obs-clip {position:absolute;inset:0;pointer-events:none;}
+.obs-pair .obs-frame {transform-origin:50% 50%;background:#f4f8f6;}
+.obs-pair .obs-clip {clip-path: inset(0 calc(100% - var(--obs-pos)) 0 0);}
+.obs-pair .obs-frame svg {display:block;width:100%;height:100%;max-width:none;max-height:none;}
+.obs-divider {
+  position:absolute;
+  inset-block:0;
+  left:var(--obs-pos);
+  display:grid;
+  width:36px;
+  transform:translateX(-50%);
+  place-items:center;
+  touch-action:none;
+  cursor:ew-resize;
+}
+.obs-divider::before {content:"";position:absolute;inset-block:0;background:#ffce69;width:3px;box-shadow:0 0 0 1px #173950b0;}
+.obs-divider span {z-index:1;text-align:center;border:2px solid #fff;color:#183851;background:#ffce69;width:32px;border-radius:50%;font:bold 20px/28px system-ui;}
+.obs-pair input.obs-range {display:block;width:100%;min-width:0;height:32px;padding:0;margin:0;accent-color:#19766f;cursor:ew-resize;}
+.obs-pair .obs-buttons button {
+  padding: .55rem .65rem;
+  width:auto;
+  min-width:2.42rem;
+  min-height:2.42rem;
+  border:1px solid #c5dada;
+  background:#f1f7f6;
+  color:#165450;
+  font-weight:650;
+  font-size:.84rem;
+  border-radius:9px;
+  cursor:pointer;
+}
+.obs-buttons .obs-loupe {font-weight:700; font-variant-numeric:tabular-nums;}
+.obs-buttons button:disabled {color:#7c9297;background:#f8fafa;cursor:auto;}
+.obs-pair :focus-visible {outline: 3px solid #99561a;outline-offset: 2px;}
+.obs-difference {font-weight:650; margin-block:.65rem .35rem; color:#155c56;}
+.obs-readings p {margin:.4rem 0 0; padding:.45rem .7rem; background:#ecf6f2; border-left:3px solid #197366; font-size:.86rem;}
+.obs-readings p:last-child {background:#eff5fb; border-color:#406a97;}
+.obs-modes {display:grid;grid-template-columns:1fr 1fr;gap:4px;padding:4px;background:#e8f1ef;border-radius:10px;}
+.obs-modes button {cursor:pointer; min-height:38px; font:600 .9rem/1.3 system-ui; color:#356359; background:transparent; border:0; border-radius:7px;}
+.obs-modes [aria-pressed=true] {background:#176561;color:#fff;box-shadow:0 1px 5px #21444122;}
+.obs-pair .obs-well {position:absolute;inset:0;pointer-events:none;}
+.obs-pair .obs-clip {z-index:1;}
+.obs-pair .obs-divider {z-index:2;}
+.obs-pair .obs-together {aspect-ratio:calc(2 * var(--obs-ratio,1.8)); display:grid; grid-template-columns:1fr 1fr;}
+.obs-pair .obs-together > div {position:relative;overflow:hidden;clip-path:none;}
+.obs-pair .obs-together .obs-clip {border-right:1px solid #bbd4d3;}
+.obs-pair [hidden] {display:none!important;}
+.obs-pair .obs-together + input + .obs-buttons {margin-top:.5rem;}
+@container (max-width: 410px) {
+  .obs-pair .obs-together {grid-template-columns:1fr;grid-template-rows:1fr 1fr;aspect-ratio:calc(.5 * var(--obs-ratio,1.8));}
+  .obs-pair .obs-together .obs-clip {border:0;border-bottom:1px solid #bbd4d3;}
+  .obs-pair .obs-together > div::after {position:absolute;right:0;bottom:0;padding:0 .4rem;font-weight:700;background:#176561;color:white;border-radius:.5rem 0 0 0;content:'甲'}
+  .obs-pair .obs-together > .obs-well::after {background:#305788;content:'乙'}
+}
+.obs-pair {container-type:inline-size}

@@ -1,0 +1,29 @@
+.project-lab.geography877{--h877-ink:#15463e;--h877-ink2:#225c4c;--h877-tint:#edf8f2}
+.geography877 .project-stage{background:var(--h877-tint);box-shadow:0 0 0 1px #15463e15}
+.geography877 .project-stage svg,.geography877 .h877-still svg{font:550 14px system-ui,sans-serif;font-variant-numeric:tabular-nums}
+.geography877 .project-row strong,.geography877 .h877-origin{color:var(--h877-ink)}
+.geography877 .project-choices button[aria-pressed=true],.geography877 .project-check{background:var(--h877-ink);color:#fff}
+.geography877 .project-row input{accent-color:var(--h877-ink)}
+.geography877 .project-legends{border-inline-start:3px solid #388575;padding:6px 12px;background:var(--h877-tint);color:var(--h877-ink)}
+.geography877 .h877-origin{display:block;margin-top:7px;overflow-wrap:anywhere;line-height:1.55;font-size:13px}
+.geography877 .h877-archive{margin-top:7px;border:1px solid #c1d4d6;border-radius:12px;padding:8px 10px;color:var(--h877-ink);font-size:14px}
+.geography877 .h877-archive summary{cursor:pointer;font-weight:650;padding-block:6px}
+.geography877 .h877-archive button{margin:5px 6px 0 0;min-height:40px}
+.geography877 .h877-archive [hidden],.geography877 .h877-archive p:empty{display:none}
+.geography877 .h877-archive p{margin:7px 0;line-height:1.6}
+.geography877 .h877-tools{display:flex;align-items:center;flex-wrap:wrap}
+.geography877 .h877-tools span{color:var(--h877-ink2);font-weight:650;padding:4px}
+.geography877 .h877-still{max-width:580px;margin:auto}
+.geography877 .h877-still svg{display:block;width:100%;border-radius:8px;overflow:hidden}
+.geography877 .h877-panning{cursor:grab;touch-action:none;user-select:none}
+.geography877 .h877-panning:active{cursor:grabbing}
+@media(forced-colors:active){.geography877 .project-choices button[aria-pressed=true]{outline:2px solid Highlight}}
+.geography877 .p877-play{display:flex;align-items:center;gap:6px;flex-wrap:wrap;width:100%;padding-block:7px}
+.geography877 .p877-play span{font-size:13px;font-weight:600;color:#30516c;margin-right:auto;overflow-wrap:anywhere}
+.geography877 .p877-play button{min-height:39px;padding:6px 10px;border:1px solid #bcd4df;color:#16435e;background:#f6fafc;border-radius:10px;font:inherit;font-size:14px;cursor:pointer}
+.geography877 .p877-play button[aria-pressed]{min-width:56px;background:#186753;color:white}
+.geography877 .p877-play button[aria-pressed="true"]{background:#944821}
+.geography877 .p877-play button:focus-visible{outline:3px solid #ba5934;outline-offset:1px}
+.geography877 .p877-play button:hover{box-shadow:0 1px 5px #2338543b}
+.geography877 .project-stage svg [data-tap]{cursor:pointer}
+@media(max-width:500px){.geography877 .p877-play span{flex:1 1 100%}.geography877 .p877-play button{flex:1 1 auto;padding:8px 5px}}

@@ -6,6 +6,10 @@ Counts, downloads and outstanding checks refer to the versions listed below.
 
 ## Version history
 
+**R877 Compare observations, read maps and explore chemistry and art** · [Study guide](handoff/R877/README.md) · [By grade and subject](handoff/R877/grade-coverage.csv)
+
+Pin a diagram, change a setting and compare the two views with a divider or linked zoom. This works offline. Some earlier diagrams support comparison only. The update revises 92 geography and 103 chemistry activities, and adds 93 art lessons with 186 questions and 93 links.
+
 **R876 Physics experiments, science observations and practical projects** · [Study guide](handoff/R876/README.md) · [By grade and subject](handoff/R876/grade-coverage.csv)
 
 Try 100 updated physics activities, 102 science investigations and 91 civics models. Compare pulley arrangements, adjust a sundial and replay school queues. Integrated practice gains 89 lessons, 178 questions and 89 links across grades 1–9. The activities draw on 83 previously catalogued themes. Grade placements are suggestions.
